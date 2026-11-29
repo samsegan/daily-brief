@@ -1,0 +1,343 @@
+{
+  "stories": [
+    {
+      "id": "spain-election-day",
+      "headline": "Spain votes in a snap election that could bring the far-right Vox into government",
+      "region": "Europe",
+      "importance": 5,
+      "summary": "Spaniards voted Sunday in a snap general election in which polls pointed to the conservative People's Party (PP) finishing first and needing the far-right Vox to reach a majority. Socialist Prime Minister Pedro Sánchez is seeking to extend eight years in office. Polls close at 8 p.m. local time, with first results expected about an hour later.",
+      "why_it_matters": "Spain is the EU's fourth-largest economy, and a PP-Vox government would change its course on housing, migration and relations with Washington. It is also the first in a run of European national elections over the coming year.",
+      "background": "Pedro Sánchez, leader of the Socialist party, has governed Spain since 2018, most recently with the support of smaller left-wing and regional parties. He called the early election after parliament rejected his planned changes to housing law, and the cost of housing has been a central campaign issue. His main rival is Alberto Núñez Feijóo, who leads the conservative People's Party. Vox, a party to the PP's right led by Santiago Abascal, has never held national office; a party needs 176 of the 350 seats in the lower house to govern alone.",
+      "facts": [
+        { "text": "Polling stations opened at 9 a.m. and close at 8 p.m. local time; first results are expected about an hour after the close.", "refs": ["f0cdb26dfc", "661385623b"] },
+        { "text": "Sánchez called the snap election after members of parliament rejected planned changes to housing law, the BBC reported.", "refs": ["7ec6bd7024"] },
+        { "text": "Pre-election polls showed the People's Party ahead of the Socialists and, together with Vox, at or near the 176 seats needed for a majority.", "refs": ["0923738bbe", "world-w1", "6592eba5bc"] },
+        { "text": "The Financial Times reported that Vox would probably be the junior partner in a government led by the People's Party.", "refs": ["7c7a880a72"] },
+        { "text": "Housing affordability dominated the campaign, according to the Associated Press.", "refs": ["56e67e26af", "a0524062e6"] },
+        { "text": "Sánchez has been prime minister for eight years.", "refs": ["b9521c3d85", "4b8d5045df", "0923738bbe"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "1cd49b99b2", "note": "Puts the far right and the comparison with the Franco era at the center." },
+        { "ref": "0923738bbe", "note": "Describes the contest as the right's chance to end eight years of Socialist rule; the headline does not single out the far right." },
+        { "ref": "7ec6bd7024", "note": "Calls it a tight race for Sánchez, without mentioning the far right in the headline." },
+        { "ref": "b9521c3d85", "note": "Emphasizes what the result would mean for Spain's relations with the Trump administration." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "661385623b", "takeaway": "Headline only: wire curtain-raiser on the far right being within reach of power.", "read_full": false },
+        { "ref": "f0cdb26dfc", "takeaway": "Carries the Reuters report with voting hours and when results are due.", "read_full": false },
+        { "ref": "7ec6bd7024", "takeaway": "Summary only: explains the housing-law defeat that triggered the vote.", "read_full": false },
+        { "ref": "56e67e26af", "takeaway": "Headline only: AP report centered on housing and possible far-right gains.", "read_full": false },
+        { "ref": "0923738bbe", "takeaway": "Summary only: polls put PP and Vox near the 176-seat mark.", "read_full": false },
+        { "ref": "1cd49b99b2", "takeaway": "Summary only: describes the election as a gamble by Sánchez that could end in defeat.", "read_full": false },
+        { "ref": "7c7a880a72", "takeaway": "Headline and summary only (paywalled): Vox as likely junior coalition partner.", "read_full": false },
+        { "ref": "6592eba5bc", "takeaway": "Headline and summary only (paywalled): profile of Feijóo as the favorite to lead the next government.", "read_full": false },
+        { "ref": "b9521c3d85", "takeaway": "Summary only: looks at how a change of government would affect ties with Washington.", "read_full": false },
+        { "ref": "world-w1", "takeaway": "Reuters poll round-up from mid-November, as surfaced by search: the right held a lead while the Socialists gained ground.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "israel-unity-talks",
+      "headline": "Netanyahu and Eisenkot meet after Netanyahu offers his rival the first turn as prime minister",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Israel's caretaker prime minister, Benjamin Netanyahu, met opposition leader Gadi Eisenkot on Sunday to discuss a unity government. A day earlier Netanyahu said Eisenkot could serve first as prime minister if the two agreed to alternate in the job. No agreement was announced, and Eisenkot's party was holding separate talks with another opposition party the same day.",
+      "why_it_matters": "The talks will decide who governs Israel, and whether Netanyahu stays in government, at a time of war in the region. For people outside Israel, that shapes policy on Gaza, Iran and the West Bank.",
+      "background": "Israel held a parliamentary election in late October and neither main bloc won the 61 seats needed for a majority in the 120-seat Knesset. Netanyahu, who leads the Likud party, has been prime minister for most of the period since 2009. Eisenkot, a former military chief of staff, leads the Yashar party and is trying to assemble a coalition without Netanyahu's bloc. A rotation deal means two leaders agree to split the term, each serving as prime minister for part of it.",
+      "facts": [
+        { "text": "Netanyahu said on Saturday that Eisenkot could take office first if the two agreed to alternate as prime minister.", "refs": ["993c82de58", "66fd01e666", "3f4d160a3d", "ef61398685"] },
+        { "text": "Eisenkot responded by inviting Netanyahu to immediate talks, and the two met on Sunday morning.", "refs": ["2162f02bfc", "b905544383", "ed7d5a599c"] },
+        { "text": "Neither man's bloc won a clear majority in the October election.", "refs": ["b905544383", "66fd01e666"] },
+        { "text": "Eisenkot's Yashar party has coalition deals with the Democrats and Israel Beiteinu, giving the three a combined 36 lawmakers; 61 are needed for a majority.", "refs": ["b2a75de7f1"] },
+        { "text": "Final results published after the vote gave Netanyahu's bloc 53 seats, the bloc opposed to him 48 and Arab parties 19, according to reports found by search.", "refs": ["world-w2"] },
+        { "text": "The Times of Israel reported that Yashar negotiators were meeting separately on Sunday with B'Yachad, Naftali Bennett's party.", "refs": ["07d640dde3"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What Netanyahu is offering",
+          "positions": [
+            { "claim": "A rotation in which Eisenkot serves first and Netanyahu later takes a turn as prime minister.", "refs": ["993c82de58", "3f4d160a3d", "ef61398685"] },
+            { "claim": "Bloomberg describes the possible deal as Netanyahu forgoing the prime minister's role and serving under Eisenkot.", "refs": ["3f450c1793"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "369d2445c2", "note": "Attributes the offer to Netanyahu's fear of losing power." },
+        { "ref": "ef61398685", "note": "Presents the offer as Netanyahu being willing to give up power temporarily." },
+        { "ref": "3ab92d3e39", "note": "Centers Eisenkot, describing him as close to forming a government himself." },
+        { "ref": "ed7d5a599c", "note": "Treats the meeting as an attempt by two rivals to end a deadlock." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "993c82de58", "takeaway": "Summary only: lays out the rotation offer and Netanyahu's stated reason, threats to the country.", "read_full": false },
+        { "ref": "2162f02bfc", "takeaway": "Summary only: leads with Eisenkot's invitation to talks.", "read_full": false },
+        { "ref": "b2a75de7f1", "takeaway": "Summary only: gives the seat arithmetic for Eisenkot's coalition deals so far.", "read_full": false },
+        { "ref": "b905544383", "takeaway": "Summary only: confirms the Sunday meeting.", "read_full": false },
+        { "ref": "ed7d5a599c", "takeaway": "Summary only: short report on the meeting.", "read_full": false },
+        { "ref": "07d640dde3", "takeaway": "Headline only: the meeting took place at military headquarters while a parallel meeting with B'Yachad went ahead.", "read_full": false },
+        { "ref": "3f4d160a3d", "takeaway": "Headline and summary only (paywalled): Netanyahu under pressure, offering his rival the lead.", "read_full": false },
+        { "ref": "66fd01e666", "takeaway": "Headline and summary only (paywalled): calls the offer a potential compromise after inconclusive results.", "read_full": false },
+        { "ref": "3f450c1793", "takeaway": "Headline and summary only (paywalled): says a coalition deadline is approaching.", "read_full": false },
+        { "ref": "ef61398685", "takeaway": "Summary only: describes a rotating unity government with Eisenkot leading first.", "read_full": false },
+        { "ref": "world-w2", "takeaway": "Search result on the final seat count from the October election.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pakistan-troops-saudi-houthis",
+      "headline": "Pakistan sends troops to Saudi Arabia as Houthis threaten Red Sea ports",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Pakistan's military said Sunday it is sending troops to Saudi Arabia to strengthen the kingdom's defenses against attacks by Yemen's Houthi movement. The Houthis threatened to strike Saudi Red Sea ports in response to what they said was a Saudi attack on a port they control. A Saudi-led coalition official said the war could end quickly if the Houthis agreed to negotiate.",
+      "why_it_matters": "A second country's army joining the defense of Saudi Arabia widens a war that already threatens Red Sea shipping lanes and oil facilities, which can feed through to fuel prices and delivery times worldwide.",
+      "background": "The Houthis are an armed movement backed by Iran that controls Yemen's capital, Sanaa, and much of the country's north and west. A Saudi-led coalition fought them for years before a truce; fighting resumed this year, and the Houthis have been firing missiles and drones at Saudi territory and declared a blockade on Saudi-linked shipping. Pakistan and Saudi Arabia have a mutual defense agreement, and Pakistan, Saudi Arabia and Turkey are partners in a pact known as the Makkah Defence Alliance. The escalation comes alongside the wider conflict involving Iran.",
+      "facts": [
+        { "text": "Pakistan's military said its troops would operate inside Saudi territory under existing defense cooperation arrangements.", "refs": ["85620cc711", "7124df792b", "1632ae8258"] },
+        { "text": "The military's statement said a send-off ceremony was held a day after the Makkah Defence Alliance's top decision-making body met in Islamabad.", "refs": ["37223e66d9"] },
+        { "text": "The Houthis threatened to strike Saudi Red Sea ports, citing what they said was a Saudi attack on a port under their control.", "refs": ["03d9a73201", "db48687295"] },
+        { "text": "The Saudi-led coalition said it intercepted Houthi ballistic missiles on Saturday.", "refs": ["955d83ade1", "495c63ec38"] },
+        { "text": "The Houthis said an airstrike in Sanaa early Saturday wounded at least 15 people; another strike set a power plant on fire in a Red Sea port city, the Associated Press reported.", "refs": ["2dd362947f"] },
+        { "text": "A Saudi-led coalition official told Reuters the war could end 'tomorrow' if the Houthis came to the negotiating table.", "refs": ["65be3b53e5"] },
+        { "text": "Pakistan, Turkey and Saudi Arabia had earlier agreed to deploy forces rapidly inside the kingdom under the Makkah pact, according to Pakistan's Foreign Office.", "refs": ["world-w3"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the troops have already gone",
+          "positions": [
+            { "claim": "Pakistan 'will send' troops, per the Associated Press account of the military's announcement.", "refs": ["7124df792b", "1632ae8258"] },
+            { "claim": "Troops were deployed on Saturday, per France 24's and Reuters' accounts of the same statement.", "refs": ["03d9a73201", "783ce3485b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "37223e66d9", "note": "Describes the deployment as strengthening defense ties; the Houthis are not in the headline." },
+        { "ref": "7124df792b", "note": "Ties the deployment directly to Houthi attacks." },
+        { "ref": "db48687295", "note": "Leads with the Houthi threat to ports and the coalition's military response." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "7124df792b", "takeaway": "Headline only: AP report that Pakistan will send troops after Houthi attacks.", "read_full": false },
+        { "ref": "1632ae8258", "takeaway": "Summary only: carries the AP account of the announcement.", "read_full": false },
+        { "ref": "783ce3485b", "takeaway": "Headline only: Reuters says the army has deployed troops.", "read_full": false },
+        { "ref": "85620cc711", "takeaway": "Headline and summary only (paywalled): quotes the statement on duties within Saudi territory.", "read_full": false },
+        { "ref": "37223e66d9", "takeaway": "Summary only: details the send-off ceremony and the alliance meeting in Islamabad.", "read_full": false },
+        { "ref": "03d9a73201", "takeaway": "Summary only: links the deployment to the Houthi threat against ports.", "read_full": false },
+        { "ref": "db48687295", "takeaway": "Headline only: Houthi threat and coalition response.", "read_full": false },
+        { "ref": "65be3b53e5", "takeaway": "Headline only: coalition official on ending the war through talks.", "read_full": false },
+        { "ref": "955d83ade1", "takeaway": "Summary only: both sides continue to trade strikes.", "read_full": false },
+        { "ref": "495c63ec38", "takeaway": "Headline only: coalition says it intercepted a missile fired at a coastal town.", "read_full": false },
+        { "ref": "2dd362947f", "takeaway": "Summary only: AP regional round-up with the Sanaa and port-city strikes.", "read_full": false },
+        { "ref": "world-w3", "takeaway": "Search result on the earlier three-country agreement to deploy forces in the kingdom.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "gaza-msf-staff-killed",
+      "headline": "Israeli strike kills two Doctors Without Borders staff at Gaza City clinic; Israel says they were Hamas operatives",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "An Israeli strike on Friday night killed two staff members of the medical charity Doctors Without Borders (MSF) at one of its clinics in Gaza City. MSF said it was outraged and condemned the attack on a medical facility. The Israeli military said the strike was targeted and that the two men were Hamas operatives.",
+      "why_it_matters": "Aid groups provide much of the medical care available in Gaza, and attacks on their staff and clinics affect whether they can keep working. The two sides give opposite accounts of who the dead men were.",
+      "background": "Doctors Without Borders, known by its French initials MSF, is an international charity that runs clinics and supports hospitals in war zones, including Gaza. Israel and Hamas have been at war in Gaza since the Hamas-led attack on Israel in October 2023, and Israeli strikes have continued in the territory. Medical facilities and aid workers are protected under the laws of war unless they are used for military purposes. Israel has repeatedly accused Hamas of operating from medical sites and among aid workers, which Hamas and aid groups deny.",
+      "facts": [
+        { "text": "MSF said two of its staff were killed in an Israeli strike at its clinic in Gaza City on Friday night and said it was outraged.", "refs": ["6fb0ee1403", "931828ccdf", "960bb3b977"] },
+        { "text": "Reuters reported that the strike was carried out by a drone outside the clinic.", "refs": ["960bb3b977"] },
+        { "text": "The Israeli military said the two men were Hamas members; CBS reported it accused them of posing as humanitarian workers.", "refs": ["0a4d52ca1b", "6fb0ee1403", "b0fc2a2f83"] },
+        { "text": "The head of the World Health Organization condemned the strike.", "refs": ["6fb0ee1403", "6cd00428bb"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Who the two men were",
+          "positions": [
+            { "claim": "MSF staff members working at its clinic, per the charity.", "refs": ["6fb0ee1403", "960bb3b977"] },
+            { "claim": "Hamas operatives posing as humanitarian workers, per the Israeli military.", "refs": ["0a4d52ca1b", "b0fc2a2f83"] }
+          ]
+        },
+        {
+          "topic": "What jobs the two men held",
+          "positions": [
+            { "claim": "France 24 describes them as doctors or medics.", "refs": ["6cd00428bb"] },
+            { "claim": "CBS and The New York Times describe them as guards.", "refs": ["0a4d52ca1b", "b0fc2a2f83"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "931828ccdf", "note": "Leads with the charity's reaction; Israel's account is not in the headline." },
+        { "ref": "0a4d52ca1b", "note": "Puts Israel's claim that the men were Hamas fighters in the headline and calls them guards." },
+        { "ref": "6b117104ab", "note": "Calls the dead health workers and stresses that the clinic took a direct hit." },
+        { "ref": "6fb0ee1403", "note": "Gives the deaths and Israel's allegation equal weight in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "960bb3b977", "takeaway": "Headline only: MSF condemns a drone strike outside its clinic.", "read_full": false },
+        { "ref": "6fb0ee1403", "takeaway": "Summary only: MSF's reaction, the WHO chief's condemnation and Israel's allegation.", "read_full": false },
+        { "ref": "6cd00428bb", "takeaway": "Summary only: describes the dead as two medics and notes wide condemnation.", "read_full": false },
+        { "ref": "931828ccdf", "takeaway": "Headline only: MSF's outrage at the deaths of two workers.", "read_full": false },
+        { "ref": "0a4d52ca1b", "takeaway": "Summary only: Israeli military's accusation that the men posed as aid workers.", "read_full": false },
+        { "ref": "b0fc2a2f83", "takeaway": "Headline and summary only (paywalled): Israel called it a targeted strike on security guards it says were Hamas operatives.", "read_full": false },
+        { "ref": "6b117104ab", "takeaway": "Headline only (paywalled): health workers killed in a direct hit on the clinic.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "falklands-oil-tribunal",
+      "headline": "Sea tribunal rejects Argentina's bid to halt oil drilling off the Falkland Islands",
+      "region": "Americas",
+      "importance": 3,
+      "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina's request to temporarily block an offshore oil project in waters around the British-held Falkland Islands. A joint venture of British and Israeli companies can go ahead with exploration. Argentina said it would keep trying to stop the project.",
+      "why_it_matters": "The ruling lets a new oil field move forward in a territory two countries fought a war over, and keeps alive a dispute in which the United States has said it is reviewing its neutral position.",
+      "background": "The Falkland Islands, which Argentina calls the Malvinas, are a British territory in the South Atlantic that Argentina also claims. The two countries fought a 10-week war over the islands in 1982, which Britain won. Argentina's president, Javier Milei, has pressed the claim, and in October his government asked the tribunal, a UN-backed court in Hamburg that hears disputes under the law of the sea treaty, to halt the Sea Lion oil project while a separate arbitration case proceeds. The decision deals only with that temporary request, not with who owns the islands.",
+      "facts": [
+        { "text": "The tribunal voted against Argentina's request to halt drilling at the offshore project while the wider case proceeds.", "refs": ["28e3540be4", "ecdca2f3ef", "7f3a66d555"] },
+        { "text": "The project is a joint venture between British and Israeli companies that is set to begin exploring for oil and gas.", "refs": ["7f3a66d555", "f2bc625bfa", "67cce7f710"] },
+        { "text": "Argentina said after the decision that it would continue its efforts to stop the project.", "refs": ["f2bc625bfa", "16f507babb"] },
+        { "text": "President Trump has said he is reviewing U.S. neutrality in the sovereignty dispute, The New York Times reported.", "refs": ["8432572081"] },
+        { "text": "Argentina filed its request for the temporary measures with the tribunal in October.", "refs": ["world-w4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "f2bc625bfa", "note": "Pairs the defeat with Argentina's pledge to keep fighting the project." },
+        { "ref": "67cce7f710", "note": "Leads with the British-Israeli project going ahead." },
+        { "ref": "2b055c684c", "note": "Casts the case as Milei's attempt to obstruct the islands' oil industry." },
+        { "ref": "8432572081", "note": "Emphasizes Argentina stepping up its claim rather than the court defeat." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ecdca2f3ef", "takeaway": "Summary only: AP wire report on the tribunal's rejection.", "read_full": false },
+        { "ref": "28e3540be4", "takeaway": "Summary only: names the tribunal and says it voted against the request.", "read_full": false },
+        { "ref": "7f3a66d555", "takeaway": "Summary only: explains the joint venture and Argentina's sovereignty argument.", "read_full": false },
+        { "ref": "f2bc625bfa", "takeaway": "Summary only: Argentina's vow to continue.", "read_full": false },
+        { "ref": "67cce7f710", "takeaway": "Headline only: focuses on the Israeli partner's project proceeding.", "read_full": false },
+        { "ref": "16f507babb", "takeaway": "Headline and summary only (paywalled): recalls the 1982 war.", "read_full": false },
+        { "ref": "2b055c684c", "takeaway": "Headline and summary only (paywalled): the court rejected Milei's attempt.", "read_full": false },
+        { "ref": "8432572081", "takeaway": "Headline and summary only (paywalled): explainer that mentions the U.S. neutrality review.", "read_full": false },
+        { "ref": "world-w4", "takeaway": "Search result on Argentina's October filing at the tribunal.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ukraine-russia-strikes-media-limits",
+      "headline": "At least 10 killed in Ukraine as Russia reports downing more than 1,000 drones on two straight nights",
+      "region": "Europe",
+      "importance": 3,
+      "summary": "Russian attacks killed at least 10 people across Ukraine on Saturday and at least three more by Sunday, according to wire reports citing Ukrainian officials. Russia said it shot down more than 1,000 Ukrainian drones on each of two consecutive nights. Ukraine also said it would restrict media reporting on damage to critical infrastructure.",
+      "why_it_matters": "Both sides are striking deeper and in larger numbers as winter begins, putting civilians and power supplies at risk, and Ukrainians will now get less public information about the damage.",
+      "background": "Russia launched its full-scale invasion of Ukraine in February 2022, and the war is nearing the end of its fifth year. Russia regularly hits Ukrainian cities and the power grid with missiles and drones, and Ukraine has built a large long-range drone force that it uses against industrial and military sites inside Russia. Each side's claims about the other's losses are generally not independently verified. Volodymyr Zelensky is Ukraine's president.",
+      "facts": [
+        { "text": "At least 10 people were reported killed across Ukraine on Saturday, the Associated Press reported.", "refs": ["3a1efad1a7", "acdd29c67c"] },
+        { "text": "Seven people were killed and seven wounded in a Russian attack on a business in Nizhyn, in the northern Chernihiv region, Ukraine's State Emergency Service said.", "refs": ["928c72009f"] },
+        { "text": "Russia said it shot down 1,246 Ukrainian drones overnight into Saturday, and its Defense Ministry said 1,017 were shot down the following night across 20 regions.", "refs": ["acdd29c67c", "f4f362f853"] },
+        { "text": "Russian attacks killed at least three people in Ukraine in the following day's reporting.", "refs": ["f8922e43a2", "a66cdfde9d"] },
+        { "text": "Ukraine said it would restrict media from publishing details of damage to critical infrastructure and repair timelines, as part of measures to protect energy facilities in winter.", "refs": ["e358ccc560", "f25774a0b4", "c0e2c0a40f"] },
+        { "text": "Ukraine's Southern Forces said a strike on a base of Russia's Rubicon drone unit in occupied Zaporizhzhia region killed more than 30 personnel.", "refs": ["2ce2225585"] },
+        { "text": "Zelensky told Al Jazeera that Ukraine is ready for a ceasefire along the current front line, calling it a 'very big compromise'.", "refs": ["6a5d6bc36b"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3a1efad1a7", "note": "Puts Ukrainian deaths and Russia's drone tally side by side." },
+        { "ref": "f4f362f853", "note": "Marks the drone figure as a Russian claim and highlights fires in Russian industrial towns." },
+        { "ref": "f25774a0b4", "note": "Focuses on the new limits on what media can report." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3a1efad1a7", "takeaway": "Headline only: AP toll of at least 10 dead and a near-record drone count.", "read_full": false },
+        { "ref": "acdd29c67c", "takeaway": "Summary only: gives Russia's figure of 1,246 drones.", "read_full": false },
+        { "ref": "928c72009f", "takeaway": "Summary only: details of the Nizhyn attack from the emergency service.", "read_full": false },
+        { "ref": "f8922e43a2", "takeaway": "Summary only: AP follow-up with three more deaths and a second night above 1,000 drones.", "read_full": false },
+        { "ref": "a66cdfde9d", "takeaway": "Headline only (paywalled): same AP follow-up.", "read_full": false },
+        { "ref": "f4f362f853", "takeaway": "Summary only: Russian Defense Ministry figures for the second night.", "read_full": false },
+        { "ref": "2ce2225585", "takeaway": "Summary only: Ukrainian military's account of the strike on the drone unit base.", "read_full": false },
+        { "ref": "e358ccc560", "takeaway": "Summary only: the security council's measures, including the reporting ban.", "read_full": false },
+        { "ref": "f25774a0b4", "takeaway": "Summary only: quotes the government's reasoning for the restrictions.", "read_full": false },
+        { "ref": "c0e2c0a40f", "takeaway": "Summary only: short report on the restrictions.", "read_full": false },
+        { "ref": "6a5d6bc36b", "takeaway": "Summary only: Zelensky's ceasefire comments to Al Jazeera.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "afghanistan-kunar-school-blast",
+      "headline": "Explosion at school in eastern Afghanistan kills at least 10; officials blame nearby explosives depot",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "An explosion at a primary and middle school in Afghanistan's eastern Kunar province on Saturday killed 10 people and wounded 110, most of them children, according to Taliban officials. Officials said explosives stored at a nearby depot belonging to mining companies ignited through negligence. An investigation is under way.",
+      "why_it_matters": "Most of the victims were schoolchildren, and officials attribute the blast to how industrial explosives were stored beside a school rather than to an attack.",
+      "background": "Afghanistan has been governed by the Taliban since 2021, when U.S. and allied forces withdrew. Kunar is a mountainous province on the border with Pakistan, and its capital is Asadabad. Casualty figures and explanations in Afghanistan come mainly from Taliban ministries and are hard to confirm independently. Mining has expanded under the Taliban government, and mining operations use explosives for blasting rock.",
+      "facts": [
+        { "text": "The Taliban-run Interior Ministry said the explosion killed 10 and injured 110.", "refs": ["98a76d5da9", "97ad4b39e3", "a7161e8354"] },
+        { "text": "The school is a primary and middle school outside Asadabad in Kunar province, and most of the victims were children, officials said.", "refs": ["f469fa4617"] },
+        { "text": "Officials said initial information pointed to negligence at a nearby depot storing explosives that belonged to mining companies.", "refs": ["2803a08811", "f8768ba049", "a7161e8354"] },
+        { "text": "An investigation is under way.", "refs": ["c7ccc30475", "f8768ba049"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The casualty count",
+          "positions": [
+            { "claim": "Ten dead and 110 wounded, per the Interior Ministry as reported by the Associated Press and others.", "refs": ["97ad4b39e3", "98a76d5da9", "f469fa4617"] },
+            { "claim": "Seven students dead and up to 99 injured, per Reuters' report published the same afternoon.", "refs": ["25ace31b13"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "a7161e8354", "note": "Attributes the toll to an official and puts the carelessness explanation up front." },
+        { "ref": "98a76d5da9", "note": "Says the blast was near the school and emphasizes children taken to hospital." },
+        { "ref": "f469fa4617", "note": "Says the explosion was at the school; the cause is left to the sub-headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "97ad4b39e3", "takeaway": "Headline only: AP report with the toll of 10 dead and 110 wounded.", "read_full": false },
+        { "ref": "25ace31b13", "takeaway": "Headline only: Reuters gives a lower toll of seven students.", "read_full": false },
+        { "ref": "a7161e8354", "takeaway": "Summary only: Interior Ministry spokesman blames carelessness at an explosives depot.", "read_full": false },
+        { "ref": "f8768ba049", "takeaway": "Summary only: says the depot was a mining depot and an investigation is ongoing.", "read_full": false },
+        { "ref": "f469fa4617", "takeaway": "Summary only: locates the school outside Asadabad and says most victims were children.", "read_full": false },
+        { "ref": "2803a08811", "takeaway": "Summary only: cites Kunar's culture and information director on the cause.", "read_full": false },
+        { "ref": "98a76d5da9", "takeaway": "Summary only: cites the Interior Ministry toll.", "read_full": false },
+        { "ref": "c7ccc30475", "takeaway": "Summary only: AP wire copy noting the investigation.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "taiwan-local-elections",
+      "headline": "Taiwan's opposition holds Taipei in local elections but loses ground elsewhere; Beijing renews call for 'reunification'",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "Taipei Mayor Chiang Wan-an of the opposition Kuomintang (KMT) won a second term on Saturday in a close race against Puma Shen of the ruling Democratic Progressive Party (DPP). The KMT also kept New Taipei but lost Taichung, and the DPP won in some areas seen as opposition strongholds. China's government said the results would not change the direction of relations across the Taiwan Strait.",
+      "why_it_matters": "The local results are an early measure of both parties' strength before Taiwan's 2028 presidential election, which will shape how the island handles pressure from China. Tension over Taiwan affects global trade and the supply of computer chips.",
+      "background": "Taiwan is a self-governing democracy of about 23 million people that China claims as its own territory and has not ruled out taking by force; Taiwan's government rejects that claim. The DPP, which holds the presidency, is viewed by Beijing as separatist, while the KMT favors closer ties with China. Every four years Taiwan elects mayors and county leaders in a single round of local elections. Chiang, 47, is regarded as a possible future KMT presidential candidate, and his challenger Shen is a DPP lawmaker known as a critic of Beijing.",
+      "facts": [
+        { "text": "Chiang Wan-an was re-elected mayor of Taipei in a close race against the DPP's Puma Shen.", "refs": ["b60093c727", "65293aa0c4", "885b1688d2", "f873d13ab8"] },
+        { "text": "The KMT kept New Taipei City but lost Taichung, the South China Morning Post reported.", "refs": ["3e81bdcb23"] },
+        { "text": "The DPP won in other areas considered opposition strongholds, the BBC reported.", "refs": ["f873d13ab8"] },
+        { "text": "Beijing said shifts in Taiwan's politics would not alter cross-strait relations or stop what it called the trend toward reunification.", "refs": ["8513ae2210", "6b0579fab9", "31a8aae67e"] },
+        { "text": "Taipei has traditionally been a stronghold of the KMT.", "refs": ["885b1688d2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "750182049f", "note": "Treats holding Taipei as a major boost for the KMT ahead of 2028." },
+        { "ref": "f873d13ab8", "note": "Calls the challenger a Beijing critic and balances the Taipei result against DPP wins elsewhere." },
+        { "ref": "e28a1a8624", "note": "Leads with China's warning about 'secessionist' forces rather than the results." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b60093c727", "takeaway": "Summary only: Chiang re-elected after a close race against Shen.", "read_full": false },
+        { "ref": "65293aa0c4", "takeaway": "Summary only: profiles Chiang as a possible presidential candidate.", "read_full": false },
+        { "ref": "885b1688d2", "takeaway": "Summary only: AP account noting Taipei is a traditional KMT stronghold and China's interest in the vote.", "read_full": false },
+        { "ref": "f873d13ab8", "takeaway": "Summary only: notes DPP wins in opposition strongholds.", "read_full": false },
+        { "ref": "3e81bdcb23", "takeaway": "Headline and summary only (paywalled): KMT held Taipei and New Taipei, lost Taichung.", "read_full": false },
+        { "ref": "750182049f", "takeaway": "Headline and summary only (paywalled): calls the DPP challenge unexpectedly strong.", "read_full": false },
+        { "ref": "6b0579fab9", "takeaway": "Headline only: Reuters on China's renewed call for 'reunification'.", "read_full": false },
+        { "ref": "8513ae2210", "takeaway": "Headline and summary only (paywalled): Beijing's statement that the results change nothing.", "read_full": false },
+        { "ref": "31a8aae67e", "takeaway": "Summary only: Reuters copy with background on China's claim and Taiwan's rejection of it.", "read_full": false },
+        { "ref": "e28a1a8624", "takeaway": "Headline and summary only (paywalled): China's warning, and the DPP falling short in Taipei.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "world-w1", "url": "https://www.thestar.com.my/news/world/2026/11/16/spain039s-right-retains-firm-poll-lead-despite-socialist-gains", "title": "Spain's right retains firm poll lead despite Socialist gains", "outlet": "The Star (Reuters)" },
+    { "id": "world-w2", "url": "https://swarajyamag.com/politics/israel-elections-end-in-deadlock-as-netanyahus-bloc-wins-53-seats-opposition-48-arab-parties-emerge-as-potential-kingmakers", "title": "Israel elections end in deadlock as Netanyahu's bloc wins 53 seats, opposition 48; Arab parties emerge as potential kingmakers", "outlet": "Swarajya" },
+    { "id": "world-w3", "url": "https://thefinancialexpress.com.bd/world/pakistan-turkiye-saudi-arabia-agree-to-rapid-force-deployment-in-the-kingdom-under-makkah-pact", "title": "Pakistan, Turkiye, Saudi Arabia agree to rapid force deployment in the kingdom under Makkah pact", "outlet": "The Financial Express" },
+    { "id": "world-w4", "url": "https://en.mercopress.com/2026/10/13/argentina-asks-the-law-of-the-sea-tribunal-to-halt-sea-lion-and-bar-new-oil-permits", "title": "Argentina asks the Law of the Sea Tribunal to halt Sea Lion and bar new oil permits", "outlet": "MercoPress" }
+  ]
+}

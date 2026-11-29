@@ -1,0 +1,189 @@
+{
+  "stories": [
+    {
+      "id": "united-fidelity-bank-failure",
+      "headline": "Regulators close United Fidelity Bank, the largest US bank failure since 2024",
+      "region": "Banking",
+      "importance": 5,
+      "summary": "Federal regulators shut United Fidelity Bank, an Indiana-based lender with about $5.9 billion in assets, on Friday and named the FDIC as receiver. First Citizens Bank agreed to take over the bank's assets and deposits, and the FDIC said customers keep their money and their deposit insurance. Neither regulator has given a detailed account of what went wrong.",
+      "why_it_matters": "Customers of the failed bank should see their accounts carry over to First Citizens without action on their part. For everyone else, it is a reminder that deposits up to the FDIC limit are protected when a bank fails, and that the cost falls on an insurance fund paid for by banks.",
+      "background": "United Fidelity Bank was a federal savings bank based in Evansville, Indiana, with branches in four states and the US Virgin Islands. Its regulator, the Office of the Comptroller of the Currency (OCC), can close a bank it judges too weak to keep operating. When that happens, the Federal Deposit Insurance Corporation (FDIC) takes control, usually arranges a sale to a healthy bank, and covers losses from a fund that banks pay into. First Citizens, the buyer here, is a North Carolina-based bank that also took over Silicon Valley Bank after it failed in 2023. Bank failures have been rare in recent years, and this is the largest by assets since 2024.",
+      "facts": [
+        { "text": "The OCC closed United Fidelity Bank on Friday, Nov. 27 and appointed the FDIC as receiver, saying the bank was in an \"unsafe or unsound condition\" and was likely to be unable to meet depositors' demands.", "refs": ["business-w1", "230c04accc", "788b2c4be9"] },
+        { "text": "First Citizens Bank agreed to take on the failed bank's assets and deposits; Fox Business put the assets at $5.9 billion.", "refs": ["5fd660db5b", "230c04accc", "business-w2"] },
+        { "text": "United Fidelity had branches in four states and the US Virgin Islands.", "refs": ["788b2c4be9"] },
+        { "text": "It is the seventh US bank to fail this year, according to the FDIC.", "refs": ["f34f73fe00"] },
+        { "text": "The FDIC estimates the failure will cost its Deposit Insurance Fund about $1.83 billion, and said certain brokered deposits are not part of the transfer to First Citizens.", "refs": ["business-w2", "business-w3"] },
+        { "text": "The FDIC said customers keep all of their funds and deposit insurance coverage, and branches reopen as First Citizens branches.", "refs": ["business-w2", "business-w3"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How long since a US bank failure this large",
+          "positions": [
+            { "claim": "The largest in two years, or since 2024.", "refs": ["230c04accc", "38d536abfb", "f34f73fe00"] },
+            { "claim": "The largest in three years, per two Fox Business headlines.", "refs": ["a7d63db46e", "5fd660db5b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "230c04accc", "note": "\"Feds shut down\" puts the government's action first and pairs it with the dollar size of the failure." },
+        { "ref": "38d536abfb", "note": "\"Seized\" and \"biggest US bank failure since 2024\" stress the historical ranking; the buyer is not in the headline." },
+        { "ref": "5fd660db5b", "note": "Leads with the handover of assets to First Citizens and uses a three-year comparison where most others say two." },
+        { "ref": "f34f73fe00", "note": "Uses the milder \"close\" and \"closure\" instead of \"seized\" or \"failure\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "230c04accc", "takeaway": "Headline and summary only: quotes the OCC's \"unsafe or unsound condition\" finding and names First Citizens as buyer.", "read_full": false },
+        { "ref": "38d536abfb", "takeaway": "Headline only: the AP wire story, also carried by the Washington Post and South China Morning Post.", "read_full": false },
+        { "ref": "788b2c4be9", "takeaway": "Headline and summary only (paywalled): gives the branch footprint and the regulators' stated reason.", "read_full": false },
+        { "ref": "5fd660db5b", "takeaway": "Headline only: gives the $5.9 billion asset figure and calls it the largest failure in three years.", "read_full": false },
+        { "ref": "a7d63db46e", "takeaway": "Headline only: rounds the bank to $6 billion and also uses the three-year comparison.", "read_full": false },
+        { "ref": "174798a169", "takeaway": "Headline only: calls it the biggest closure in two years.", "read_full": false },
+        { "ref": "f34f73fe00", "takeaway": "Headline and summary only: notes this is the seventh US bank failure of the year, per the FDIC.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: the OCC's own release announcing the closure and the receiver.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result only: reports the FDIC's cost estimate, the 22 branches and the excluded brokered deposits.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: reports the FDIC's assurances to customers and the deal with First Citizens.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "stocks-rebound-ai-trade",
+      "headline": "Stocks post best week since April 2025 as AI shares rebound after Nvidia turmoil",
+      "region": "Markets",
+      "importance": 4,
+      "summary": "US stocks rose in Friday's shortened post-Thanksgiving session, with the S&P 500 up 1.6% and the Nasdaq up 2.3%, capping the S&P's biggest weekly gain since April 2025. Chip and artificial-intelligence stocks, which had fallen hard earlier in the month, led the rebound. The week began with Nvidia reinstating Jensen Huang as chief executive, and commentators are divided over whether the recovery will last.",
+      "why_it_matters": "Most retirement accounts hold large stakes in a handful of AI-related companies, so swings in those stocks show up directly in 401(k) balances. The Wall Street Journal reports Americans have more money in the stock market than ever.",
+      "background": "A small group of technology companies tied to artificial intelligence, led by the chipmaker Nvidia, has driven much of the stock market's rise in recent years. Earlier in November, Nvidia chief executive Jensen Huang resigned, and AI stocks and the wider market fell. Nvidia's board reinstated him around Nov. 23 after public pressure from President Trump, who said he had made the deal. Nvidia shares jumped on his return and then gave back part of the gain. Even after last week's rally, the major US indexes are lower than they were a month ago.",
+      "facts": [
+        { "text": "On Friday, Nov. 27, the S&P 500 rose 114.71 points, or 1.6%, to 7,297.49; the Dow Jones Industrial Average rose 591.99 points, or 1.2%, to 50,774.94; and the Nasdaq Composite rose 2.3% to 24,129.50, the Associated Press reported.", "refs": ["business-w4"] },
+        { "text": "The S&P 500 gained 5.6% for the week, its biggest weekly gain since April 2025, with AI and chip stocks leading the rebound.", "refs": ["business-w4", "business-w5"] },
+        { "text": "Nvidia shares fell 5.86% on Tuesday, Nov. 24, giving back part of a large Monday rally that followed Huang's return as chief executive, CNBC reported.", "refs": ["business-w6"] },
+        { "text": "Investment in US stock funds has continued during the market downturn, and Americans are more exposed to the stock market than ever before, the Wall Street Journal reported.", "refs": ["d2d6221758"] },
+        { "text": "South Korea's Kospi index has soared and crashed within 2026 to an extent few benchmarks have, Bloomberg reported, and President Lee Jae Myung said there is a need to respond to abnormal market volatility as financial firms reportedly consider nearly doubling a stock rescue fund to 20 trillion won ($15 billion).", "refs": ["da86c46483", "4ac79fe632"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d2d6221758", "note": "Frames the story around households' record exposure to stocks, not around any one company." },
+        { "ref": "55f4d95d8f", "note": "A commentary that calls Trump's role in Huang's return \"ill-conceived\" and predicts a \"market reckoning\" for AI stocks." },
+        { "ref": "aed1679767", "note": "An opinion piece that puts the risk on Nvidia's dependence on one man, tying it to readers' 401(k) balances." },
+        { "ref": "8d3641f15b", "note": "Presents the AI trade as something that has spread to gold, bonds and consumer goods, using the word \"infected\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d2d6221758", "takeaway": "Headline and summary only (paywalled): money keeps flowing into US stock funds despite the downturn.", "read_full": false },
+        { "ref": "8d3641f15b", "takeaway": "Headline and summary only (paywalled): the AI trade now influences other markets.", "read_full": false },
+        { "ref": "55f4d95d8f", "takeaway": "Headline and summary only: opinion column critical of Trump's intervention at Nvidia; used for framing, not facts.", "read_full": false },
+        { "ref": "aed1679767", "takeaway": "Headline and summary only: opinion piece on Nvidia's reliance on Huang; used for framing, not facts.", "read_full": false },
+        { "ref": "da86c46483", "takeaway": "Headline and summary only (paywalled): the Kospi's rise and fall this year.", "read_full": false },
+        { "ref": "4ac79fe632", "takeaway": "Headline and summary only (paywalled): South Korea's president backs action on market volatility.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Search result only: the AP's closing numbers for Friday's session.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search result only: describes a holiday-week gain led by AI stocks.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result only: Nvidia's Tuesday drop after the rally on Huang's return.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "opec-plus-quotas-flat",
+      "headline": "OPEC+ set to hold oil production quotas steady into early 2027",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "The OPEC+ group of oil producers has agreed in principle to keep production quotas unchanged through the first quarter of 2027, two delegates told Bloomberg ahead of Sunday's ministerial meeting. Reuters also reported the group was set to leave output unchanged, citing the Iran war and disagreements over members' production capacity. No official statement had been found at the time of writing.",
+      "why_it_matters": "OPEC+ decisions feed into the price of crude oil, which drives what drivers pay for gasoline and what households pay for heating fuel.",
+      "background": "OPEC+ is an alliance of the Organization of the Petroleum Exporting Countries and other producers including Russia. It sets production quotas for its members to influence the global supply and price of oil. The group spent this year reviewing how much each member can actually pump, which is meant to set the baselines for 2027 quotas, and members have disagreed over the results. The war involving Iran has also constrained output from the Gulf. Sunday's meeting was scheduled to decide the group's 2027 production framework.",
+      "facts": [
+        { "text": "OPEC+ has an agreement in principle to keep oil production quotas unchanged during the first quarter of 2027, according to two delegates who asked not to be identified, Bloomberg reported.", "refs": ["6dd447ee3d", "business-w7"] },
+        { "text": "Reuters reported that OPEC+ was set to keep oil output unchanged as the Iran war and rifts over capacity persist.", "refs": ["7b88d29388"] },
+        { "text": "At its previous meeting, the group kept December output targets steady and deferred the decision on 2027 to the Nov. 29 ministerial meeting, CNBC reported.", "refs": ["business-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "6dd447ee3d", "note": "Sticks to the decision and its sourcing: quotas flat, according to delegates." },
+        { "ref": "7b88d29388", "note": "Adds the reasons to the headline: the Iran war and disagreements over capacity." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "6dd447ee3d", "takeaway": "Headline and summary only (paywalled): two unnamed delegates describe an agreement in principle for the first quarter.", "read_full": false },
+        { "ref": "7b88d29388", "takeaway": "Headline only: output set to stay unchanged, with the war and capacity disputes as context.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result only: a republication of the Bloomberg delegates report.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result only: the October decision that left the 2027 question for this meeting.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "black-friday-online-record",
+      "headline": "Black Friday online spending reaches $13.1 billion, a record",
+      "region": "Retail",
+      "importance": 3,
+      "summary": "Americans spent $13.1 billion online on Black Friday, according to Adobe Analytics, about 11% more than last year and above Adobe's earlier forecast. The figure covers online purchases only. Adobe expects Cyber Monday to be larger still.",
+      "why_it_matters": "Consumer spending is the largest part of the US economy, so holiday sales are an early read on how households are holding up. Part of the increase reflects higher prices, not more goods bought.",
+      "background": "Black Friday, the day after Thanksgiving, is traditionally the start of the US holiday shopping season, and more of that shopping now happens online. Adobe Analytics tracks online transactions at a large share of US retailers and publishes widely cited estimates. Last year's Black Friday online total was $11.8 billion, itself a record. The figures do not capture spending in physical stores and are not adjusted for inflation.",
+      "facts": [
+        { "text": "US shoppers spent $13.1 billion online on Black Friday, beating expectations, Fox Business reported.", "refs": ["e2dcab283c", "business-w9"] },
+        { "text": "The total was up about 11% from last year, according to Adobe Analytics data.", "refs": ["business-w9"] },
+        { "text": "On the day itself, Adobe had projected that Black Friday online sales would cross $13 billion, Reuters reported.", "refs": ["business-w10"] },
+        { "text": "Travelers are heading into 2027 facing higher airfares and hotel rates while demand stays strong, a Bloomberg Intelligence analyst said.", "refs": ["b303e5a6e9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e2dcab283c", "note": "\"Pour\" and \"beating expectations\" present the number as a sign of consumer strength." },
+        { "ref": "b303e5a6e9", "note": "On travel rather than shopping, but sets demand against \"higher prices\", a caveat the shopping headline leaves out." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e2dcab283c", "takeaway": "Headline only: the $13.1 billion total and that it beat expectations.", "read_full": false },
+        { "ref": "b303e5a6e9", "takeaway": "Video summary only (paywalled): travel demand holding up despite higher fares and hotel rates.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result only: the final Adobe figure and the 11% year-over-year rise.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result only: the Reuters report on Adobe's same-day projection.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "wlfi-token-plunge",
+      "headline": "Trump family-backed crypto token loses more than half its value in a day",
+      "region": "Crypto",
+      "importance": 2,
+      "summary": "WLFI, the cryptocurrency of the Trump family-backed venture World Liberty Financial, fell more than 50% in about a day. The company blamed the crypto exchange Binance, saying the exchange had automatically closed out futures contracts tied to the token. Binance said it was reviewing the market activity.",
+      "why_it_matters": "People who bought the token have taken steep losses, and the venture is tied financially to the president's family. In the day's digest, only left-leaning outlets (CNBC and the Washington Post) covered it.",
+      "background": "World Liberty Financial is a cryptocurrency venture backed by President Trump's family. Its WLFI token began trading on major exchanges, including Binance, in September 2025 and had already lost much of its value before this week. Binance is the world's largest cryptocurrency exchange. Perpetual futures are contracts that let traders bet on a token's price with borrowed money; when prices move sharply, exchanges can close those positions automatically, which can deepen a fall.",
+      "facts": [
+        { "text": "The WLFI token lost more than half of its value over about a day.", "refs": ["ea9e26ff63", "744f7c996d"] },
+        { "text": "World Liberty Financial blamed Binance for the drop.", "refs": ["ea9e26ff63"] },
+        { "text": "World Liberty said Binance had automatically settled and closed perpetual futures contracts linked to the token and that the venture had no involvement; Binance said it was aware of the reports and reviewing market activity, according to CNBC.", "refs": ["ea9e26ff63"] },
+        { "text": "The token fell to a record low as the project added collateral to a loan on Dolomite, a lending protocol co-founded by its chief technology officer, The Block reported.", "refs": ["business-w11"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What caused the plunge",
+          "positions": [
+            { "claim": "World Liberty Financial says Binance's automatic closing of futures positions set off the fall.", "refs": ["ea9e26ff63"] },
+            { "claim": "The Block's report ties the record low to the project's own efforts to prop up a loan backed by the token.", "refs": ["business-w11"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "ea9e26ff63", "note": "Puts the company's explanation in the headline: it \"blames Binance\"." },
+        { "ref": "744f7c996d", "note": "States the drop and the Trump connection without giving the company's explanation." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ea9e26ff63", "takeaway": "Headline and summary only: the size of the fall and World Liberty's claim that Binance caused it.", "read_full": false },
+        { "ref": "744f7c996d", "takeaway": "Headline only (paywalled): the token fell by more than 50% overnight.", "read_full": false },
+        { "ref": "business-w11", "takeaway": "Search result only: links the record low to the project shoring up a loan.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html", "title": "OCC Appoints Receiver for United Fidelity Bank, Evansville, Indiana", "outlet": "Office of the Comptroller of the Currency" },
+    { "id": "business-w2", "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic", "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years", "outlet": "CNN" },
+    { "id": "business-w3", "url": "https://finance.yahoo.com/economy/policy/articles/fdic-takes-over-failed-united-134727318.html", "title": "FDIC takes over failed United Fidelity Bank as First Citizens assumes most deposits", "outlet": "Yahoo Finance" },
+    { "id": "business-w4", "url": "https://www.wral.com/news/ap/04dab-how-major-us-stock-indexes-fared-friday-11-27-2026/", "title": "How major US stock indexes fared Friday 11/27/2026", "outlet": "Associated Press" },
+    { "id": "business-w5", "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html", "title": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound", "outlet": "Yahoo Finance" },
+    { "id": "business-w6", "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html", "title": "Nvidia shares fall more than 5% as Huang comeback rally cools", "outlet": "CNBC" },
+    { "id": "business-w7", "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html", "title": "Opec+ to keep oil production quotas unchanged in early 2027, say delegates", "outlet": "Business Standard" },
+    { "id": "business-w8", "url": "https://www.cnbc.com/2026/10/31/opec-oil-output-targets-december.html", "title": "OPEC+ keeps December oil output targets steady ahead of tougher call for 2027", "outlet": "CNBC" },
+    { "id": "business-w9", "url": "https://www.ntd.com/black-friday-online-spend-rises-11-percent-to-a-new-high-of-13-1-billion_1188008.html", "title": "Black Friday Online Spend Rises 11 Percent to a New High of $13.1 Billion", "outlet": "NTD" },
+    { "id": "business-w10", "url": "https://money.usnews.com/investing/news/articles/2026-11-27/us-black-friday-online-sales-to-cross-13-billion-adobe-says", "title": "US Black Friday Online Sales to Cross $13 Billion, Adobe Says", "outlet": "Reuters" },
+    { "id": "business-w11", "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602", "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO", "outlet": "The Block" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "overview": "Spaniards vote today in a snap general election in which polls put the far right within reach of a share of power, and in Israel, Prime Minister Benjamin Netanyahu is due to meet rival Gadi Eisenkot about a possible unity government with a rotating premiership. Doctors Without Borders said two of its workers were killed in an Israeli strike in Gaza, and Pakistan said it will send troops to Saudi Arabia amid Houthi attacks. In the U.S., the Environmental Protection Agency said early tests found no rise in lead after the Army detonated a stockpile of explosives in Iowa, the Supreme Court is preparing to hear a case on whether bans on assault-style weapons violate the Second Amendment, and regulators closed Indiana-based United Fidelity Bank in what outlets described as the largest U.S. bank failure since 2024. In New York, a 15-year-old boy died in custody at a Brooklyn juvenile detention center.",
+  "markets": {
+    "summary": "U.S. markets are closed for the weekend, so the latest numbers are from Friday's shortened post-Thanksgiving session, when the Nasdaq rose 2.3% and the Dow 1.2%, capping what the Associated Press reported was the S&P 500's biggest weekly gain since April 2025. Both indexes are still lower than a month ago, with the Nasdaq down about 9%, after a sell-off in artificial-intelligence shares tied to the leadership turmoil at chipmaker Nvidia. The main financial news since the close is a bank failure: regulators shut United Fidelity Bank, which had about $6 billion in assets, and First Citizens Bank is taking over its assets. Oil is in focus too, with delegates telling Reuters and Bloomberg that OPEC+, the group of oil-producing countries that coordinates output, plans to keep production quotas unchanged in early 2027. In crypto, bitcoin slipped about 1% and a token tied to the Trump family-backed World Liberty Financial lost more than half its value in a day, CNBC reported.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Up 2.3% on Friday as technology shares kept recovering, but still about 9% lower than a month ago after the sell-off in AI stocks." },
+      { "symbol": "CBBTCUSD", "why": "Down about 1% on Saturday and 24% over the month; a separate Trump family-linked token fell by more than half, though the cause of bitcoin's own slide is not clear from today's reporting." },
+      { "symbol": "DCOILBRENTEU", "why": "Brent crude is about 28% cheaper than a month ago; OPEC+ delegates said the group plans to hold output quotas steady in the first quarter rather than cut or add supply." },
+      { "symbol": "MORTGAGE30US", "why": "The average 30-year mortgage rate eased to 7.21% as the 10-year Treasury yield, which mortgage rates tend to follow, fell over the past month." }
+    ],
+    "concept": {
+      "term": "FDIC deposit insurance",
+      "explanation": "The Federal Deposit Insurance Corporation is a U.S. government agency that guarantees money held in member banks, up to $250,000 per depositor, per bank, per type of account. Banks pay premiums into the insurance fund, so the guarantee is not paid for directly by taxpayers. When a bank fails, as United Fidelity Bank did on Friday, the FDIC usually arranges for a healthy bank to take over the accounts, and customers typically keep access to their money without having to do anything. It matters to your wallet because checking and savings balances under the limit are protected even if your bank collapses; money above the limit, and investments such as stocks, funds or crypto, are not covered."
+    },
+    "watch": [
+      "Mon Nov 30: Cyber Monday, an early read on holiday online spending",
+      "Tue Dec 1: ISM manufacturing survey for November (usual first-business-day release)",
+      "Fri Dec 4: November jobs report from the Bureau of Labor Statistics",
+      "Wed Dec 9: Federal Reserve interest-rate decision and new economic projections",
+      "Thu Dec 10: November consumer price index (inflation) report"
+    ]
+  },
+  "trending": [
+    { "title": "Mike Love dies at 85", "context": "The Beach Boys co-founder and frontman died Saturday, prompting obituaries across major outlets and more than 1,500 posts on Bluesky.", "signal": "bluesky" },
+    { "title": "Spain heads to snap election", "context": "Spaniards vote today in an early general election in which polls show far-right gains and housing costs have dominated the campaign.", "signal": "bluesky" },
+    { "title": "Wind advisory", "context": "Searches for the weather alert rose over a holiday weekend that began with a storm cutting power to thousands, with another storm forecast for California as travelers head home.", "signal": "google" },
+    { "title": "2026 Victorian state election", "context": "Australia's second most populous state voted Saturday, and Bloomberg reported the center-right Coalition defeated the governing Labor Party.", "signal": "wikipedia" },
+    { "title": "Trump family crypto token crash", "context": "A token tied to World Liberty Financial, a crypto venture backed by the Trump family, lost more than half its value in a day; the company blamed the exchange Binance, CNBC reported.", "signal": "bluesky" },
+    { "title": "Grand Theft Auto VI", "context": "The long-awaited video game and its lead characters, Jason and Lucia, drew about 5,000 Bluesky posts and 100,000 Wikipedia page views.", "signal": "wikipedia" },
+    { "title": "BepiColombo enters orbit around Mercury", "context": "Wikipedia's news section highlights the joint European-Japanese spacecraft's arrival in orbit around the planet closest to the sun.", "signal": "wikipedia_news" },
+    { "title": "Everton vs. Liverpool", "context": "The Merseyside derby in England's Premier League was among the day's most-searched sports fixtures.", "signal": "google" }
+  ]
+}
