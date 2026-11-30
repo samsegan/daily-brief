@@ -1,0 +1,32 @@
+{
+  "overview": "Spain's conservative Popular Party and the far-right Vox won Sunday's snap general election, and Prime Minister Pedro Sánchez resigned as leader of the Socialist Party on Monday. In Washington, Nvidia chief executive Jensen Huang, reinstated by the company's board after President Trump intervened, is due to face House panels this week over reports of an affair with a suspected Chinese intelligence asset and questions about chip smuggling to China. Elsewhere, former Philippine president Rodrigo Duterte went on trial at the International Criminal Court for crimes against humanity, and North Korean leader Kim Jong Un is set to visit China. Stocks were set to open higher on the last trading day of a losing month, while oil headed for its first monthly drop since June.",
+  "markets": {
+    "summary": "US stocks were expected to open higher on Monday, extending a rebound in technology and artificial-intelligence shares that began last week, according to Bloomberg and The Wall Street Journal. The bounce comes at the end of a weak November: the Nasdaq Composite rose 2.3% on Friday but was still about 9% lower than a month earlier. Oil edged up on Monday but was on track to fall about 20% for the month, its first monthly decline since June, as exports from the Middle East recovered and a meeting of major OPEC+ producers (the group of oil-exporting countries that coordinates output) ended without announced 2027 targets. In Japan, central bank governor Kazuo Ueda gave a speech that outlets said raised expectations of an interest-rate increase in December. Investors are now waiting for this week's US labor-market data, including Friday's jobs report.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Rose 2.31% on Friday as AI-related shares recovered part of November's losses, though the index was still down about 9% over the month." },
+      { "symbol": "DCOILBRENTEU", "why": "Down about 28% over the past month in the latest reading, as recovering Middle East exports raised the prospect of more supply than the world needs." },
+      { "symbol": "NIKKEI225", "why": "Gained 2.11% on Friday, with reports pointing to a rally in chip stocks; it remained about 8% below its level a month ago." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin was near $60,000, down about 22% in a month; the cause of the slide is not clear from today's coverage, which focused on the separate crash of the Trump family-backed World Liberty token." }
+    ],
+    "concept": {
+      "term": "Stablecoin",
+      "explanation": "A stablecoin is a cryptocurrency designed to stay worth a fixed amount, usually one US dollar, which is called its peg. The issuer is supposed to hold enough cash or safe assets to pay back every coin, so the price normally barely moves; it slips below the peg when holders doubt that backing or rush to sell at once, as happened briefly to World Liberty's USD1 coin, which traded as low as 94 cents. It reaches your wallet if you hold crypto or use an app that keeps your balance in stablecoins: a coin that loses its peg can leave you with less than the dollars you thought you had, and unlike a bank deposit it is not covered by deposit insurance."
+    },
+    "watch": [
+      "This week: Nvidia CEO Jensen Huang testifies before House panels (two appearances expected)",
+      "Fri Dec 4: November jobs report, 8:30 a.m. ET",
+      "Wed Dec 9: Federal Reserve interest-rate decision",
+      "Thu Dec 10: November consumer price index (inflation)",
+      "Dec 17-18: Bank of Japan policy meeting"
+    ]
+  },
+  "trending": [
+    { "title": "Mike Love dies at 85", "context": "The Beach Boys co-founder and longtime frontman died Saturday, sending readers to pages about him, the band and its other members.", "signal": "bluesky" },
+    { "title": "2026 Spanish general election", "context": "Spain's right-wing parties won Sunday's snap election and Pedro Sánchez resigned as Socialist leader.", "signal": "wikipedia" },
+    { "title": "World Liberty Financial crypto pool", "context": "The Trump family-backed venture's WLFI token fell more than 50%, and CNBC reported that lenders in a $105 million pool were left with almost nothing to withdraw.", "signal": "google" },
+    { "title": "Jensen Huang heads to Capitol Hill", "context": "The reinstated Nvidia chief executive is due to be questioned by House panels this week about his ties to a suspected Chinese spy and chip smuggling to China.", "signal": "bluesky" },
+    { "title": "Duterte trial begins at ICC", "context": "The former Philippine president went on trial in The Hague on charges of crimes against humanity.", "signal": "bluesky" },
+    { "title": "BepiColombo enters orbit around Mercury", "context": "The joint European-Japanese spacecraft reached orbit around the planet, according to Wikipedia's In the news section.", "signal": "wikipedia_news" },
+    { "title": "New Zealand general election", "context": "The National Party won the most seats, but the governing coalition fell short of a majority, according to Wikipedia's In the news section.", "signal": "wikipedia_news" }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "stories": [
+    {
+      "id": "nvidia-huang-capitol-hill",
+      "headline": "Reinstated Nvidia CEO Jensen Huang heads to Capitol Hill as White House plays down security risk",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "Nvidia chief executive Jensen Huang is due to face questions from House lawmakers this week about his relationship with a woman suspected of being a Chinese intelligence asset and about how advanced chips reached China. On Sunday the president's top economic adviser played down the security risk, and the top Democrat on the House Intelligence Committee said his focus is on the woman, Alice Huang, more than on the CEO.",
+      "why_it_matters": "Nvidia's chips power most advanced artificial intelligence systems, so the question of whether they reached China touches both national security and a company held widely in retirement and index funds. The questioning also tests how far Congress will go in examining a president's intervention in a private company's leadership.",
+      "background": "Nvidia is the leading maker of the chips used to build artificial intelligence systems, and the U.S. restricts sales of its most advanced chips to China. In November, Huang left the chief executive job after reports of an affair with Alice Huang, a former executive at an Nvidia customer who is suspected of working for Chinese intelligence; he has denied knowing of any espionage. Nvidia's board later reinstated him after what outlets describe as an unusual intervention by President Trump. House committees are now examining whether chips were smuggled to China and what information he may have shared, and the inquiry has also reached Commerce Secretary Howard Lutnick. Democrats, who won the House in the midterm elections, are preparing to lead these investigations next year.",
+      "facts": [
+        { "text": "Huang is scheduled to be questioned by House lawmakers this week about his ties to a woman suspected of being a Chinese intelligence asset and about chip smuggling to China; the Guardian reports three House panels are involved.", "refs": ["0c19818496", "d113c48aaf", "8506a0bbe8"] },
+        { "text": "Axios reported on Nov. 17 that Huang had agreed to appear before House committees on Dec. 1, and reports that Nvidia's top lawyer will also face congressional scrutiny this week.", "refs": ["us-w1", "8506a0bbe8"] },
+        { "text": "President Trump's top economic adviser played down the risk that security lapses at Nvidia let the most advanced U.S. chips reach the wrong hands, but stopped short of confirming whether China now has access to the technology.", "refs": ["97c77814f6", "a06b2b7ca4"] },
+        { "text": "Huang was reinstated as chief executive after President Trump intervened with Nvidia's board.", "refs": ["82940ecab8", "dc2ee63d61"] },
+        { "text": "Rep. Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, told CNN: \"I'm a lot less interested in Jensen Huang than I am in Alice Huang.\"", "refs": ["2eb75e0e38", "7e579d8556"] },
+        { "text": "Himes also said Trump reinstated Huang to raise the value of his own stock holdings, according to the Washington Times.", "refs": ["08fa0e0d2e"] },
+        { "text": "The New York Times reports that the Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia.", "refs": ["3b0e828cec"] },
+        { "text": "CBS News reports that concern about the national security implications is bipartisan.", "refs": ["d113c48aaf"] },
+        { "text": "Open-source AI advocates welcomed Huang's return, The Hill reports, seeing him as an influential defender of the technology.", "refs": ["5ab5956c97"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How Huang left the chief executive job",
+          "positions": [
+            { "claim": "Nvidia's board fired him and later reinstated him, according to the Associated Press account carried by The Hindu.", "refs": ["82940ecab8"] },
+            { "claim": "He resigned amid the national security scandal, according to The Hill and earlier local TV reporting.", "refs": ["5ab5956c97", "us-w2"] }
+          ]
+        },
+        {
+          "topic": "Whether the affair created a real security risk",
+          "positions": [
+            { "claim": "The White House's top economic adviser played down the risk that advanced chips reached the wrong hands.", "refs": ["97c77814f6", "a06b2b7ca4"] },
+            { "claim": "Lawmakers from both parties say they are concerned, and Democrats say they will press Huang on what he told Alice Huang.", "refs": ["d113c48aaf", "926735ca4b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "a06b2b7ca4", "note": "Leads with the White House's reassurance and treats the hearings as the backdrop." },
+        { "ref": "dc2ee63d61", "note": "Stresses the difficulty ahead for Huang, calling Congress more hostile after Trump urged his return." },
+        { "ref": "08fa0e0d2e", "note": "Leads with the Democrat's accusation that Trump acted to raise his own stock value." },
+        { "ref": "2eb75e0e38", "note": "Presents the same interview as a preview of the committee's priorities, without the accusation against Trump in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a06b2b7ca4", "takeaway": "Headline only: the wire story on the White House playing down the risk ahead of the Hill appearances.", "read_full": false },
+        { "ref": "97c77814f6", "takeaway": "Headline and summary only (paywalled): the adviser stopped short of confirming whether China has the chips.", "read_full": false },
+        { "ref": "82940ecab8", "takeaway": "Summary only: says the board fired and then reinstated Huang after Trump's intervention.", "read_full": false },
+        { "ref": "8506a0bbe8", "takeaway": "Summary only: previews a week of congressional scrutiny for Huang and Nvidia's top lawyer.", "read_full": false },
+        { "ref": "dc2ee63d61", "takeaway": "Summary only: expects a hostile reception in Congress after Trump urged the reinstatement.", "read_full": false },
+        { "ref": "0c19818496", "takeaway": "Summary only: three House panels will ask about chip smuggling and his ties to the suspected spy.", "read_full": false },
+        { "ref": "926735ca4b", "takeaway": "Summary only: Democrats will ask what Huang told Alice Huang.", "read_full": false },
+        { "ref": "d113c48aaf", "takeaway": "Video summary only: describes concern in both parties ahead of the testimony.", "read_full": false },
+        { "ref": "2eb75e0e38", "takeaway": "Summary only: quotes Himes saying he is more interested in Alice Huang.", "read_full": false },
+        { "ref": "7e579d8556", "takeaway": "Headline only: the CNN interview in which Himes set out his focus.", "read_full": false },
+        { "ref": "08fa0e0d2e", "takeaway": "Headline only: highlights Himes's claim about Trump's stock holdings.", "read_full": false },
+        { "ref": "5ab5956c97", "takeaway": "Summary only: open-source AI advocates welcome Huang's return; describes his exit as a resignation.", "read_full": false },
+        { "ref": "3b0e828cec", "takeaway": "Headline and summary only (paywalled): Trump family investments in firms partnered with Nvidia.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Search result only: Nov. 17 report that Huang agreed to appear before Congress on Dec. 1.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Search result only: earlier report on the resignation and the inquiry widening to Commerce Secretary Lutnick.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "schumer-van-hollen-leader-vote",
+      "headline": "Van Hollen claims more than 15 votes against Schumer ahead of Tuesday's Senate leadership election",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "Sen. Chris Van Hollen of Maryland said Sunday he has \"north of 15\" votes in his bid to replace Chuck Schumer as leader of Senate Democrats, short of the 28 he needs. Senate Democrats vote Tuesday; Schumer has said he has the votes to stay on.",
+      "why_it_matters": "The winner will set the Senate's agenda when Democrats take the majority, deciding which bills on prices, health care and oversight of the administration come to a vote.",
+      "background": "Democrats won the midterm elections in November and are set to control the Senate, so the head of their caucus will become majority leader. Chuck Schumer of New York is the current leader of Senate Democrats. Chris Van Hollen, a Maryland senator from the party's progressive wing, announced a challenge in mid-November. Senators and senators-elect choose the leader in an internal vote, and a candidate needs 28 votes to win.",
+      "facts": [
+        { "text": "Van Hollen said Sunday he has \"north of 15\" votes; he needs 28 to defeat Schumer in Tuesday's vote.", "refs": ["72f2a20da8"] },
+        { "text": "Van Hollen told CBS News there is no \"big disagreement on the first 100 days\" between him and Schumer, and that the differences lie in \"the next 631 days.\"", "refs": ["3daa73cd60"] },
+        { "text": "Schumer said when Van Hollen announced his bid that he has the votes to remain leader, Roll Call reported.", "refs": ["us-w3"] },
+        { "text": "Sen. Elizabeth Warren has not said publicly whom she supports; The Hill reports some colleagues describe fear of consequences for opposing Schumer.", "refs": ["517c6ac846"] },
+        { "text": "The leadership election is expected this week, with both senators working to secure votes beforehand.", "refs": ["6d30e83daf", "57b3930533"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Who has the votes",
+          "positions": [
+            { "claim": "Van Hollen says he has more than 15 supporters, with 28 needed.", "refs": ["72f2a20da8"] },
+            { "claim": "Schumer says he has enough votes to keep the job.", "refs": ["us-w3"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "72f2a20da8", "note": "Leads with Van Hollen's own vote count and how far short of 28 it is." },
+        { "ref": "517c6ac846", "note": "Focuses on a prominent progressive's silence and on fear of crossing Schumer." },
+        { "ref": "6d30e83daf", "note": "Casts the vote as a showdown between two evenly billed rivals." },
+        { "ref": "57b3930533", "note": "Frames it from Schumer's side, as an incumbent fending off a challenge." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "72f2a20da8", "takeaway": "Summary only: Van Hollen's claimed count against the 28 needed.", "read_full": false },
+        { "ref": "3daa73cd60", "takeaway": "Summary only: interview in which Van Hollen says the two differ on the longer term, not the first 100 days.", "read_full": false },
+        { "ref": "517c6ac846", "takeaway": "Summary only: Warren's public silence and colleagues' talk of fear.", "read_full": false },
+        { "ref": "6d30e83daf", "takeaway": "Headline only: previews the vote as a showdown.", "read_full": false },
+        { "ref": "57b3930533", "takeaway": "Headline only (paywalled): Schumer working to hold off the challenge.", "read_full": false },
+        { "ref": "ff8141bf1e", "takeaway": "Headline and summary only (paywalled): treats the contest as an early fight over the party's direction.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Search result only: Nov. 12 report on Van Hollen's announcement and Schumer's claim to have the votes.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fort-hood-hasan-execution-hearing",
+      "headline": "Fort Hood gunman asks federal judge to halt the military's first execution in decades",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "Nidal Hasan, the former Army psychiatrist sentenced to death for killing 13 people at Fort Hood, Texas, in 2009, is asking a federal judge to stop his execution by firing squad. The Army has scheduled the execution for Thursday, Dec. 3, at Fort Hood.",
+      "why_it_matters": "If it goes ahead, this would be the first execution carried out by the U.S. military since 1961 and would use a method rarely seen in the United States. In today's feeds the story appears only in left-leaning and center outlets.",
+      "background": "In November 2009, Hasan, then an Army major and psychiatrist, opened fire at Fort Hood in Texas, killing 13 people. A military court convicted him and sentenced him to death, and he has exhausted his appeals in the military courts. President Trump approved the execution in October, and the Army set the date, with a firing squad as the method. Hasan has been held on the military's death row, and his remaining route is to ask civilian federal courts to step in.",
+      "facts": [
+        { "text": "Hasan is in federal court asking a judge to stop his execution by firing squad for killing 13 people at Fort Hood.", "refs": ["f797973cc5", "efa10a94f6"] },
+        { "text": "The court appearance comes days before the scheduled execution, which would be the U.S. military's first in decades.", "refs": ["45e35ee65d", "d2770de578"] },
+        { "text": "The Army said the execution is set for 1 p.m. Central time on Dec. 3 at Fort Hood.", "refs": ["us-w4"] },
+        { "text": "President Trump approved the execution by firing squad in October, Stars and Stripes reported.", "refs": ["us-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d2770de578", "note": "Calls it a last-minute bid and stresses that this would be the military's first execution in decades." },
+        { "ref": "45e35ee65d", "note": "Identifies Hasan as a mass shooter and stresses how close the execution date is." },
+        { "ref": "efa10a94f6", "note": "Procedural wording: a judge will hear an argument for a stay." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d2770de578", "takeaway": "Headline only: the wire story on the last-minute court bid.", "read_full": false },
+        { "ref": "f797973cc5", "takeaway": "Summary only: Hasan asks a judge to stop a firing-squad execution for 13 killings.", "read_full": false },
+        { "ref": "45e35ee65d", "takeaway": "Headline only: federal court appearance days before the execution date.", "read_full": false },
+        { "ref": "efa10a94f6", "takeaway": "Headline only: a U.S. judge will hear the stay argument.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Search result only: the Army's announcement of the date, time and place.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Search result only: October report on the president's approval.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "spacex-starlink-iran-report",
+      "headline": "SpaceX denies report that Iran used Starlink in attacks on U.S. forces and demands a retraction",
+      "region": "National security",
+      "importance": 3,
+      "summary": "The Washington Post reported that Iran's military used the Starlink satellite internet service to coordinate attacks on U.S. forces. Elon Musk and SpaceX deny it and are demanding a retraction, while a senior House Democrat says Musk must answer for it.",
+      "why_it_matters": "SpaceX is a major government contractor and Starlink is used by the U.S. military, so a claim that an adversary used the same network against American troops raises safety and contracting questions. No right-leaning outlet in today's feeds covered the report.",
+      "background": "Starlink is a satellite internet service run by SpaceX, Elon Musk's rocket company, and the Pentagon is one of its customers. The United States and Iran have been in an armed conflict this year, with a U.S. blockade and continuing incidents in the Strait of Hormuz. Starlink is not licensed in Iran, but terminals have been used there. In May, Reuters reported a dispute between the Pentagon and SpaceX over Starlink pricing during the war, which Musk called false.",
+      "facts": [
+        { "text": "The Washington Post reported that the Iranian military used Starlink to coordinate attacks on U.S. forces.", "refs": ["c75700f563", "6f4ca4b6a3"] },
+        { "text": "SpaceX denied the report and demanded that the Post retract it.", "refs": ["de582cc4e0", "c75700f563", "8ddb0bf8fc"] },
+        { "text": "Starlink is not licensed to operate in Iran, though Musk has previously said the service is active there.", "refs": ["6f4ca4b6a3"] },
+        { "text": "The Post reported that Musk was furious on learning of Iran's alleged unauthorized use, according to NewsNation.", "refs": ["8ddb0bf8fc"] },
+        { "text": "A senior House Democrat said Musk must answer for Iran's use of Starlink, the Post reported.", "refs": ["b5ef223132"] },
+        { "text": "CNBC reports that scrutiny of SpaceX's contracts is growing.", "refs": ["de582cc4e0"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Iran used Starlink against U.S. forces",
+          "positions": [
+            { "claim": "The Washington Post reported that Iran's military used Starlink to coordinate attacks.", "refs": ["c75700f563", "6f4ca4b6a3"] },
+            { "claim": "SpaceX and Musk deny the report and want it retracted.", "refs": ["de582cc4e0", "955d83ade1"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "6f4ca4b6a3", "note": "States the allegation in the headline, attributed only to a report." },
+        { "ref": "de582cc4e0", "note": "Leads with the company's denial and retraction demand, and ties it to scrutiny of its contracts." },
+        { "ref": "b5ef223132", "note": "Treats Iran's use of Starlink as established and focuses on a Democrat's call for accountability." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "6f4ca4b6a3", "takeaway": "Summary only: the allegation, plus the note that Starlink is unlicensed in Iran.", "read_full": false },
+        { "ref": "8ddb0bf8fc", "takeaway": "Summary only: SpaceX's pushback and the Post's account of Musk's reaction.", "read_full": false },
+        { "ref": "c75700f563", "takeaway": "Summary only: sets out the Post's claim and the denial side by side.", "read_full": false },
+        { "ref": "de582cc4e0", "takeaway": "Summary only: the retraction demand and contract scrutiny.", "read_full": false },
+        { "ref": "b5ef223132", "takeaway": "Headline only (paywalled): a House Democrat's demand that Musk answer.", "read_full": false },
+        { "ref": "955d83ade1", "takeaway": "Headline only: the denial, within a live blog on the Iran conflict.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Search result only: May Reuters report on a Pentagon-SpaceX dispute over Starlink pricing.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "la-earthquake-aftershocks",
+      "headline": "More than 100 aftershocks follow magnitude 5.0 earthquake off Los Angeles",
+      "region": "California",
+      "importance": 3,
+      "summary": "A magnitude 5.0 earthquake struck about six miles off Manhattan Beach, California, on Saturday, and more than 100 aftershocks have followed, including a magnitude 3.6 on Sunday. No major damage or injuries were reported, and authorities say weaker aftershocks will continue.",
+      "why_it_matters": "Millions of people live in the affected area, and officials are telling residents to expect more shaking for days.",
+      "background": "The quake was centered offshore of the South Bay area of Los Angeles County, which includes Manhattan Beach and Hermosa Beach. Authorities describe it as the region's largest earthquake in more than a decade. Aftershocks are smaller quakes that follow a larger one as the fault settles, and they typically become weaker and less frequent over time. The U.S. Geological Survey measures and reports them.",
+      "facts": [
+        { "text": "The magnitude 5.0 quake struck Saturday about six miles off the coast of Manhattan Beach, according to the U.S. Geological Survey.", "refs": ["789f8b9973", "a387184c2a"] },
+        { "text": "More than 100 aftershocks have been recorded.", "refs": ["8b3d10e768", "1ef197385d"] },
+        { "text": "The Los Angeles Fire Department said a survey by its 106 neighborhood stations found no damage or injuries; the New York Times said no major damage was reported.", "refs": ["a387184c2a", "789f8b9973"] },
+        { "text": "A magnitude 3.6 quake struck Sunday afternoon about five miles southwest of Hermosa Beach, according to the USGS.", "refs": ["fe138bf2c5"] },
+        { "text": "The New York Post published a photo of a collapsed chimney in Manhattan Beach after the quake.", "refs": ["fe138bf2c5"] },
+        { "text": "Authorities said residents should expect continuing but weakening aftershocks from the region's largest earthquake in more than a decade.", "refs": ["4c7d4bb9b5", "e156f88fc5"] },
+        { "text": "Experts told the BBC the aftershocks could last a week or two.", "refs": ["1ef197385d"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e156f88fc5", "note": "Stresses the official message that aftershocks will continue but diminish." },
+        { "ref": "fe138bf2c5", "note": "Uses stronger wording (\"rocked\", \"huge cluster\") and emphasizes a second day of shaking." },
+        { "ref": "6395c2145f", "note": "Centers on an expert said to have predicted the quake and that expert's new warning." },
+        { "ref": "1ef197385d", "note": "Leads with the aftershock count and how long they may last." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "789f8b9973", "takeaway": "Headline and summary only (paywalled): location, magnitude and no major damage.", "read_full": false },
+        { "ref": "a387184c2a", "takeaway": "Summary only: the fire department's survey found no damage or injuries.", "read_full": false },
+        { "ref": "8b3d10e768", "takeaway": "Video summary only: more than 100 aftershocks and residents on edge.", "read_full": false },
+        { "ref": "4c7d4bb9b5", "takeaway": "Headline only: the wire story on authorities expecting more aftershocks.", "read_full": false },
+        { "ref": "e156f88fc5", "takeaway": "Summary only: carries the official warning and the largest-in-a-decade comparison.", "read_full": false },
+        { "ref": "fe138bf2c5", "takeaway": "Summary only: Sunday's magnitude 3.6 quake and a damaged chimney.", "read_full": false },
+        { "ref": "6395c2145f", "takeaway": "Summary only: profile of an expert who warned of raised risk days earlier.", "read_full": false },
+        { "ref": "1ef197385d", "takeaway": "Summary only: aftershocks may last one to two weeks.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "thanksgiving-travel-weather",
+      "headline": "Storms and heavy crowds slow the trip home after Thanksgiving",
+      "region": "",
+      "importance": 3,
+      "summary": "Sunday was expected to be one of the busiest travel days of the year, with about 3 million people passing through U.S. airports as storms moved across several regions. Flights were delayed, and forecasters warned of more rain into Monday.",
+      "why_it_matters": "Anyone still travelling Monday may face delays, with rain forecast in the East, along the West Coast and in parts of the South.",
+      "background": "The Sunday after Thanksgiving is usually among the busiest days of the year at U.S. airports and on highways. The Transportation Security Administration, which screens airline passengers, publishes daily counts. This year's holiday period also followed recent technology failures that had disrupted travel, which outlets say left some travelers worried.",
+      "facts": [
+        { "text": "The TSA said it expected to screen about 3 million people at U.S. airports on Sunday.", "refs": ["c667615124", "ea462ba60c"] },
+        { "text": "Officials estimated more than 17 million passengers would be screened over the holiday period.", "refs": ["4d032dc0f5"] },
+        { "text": "The National Weather Service said a low pressure system would bring rain and thunderstorms across the eastern U.S. into Monday, with heavy rain possible Monday along the West Coast and in parts of the South.", "refs": ["7af6791857"] },
+        { "text": "Strong winds and thunderstorms were forecast Sunday for the Midwest and several Southern states, and millions of people were under weather alerts.", "refs": ["2717d0d186", "849a1e14d7"] },
+        { "text": "Bad weather and heavy passenger numbers led to flight delays, the BBC reported.", "refs": ["ea462ba60c"] },
+        { "text": "Some travelers also had lingering concerns about recent technology failures, the Associated Press reported.", "refs": ["1000ea4803", "4d032dc0f5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "7af6791857", "note": "Restrained wording: bad weather \"in some areas\"." },
+        { "ref": "2717d0d186", "note": "Stronger wording: severe weather \"snarls\" the busiest travel day." },
+        { "ref": "ea462ba60c", "note": "Leads with flight delays across the country." },
+        { "ref": "0e02201d9c", "note": "Runs the wire headline unchanged, with the same limited-area framing." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "7af6791857", "takeaway": "Summary only: carries the National Weather Service forecast.", "read_full": false },
+        { "ref": "4d032dc0f5", "takeaway": "Summary only: 17 million screened over the period, plus worry about technology failures.", "read_full": false },
+        { "ref": "2717d0d186", "takeaway": "Summary only: wind and thunderstorms in the Midwest and South.", "read_full": false },
+        { "ref": "849a1e14d7", "takeaway": "Summary only: millions under weather alerts.", "read_full": false },
+        { "ref": "c667615124", "takeaway": "Summary only: TSA expected 3 million passengers Sunday.", "read_full": false },
+        { "ref": "ea462ba60c", "takeaway": "Summary only: delays from weather and passenger volume.", "read_full": false },
+        { "ref": "1000ea4803", "takeaway": "Summary only: the wire story, noting weather and technology worries.", "read_full": false },
+        { "ref": "0e02201d9c", "takeaway": "Headline only: reprint of the wire story.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-jouppi-excessive-fines",
+      "headline": "Supreme Court to hear Alaska pilot's challenge to losing his plane over beer",
+      "region": "Courts",
+      "importance": 2,
+      "summary": "The Supreme Court is set to hear arguments Tuesday in the case of an Alaska bush pilot whose plane was confiscated after authorities found beer aboard as he prepared to fly to a village that bans alcohol. The justices will consider whether taking the plane violates the Constitution's ban on excessive fines.",
+      "why_it_matters": "The ruling could limit how much property governments can take as punishment for minor offenses, and the Wall Street Journal reports that large companies hope to use it to contest fines of their own.",
+      "background": "Some Alaska villages have voted to ban alcohol, and state law requires forfeiture of an aircraft used to bring it in. Beer was found with a flight that pilot Ken Jouppi was about to make to the dry village of Beaver, and the state moved to take his plane. Alaska's Supreme Court upheld the forfeiture in April 2025. The Eighth Amendment bars \"excessive fines\", and the U.S. Supreme Court agreed in July to decide whether the Alaska court applied that rule correctly.",
+      "facts": [
+        { "text": "The Supreme Court is scheduled to hear arguments Tuesday, the New York Post reports.", "refs": ["a2a59d1645"] },
+        { "text": "The pilot's plane was confiscated after authorities saw beer with the aircraft as he was about to fly to a dry village.", "refs": ["a2a59d1645", "5b7b5a3187"] },
+        { "text": "The Alaska Supreme Court ruled in April 2025 that the state's seizure of the plane was legal, the Anchorage Daily News reported.", "refs": ["us-w7"] },
+        { "text": "The Institute for Justice, a legal group that has publicized the pilot's case, and the Cato Institute, which filed a brief on his side, put the plane's value at $95,000.", "refs": ["us-w8", "us-w9"] },
+        { "text": "The Supreme Court took the case on July 20, according to the Institute for Justice.", "refs": ["us-w8"] },
+        { "text": "U.S. companies hope the case will help them challenge fines as excessive, the Wall Street Journal reports.", "refs": ["b3661bb57c"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How much beer was involved",
+          "positions": [
+            { "claim": "A six-pack, according to the Washington Post and New York Post headlines.", "refs": ["5b7b5a3187", "a2a59d1645"] },
+            { "claim": "72 cans, according to the Wall Street Journal headline.", "refs": ["b3661bb57c"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "5b7b5a3187", "note": "Tells it as a personal story about a pilot and a six-pack." },
+        { "ref": "b3661bb57c", "note": "Emphasizes what the case could mean for large companies facing fines, and cites 72 cans." },
+        { "ref": "a2a59d1645", "note": "Plays up the oddity of the case, naming the beer brand and the aircraft." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5b7b5a3187", "takeaway": "Headline only (paywalled): how the case reached the Supreme Court.", "read_full": false },
+        { "ref": "b3661bb57c", "takeaway": "Headline and summary only (paywalled): the business interest in the outcome.", "read_full": false },
+        { "ref": "a2a59d1645", "takeaway": "Summary only: argument date and the basic facts of the seizure.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Search result only: 2025 report on the Alaska Supreme Court ruling.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Search result only: advocacy group's release on the court taking the case.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Search result only: think tank's summary of its brief supporting the pilot.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates", "title": "Jensen Huang agrees to face Congress over Nvidia scandal", "outlet": "Axios" },
+    { "id": "us-w2", "url": "https://wjla.com/news/nation-world/huang-scandal-fallout-reaches-white-house-congress-expands-investigations-to-lutnick-chinese-spy", "title": "Huang scandal fallout reaches White House, Congress expands investigations to Lutnick", "outlet": "WJLA" },
+    { "id": "us-w3", "url": "https://www.rollcall.com/2026/11/12/van-hollen-announces-bid-for-majority-leader-but-schumer-says-he-has-the-votes", "title": "Van Hollen announces bid for majority leader but Schumer says he has the votes", "outlet": "Roll Call" },
+    { "id": "us-w4", "url": "https://www.army.mil/article/295989/army_sets_execution_date_for_convicted_murderer_nidal_hasan", "title": "Army Sets Execution Date for Convicted Murderer Nidal Hasan", "outlet": "U.S. Army" },
+    { "id": "us-w5", "url": "https://www.stripes.com/branches/army/2026-10-06/hasan-firing-squad-execution-23068990.html", "title": "Hasan firing squad execution", "outlet": "Stars and Stripes" },
+    { "id": "us-w6", "url": "https://www.thestar.com.my/tech/tech-news/2026/05/26/exclusive-pentagon-spars-with-spacex-over-starlink-price-hike-during-iran-war", "title": "Exclusive-Pentagon spars with SpaceX over Starlink price hike during Iran war", "outlet": "Reuters via The Star" },
+    { "id": "us-w7", "url": "https://www.adn.com/alaska-news/crime-courts/2025/04/23/alaskas-seizure-of-a-bootleggers-plane-was-legal-supreme-court-says/", "title": "Alaska's seizure of a bootlegger's plane was legal, Supreme Court says", "outlet": "Anchorage Daily News" },
+    { "id": "us-w8", "url": "https://ij.org/press-release/supreme-court-takes-up-alaska-bush-pilots-fight-to-save-his-plane-from-forfeiture-over-a-six-pack-of-beer/", "title": "Supreme Court takes up Alaska bush pilot's fight to save his plane from forfeiture over a six-pack of beer", "outlet": "Institute for Justice" },
+    { "id": "us-w9", "url": "https://www.cato.org/blog/jouppi-v-alaska-brief-seizing-95000-plane-over-passengers-beer-unconstitutional.md", "title": "Jouppi v. Alaska brief: seizing $95,000 plane over passenger's beer unconstitutional", "outlet": "Cato Institute" }
+  ]
+}

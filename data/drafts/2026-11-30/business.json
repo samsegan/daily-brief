@@ -1,0 +1,548 @@
+{
+  "stories": [
+    {
+      "id": "stocks-ai-rebound-month-end",
+      "headline": "Stocks set to extend AI-led rebound, but S&P 500 heads for its worst month since March",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "U.S. stock indexes were on course to open higher Monday as a rebound in artificial-intelligence shares that began Friday carried into the new week, the Wall Street Journal and Bloomberg reported. The New York Times said the S&P 500 is still on track for its worst monthly performance since March. Bloomberg said a run of U.S. labor-market data due this week will help determine whether the rebound holds.",
+      "why_it_matters": "Most retirement and index funds are heavily weighted toward the large technology companies behind November's swings, so the month's losses and this late recovery show up directly in 401(k) balances. The digest's coverage of this story comes from center and left-leaning outlets; no right-leaning outlet in today's ingest covered it.",
+      "background": "Shares tied to artificial intelligence sold off in early November on worries about a possible slowdown for AI-related businesses, and the S&P 500 had its biggest weekly drop since April 2025, according to Reuters and the Associated Press. Prices have swung since then, with partial recoveries followed by further declines. At the same time, traders have been betting that the Federal Reserve will raise interest rates. Higher rates tend to weigh on stock prices, so this week's jobs figures matter for both the Fed and the market. Chipmaker Nvidia, the largest AI-linked stock, holds a conference this week that the Journal said investors are watching.",
+      "facts": [
+        {
+          "text": "Major U.S. stock indexes were on course to open higher Monday, continuing Friday's rebound in AI-related shares.",
+          "refs": [
+            "3a7ae375f9",
+            "0e7309f323",
+            "aba5732c2e"
+          ]
+        },
+        {
+          "text": "The S&P 500 is on track for its worst monthly performance since March despite a rally over the last week, the New York Times reported.",
+          "refs": [
+            "0e7309f323"
+          ]
+        },
+        {
+          "text": "Bloomberg reported that global stocks rose as AI shares recovered more of November's losses, and that U.S. labor-market data due this week will help determine whether the rebound holds.",
+          "refs": [
+            "5c4ce0fc48"
+          ]
+        },
+        {
+          "text": "Emerging-market stocks rose for a third day as investors bought technology shares that had become cheaper in the selloff, according to Bloomberg.",
+          "refs": [
+            "9af042d9b6"
+          ]
+        },
+        {
+          "text": "South Korea asked financial institutions to provide capital they had pledged to a market stabilization fund created six years ago, and Korean stocks rose sharply, the Wall Street Journal reported.",
+          "refs": [
+            "74862cafe3",
+            "aba5732c2e"
+          ]
+        },
+        {
+          "text": "Morgan Stanley strategists advised buying U.S. stocks now, saying the Federal Reserve is not likely to raise interest rates by as much as markets expect, Bloomberg reported.",
+          "refs": [
+            "96af5c5ea7"
+          ]
+        },
+        {
+          "text": "The 10-year Treasury yield was lower Monday; BNP Paribas said it expects that yield to be above 5% next year, according to the Wall Street Journal.",
+          "refs": [
+            "b83a01a1dd",
+            "727666c387"
+          ]
+        },
+        {
+          "text": "Home-builder shares have been rallying as money moving into bonds puts downward pressure on mortgage rates, the Wall Street Journal reported.",
+          "refs": [
+            "d697263d42"
+          ]
+        },
+        {
+          "text": "In early November the S&P 500 had its biggest weekly drop since April 2025 during a selloff in AI-related stocks, Reuters reported.",
+          "refs": [
+            "business-w1"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "0e7309f323",
+          "note": "Sets Monday's gains against 'another month of declines', putting the monthly loss in the headline."
+        },
+        {
+          "ref": "3a7ae375f9",
+          "note": "Emphasizes the rally continuing and points to Nvidia's conference; the monthly loss is not in the headline."
+        },
+        {
+          "ref": "5c4ce0fc48",
+          "note": "Calls it an AI trade 'comeback' and frames the move as global rather than a U.S. story."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "0e7309f323",
+          "takeaway": "Headline and summary only (paywalled): the month-end tally, worst month for the S&P 500 since March.",
+          "read_full": false
+        },
+        {
+          "ref": "3a7ae375f9",
+          "takeaway": "Headline and summary only (paywalled): pre-market preview focused on the AI rebound and Nvidia's conference.",
+          "read_full": false
+        },
+        {
+          "ref": "aba5732c2e",
+          "takeaway": "Headline and summary only (paywalled): live coverage noting tech stocks regaining ground and the Korean stabilization talk.",
+          "read_full": false
+        },
+        {
+          "ref": "74862cafe3",
+          "takeaway": "Headline and summary only (paywalled): South Korea's capital call for its market stabilization fund.",
+          "read_full": false
+        },
+        {
+          "ref": "5c4ce0fc48",
+          "takeaway": "Headline and summary only (paywalled): global markets wrap tying the rebound's durability to this week's jobs data.",
+          "read_full": false
+        },
+        {
+          "ref": "9af042d9b6",
+          "takeaway": "Headline and summary only (paywalled): emerging-market stocks up a third day on the tech rebound.",
+          "read_full": false
+        },
+        {
+          "ref": "96af5c5ea7",
+          "takeaway": "Headline and summary only (paywalled): a Wall Street strategist's call to buy before Fed uncertainty clears.",
+          "read_full": false
+        },
+        {
+          "ref": "b83a01a1dd",
+          "takeaway": "Headline and summary only (paywalled): bond-market note with BNP Paribas's forecast of a 10-year yield above 5% in 2027.",
+          "read_full": false
+        },
+        {
+          "ref": "727666c387",
+          "takeaway": "Headline and summary only (paywalled): Treasury yields trimmed earlier gains, long-end yields marginally lower.",
+          "read_full": false
+        },
+        {
+          "ref": "d697263d42",
+          "takeaway": "Headline and summary only (paywalled): home-builder stocks rising as bond buying pulls mortgage rates down.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w1",
+          "takeaway": "Search result only: Reuters report from Nov. 9 on the rally that followed the early-November AI selloff.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w2",
+          "takeaway": "Search result only: AP report from Nov. 11 describing the AI-stock selloff and partial rebound.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w3",
+          "takeaway": "Search result only: Bloomberg report from Nov. 6 on bond traders pricing in a December Fed increase.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oil-first-monthly-drop-since-june",
+      "headline": "Oil heads for first monthly drop since June as Middle East exports recover",
+      "region": "Energy",
+      "importance": 4,
+      "summary": "Brent and U.S. crude edged higher Monday but were on track to fall about 20% in November, ending four straight months of gains, CNBC reported. Reuters and Bloomberg tied the decline to recovering oil exports from the Middle East, which Bloomberg said raised the possibility of a global supply glut. CNBC reported that rifts emerged at an OPEC+ meeting.",
+      "why_it_matters": "Crude is the main driver of gasoline, heating and shipping costs, so a drop of this size tends to reach pump prices and inflation readings within weeks. Coverage in today's ingest comes from center and left-leaning outlets only.",
+      "background": "Oil prices rose sharply this year after war involving Iran disrupted tanker traffic through the Strait of Hormuz, the route for much of the Persian Gulf's crude. The U.S. Energy Information Administration said Brent averaged $124 a barrel in October, its highest monthly level since the conflict began, and had fallen by more than $30 from that average by Nov. 18 as flows through the strait increased. OPEC+, the group of producers led by Saudi Arabia and Russia, sets output targets that influence supply. Importing countries such as Japan drew down emergency stockpiles during the disruption and are now arranging to refill them.",
+      "facts": [
+        {
+          "text": "Oil is set for its first monthly decline since June, with prices slightly higher on Monday.",
+          "refs": [
+            "ee6eeb551f",
+            "d84fa9adc6",
+            "b4c8886817"
+          ]
+        },
+        {
+          "text": "Brent and WTI were on track to fall about 20% in November, ending a four-month run of monthly gains, according to CNBC.",
+          "refs": [
+            "d84fa9adc6"
+          ]
+        },
+        {
+          "text": "Reuters attributed the monthly loss to Middle East exports; Bloomberg said a continued recovery in those exports raised the possibility of a global supply glut.",
+          "refs": [
+            "ee6eeb551f",
+            "b4c8886817"
+          ]
+        },
+        {
+          "text": "CNBC reported that rifts emerged at an OPEC+ meeting.",
+          "refs": [
+            "d84fa9adc6"
+          ]
+        },
+        {
+          "text": "Japan and the United Arab Emirates agreed to triple joint oil stockpiling capacity in Japan, and the UAE agreed to help Japan replenish depleted crude stockpiles, following a similar Japanese deal with Saudi Arabia.",
+          "refs": [
+            "f17d94dac2",
+            "f0770d1626"
+          ]
+        },
+        {
+          "text": "Iraq's state oil marketer SOMO delayed some Basra crude loadings from November to December because of over-allocation, Reuters reported.",
+          "refs": [
+            "fc8a904fc0"
+          ]
+        },
+        {
+          "text": "The U.S. Energy Information Administration said Brent averaged $124 a barrel in October and had fallen more than $30 from that average by Nov. 18.",
+          "refs": [
+            "business-w4"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "ee6eeb551f",
+          "note": "Puts the cause in the headline: Middle East exports."
+        },
+        {
+          "ref": "d84fa9adc6",
+          "note": "Highlights disagreement inside OPEC+ rather than export volumes."
+        },
+        {
+          "ref": "b4c8886817",
+          "note": "Headline states only the monthly decline; the summary stresses the risk of a supply glut."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "ee6eeb551f",
+          "takeaway": "Headline only: wire market report linking the monthly loss to Middle East exports.",
+          "read_full": false
+        },
+        {
+          "ref": "d84fa9adc6",
+          "takeaway": "Headline and summary only: gives the roughly 20% monthly fall and reports rifts at OPEC+.",
+          "read_full": false
+        },
+        {
+          "ref": "b4c8886817",
+          "takeaway": "Headline and summary only (paywalled video): export recovery and glut risk.",
+          "read_full": false
+        },
+        {
+          "ref": "f17d94dac2",
+          "takeaway": "Headline only: Japan and the UAE agree to triple joint stockpiling capacity.",
+          "read_full": false
+        },
+        {
+          "ref": "f0770d1626",
+          "takeaway": "Headline and summary only (paywalled): the UAE deal follows a similar one with Saudi Arabia.",
+          "read_full": false
+        },
+        {
+          "ref": "fc8a904fc0",
+          "takeaway": "Headline only: Iraqi loading delays caused by over-allocation.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w4",
+          "takeaway": "Search result only: EIA note on Brent's October average and its decline through mid-November.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "boj-ueda-december-hike-india-gdp",
+      "headline": "Bank of Japan chief signals December rate rise; India's 7.9% growth adds to hike bets there",
+      "region": "Central banks",
+      "importance": 3,
+      "summary": "Bank of Japan Governor Kazuo Ueda, speaking to business leaders in Nagoya, gave remarks that Nikkei Asia and the Japan Times said point to a strong chance of an interest-rate increase at the bank's Dec. 17-18 meeting. Separately, India reported that its economy expanded 7.9%, which CNBC said gives the Reserve Bank of India more room to raise rates, and Bloomberg reported Indian bond yields rose on bets of a larger-than-expected increase.",
+      "why_it_matters": "When large economies raise rates at the same time, global borrowing costs and bond yields tend to rise with them, which feeds into U.S. mortgage and loan rates and moves the dollar against the yen and rupee. No right-leaning outlet in today's ingest covered either central bank.",
+      "background": "A central bank raises its policy rate to slow inflation by making borrowing more expensive. Japan kept rates near zero for years and has been lifting them gradually; Ueda leads the Bank of Japan, whose next policy meeting is Dec. 17-18. India's central bank, the Reserve Bank of India, is also facing rising inflation. In both countries, higher oil prices this year and weaker currencies have pushed up the cost of imports.",
+      "facts": [
+        {
+          "text": "Ueda signaled a strong chance of a rate increase in December, and his speech reinforced market bets on one.",
+          "refs": [
+            "dff6f8e090",
+            "ff7e2ddbe0"
+          ]
+        },
+        {
+          "text": "Ueda was speaking to local business leaders in Nagoya ahead of the Bank of Japan's Dec. 17-18 meeting.",
+          "refs": [
+            "ff7e2ddbe0"
+          ]
+        },
+        {
+          "text": "CNBC reported that the Bank of Japan flagged that monthly core inflation could exceed 3% in 2027.",
+          "refs": [
+            "6a8f5f4376"
+          ]
+        },
+        {
+          "text": "Ueda said Japan's producer price index has stayed high at about 7%, citing AI-related demand, high oil prices and a weaker yen, according to CNBC.",
+          "refs": [
+            "6a8f5f4376"
+          ]
+        },
+        {
+          "text": "India's economy expanded 7.9%, CNBC reported, saying strong growth gives the central bank more room to tighten policy to curb rising inflation.",
+          "refs": [
+            "7bb6537c79"
+          ]
+        },
+        {
+          "text": "India's 10-year bond yield climbed to a two-week high on growing expectations of a bigger-than-expected rate increase, Bloomberg reported.",
+          "refs": [
+            "76958e6273"
+          ]
+        },
+        {
+          "text": "Indian stocks and the rupee rose Monday, which Bloomberg attributed to inflows related to changes in MSCI's indexes.",
+          "refs": [
+            "a236a91f3e",
+            "9af042d9b6"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "dff6f8e090",
+          "note": "Treats the speech as a direct signal from the governor: a 'strong chance' of a December increase."
+        },
+        {
+          "ref": "ff7e2ddbe0",
+          "note": "Frames it through the market: the speech 'reinforces' bets that already existed."
+        },
+        {
+          "ref": "6a8f5f4376",
+          "note": "Leads with the inflation outlook for 2027 rather than the December decision."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "dff6f8e090",
+          "takeaway": "Headline only (paywalled): reads the speech as a signal of a December increase.",
+          "read_full": false
+        },
+        {
+          "ref": "ff7e2ddbe0",
+          "takeaway": "Headline and summary only: places the Nagoya speech ahead of the Dec. 17-18 meeting.",
+          "read_full": false
+        },
+        {
+          "ref": "6a8f5f4376",
+          "takeaway": "Headline and summary only: the inflation figures Ueda cited and their causes.",
+          "read_full": false
+        },
+        {
+          "ref": "7bb6537c79",
+          "takeaway": "Headline and summary only: India's 7.9% growth figure and what it means for the central bank.",
+          "read_full": false
+        },
+        {
+          "ref": "76958e6273",
+          "takeaway": "Headline and summary only (paywalled): Indian bond yields at a two-week high on rate bets.",
+          "read_full": false
+        },
+        {
+          "ref": "a236a91f3e",
+          "takeaway": "Headline and summary only (paywalled): Indian stocks and rupee rally on index-related inflows.",
+          "read_full": false
+        },
+        {
+          "ref": "9af042d9b6",
+          "takeaway": "Headline and summary only (paywalled): notes the rupee outperforming other emerging-market currencies.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "world-liberty-token-crash",
+      "headline": "Trump family-backed World Liberty token falls more than 50%; lenders in $105 million pool unable to withdraw",
+      "region": "Crypto",
+      "importance": 3,
+      "summary": "The WLFI token of World Liberty Financial, a crypto venture backed by the Trump family, fell more than 50%, the Wall Street Journal and CNBC reported. The Journal said the company's USD1 stablecoin briefly traded as low as 94 cents before recovering, and CNBC reported that lenders had less than $10 available to withdraw from a $105 million USD1 lending pool.",
+      "why_it_matters": "People who lent into the pool could not get their money out, a reminder that crypto lending products carry no deposit insurance, and the venture's ties to the president's family make its losses a political question as well as a financial one. Today's coverage comes from the center-rated Wall Street Journal and left-leaning CNBC; no right-leaning outlet in the ingest covered it.",
+      "background": "World Liberty Financial is a cryptocurrency company backed by the Trump family. It issues WLFI, a token whose price floats, and USD1, a stablecoin meant to stay worth one dollar. In lending pools, depositors supply a coin such as USD1 and borrowers take it out against collateral; if nearly everything is borrowed, depositors cannot withdraw until loans are repaid. In April, CoinDesk reported that World Liberty pledged its own WLFI tokens on the Dolomite lending platform to borrow $75 million in stablecoins, leaving that platform's USD1 pool drained, and that the token fell to record lows as the company defended the position.",
+      "facts": [
+        {
+          "text": "World Liberty Financial's WLFI token fell more than 50%.",
+          "refs": [
+            "49f04d4048",
+            "e5d56a213a"
+          ]
+        },
+        {
+          "text": "The company's USD1 stablecoin briefly traded as low as 94 cents, below its one-dollar peg, before recovering, the Wall Street Journal reported.",
+          "refs": [
+            "49f04d4048"
+          ]
+        },
+        {
+          "text": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after the token's fall, CNBC reported.",
+          "refs": [
+            "e5d56a213a"
+          ]
+        },
+        {
+          "text": "In April, World Liberty pledged 5 billion WLFI tokens on the Dolomite platform to borrow $75 million in stablecoins, CoinDesk reported.",
+          "refs": [
+            "business-w7"
+          ]
+        },
+        {
+          "text": "CoinDesk reported in April that WLFI dropped 12% to record lows after the company defended that lending position.",
+          "refs": [
+            "business-w5"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "49f04d4048",
+          "note": "Frames the crash as a 'fresh blow' to a Trump business venture."
+        },
+        {
+          "ref": "e5d56a213a",
+          "note": "Focuses on the lenders and how little they could withdraw, naming the Trump family in the headline."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "49f04d4048",
+          "takeaway": "Headline and summary only (paywalled): the size of the token's fall and the stablecoin's brief slip to 94 cents.",
+          "read_full": false
+        },
+        {
+          "ref": "e5d56a213a",
+          "takeaway": "Headline and summary only: the $105 million pool and the near-zero amount lenders could withdraw.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w5",
+          "takeaway": "Search result only: April report on the token hitting record lows amid the lending controversy.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w7",
+          "takeaway": "Search result only: April report on World Liberty borrowing against its own token.",
+          "read_full": false
+        }
+      ],
+      "social": "The token's fall was among the day's trending topics on Bluesky, with about 2,000 posts, and searches for the drained World Liberty pool were rising on Google."
+    },
+    {
+      "id": "goods-trade-gap-ai-imports",
+      "headline": "U.S. goods trade gap widens to nearly $150 billion as AI equipment imports rise",
+      "region": "Trade",
+      "importance": 2,
+      "summary": "The U.S. trade deficit in goods grew to nearly $150 billion, the New York Post reported, as demand for equipment used in artificial intelligence lifted imports. Imports of capital goods, a category that includes computers, semiconductors and telecommunications equipment, rose 8.5% to $171.4 billion last month, the Post said.",
+      "why_it_matters": "A wider trade gap subtracts from measured economic growth, and it shows how much of the AI building boom depends on imported hardware. In today's ingest only one outlet, the right-leaning New York Post, covered the figures.",
+      "background": "The goods trade deficit is the amount by which the value of physical products the U.S. imports exceeds what it exports; the Census Bureau publishes an early estimate each month. Companies building data centers for artificial intelligence have been importing large volumes of computers and chips. For September, Reuters reported the goods deficit rose 2.1% to $134.9 billion, with imports at a record high driven by capital goods linked to AI infrastructure.",
+      "facts": [
+        {
+          "text": "The U.S. goods trade gap grew to nearly $150 billion, the New York Post reported.",
+          "refs": [
+            "dfaab529a8"
+          ]
+        },
+        {
+          "text": "Imports of capital goods, which include computers, semiconductors and telecommunications equipment, rose 8.5% to $171.4 billion last month, according to the Post.",
+          "refs": [
+            "dfaab529a8"
+          ]
+        },
+        {
+          "text": "In September the goods deficit rose 2.1% to $134.9 billion as imports reached a record high on demand for AI-related capital goods, Reuters reported.",
+          "refs": [
+            "business-w6"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "dfaab529a8",
+          "note": "Says the gap 'balloons' and ties it to booming demand for AI equipment rather than to tariffs or consumer goods."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "dfaab529a8",
+          "takeaway": "Headline and summary only: the deficit figure and the jump in capital-goods imports.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w6",
+          "takeaway": "Search result only: Reuters report on September's goods deficit, for comparison with the prior month.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "business-w1",
+      "url": "https://www.staradvertiser.com/2026/11/09/breaking-news/wall-street-rallies-after-last-weeks-ai-rout-nvidia-falls/",
+      "title": "Wall Street rallies after last week's AI rout; Nvidia falls",
+      "outlet": "Reuters (via Honolulu Star-Advertiser)"
+    },
+    {
+      "id": "business-w2",
+      "url": "https://www.adn.com/business-economy/2026/11/11/rebounding-ai-stocks-lift-wall-street/",
+      "title": "Rebounding AI stocks lift Wall Street",
+      "outlet": "Associated Press (via Anchorage Daily News)"
+    },
+    {
+      "id": "business-w3",
+      "url": "https://www.advisorperspectives.com/articles/2026/11/06/treasuries-stumble-strong-data-backs-fed-hike",
+      "title": "Treasuries stumble as strong data backs Fed hike",
+      "outlet": "Bloomberg (via Advisor Perspectives)"
+    },
+    {
+      "id": "business-w4",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+      "title": "Today in Energy",
+      "outlet": "U.S. Energy Information Administration"
+    },
+    {
+      "id": "business-w5",
+      "url": "https://www.coindesk.com/markets/2026/04/10/trump-backed-wlfi-token-drops-12-to-record-lows-after-team-defends-multi-million-lending-position",
+      "title": "Trump-backed WLFI token drops 12% to record lows after team defends multi-million lending position",
+      "outlet": "CoinDesk"
+    },
+    {
+      "id": "business-w6",
+      "url": "https://coloradobiz.com/us-goods-trade-deficit-imports-record-ai-demand/",
+      "title": "US goods trade deficit rises as imports hit record on AI demand",
+      "outlet": "Reuters (via ColoradoBiz)"
+    },
+    {
+      "id": "business-w7",
+      "url": "https://www.coindesk.com/markets/2026/04/09/trump-s-world-liberty-financial-borrows-usd75-million-against-its-own-token-trapping-depositors-on-dolomite",
+      "title": "Trump's World Liberty Financial uses 5 billion WLFI to borrow $75 million from a platform its adviser co-founded",
+      "outlet": "CoinDesk"
+    }
+  ]
+}
