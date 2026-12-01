@@ -1,0 +1,33 @@
+{
+  "overview": "Nvidia chief executive Jensen Huang is due to face closed-door questioning from two House committees on Tuesday over his ties to a woman alleged to be a Chinese intelligence asset and over whether Nvidia chips were diverted to China. On the same day, Senate Democrats choose their leader for the next Congress, with Chuck Schumer facing a challenge from Maryland's Chris Van Hollen. Abroad, North Korean leader Kim Jong Un met Xi Jinping on his first state visit to China, and Estonia closed its road border with Russia after blaming Moscow for sabotage plots. In New York, state Democrats are weighing who will lead the state Senate after the sudden death of Majority Leader Andrea Stewart-Cousins.",
+  "markets": {
+    "summary": "US stocks rose on Monday as the rebound in artificial-intelligence and big tech shares continued: the Nasdaq Composite gained 1.45% and the S&P 500 0.65%, though both remain lower than a month ago, according to The Wall Street Journal. Futures pointed higher again on Tuesday. Bloomberg reported that more traders now expect the Federal Reserve's next move to be a rate increase rather than a cut, and Treasury yields, the interest rates the government pays to borrow, have climbed in the latest readings. Oil edged up as attacks on Saudi energy sites and threats to shipping in the Strait of Hormuz offset forecasts of more supply than the world needs, while US gasoline fell below $3.50 a gallon, per Bloomberg. Iraq denied a report that it might leave OPEC, the group of oil exporters that coordinates output.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Rose 1.45% Monday as AI and big tech shares kept recovering from November's sell-off, though the index is still about 3.8% below its level a month ago." },
+      { "symbol": "NIKKEI225", "why": "Japan's main index jumped 2.32%, following the rebound in technology shares; today's coverage gives no other specific cause." },
+      { "symbol": "DGS10", "why": "The 10-year Treasury yield rose 9 basis points (0.09 percentage point) to 4.94% in the latest reading, as bets on a Fed rate increase grew, which can push up mortgage and loan rates." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin slipped 1.16% to about $59,300 and is down roughly 23% in a month; today's coverage does not give a clear cause." }
+    ],
+    "concept": {
+      "term": "OPEC production quota",
+      "explanation": "OPEC is a group of oil-exporting countries, led by Saudi Arabia, that tries to steer oil prices by agreeing how much each member may pump, called its production quota. Lower quotas mean less oil for sale and usually higher prices; higher quotas do the opposite. Members often argue over their share: Iraq says it is negotiating to raise its quota to 5.9 million barrels a day, and when a member pumps more than its quota or leaves the group, as the United Arab Emirates did in May, the deal gets harder to hold together. It reaches your wallet through the price of gasoline, diesel, heating oil and airfares, and through the cost of shipping almost everything you buy."
+    },
+    "watch": [
+      "Tue Dec 1: October job openings (JOLTS) and November ISM manufacturing survey, 10 a.m. ET",
+      "Tue Dec 1: Nvidia CEO Jensen Huang's closed-door House interview; Senate Democrats' leadership vote",
+      "Fri Dec 4: November jobs report, 8:30 a.m. ET",
+      "Wed Dec 9: Federal Reserve interest-rate decision",
+      "Thu Dec 10: November consumer price index (inflation)"
+    ]
+  },
+  "trending": [
+    { "title": "2026 Spanish general election", "context": "Readers kept looking up the results, the Popular Party, Vox and leaders Alberto Núñez Feijóo and Pedro Sánchez after the right won Sunday's snap election.", "signal": "wikipedia" },
+    { "title": "Van Hollen challenges Schumer", "context": "Maryland Sen. Chris Van Hollen is challenging Chuck Schumer for leader of the Senate Democrats in a closed-door vote on Tuesday.", "signal": "bluesky" },
+    { "title": "Jensen Huang heads to Capitol Hill", "context": "The Nvidia chief executive faces House questioning over alleged ties to a suspected Chinese spy and chip diversion to China.", "signal": "bluesky" },
+    { "title": "Cryptographers probe AI encryption claim", "context": "Anthropic said it had found a theoretical way to crack a type of advanced encryption that protects internet traffic; experts quoted by NPR said it poses no immediate risk to the public.", "signal": "bluesky" },
+    { "title": "CAS restores Senegal as Africa Cup champion", "context": "The Court of Arbitration for Sport reinstated Senegal as winner of the 2025 Africa Cup of Nations final, overturning African soccer's decision in March to award the title to Morocco.", "signal": "wikipedia_news" },
+    { "title": "Copa Libertadores final", "context": "Palmeiras of Brazil beat Argentina's Estudiantes de La Plata to win South America's top club competition.", "signal": "wikipedia_news" },
+    { "title": "Flash flood risk for Southern California", "context": "Posts tracked a storm threatening flash flooding across Southern California.", "signal": "bluesky" },
+    { "title": "World AIDS Day", "context": "December 1 is World AIDS Day, held each year to raise awareness of HIV and remember those who have died of AIDS.", "signal": "bluesky" }
+  ]
+}
