@@ -1,0 +1,304 @@
+{
+  "stories": [
+    {
+      "id": "schumer-majority-leader",
+      "headline": "Senate Democrats keep Schumer as leader, rejecting Van Hollen's challenge",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "Senate Democrats voted Tuesday to make Chuck Schumer of New York majority leader for the Congress that begins in January, turning back a challenge from Chris Van Hollen of Maryland, who had the backing of the party's progressive wing. The vote was held by secret ballot. Youth and progressive groups criticized the outcome, and Van Hollen said the contest had been good for the caucus.",
+      "why_it_matters": "The majority leader decides which bills and nominations reach the Senate floor, so this choice shapes what the incoming Democratic majority will try to pass or block over the next two years.",
+      "background": "Democrats won control of the Senate in November's midterm elections and take the majority in the new year. Schumer, the party's longtime Senate leader, currently serves as minority leader. Van Hollen announced a challenge on Nov. 12, arguing with support from progressive senators and outside groups that the caucus needed a change in leadership; Schumer said at the time that he had the votes. Senators choose their party leader in a closed-door meeting, so individual votes are not public.",
+      "facts": [
+        { "text": "Senate Democrats elected Chuck Schumer majority leader for the next Congress on Tuesday, defeating Sen. Chris Van Hollen of Maryland.", "refs": ["8e3f7d79f9", "51e260a8ff", "5ff1277fc5", "1c731f5b06"] },
+        { "text": "The Hill reported that Schumer received 38 votes.", "refs": ["1c731f5b06"] },
+        { "text": "The leader was chosen by secret ballot.", "refs": ["e86f4e8f8a"] },
+        { "text": "Van Hollen's bid was backed by the party's progressive wing.", "refs": ["51e260a8ff", "e0307d8cdc", "5ff1277fc5"] },
+        { "text": "Van Hollen announced his challenge on Nov. 12; Schumer said then that he had the votes to stay on as leader.", "refs": ["us-w1"] },
+        { "text": "Youth and progressive political groups criticized the result, with one calling it 'a vote for the status quo', the Guardian reported.", "refs": ["1d13f3c8d7"] },
+        { "text": "After the vote, Van Hollen told CNN that 'injecting democracy was a good thing'.", "refs": ["23b2c9801a"] },
+        { "text": "Democrats take the Senate majority in the new year.", "refs": ["337d739ecd", "1c731f5b06"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8e3f7d79f9", "note": "Calls Van Hollen's bid an 'insurgent challenge', putting the weight on Schumer holding on." },
+        { "ref": "1d13f3c8d7", "note": "Leads with anger from young and progressive voters rather than the result itself." },
+        { "ref": "a86ef10991", "note": "Identifies Van Hollen by his criticism of Israel, making that the lens for the contest." },
+        { "ref": "e0307d8cdc", "note": "Stresses the size of the win ('overwhelmingly') and the party divisions the race exposed." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8e3f7d79f9", "takeaway": "Headline only: wire report that Schumer was reelected over an insurgent challenge.", "read_full": false },
+        { "ref": "51e260a8ff", "takeaway": "Summary only: says the challenge was fueled by more progressive Democrats.", "read_full": false },
+        { "ref": "1c731f5b06", "takeaway": "Summary only: live updates with the vote count and the calls for change after the midterms.", "read_full": false },
+        { "ref": "5ff1277fc5", "takeaway": "Summary only: frames it as Schumer beating the party's left flank.", "read_full": false },
+        { "ref": "e0307d8cdc", "takeaway": "Headline and summary only (paywalled): an overwhelming win that exposed Democratic divides.", "read_full": false },
+        { "ref": "e86f4e8f8a", "takeaway": "Headline only (paywalled): notes the secret ballot.", "read_full": false },
+        { "ref": "1d13f3c8d7", "takeaway": "Summary only: reaction from youth-led and progressive groups.", "read_full": false },
+        { "ref": "23b2c9801a", "takeaway": "Headline only: Van Hollen's comment after losing.", "read_full": false },
+        { "ref": "a86ef10991", "takeaway": "Headline only: says Schumer won handily and highlights Van Hollen's stance on Israel.", "read_full": false },
+        { "ref": "337d739ecd", "takeaway": "Summary only: live blog noting Democrats take the majority in the new year.", "read_full": false }
+      ],
+      "social": "Youth-led and progressive groups said the vote rejected the young voters who helped Democrats win in November, according to the Guardian's account of their statements."
+    },
+    {
+      "id": "nvidia-huang-testimony-lutnick",
+      "headline": "Nvidia's Huang questioned for 12 hours in House; Lutnick to testify after subpoena threat",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "Nvidia chief executive Jensen Huang answered questions from two House committees behind closed doors for about 12 hours on Tuesday about his relationship with a woman suspected of being a Chinese intelligence asset and about Nvidia chips that reached China. Republican committee leaders said afterward they were not satisfied, and one accused him of 'willful blindness' to national security risks. Separately, the White House said Commerce Secretary Howard Lutnick will testify to the Senate Banking Committee after its Republican chairman said he was prepared to compel him.",
+      "why_it_matters": "The inquiry concerns whether advanced U.S. artificial-intelligence chips reached China despite export limits, and how the government oversaw a leading U.S. chipmaker. Its outcome could affect export rules and a company held widely in retirement and index funds.",
+      "background": "Nvidia makes the chips that power most artificial-intelligence systems, and U.S. export controls limit sales of its most advanced products to China. Reports this fall that Huang had a romantic relationship with Alice Huang, an executive at a company called Megaspeed whom U.S. officials suspect of being a Chinese intelligence asset, led to his brief departure from Nvidia; he has since been reinstated as chief executive. House committee chairs asked him to explain the relationship and how chips were diverted to China, and Senate Banking Chairman Tim Scott asked both Huang and Lutnick, whose department administers export controls, to testify. The Justice Department is also investigating possible export-control violations.",
+      "facts": [
+        { "text": "Jensen Huang was interviewed behind closed doors by two House committees on Tuesday for about 12 hours.", "refs": ["b22c732059", "5694738573", "11c5749e6a", "d883601645"] },
+        { "text": "House Foreign Affairs Committee Chairman Brian Mast, a Republican, accused Huang of 'willful blindness' to national security risks.", "refs": ["6dfd05adb0", "507d53730f", "7051dafb1d"] },
+        { "text": "Huang denied disclosing secrets during the relationship, France 24 reported.", "refs": ["6dfd05adb0"] },
+        { "text": "Lawmakers said Huang's electronic devices had been left alone with the woman suspected of being a Chinese intelligence asset.", "refs": ["6f53f18851", "28a9ffc704"] },
+        { "text": "Lawmakers said Huang had been aware that some Nvidia chips were diverted to China, Bloomberg reported.", "refs": ["28a9ffc704"] },
+        { "text": "The top Republicans on the two committees indicated they were not satisfied with the interview.", "refs": ["7051dafb1d", "6561e42a97"] },
+        { "text": "The Justice Department has served Nvidia with subpoenas in the past two to three weeks as part of a probe into possible export-control violations, NBC News reported.", "refs": ["6f1dd54e2f"] },
+        { "text": "House Democratic leader Hakeem Jeffries said he would call Huang back for more testimony once Democrats control Congress, CNN reported.", "refs": ["7ab985876f"] },
+        { "text": "Sen. Tim Scott, the Republican chairman of the Senate Banking Committee, said Lutnick had agreed to appear before the committee and then backed out, and said he was prepared to compel his testimony.", "refs": ["f59cbd1350", "ca6e514a6e"] },
+        { "text": "The White House said Lutnick will testify to Congress about Nvidia at a rescheduled hearing.", "refs": ["1d569df2b6", "722c52524c", "414ae43bcc"] },
+        { "text": "Scott had asked Huang to appear on Dec. 3 and Lutnick on Dec. 10.", "refs": ["us-w2", "414ae43bcc"] },
+        { "text": "Nvidia general counsel Tim Teter ran a $10 million lobbying effort for more chip sales to China and spoke often with officials including Lutnick, CBS News reported, citing sources.", "refs": ["0f23ec2a40"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Lutnick refused to testify",
+          "positions": [
+            { "claim": "Scott said Lutnick had agreed to appear and then backed out; the New York Times described the White House statement as reversing an earlier refusal.", "refs": ["f59cbd1350", "2cf753219b"] },
+            { "claim": "A White House official said Lutnick would agree to a rescheduled hearing; CNN's headline describes the testimony as being rescheduled.", "refs": ["722c52524c", "f931d8a0db"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "6561e42a97", "note": "Says lawmakers 'blast' the testimony and that Huang 'eludes questions', putting evasion in the headline." },
+        { "ref": "b22c732059", "note": "Emphasizes the length of the session and lawmakers' frustration, without the 'willful blindness' quote." },
+        { "ref": "11c5749e6a", "note": "Attributes the criticism specifically to Republicans and uses the phrase 'Chinese spy scandal'." },
+        { "ref": "28a9ffc704", "note": "Leads with the two concrete allegations: chips reached China and devices were left with the alleged spy." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b22c732059", "takeaway": "Headline only: marathon 12-hour interview that left lawmakers frustrated.", "read_full": false },
+        { "ref": "5694738573", "takeaway": "Summary only: nearly 12 hours of questions on the suspected spy and chip diversion; calls Huang recently reinstated.", "read_full": false },
+        { "ref": "11c5749e6a", "takeaway": "Summary only: Republicans called Huang evasive; mentions his short-lived departure.", "read_full": false },
+        { "ref": "6dfd05adb0", "takeaway": "Summary only: names Mast as the accuser and reports Huang's denial.", "read_full": false },
+        { "ref": "507d53730f", "takeaway": "Summary only: leads with the 'wilful blindness' charge and the affair.", "read_full": false },
+        { "ref": "7051dafb1d", "takeaway": "Summary only: top Republicans on two committees were not satisfied.", "read_full": false },
+        { "ref": "6561e42a97", "takeaway": "Summary only: lawmakers left unsatisfied after closed-door testimony.", "read_full": false },
+        { "ref": "6f53f18851", "takeaway": "Summary only: members said Huang's devices were left alone with the suspected asset.", "read_full": false },
+        { "ref": "28a9ffc704", "takeaway": "Headline and summary only (paywalled): lawmakers' claims on chip diversion and devices.", "read_full": false },
+        { "ref": "6f1dd54e2f", "takeaway": "Summary only: own reporting on Justice Department subpoenas to Nvidia.", "read_full": false },
+        { "ref": "7ab985876f", "takeaway": "Headline only: Jeffries' pledge to recall Huang.", "read_full": false },
+        { "ref": "f59cbd1350", "takeaway": "Summary only: Scott's statement that Lutnick backed out of a hearing.", "read_full": false },
+        { "ref": "ca6e514a6e", "takeaway": "Summary only: Scott 'prepared to compel' Lutnick; notes scrutiny of his handling of Nvidia.", "read_full": false },
+        { "ref": "1d569df2b6", "takeaway": "Headline only: White House says Lutnick will testify after the subpoena threat.", "read_full": false },
+        { "ref": "722c52524c", "takeaway": "Summary only: White House official says Lutnick will agree to a rescheduled hearing.", "read_full": false },
+        { "ref": "414ae43bcc", "takeaway": "Summary only: Lutnick had agreed to a Dec. 10 hearing and will now testify at a later date.", "read_full": false },
+        { "ref": "2cf753219b", "takeaway": "Headline and summary only (paywalled): calls it a reversal of an earlier refusal.", "read_full": false },
+        { "ref": "f931d8a0db", "takeaway": "Headline only: describes the testimony as being rescheduled.", "read_full": false },
+        { "ref": "0f23ec2a40", "takeaway": "Summary only: own reporting on Nvidia's lobbying for China chip sales.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "house-epstein-files-bill-ii",
+      "headline": "House passes second Epstein files bill 419-4, sending it to the Senate",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "The House voted 419-4 on Tuesday for a bill to compel the Justice Department to release more records from its Jeffrey Epstein investigation. The measure would let Epstein victims, state attorneys general and members of Congress challenge the department's decisions to withhold records. It reached the floor over the objections of Republican leaders and now goes to the Senate.",
+      "why_it_matters": "The bill would give victims and states a way to go to court when the government withholds records about a sex-trafficking case that involved wealthy and powerful people. It is also a rare case of House members from both parties overriding their own leadership.",
+      "background": "Jeffrey Epstein was a financier and convicted sex offender who died in 2019. In November 2025 Congress passed a law ordering the Justice Department to release its Epstein files; the House vote was 427-1. Lawmakers and survivors have since said the release was incomplete and poorly handled. Rep. Thomas Massie, a Kentucky Republican, used a discharge petition, which forces a floor vote when a majority of members sign, to bring a follow-up bill to the floor without Speaker Mike Johnson's agreement.",
+      "facts": [
+        { "text": "The House passed the Epstein Files Transparency Act II on Tuesday by a vote of 419-4.", "refs": ["58905934f2", "fc772c398b"] },
+        { "text": "All four votes against came from Republicans, among them Reps. Clay Higgins of Louisiana, Tom McClintock of California and John Rutherford of Florida.", "refs": ["fc772c398b", "58905934f2"] },
+        { "text": "The bill would allow state attorneys general, Epstein victims and members of Congress to challenge Justice Department decisions to withhold records.", "refs": ["58905934f2", "d0c79749c6"] },
+        { "text": "The bill now goes to the Senate.", "refs": ["d0c79749c6"] },
+        { "text": "It was the second time in just over a year that lawmakers went around Speaker Mike Johnson's control of the floor to force a vote on Epstein records.", "refs": ["bd2b90bd4f", "0e9df35dd8"] },
+        { "text": "Rep. Thomas Massie announced on Nov. 11 that his discharge petition for the bill had reached the required number of signatures, Axios reported.", "refs": ["us-w3"] },
+        { "text": "The first Epstein files bill passed the House 427-1 on Nov. 18, 2025.", "refs": ["us-w4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0e9df35dd8", "note": "Puts the defiance of Republican leaders in the headline." },
+        { "ref": "5dd07ec523", "note": "Casts the vote as a rebuke to the Justice Department and ties it to Republican midterm losses." },
+        { "ref": "fc772c398b", "note": "Focuses on the four Republicans who voted no rather than the bill's contents." },
+        { "ref": "d0c79749c6", "note": "Centers survivors and their new ability to sue." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "58905934f2", "takeaway": "Summary only (Reuters copy): vote count and who could challenge withheld records.", "read_full": false },
+        { "ref": "fc772c398b", "takeaway": "Summary only: names the bill and the Republicans who opposed it.", "read_full": false },
+        { "ref": "d0c79749c6", "takeaway": "Summary only: bill lets survivors sue and aims to fix problems with the earlier release.", "read_full": false },
+        { "ref": "bd2b90bd4f", "takeaway": "Summary only: second time lawmakers have forced an Epstein vote past the speaker.", "read_full": false },
+        { "ref": "0e9df35dd8", "takeaway": "Headline and summary only (paywalled): rank-and-file Republicans joined Democrats to force action.", "read_full": false },
+        { "ref": "5dd07ec523", "takeaway": "Summary only: frames the vote as a rebuke to the Justice Department.", "read_full": false },
+        { "ref": "27c246eefe", "takeaway": "Headline only: wire report on House passage.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "permitting-bill-to-trump",
+      "headline": "House sends energy and infrastructure permitting overhaul to Trump",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "The House on Tuesday passed the Bipartisan American Affordability and Jobs Act, a bill that shortens federal reviews and limits legal challenges for large energy and infrastructure projects, sending it to President Trump. The vote split Democrats and environmental groups. Trump is expected to sign it.",
+      "why_it_matters": "Backers, including Trump, say faster approval of power lines, pipelines and power plants will lower electric bills. Critics say the bill weakens environmental and historic-preservation laws that give communities a say over what is built near them.",
+      "background": "Large energy and infrastructure projects often need federal environmental reviews that can take years and are frequently challenged in court. Members of both parties have negotiated for years over how to speed that process; supporters of clean energy want faster approval of transmission lines and wind and solar projects, and supporters of fossil fuels want the same for pipelines and drilling. The Senate advanced the bill, known as BAAJA, in a 73-25 procedural vote on Nov. 9. The final version also addresses the electricity used by data centers.",
+      "facts": [
+        { "text": "The House passed the Bipartisan American Affordability and Jobs Act on Tuesday, sending it to President Trump.", "refs": ["33c3186f37", "c022505265", "e2097dd108", "809f7c3479"] },
+        { "text": "The bill aims to speed construction of both clean-energy and fossil-fuel projects by narrowing environmental and legal reviews.", "refs": ["33c3186f37", "1b3e341dc3", "809f7c3479"] },
+        { "text": "NPR reported that the bill weakens several long-standing environmental and historic-preservation laws.", "refs": ["33c3186f37"] },
+        { "text": "The legislation includes provisions meant to make data centers pay for the energy they use, PBS NewsHour reported.", "refs": ["100c1ac8bc"] },
+        { "text": "Democrats were divided over the bill, as were environmental groups.", "refs": ["125316f80e", "c022505265", "33c3186f37"] },
+        { "text": "Trump is expected to sign the bill; he called its passage a bipartisan win and said it would bring lower electric bills and faster permits.", "refs": ["337d739ecd", "ea0d6ceab9"] },
+        { "text": "The Senate voted 73-25 on Nov. 9 to advance the bill, according to the National Association of Counties.", "refs": ["us-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "ea0d6ceab9", "note": "Presents the vote as a personal win for Trump and leads with promised lower bills." },
+        { "ref": "33c3186f37", "note": "Highlights the split among environmentalists and the laws being weakened." },
+        { "ref": "125316f80e", "note": "Emphasizes the division among Democrats." },
+        { "ref": "e2097dd108", "note": "Stresses that the overhaul is bipartisan." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "33c3186f37", "takeaway": "Summary only: what the bill does and which laws it weakens.", "read_full": false },
+        { "ref": "c022505265", "takeaway": "Summary only: vote caps years of talks, with Democrats split.", "read_full": false },
+        { "ref": "100c1ac8bc", "takeaway": "Summary only: shorter timelines and the data-center provision.", "read_full": false },
+        { "ref": "125316f80e", "takeaway": "Summary only: bill scrambled the usual party lines.", "read_full": false },
+        { "ref": "809f7c3479", "takeaway": "Summary only: bill curtails environmental challenges to projects.", "read_full": false },
+        { "ref": "1b3e341dc3", "takeaway": "Summary only: calls it the most sweeping permitting change in decades.", "read_full": false },
+        { "ref": "ea0d6ceab9", "takeaway": "Summary only: Trump's claim of a bipartisan win.", "read_full": false },
+        { "ref": "e2097dd108", "takeaway": "Headline only: bipartisan overhaul cleared for Trump's signature.", "read_full": false },
+        { "ref": "337d739ecd", "takeaway": "Summary only: live blog saying Trump is expected to sign.", "read_full": false },
+        { "ref": "8189f4b6d8", "takeaway": "Headline only (paywalled): how the bill could affect historic preservation.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-ar15-bans",
+      "headline": "Supreme Court hears challenge to AR-15 bans today",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "The Supreme Court hears arguments Wednesday on whether state and local bans on AR-15-style rifles violate the Second Amendment. The two cases involve bans in Connecticut and in Cook County, Illinois. A central question is whether the rifles are in 'common use' and therefore protected.",
+      "why_it_matters": "A ruling against the bans could end similar laws in other states and cities and limit what kinds of guns governments can restrict; a ruling for them would leave those laws in place.",
+      "background": "Several states and some local governments ban the sale or possession of semiautomatic rifles they classify as assault weapons, including the AR-15, the most popular rifle style in the country. Gun-rights groups argue that firearms owned by millions of law-abiding people cannot be banned under the court's earlier Second Amendment rulings. States defending the laws argue there is a long tradition of restricting unusually dangerous weapons. The court had declined for years to take up the question before agreeing in June to hear these cases, and the federal government has filed a brief arguing the bans are unconstitutional.",
+      "facts": [
+        { "text": "The Supreme Court hears arguments Wednesday on whether bans on AR-15s and similar semiautomatic rifles violate the Second Amendment.", "refs": ["d3ad3a56b3", "01a1c2c0e3", "4e084b98a2"] },
+        { "text": "The cases involve bans in Cook County, Illinois, and in Connecticut.", "refs": ["8f3053e263", "us-w6"] },
+        { "text": "A point of contention is whether the rifles are in 'common use' and so protected by the Second Amendment.", "refs": ["2bc7e0b935"] },
+        { "text": "The court had avoided the question for years.", "refs": ["4e5da634b9"] },
+        { "text": "The federal government filed a friend-of-the-court brief arguing that the bans infringe the right to keep and bear arms.", "refs": ["us-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "4e084b98a2", "note": "Uses the term 'assault weapons bans' and calls the case a 'major Second Amendment showdown'." },
+        { "ref": "e084a359d1", "note": "Frames the question as one of state power: whether states 'can ban' the rifles." },
+        { "ref": "2bc7e0b935", "note": "Approaches the case through a gun maker's argument that the rifle is too common to ban." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d3ad3a56b3", "takeaway": "Summary only: explainer on what a ruling either way could change.", "read_full": false },
+        { "ref": "01a1c2c0e3", "takeaway": "Summary only: preview noting the court's conservative majority.", "read_full": false },
+        { "ref": "4e5da634b9", "takeaway": "Summary only: says the court has avoided the question for years.", "read_full": false },
+        { "ref": "4e084b98a2", "takeaway": "Headline only: wire preview of the argument.", "read_full": false },
+        { "ref": "8f3053e263", "takeaway": "Summary only: identifies the Cook County and Connecticut bans.", "read_full": false },
+        { "ref": "e084a359d1", "takeaway": "Summary only: preview of whether AR-15-style rifles are protected.", "read_full": false },
+        { "ref": "2bc7e0b935", "takeaway": "Headline and summary only (paywalled): the 'common use' dispute.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fort-hood-hasan-execution-stay",
+      "headline": "Justice Department asks appeals court to let Fort Hood shooter's execution proceed Thursday",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "A federal judge on Monday paused the execution of Nidal Hasan, the man convicted in the 2009 Fort Hood shooting, which the military had scheduled for Thursday by firing squad. The Justice Department has asked an appeals court to lift the pause, and Hasan's lawyers have asked the court to keep it. The White House questioned the judge's decision.",
+      "why_it_matters": "The case tests whether a service member sentenced to death by a military court can get a civilian federal court to review the sentence before it is carried out.",
+      "background": "Nidal Hasan was convicted by a military court and sentenced to death for a 2009 mass shooting at Fort Hood, an Army post in Texas. The Supreme Court declined his last direct appeal in March 2025. President Trump approved the execution in October, and the Army set it for Dec. 3. Hasan then asked a civilian federal court to step in, arguing he is entitled to file a habeas petition, a request for a federal judge to review whether a conviction or sentence is lawful.",
+      "facts": [
+        { "text": "A federal judge on Monday temporarily halted Nidal Hasan's execution, which was scheduled for Thursday.", "refs": ["413dd62995", "f12613030c", "391e3216fb"] },
+        { "text": "The execution is to be carried out by a U.S. military firing squad.", "refs": ["391e3216fb", "5a056e9c37"] },
+        { "text": "The judge said Hasan has the right to seek review in federal court after his military conviction.", "refs": ["f12613030c"] },
+        { "text": "Hasan has until June 1 to file a petition contesting his death sentence, The Hindu reported.", "refs": ["b540dc4f34"] },
+        { "text": "The Justice Department asked a court to let the execution go forward on Thursday.", "refs": ["eee67d3156"] },
+        { "text": "Hasan's lawyers urged an appeals court to keep the stay in place and said the Justice Department is seeking to bar a habeas review.", "refs": ["5a056e9c37"] },
+        { "text": "The White House questioned the judge's decision.", "refs": ["2d7810278c"] },
+        { "text": "The Associated Press reported that comments by President Trump and Defense Secretary Pete Hegseth could help Hasan avoid execution.", "refs": ["f1d1e54d6a"] },
+        { "text": "The Army set the execution for Dec. 3, 2026, after Trump approved it in October.", "refs": ["us-w8", "us-w9"] },
+        { "text": "The Supreme Court denied Hasan's final direct appeal on March 31, 2025, according to the court's docket.", "refs": ["us-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "b540dc4f34", "note": "Leads with the judge's 'nation of laws' line, emphasizing legal process." },
+        { "ref": "2d7810278c", "note": "Centers the White House's objection to the judge's ruling." },
+        { "ref": "f1d1e54d6a", "note": "Focuses on how statements by Trump and Hegseth could work in Hasan's favor." },
+        { "ref": "5a056e9c37", "note": "Stresses the timing, 'days before firing squad', and the lawyers' fight to keep the stay." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "391e3216fb", "takeaway": "Summary only: last-minute court bid to stop a firing-squad execution.", "read_full": false },
+        { "ref": "b540dc4f34", "takeaway": "Summary only: gives the June 1 deadline for Hasan's petition.", "read_full": false },
+        { "ref": "413dd62995", "takeaway": "Summary only: judge halted the execution set for Thursday.", "read_full": false },
+        { "ref": "f12613030c", "takeaway": "Headline and summary only (paywalled): judge says Hasan may seek federal review.", "read_full": false },
+        { "ref": "2d7810278c", "takeaway": "Headline only: White House questions the ruling.", "read_full": false },
+        { "ref": "5a056e9c37", "takeaway": "Summary only: Hasan's lawyers ask the appeals court to keep the stay.", "read_full": false },
+        { "ref": "f1d1e54d6a", "takeaway": "Headline only: officials' comments could aid Hasan's case.", "read_full": false },
+        { "ref": "eee67d3156", "takeaway": "Headline only (paywalled): Justice Department asks to proceed Thursday.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "socal-storm-flooding",
+      "headline": "Storm floods Southern California; one person missing, many rescued",
+      "region": "California",
+      "importance": 3,
+      "summary": "A slow-moving storm brought torrential rain, flash floods and mudslides to the Los Angeles region on Tuesday. One man was missing and feared dead, firefighters rescued several people from floodwaters, and millions of residents were under flood warnings. Evacuations were ordered in parts of several counties.",
+      "why_it_matters": "Millions of people in the country's second-largest metropolitan area faced flooded roads, evacuation orders and travel disruption, and forecasters said rainfall totals could keep rising.",
+      "background": "Southern California's hillsides and paved-over river channels shed water quickly, so intense rain can produce flash floods and mudslides within hours. Forecasters had warned that this storm could drop five to ten inches of rain on some areas around Los Angeles. Los Angeles schools stayed open Tuesday. Emergency crews responded to stranded drivers and people caught in rising water.",
+      "facts": [
+        { "text": "A powerful storm caused flash floods and mudslides or landslides across Southern California on Tuesday.", "refs": ["ec9ec351e7", "fbfc0bbc09", "c5809f44c5", "400c38805c"] },
+        { "text": "One person, described by the Guardian as an older man, was missing and feared dead.", "refs": ["27169c4978", "ec9ec351e7", "d90b2400a0"] },
+        { "text": "Millions of residents were under flood warnings.", "refs": ["ec9ec351e7", "d90b2400a0"] },
+        { "text": "Firefighters rescued several people trapped by rising water, including a man pulled from the Santa Ana River beneath the 405 Freeway.", "refs": ["27169c4978", "7d821733a0"] },
+        { "text": "Mandatory evacuations were ordered in multiple Southern California counties, the New York Post reported.", "refs": ["400c38805c"] },
+        { "text": "Forecasters said the storm could bring five to ten inches of rain to some areas around Los Angeles, NBC News reported.", "refs": ["8e739c3b6d"] },
+        { "text": "The Los Angeles Unified School District said its schools would remain open Tuesday.", "refs": ["39d70f9572"] },
+        { "text": "Rainfall records were broken in parts of the region, and forecasters warned totals could climb, the New York Post reported.", "refs": ["be1c562ea8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "400c38805c", "note": "Sells the story on 'dramatic photos' and the scale of the storm." },
+        { "ref": "d90b2400a0", "note": "Leads with the missing person feared dead." },
+        { "ref": "ec9ec351e7", "note": "Leads with emergency rescues and worsening flooding." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ec9ec351e7", "takeaway": "Summary only: floods, landslides, stranded drivers and one person missing.", "read_full": false },
+        { "ref": "27169c4978", "takeaway": "Summary only: older man missing; several people rescued by firefighters.", "read_full": false },
+        { "ref": "d90b2400a0", "takeaway": "Summary only: millions under flood warnings; roads closed by rockslides.", "read_full": false },
+        { "ref": "fbfc0bbc09", "takeaway": "Headline only: wire report on mudslides and widespread flooding.", "read_full": false },
+        { "ref": "c5809f44c5", "takeaway": "Summary only: brief item in a news roundup.", "read_full": false },
+        { "ref": "8e739c3b6d", "takeaway": "Summary only: video report with the rainfall forecast.", "read_full": false },
+        { "ref": "400c38805c", "takeaway": "Summary only: photo story mentioning mandatory evacuations.", "read_full": false },
+        { "ref": "7d821733a0", "takeaway": "Summary only: account of the Santa Ana River rescue.", "read_full": false },
+        { "ref": "39d70f9572", "takeaway": "Summary only: live blog including the school district's statement.", "read_full": false },
+        { "ref": "be1c562ea8", "takeaway": "Summary only: rainfall records and forecast of higher totals.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.rollcall.com/2026/11/12/van-hollen-announces-bid-for-majority-leader-but-schumer-says-he-has-the-votes", "title": "Van Hollen announces bid for majority leader, but Schumer says he has the votes", "outlet": "Roll Call" },
+    { "id": "us-w2", "url": "https://www.aljazeera.com/amp/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate", "title": "US Senate summons Nvidia's Huang, Lutnick to testify", "outlet": "Al Jazeera" },
+    { "id": "us-w3", "url": "https://www.axios.com/2026/11/11/massie-epstein-files-second-vote", "title": "Outgoing Trump foe Massie forces new Epstein files showdown", "outlet": "Axios" },
+    { "id": "us-w4", "url": "https://clerk.house.gov/evs/2025/roll289", "title": "Final vote results for Roll Call 289", "outlet": "Clerk of the U.S. House" },
+    { "id": "us-w5", "url": "https://www.naco.org/news/us-senate-advances-bipartisan-american-affordability-and-jobs-act-initial-procedural-vote", "title": "U.S. Senate advances Bipartisan American Affordability and Jobs Act in initial procedural vote", "outlet": "National Association of Counties" },
+    { "id": "us-w6", "url": "https://www.pbs.org/newshour/politics/supreme-court-will-consider-whether-ar-15-bans-violate-the-second-amendment", "title": "Supreme Court will consider whether AR-15 bans violate the Second Amendment", "outlet": "PBS NewsHour" },
+    { "id": "us-w7", "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/423192/20260904171730387_25-238GovtAmicusBr.pdf", "title": "Brief for the United States as amicus curiae, No. 25-238", "outlet": "U.S. Supreme Court docket" },
+    { "id": "us-w8", "url": "https://www.army.mil/article/295989/army_sets_execution_date_for_convicted_murderer_nidal_hasan", "title": "Army Sets Execution Date for Convicted Murderer Nidal Hasan", "outlet": "U.S. Army" },
+    { "id": "us-w9", "url": "https://www.hawaiinewsnow.com/2026/10/06/trump-approves-firing-squad-execution-fort-hood-shooter-nidal-hasan/", "title": "Trump approves firing squad execution for Fort Hood shooter Nidal Hasan", "outlet": "Hawaii News Now" },
+    { "id": "us-w10", "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-5225.html", "title": "Docket for No. 24-5225 (capital case)", "outlet": "U.S. Supreme Court docket" }
+  ]
+}

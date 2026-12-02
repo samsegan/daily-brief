@@ -1,0 +1,76 @@
+{
+  "overview": "Warren Buffett, the investor who built Berkshire Hathaway into a company worth more than $1 trillion, died on Tuesday at 96. In Washington, Senate Democrats re-elected Chuck Schumer as their leader over Maryland's Chris Van Hollen, making him majority leader when the new Congress begins, while the House voted 419-4 for a second bill to force the release of more Jeffrey Epstein files and sent a permitting overhaul for energy and infrastructure projects to President Trump. Nvidia chief executive Jensen Huang told two House committees he did not believe a woman with whom he had an affair was a Chinese spy. Abroad, a Russian strike on Kyiv damaged the British ambassador's residence, and Chinese President Xi Jinping said he and North Korean leader Kim Jong Un reached \"important\" agreements during Kim's state visit to Beijing.",
+  "markets": {
+    "summary": "US stocks rose again on Tuesday, led by technology shares: the Nasdaq Composite gained 1.31% and the Dow Jones Industrial Average 0.22%, though both are still lower than a month ago. Job openings, the number of positions employers are trying to fill, rose to 7.74 million in October, the most since May 2024, according to the Bureau of Labor Statistics, while hiring stayed subdued, the Associated Press reported. The Wall Street Journal reported that Treasury yields, the interest rates the government pays to borrow, kept rising as traders expect the Federal Reserve's next move to be a rate increase. Oil futures had their biggest one-day gain in almost three months after new attacks on Saudi energy sites, per the Journal. Asian shares gave up some gains on Wednesday on concern that Jensen Huang's testimony could bring more regulatory scrutiny of Nvidia, the Journal said, and investors were also absorbing the death of Warren Buffett.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Rose 1.31% on Tuesday as technology shares kept recovering from November's sell-off; the index is still about 2.5% below its level a month ago."
+      },
+      {
+        "symbol": "DGS2",
+        "why": "The 2-year Treasury yield, which tracks where investors think Fed rates are heading, rose 5 basis points (0.05 percentage point) to 4.74% in the latest reading and is up 18 basis points in a month as bets on a rate increase grew."
+      },
+      {
+        "symbol": "MORTGAGE30US",
+        "why": "The average 30-year mortgage rate slipped 7 basis points to 7.21% in the latest weekly reading; today's coverage does not give a specific cause, and rising Treasury yields since then could push it back up."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Bitcoin edged up 0.67% to about $59,700 but is down roughly 23.5% in a month; today's coverage does not give a clear cause."
+      }
+    ],
+    "concept": {
+      "term": "Value investing",
+      "explanation": "Value investing is the approach Warren Buffett made famous: buying shares of solid businesses when they sell for less than the investor thinks the business is really worth, then holding them for years. What moves it is the gap between a company's share price and its earnings, assets and prospects; when markets fall sharply, as technology shares did in November, value investors look for bargains. It reaches your wallet because the same idea sits behind common advice for retirement savers: pay attention to what you are buying and what it costs, keep fees low, and don't trade on every headline. Buffett often said most people would do best simply holding a low-cost fund that tracks the whole stock market."
+    },
+    "watch": [
+      "Fri Dec 4: November jobs report, 8:30 a.m. ET",
+      "Fri Dec 4: World Economic Forum board expected to vote on Christine Lagarde as chair, per Reuters",
+      "Tue-Wed Dec 8-9: Federal Reserve meeting; interest-rate decision Wednesday at 2 p.m. ET",
+      "Thu Dec 10: November consumer price index (inflation)"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Michael Caine dies at 93",
+      "context": "The two-time Oscar-winning British actor, known for films from the 1960s through the \"Dark Knight\" trilogy, has died; his Wikipedia page drew more than 2 million views.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Warren Buffett dies at 96",
+      "context": "Readers looked up the Berkshire Hathaway investor known as the \"Oracle of Omaha\" after his death on Tuesday.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Calls to revive the Buffett Rule",
+      "context": "After Buffett's death, Bluesky users posted about the Obama-era proposal named for him that would set a minimum tax rate for millionaires.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Haloti Ngata",
+      "context": "The former Baltimore Ravens defensive tackle and Super Bowl champion died at 42; The Guardian reported the cause as an apparent heart attack.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "John Wayne's name removed from airport",
+      "context": "Orange County, California, supervisors voted 3-2 to drop the actor's name from its airport over racist comments he made in a 1971 interview.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Jensen Huang's testimony",
+      "context": "Posts followed the Nvidia chief's appearance before House committees and a New York Times report that restricted Nvidia chips were found at firms in China linked to Alice Huang.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Russian strikes hit Kyiv",
+      "context": "A Russian drone and missile attack on the Ukrainian capital damaged the British ambassador's residence, and the UK summoned Russia's top diplomat.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Mortgage loan rates today",
+      "context": "Searches for current mortgage rates rose; the average 30-year rate was 7.21% in the latest weekly reading.",
+      "signal": "google"
+    }
+  ]
+}
