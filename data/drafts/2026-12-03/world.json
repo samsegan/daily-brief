@@ -1,0 +1,370 @@
+{
+  "stories": [
+    {
+      "id": "kyiv-strikes-german-embassy-rubio-nato",
+      "headline": "Third day of Russian daylight strikes hits Kyiv; German embassy damaged as Rubio warns the war could spread",
+      "region": "Europe",
+      "importance": 5,
+      "summary": "Russian drones and missiles struck central Kyiv and Kharkiv on Wednesday, killing civilians, setting the National Opera on fire and damaging the German embassy; a further strike on a Kyiv shopping centre on Thursday killed at least four people. Germany summoned Russia's ambassador, and Russia urged foreign governments to pull their diplomats out of Kyiv. At a NATO meeting in Brussels, U.S. Secretary of State Marco Rubio warned against letting the war widen, while Poland asked allies to consider shooting down missiles and drones that threaten alliance territory.",
+      "why_it_matters": "Strikes are now reaching the centre of Ukraine's capital and foreign embassies, and NATO members are openly debating whether to shoot down Russian missiles, a step that would bring the alliance closer to the fighting.",
+      "background": "Russia launched its full-scale invasion of Ukraine in February 2022 and regularly attacks Ukrainian cities with missiles and drones, usually at night; this week's attacks have come in daylight. On Tuesday a strike damaged the British ambassador's residence in Kyiv. Russian missiles came down inside Poland, a NATO member, during an attack on western Ukraine in November, and the alliance has been weighing how to respond. NATO is a defence pact in which the United States and European countries commit to protect one another.",
+      "facts": [
+        { "text": "Russian attacks on Kyiv and Kharkiv killed 14 people on Wednesday, Ukrainian officials said, according to the Associated Press; six of them died in a strike on a bus station in Kharkiv.", "refs": ["63a0545428", "f857a11410", "6125695bd2", "11305bab90"] },
+        { "text": "A drone struck the National Opera in central Kyiv, and a long-time member of its orchestra, Oleksandr Melnyk, was among the dead; the opera suspended its activity, Reuters reported.", "refs": ["86587e4901", "fb34e6d7ed", "e300d518a9"] },
+        { "text": "The German embassy in Kyiv was damaged on Wednesday; Germany confirmed damage to the building's facade and windows and summoned the Russian ambassador.", "refs": ["60c9e6e6bc", "abe88b8522", "593d597f17", "5c3d20aaf6"] },
+        { "text": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, CNBC reported.", "refs": ["c9accb6931"] },
+        { "text": "A Russian strike on a shopping centre in Kyiv on Thursday morning killed at least four people, Mayor Vitali Klitschko said. The AP described it as the third straight day of daylight strikes.", "refs": ["8bd450ed13", "6d253ee167", "5947d2a42f", "434c29f25f", "bdfeca6975"] },
+        { "text": "Russia's defence ministry said it shot down some 918 Ukrainian drones overnight, France 24 reported.", "refs": ["5947d2a42f"] },
+        { "text": "Rubio warned on Wednesday against allowing the war to spread, as Poland urged NATO partners to consider shooting down missiles and drones threatening alliance territory.", "refs": ["c4cc949e98", "c62347ff0e", "cb7746e004"] },
+        { "text": "NATO members did not reach a consensus, so the alliance will take no collective action and responses are mostly left to individual countries, according to the AP report carried by The Hindu.", "refs": ["d844947ced"] },
+        { "text": "Asked about intercepting Russian missiles over Ukrainian airspace, Rubio told reporters, \"I don't know why that would be controversial,\" adding that it would need to be coordinated with Ukraine.", "refs": ["a6b139897c"] },
+        { "text": "Poland accused Russia of sending \"death squads\" and saboteurs, Fox News reported.", "refs": ["53efab01fe"] },
+        { "text": "Russian missiles came down in Poland in November during an attack on western Ukraine, and NATO Secretary General Mark Rutte pledged to defend the country.", "refs": ["world-w1"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people were killed in Wednesday's attacks",
+          "positions": [
+            { "claim": "14 in Kyiv and Kharkiv combined, per Ukrainian officials cited by the Associated Press.", "refs": ["63a0545428", "6125695bd2"] },
+            { "claim": "At least 24 across Ukraine, including 10 in the Kyiv region, per authorities cited by France 24.", "refs": ["4c49b04c99"] },
+            { "claim": "Eight in Kyiv, according to President Volodymyr Zelensky's evening statement as reported by The Kyiv Independent, which itself counted 10.", "refs": ["41c18e78e4", "86587e4901"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "53efab01fe", "note": "Leads with Poland's 'death squad' accusation, a claim other headlines do not carry." },
+        { "ref": "c4cc949e98", "note": "Pairs Rubio's caution with Poland's request for shootdowns, presenting the two as pulling in different directions." },
+        { "ref": "a6b139897c", "note": "Emphasizes Rubio's openness to intercepting missiles rather than his warning about escalation." },
+        { "ref": "e300d518a9", "note": "Centers the civilian deaths and the opera house; diplomacy is absent from the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "63a0545428", "takeaway": "AP headline only: 14 killed in Kyiv and Kharkiv, per Ukrainian officials.", "read_full": false },
+        { "ref": "f857a11410", "takeaway": "AP wire via ABC (summary): the same 14-death count for Wednesday.", "read_full": false },
+        { "ref": "6125695bd2", "takeaway": "AP wire via PBS (summary): Russia has stepped up attacks on cities, energy and transport as winter nears.", "read_full": false },
+        { "ref": "11305bab90", "takeaway": "AP wire via ABC (summary): Kharkiv bus station strike killed six and wounded 12.", "read_full": false },
+        { "ref": "86587e4901", "takeaway": "Summary: names victims in Kyiv, including the opera orchestra member and a 16-year-old.", "read_full": false },
+        { "ref": "41c18e78e4", "takeaway": "Summary: 35 jet-powered drones in the daytime attack; Zelensky's statement on deaths and the embassy.", "read_full": false },
+        { "ref": "fb34e6d7ed", "takeaway": "Reuters headline only: orchestra member killed, opera suspends activity.", "read_full": false },
+        { "ref": "e300d518a9", "takeaway": "Headline and summary only (paywalled): the opera house fire and a second building gutted nearby.", "read_full": false },
+        { "ref": "60c9e6e6bc", "takeaway": "Reuters headline only: Germany summons the Russian ambassador.", "read_full": false },
+        { "ref": "abe88b8522", "takeaway": "Live-blog summary: drone came down near the German embassy; Merz vows continued support for Ukraine.", "read_full": false },
+        { "ref": "593d597f17", "takeaway": "Live-blog summary: Germany confirms damage to the embassy's facade and windows.", "read_full": false },
+        { "ref": "5c3d20aaf6", "takeaway": "Headline and summary only (paywalled): shattered embassy windows and the summons.", "read_full": false },
+        { "ref": "c9accb6931", "takeaway": "Summary: Russia urges diplomats to leave Kyiv; Ukraine asks allies to speed up air-defence support.", "read_full": false },
+        { "ref": "4c49b04c99", "takeaway": "Video summary: at least 24 dead across Ukraine on Wednesday.", "read_full": false },
+        { "ref": "8bd450ed13", "takeaway": "Reuters headline only: shopping mall strike kills four after days of attacks.", "read_full": false },
+        { "ref": "6d253ee167", "takeaway": "AP headline only: third straight day of daylight strikes kills four in Kyiv.", "read_full": false },
+        { "ref": "5947d2a42f", "takeaway": "Summary: Klitschko's toll for Thursday and Russia's claim of 918 Ukrainian drones downed.", "read_full": false },
+        { "ref": "434c29f25f", "takeaway": "Summary: the mall sits above a metro station, which was closed after the strike.", "read_full": false },
+        { "ref": "bdfeca6975", "takeaway": "Headline and summary only (paywalled): mall and an infrastructure facility hit on Thursday.", "read_full": false },
+        { "ref": "c4cc949e98", "takeaway": "AP wire via PBS (summary): Rubio's warning and Poland's shootdown request.", "read_full": false },
+        { "ref": "d844947ced", "takeaway": "AP wire via The Hindu (summary): no NATO consensus, so no collective action.", "read_full": false },
+        { "ref": "c62347ff0e", "takeaway": "Summary: Rubio spoke in Brussels amid allied concern about hostile acts on NATO territory.", "read_full": false },
+        { "ref": "cb7746e004", "takeaway": "Headline only: Rubio worried the war could spread to NATO allies.", "read_full": false },
+        { "ref": "a6b139897c", "takeaway": "Summary: Rubio's remarks on intercepting missiles over Ukraine.", "read_full": false },
+        { "ref": "53efab01fe", "takeaway": "Summary: Poland's accusation about Russian 'death squads' and saboteurs.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "eisenkot-bennett-coalition-revolt",
+      "headline": "Bennett balks at Eisenkot's coalition plan, then six of his lawmakers open their own talks",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Gadi Eisenkot's effort to replace Israeli Prime Minister Benjamin Netanyahu hit an obstacle on Wednesday when his ally Naftali Bennett said he would not join a minority government that depends on the Arab-led Joint List. On Thursday, six lawmakers aligned with Bennett's party broke with him and began their own coalition talks with Eisenkot. Eisenkot has promised to present a government before a Dec. 6 deadline.",
+      "why_it_matters": "Whether Netanyahu stays or goes will be decided within days, and the outcome shapes Israel's handling of its conflicts with Iran, in Lebanon and in the Palestinian territories.",
+      "background": "Netanyahu is Israel's longest-serving prime minister and is governing as a caretaker after an election. Opposition leaders united behind Eisenkot, a former military chief, to try to form a government without him. Eisenkot said on Tuesday that he had struck deals with coalition partners, but without a majority of his own he would need outside backing, including from parties representing Israel's Arab minority. Bennett, a right-wing former prime minister, leads the Together party, a large part of Eisenkot's bloc, and had earlier cautioned against rushing into a minority government.",
+      "facts": [
+        { "text": "A day after striking a coalition deal, Bennett said he would not be part of a minority government that relies on the Joint List to take and keep power, Reuters reported.", "refs": ["bbe3182069", "18f6d47f96", "0bee97b0c7", "1d85d40a50"] },
+        { "text": "Bennett's Together party holds 12 seats, about a quarter of Eisenkot's coalition, according to the Reuters report carried by The Hindu.", "refs": ["18f6d47f96"] },
+        { "text": "On Thursday, six lawmakers from Bennett's faction announced independent coalition talks with Eisenkot, breaking with their leader.", "refs": ["2f3b6f50ac", "87977144a7", "d02b23dc2e", "cd1c24209c", "9991549725"] },
+        { "text": "Eisenkot has promised to present a new government before a Dec. 6 deadline.", "refs": ["cd1c24209c"] },
+        { "text": "Eisenkot and Netanyahu traded accusations as the deadline approached, the Associated Press reported.", "refs": ["dca499ef7a"] },
+        { "text": "The New York Times reported that Eisenkot's bid could depend on a deal with an ultra-Orthodox party.", "refs": ["38bac0c6b2"] },
+        { "text": "Bennett had warned Eisenkot earlier not to rush into a minority government, Ynetnews reported.", "refs": ["world-w2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "bbe3182069", "note": "Says Eisenkot's path 'narrows', treating Bennett's move as a new demand rather than a break." },
+        { "ref": "d02b23dc2e", "note": "Reads the lawmakers' revolt as moving Eisenkot closer to a coalition." },
+        { "ref": "9991549725", "note": "Focuses on the revolt against Bennett and presents it as a historic moment in Israeli politics." },
+        { "ref": "230b40c4d3", "note": "Stresses turmoil and the threat to the bid to remove Netanyahu." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bbe3182069", "takeaway": "Reuters headline only: path narrows as an ally sets a new demand.", "read_full": false },
+        { "ref": "18f6d47f96", "takeaway": "Reuters text via The Hindu (summary): Bennett's condition and his party's 12 seats.", "read_full": false },
+        { "ref": "0bee97b0c7", "takeaway": "Headline and summary only (paywalled): partner rules out a minority government backed by the main Arab factions.", "read_full": false },
+        { "ref": "1d85d40a50", "takeaway": "Summary: Bennett rejects a government reliant on an Arab-led bloc.", "read_full": false },
+        { "ref": "dca499ef7a", "takeaway": "AP headline only: Eisenkot and Netanyahu trade accusations as the clock runs.", "read_full": false },
+        { "ref": "38bac0c6b2", "takeaway": "Headline and summary only (paywalled): the role of an ultra-Orthodox party.", "read_full": false },
+        { "ref": "2f3b6f50ac", "takeaway": "Headline only: Bennett faction lawmakers announce independent talks.", "read_full": false },
+        { "ref": "87977144a7", "takeaway": "Headline only: MPs break from Bennett to enter talks with Eisenkot.", "read_full": false },
+        { "ref": "d02b23dc2e", "takeaway": "Headline and summary only (paywalled): six lawmakers break ranks, a boost for a minority government.", "read_full": false },
+        { "ref": "cd1c24209c", "takeaway": "Summary: the Dec. 6 deadline and Netanyahu's search for a way to stay in power.", "read_full": false },
+        { "ref": "9991549725", "takeaway": "Headline only: six lawmakers revolt against Bennett.", "read_full": false },
+        { "ref": "230b40c4d3", "takeaway": "Summary: Bennett's move threatens to upend the effort.", "read_full": false },
+        { "ref": "5f753b5c90", "takeaway": "Headline and summary only (paywalled): Bennett's party splits over cooperation with Arab lawmakers.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "india-parliament-expansion-final-passage",
+      "headline": "India's Parliament gives final approval to enlarging the lower house and reserving seats for women",
+      "region": "Asia-Pacific",
+      "importance": 4,
+      "summary": "India's upper house, the Rajya Sabha, passed the constitutional amendment on Thursday by 177 votes to 65, two days after the lower house approved it. The legislation, which enlarges the Lok Sabha, redraws constituencies and brings in a quota for women, has now cleared both houses, and the special session of Parliament has ended.",
+      "why_it_matters": "The change will redraw how more than a billion people are represented and could shift political weight toward India's more populous northern states. In today's bundle the coverage comes from center and left-leaning outlets, plus one opinion piece in The Wall Street Journal.",
+      "background": "India's lower house, the Lok Sabha, has 543 seats, and the government's plan would raise that to 850 while redrawing constituency boundaries, a process known as delimitation. The plan is tied to reserving one-third of seats for women. Prime Minister Narendra Modi's government first tried to pass the constitutional amendment in April 2026, when it fell short of the required two-thirds majority in the Lok Sabha. Southern states and opposition parties have worried that seats allotted by population will favour the north; several regional parties nonetheless backed the bills this week.",
+      "facts": [
+        { "text": "The Rajya Sabha passed the Constitution Amendment Bill with 177 members in favour and 65 against, with no abstentions.", "refs": ["453080f56c", "213f63d42c", "96a9ea69f1"] },
+        { "text": "With that vote the legislation has cleared both houses of Parliament; the Rajya Sabha then adjourned indefinitely.", "refs": ["453080f56c", "96a9ea69f1", "4ca695dd15", "b6a4a841e1"] },
+        { "text": "In the Lok Sabha on Dec. 1 the government won 65 more votes than the 298 it had when the bill was introduced in April, The Hindu reported.", "refs": ["6fb2a1f825"] },
+        { "text": "The April attempt failed because the amendment did not reach a two-thirds majority in the Lok Sabha.", "refs": ["world-w3"] },
+        { "text": "India's Supreme Court declined to bar seven former Aam Aadmi Party MPs from voting on the bills in the Rajya Sabha.", "refs": ["4c4edac1b8"] },
+        { "text": "Home Minister Amit Shah told the Rajya Sabha that seats reserved for Scheduled Castes and Scheduled Tribes would not be reduced, and said his party does not engage in horse-trading.", "refs": ["752f237e91"] },
+        { "text": "Rashtriya Janata Dal leader Lalu Prasad wrote to the Lok Sabha Speaker seeking voting details after some of his party's MPs cross-voted, party sources told The Hindu.", "refs": ["424389cb67"] },
+        { "text": "Delhi police arrested two people after Youth Congress members spray-painted the word 'gaddar' (traitor) on the homes of two DMK MPs whose party backed the bill.", "refs": ["27e1940f0b"] },
+        { "text": "NPR reported that the expansion could shift political influence further toward populous northern states.", "refs": ["3f70ad1fe2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether southern states lose out",
+          "positions": [
+            { "claim": "The expansion could shift influence toward the populous north and raises concerns about unequal representation, NPR reported.", "refs": ["3f70ad1fe2"] },
+            { "claim": "Andhra Pradesh Chief Minister N. Chandrababu Naidu said the delimitation exercise will not disadvantage southern states.", "refs": ["d587f4cbbc"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "b6a4a841e1", "note": "Calls the plan 'Modi's' and says it cleared 'another hurdle', suggesting more steps remain." },
+        { "ref": "453080f56c", "note": "Leads with the women's quota rather than the larger house or redrawn boundaries." },
+        { "ref": "213f63d42c", "note": "Calls it the delimitation bill and highlights the heated debate." },
+        { "ref": "4ca695dd15", "note": "Stresses the scale of the expansion and attributes the bills to Modi." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "453080f56c", "takeaway": "Summary: 177-65 tally with no abstentions; Parliament has passed the amendment.", "read_full": false },
+        { "ref": "213f63d42c", "takeaway": "Live-blog summary: Rajya Sabha approval after debate; both houses have now agreed.", "read_full": false },
+        { "ref": "96a9ea69f1", "takeaway": "Live-blog summary: tally and adjournment of the house.", "read_full": false },
+        { "ref": "4ca695dd15", "takeaway": "Summary: one of India's most significant electoral reforms in decades.", "read_full": false },
+        { "ref": "b6a4a841e1", "takeaway": "Headline and summary only (paywalled): upper house approval of a contentious plan.", "read_full": false },
+        { "ref": "6fb2a1f825", "takeaway": "Summary: comparison of the December and April votes in the Lok Sabha.", "read_full": false },
+        { "ref": "4c4edac1b8", "takeaway": "Summary: Supreme Court declines to restrain seven former AAP MPs from voting.", "read_full": false },
+        { "ref": "752f237e91", "takeaway": "Summary: Amit Shah's assurances and his criticism of the Congress party.", "read_full": false },
+        { "ref": "424389cb67", "takeaway": "Summary: fallout in the RJD over cross-voting.", "read_full": false },
+        { "ref": "27e1940f0b", "takeaway": "Summary: graffiti at DMK MPs' homes and two arrests.", "read_full": false },
+        { "ref": "3f70ad1fe2", "takeaway": "Summary: explainer on who gains and loses from redrawn districts.", "read_full": false },
+        { "ref": "d587f4cbbc", "takeaway": "Summary: Naidu says southern states will not be disadvantaged.", "read_full": false },
+        { "ref": "a9ad70f7f1", "takeaway": "Summary: explainer on the balance between population and federal fairness.", "read_full": false },
+        { "ref": "9091786388", "takeaway": "Opinion piece (paywalled); noted for coverage breadth only, not used for facts.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "tech-firms-post-quantum-encryption-warning",
+      "headline": "Major tech and AI companies urge the world to switch to stronger encryption \"as soon as possible\"",
+      "region": "Global",
+      "importance": 4,
+      "summary": "A group of U.S. technology companies including OpenAI, Anthropic, Google and Microsoft issued a late-night call on Wednesday for organizations to adopt post-quantum cryptography \"as soon as possible.\" Reports link the warning to fears that advances in artificial intelligence could compromise the encryption now in use; the companies' reasons are not spelled out in the reports in hand.",
+      "why_it_matters": "Encryption protects online banking, messages, medical records and government systems, so a weakness in today's methods would affect nearly everyone who uses the internet.",
+      "background": "Encryption scrambles data so that only the intended recipient can read it, and most of the internet relies on a small number of mathematical methods to do it. Post-quantum cryptography is a newer family of methods designed to withstand attacks that could break the current ones, originally with future quantum computers in mind. Governments and companies have been migrating slowly; Google publicly urged governments and industry in February 2026 to speed up. The U.S. National Security Agency is the government body that sets security requirements for national security systems.",
+      "facts": [
+        { "text": "A coalition of U.S. tech companies issued a late-night call on Wednesday for organizations to adopt an advanced form of encryption \"as soon as possible,\" Reuters reported.", "refs": ["7840f67cca", "a09a9a4ff6", "a021483ad4"] },
+        { "text": "In nearly identical messages, OpenAI, Anthropic, Cloudflare and Google said they were urging organizations to adopt post-quantum cryptography.", "refs": ["0060001d6c"] },
+        { "text": "Microsoft was also among the companies, the BBC and The Guardian reported.", "refs": ["e79e1d658c", "195cac2c72"] },
+        { "text": "One executive wrote online, \"Do not ignore this. Do not underestimate it.\"", "refs": ["7840f67cca"] },
+        { "text": "The warning came amid fears that current encryption methods might be compromised by advances in AI, NBC News reported.", "refs": ["db2f1f47d8", "a021483ad4"] },
+        { "text": "The National Security Agency this week told operators of national security systems to accelerate their move to post-quantum cryptography, The Guardian reported.", "refs": ["195cac2c72"] },
+        { "text": "A UK minister said \"nobody is underestimating\" the cyber threat.", "refs": ["195cac2c72"] },
+        { "text": "Google called on governments and industry in February 2026 to prepare for quantum-era cybersecurity.", "refs": ["world-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "de1c470012", "note": "Ties the warning to 'undisclosed AI discoveries', implying a specific finding that other headlines do not mention." },
+        { "ref": "0060001d6c", "note": "Names the companies up front and lists Apple among them." },
+        { "ref": "e79e1d658c", "note": "Describes an 'urgent call' for security, without the 'do not ignore this' quote." },
+        { "ref": "a021483ad4", "note": "Identifies the firms as American and keeps to the request itself." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a09a9a4ff6", "takeaway": "Reuters headline only: Big Tech warns the world to adopt advanced encryption as AI advances.", "read_full": false },
+        { "ref": "7840f67cca", "takeaway": "Reuters text via Daily Maverick (summary): the late-night call and the executive's quote.", "read_full": false },
+        { "ref": "a021483ad4", "takeaway": "Summary: anxiety over AI's power to destabilize digital infrastructure.", "read_full": false },
+        { "ref": "db2f1f47d8", "takeaway": "Summary: fears that current methods might be compromised by AI advances.", "read_full": false },
+        { "ref": "0060001d6c", "takeaway": "Summary: nearly identical messages from OpenAI, Anthropic, Cloudflare and Google.", "read_full": false },
+        { "ref": "195cac2c72", "takeaway": "Live-blog summary: UK minister's response and the NSA instruction this week.", "read_full": false },
+        { "ref": "e79e1d658c", "takeaway": "Summary: OpenAI, Anthropic, Microsoft and Google among those calling for stronger standards.", "read_full": false },
+        { "ref": "de1c470012", "takeaway": "Headline only: links the warning to undisclosed AI discoveries.", "read_full": false },
+        { "ref": "25460a20ff", "takeaway": "Headline only: world's biggest tech and AI firms urge adoption.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nepal-flood-missing-declared-dead",
+      "headline": "Nepal declares 3,915 people missing since August's flood dead, taking the toll past 5,000",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "Nepal has formally declared dead 3,915 people who have been missing since a flash flood struck its Himalayan border region in August. The move, made possible by a change in the law, lets families obtain death certificates and brings the disaster's death toll to more than 5,000.",
+      "why_it_matters": "Without a death certificate, families cannot claim compensation, transfer property or settle legal affairs; the declaration ends that wait for thousands of households in Nepal and abroad.",
+      "background": "The flood struck on Aug. 26 along the Bhotekoshi and Trishuli rivers in Nepal's Rasuwa district, near the border with China, and is one of the worst natural disasters in the country's history. Most victims were never found. Under earlier law, relatives of people missing in a disaster had to wait 12 years before they could be declared dead; an amendment cut that to about six weeks. A disaster committee then compiled and verified a list of the missing, including foreign nationals confirmed through their embassies.",
+      "facts": [
+        { "text": "Nepal declared 3,915 people dead more than three months after they went missing in the flood.", "refs": ["69307c4584", "c8bfaa27f1", "99e6d0f3c6"] },
+        { "text": "A change in the law means families can obtain death certificates after a 45-day wait, Deutsche Welle reported.", "refs": ["69307c4584", "d3129cad3e"] },
+        { "text": "The announcement brings the death toll from the August floods to more than 5,000, The Guardian reported.", "refs": ["8ce41bbcef"] },
+        { "text": "Those declared dead include hundreds of foreign nationals, the Associated Press reported.", "refs": ["488b5d0b88"] },
+        { "text": "The list recommended by a disaster committee comprised 3,292 Nepali nationals and 623 foreign nationals verified through 19 diplomatic missions, The Annapurna Express reported.", "refs": ["world-w4"] },
+        { "text": "The waiting period to declare disaster victims dead was previously 12 years, according to AFP.", "refs": ["world-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "69307c4584", "note": "Gives the exact figure and the three-month delay." },
+        { "ref": "488b5d0b88", "note": "Presents the declaration as closure for families." },
+        { "ref": "99e6d0f3c6", "note": "Describes it as a confirmation of deaths rather than a legal declaration." },
+        { "ref": "8ce41bbcef", "note": "Uses 'disaster' and leads its text with the overall toll." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "69307c4584", "takeaway": "Summary: 3,915 declared dead; law change allows certificates after 45 days.", "read_full": false },
+        { "ref": "c8bfaa27f1", "takeaway": "Reuters headline only: thousands missing since August declared dead.", "read_full": false },
+        { "ref": "99e6d0f3c6", "takeaway": "Summary: families of around 4,000 victims leave legal limbo.", "read_full": false },
+        { "ref": "488b5d0b88", "takeaway": "AP wire via ABC (summary): the dead include hundreds of foreign nationals.", "read_full": false },
+        { "ref": "d3129cad3e", "takeaway": "AP headline only: declaration clears the way for death certificates.", "read_full": false },
+        { "ref": "8ce41bbcef", "takeaway": "Summary: toll now more than 5,000 in one of Nepal's worst disasters.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "kim-leaves-china-nuclear-status-question",
+      "headline": "Kim Jong Un ends China state visit; Seoul says Beijing has not accepted the North as a nuclear state",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "North Korean leader Kim Jong Un headed home on Thursday after his first state visit to China, where he and President Xi Jinping agreed to deepen cooperation and Kim toured urban development projects in Tianjin. A South Korean official said China has not accepted North Korea as a nuclear weapons state, after analysts noted that the nuclear issue went unmentioned in public accounts of the summit.",
+      "why_it_matters": "If China stops pressing North Korea to give up its nuclear weapons, it becomes harder for the United States and South Korea to limit the arsenal through sanctions or talks.",
+      "background": "North Korea is an isolated state with nuclear weapons, and China has long been its main economic supporter while officially backing a nuclear-free Korean Peninsula. In recent years Kim moved closer to Russia during its war in Ukraine. Xi visited Pyongyang in June 2026, a trip on which China's public statements also avoided the word denuclearization. This week's visit to Beijing was Kim's first formal state visit to China.",
+      "facts": [
+        { "text": "Kim wrapped up his first state visit to China after two days of talks and ceremonies in Beijing, the Associated Press reported.", "refs": ["b74d99b95e", "4183205f76", "4fcfc689ef", "19c880380c"] },
+        { "text": "Xi and Kim agreed to deepen cooperation between their countries.", "refs": ["956479d94c", "220fad2f50", "19c880380c"] },
+        { "text": "After the Beijing meetings, Kim viewed urban development and infrastructure in the city of Tianjin.", "refs": ["9a2c3bf5a2", "4183205f76"] },
+        { "text": "A South Korean official said China has not accepted North Korea as a nuclear weapons state, the Yonhap news agency reported.", "refs": ["0cbfe8f038", "8d5a3e408c"] },
+        { "text": "Analysts and media had raised concerns that the lack of any mention of the nuclear issue could signal Chinese acquiescence, The Japan Times reported.", "refs": ["8d5a3e408c"] },
+        { "text": "Bloomberg reported that Beijing is seeking to reassert its influence over North Korea, which has drawn closer to Russia for economic and military backing.", "refs": ["4fcfc689ef", "956479d94c"] },
+        { "text": "Xi travelled to Pyongyang in June 2026; analysts at the time also noted his silence on North Korea's nuclear weapons.", "refs": ["world-w9"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether China now tolerates North Korea's nuclear status",
+          "positions": [
+            { "claim": "A South Korean official says China has not accepted North Korea as a nuclear weapons state.", "refs": ["0cbfe8f038", "8d5a3e408c"] },
+            { "claim": "Analysts cited by The Japan Times say the omission of the nuclear issue could signal Chinese acquiescence.", "refs": ["8d5a3e408c"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "4fcfc689ef", "note": "Says Kim leaves 'with Xi's backing', treating the visit as a win for him." },
+        { "ref": "9a2c3bf5a2", "note": "Reads the Tianjin tour as a sign that Kim is prioritizing the economy." },
+        { "ref": "0cbfe8f038", "note": "Leads with Seoul's reassurance on the nuclear question rather than the visit itself." },
+        { "ref": "19c880380c", "note": "Presents the trip as evidence that China-North Korea ties have rebounded." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4fcfc689ef", "takeaway": "Headline and summary only (paywalled): Kim heads home with a show of support from Xi.", "read_full": false },
+        { "ref": "956479d94c", "takeaway": "Summary: agreement to deepen cooperation after a period when Kim leaned toward Russia.", "read_full": false },
+        { "ref": "0cbfe8f038", "takeaway": "Reuters headline only: Seoul says China has not accepted the North as a nuclear weapons state.", "read_full": false },
+        { "ref": "8d5a3e408c", "takeaway": "Summary: South Korean official's statement and analysts' concerns.", "read_full": false },
+        { "ref": "220fad2f50", "takeaway": "AP wire via ABC (summary): explainer on what the two leaders reaffirmed.", "read_full": false },
+        { "ref": "4183205f76", "takeaway": "AP headline only: Kim views China's urban development as the visit ends.", "read_full": false },
+        { "ref": "b74d99b95e", "takeaway": "AP wire via ABC (summary): two days of talks and ceremonies in Beijing.", "read_full": false },
+        { "ref": "9a2c3bf5a2", "takeaway": "Summary: Kim turns to urban development and infrastructure in Tianjin.", "read_full": false },
+        { "ref": "19c880380c", "takeaway": "Headline and summary only (paywalled): visit completed Thursday with an agreement to deepen relations.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "uae-quits-sudan-quad",
+      "headline": "UAE pulls out of the four-country group trying to broker an end to Sudan's war",
+      "region": "Africa",
+      "importance": 3,
+      "summary": "The United Arab Emirates has withdrawn from the four-nation group set up to negotiate an end to the war in Sudan, Reuters reported, leaving an already faltering diplomatic effort in doubt. Sudan's foreign ministry welcomed the move, saying it would allow Sudan to engage positively with the group's remaining members.",
+      "why_it_matters": "Sudan's war has caused one of the world's largest humanitarian crises, and the group the UAE has left was the main international channel for trying to stop it.",
+      "background": "Sudan's army and a rival paramilitary force, the Rapid Support Forces, have been at war since 2023. The United States, Saudi Arabia, Egypt and the UAE formed a group known as the Quad to push for a truce. Sudan's army-led government has accused the UAE of backing the paramilitary side, and army chief Abdel Fattah al-Burhan rejected a Quad truce proposal in November 2025, citing the UAE's role. As recently as February 2026, a senior Emirati diplomat said the UAE would not withdraw from the effort.",
+      "facts": [
+        { "text": "The UAE has pulled out of the four-country group set up to broker an end to the war in Sudan, Reuters reported.", "refs": ["07d8e6af48", "443fec96d6", "aa7076b031"] },
+        { "text": "Reuters described the diplomatic effort as already foundering and said it had not stemmed the devastation caused by the conflict.", "refs": ["07d8e6af48"] },
+        { "text": "Sudan's foreign ministry welcomed the withdrawal in a statement on Wednesday, saying it would enable Sudan to engage positively with the remaining members, the state news agency SNA reported.", "refs": ["17b5f64adc"] },
+        { "text": "The New York Times reported that the decision could strengthen a former senior Emirati diplomat's bid to become the next UN secretary-general.", "refs": ["443fec96d6"] },
+        { "text": "Sudan's army chief rejected a truce proposal from the Quad in November 2025, citing the UAE's role, Al Jazeera reported.", "refs": ["world-w6"] },
+        { "text": "A senior Emirati diplomat said in February 2026 that the UAE would not withdraw from efforts to achieve peace in Sudan, The National reported.", "refs": ["world-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "aa7076b031", "note": "Says the UAE 'walks out of talks', wording that suggests an abrupt exit." },
+        { "ref": "07d8e6af48", "note": "Links the withdrawal to a peace effort that was already faltering." },
+        { "ref": "443fec96d6", "note": "Neutral headline; the summary raises a possible motive tied to the UN leadership race." },
+        { "ref": "17b5f64adc", "note": "Reports the exit from the Sudanese government's side, as welcome news." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "07d8e6af48", "takeaway": "Reuters text via Daily Maverick (summary): UAE withdrawal throws the effort into uncertainty.", "read_full": false },
+        { "ref": "443fec96d6", "takeaway": "Headline and summary only (paywalled): possible link to an Emirati's UN secretary-general bid.", "read_full": false },
+        { "ref": "aa7076b031", "takeaway": "Headline only (paywalled): UAE walks out of talks.", "read_full": false },
+        { "ref": "17b5f64adc", "takeaway": "Summary of a Sudanese state news agency report: foreign ministry welcomes the withdrawal.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "paraguay-ex-first-lady-charged",
+      "headline": "Paraguay charges former first lady with money laundering and places her under house arrest",
+      "region": "Americas",
+      "importance": 2,
+      "summary": "Paraguayan prosecutors on Wednesday charged former first lady Leticia Ocampos with money laundering and complicity in illicit enrichment, alleging that about $350,000 in cash was used to furnish the summer home she shared with former President Santiago Peña. She was ordered into house arrest while the investigation continues, and she denies wrongdoing in connection with the collapse of Ueno bank.",
+      "why_it_matters": "The case widens a criminal investigation that already has a former president in jail, and it follows a bank failure that set off a financial crisis for ordinary Paraguayans.",
+      "background": "Santiago Peña was Paraguay's president until he was removed from office, and he is now in jail. The collapse of Ueno bank triggered a financial crisis in the country, and prosecutors have charged Peña in connection with it. His wife, Leticia Ocampos, an architect, is now accused of helping to hide cash payments. The reports in hand do not say when a trial might begin.",
+      "facts": [
+        { "text": "Prosecutors charged Ocampos with money laundering and complicity in illicit enrichment on Wednesday.", "refs": ["944eddb0a5", "fb8c132f59", "bc3a2a7c4e", "e904ab63c1"] },
+        { "text": "They accuse her of funnelling about $350,000 in envelopes of cash to furnish the summer home she shared with Peña.", "refs": ["944eddb0a5", "fb8c132f59"] },
+        { "text": "Prosecutors allege in the arrest order that the couple ran \"a coordinated scheme\" to pay in cash outside the banking system and hide the payments in their financial records, the Associated Press reported.", "refs": ["541e3512e8"] },
+        { "text": "Ocampos was ordered to house arrest while the investigation proceeds, Reuters reported.", "refs": ["2aaec5991a"] },
+        { "text": "Ocampos denies being a co-perpetrator in the Ueno bank collapse, which triggered a financial crisis, the BBC reported.", "refs": ["e904ab63c1"] },
+        { "text": "Peña, who was ousted from the presidency, is in jail and has been charged over the collapse of Ueno bank.", "refs": ["e904ab63c1", "944eddb0a5", "world-w8"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Ocampos took part in wrongdoing",
+          "positions": [
+            { "claim": "Prosecutors say she and Peña ran a coordinated scheme to pay in cash and conceal it.", "refs": ["541e3512e8", "944eddb0a5"] },
+            { "claim": "Ocampos denies being a co-perpetrator, the BBC reported.", "refs": ["e904ab63c1"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "e904ab63c1", "note": "Ties the charge to the Ueno bank collapse rather than to the house." },
+        { "ref": "fb8c132f59", "note": "Leads with the $350,000 and the summer home furnishings." },
+        { "ref": "2aaec5991a", "note": "Leads with the house arrest order and describes the matter as still being investigated." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e904ab63c1", "takeaway": "Summary: charge linked to the Ueno bank collapse; Ocampos's denial.", "read_full": false },
+        { "ref": "fb8c132f59", "takeaway": "AP wire via ABC (summary): illicit enrichment and money laundering charges.", "read_full": false },
+        { "ref": "bc3a2a7c4e", "takeaway": "AP headline only: $350,000 allegedly laundered to furnish a summer home.", "read_full": false },
+        { "ref": "944eddb0a5", "takeaway": "Headline and summary only (paywalled): envelopes of cash; Peña described as ousted.", "read_full": false },
+        { "ref": "2aaec5991a", "takeaway": "Reuters headline only: house arrest during the investigation.", "read_full": false },
+        { "ref": "541e3512e8", "takeaway": "AP wire via The Hindu (summary): prosecutors' 'coordinated scheme' allegation.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "world-w1", "url": "https://www.cp24.com/news/world/2026/11/21/nato-chief-pledges-to-defend-poland-after-russian-missile-incursion/", "title": "NATO chief pledges to defend Poland after Russian missile incursion", "outlet": "CP24" },
+    { "id": "world-w2", "url": "https://www.ynetnews.com/article/bk73k3gj7x", "title": "Bennett's warning to Eisenkot as coalition deadline nears: Don't rush into a minority government", "outlet": "Ynetnews" },
+    { "id": "world-w3", "url": "https://www.businesstoday.in/india/story/womens-reservation-push-stalls-as-constitution-amendment-bill-fails-clear-lok-sabha-test-526287-2026-04-17", "title": "Women's reservation push stalls as Constitution Amendment Bill fails to clear Lok Sabha test", "outlet": "Business Today" },
+    { "id": "world-w4", "url": "https://theannapurnaexpress.com/story/69098/", "title": "Nepal to declare 3,915 missing in Bhotekoshi flood dead", "outlet": "The Annapurna Express" },
+    { "id": "world-w5", "url": "https://kuwaittimes.com/article/54404/world/nepal-moves-to-declare-dead-those-still-missing-after-august-floods/", "title": "Nepal moves to declare dead those still missing after August floods", "outlet": "Kuwait Times (AFP)" },
+    { "id": "world-w6", "url": "https://www.aljazeera.com/news/2025/11/24/sudan-army-chief-rejects-truce-proposal-citing-uae-role", "title": "Sudan army chief rejects the Quad's truce proposal, citing UAE role", "outlet": "Al Jazeera" },
+    { "id": "world-w7", "url": "https://www.thenationalnews.com/news/uae/2026/02/26/uae-wont-withdraw-from-efforts-to-achieve-lasting-peace-in-sudan-says-senior-diplomat", "title": "UAE will not withdraw from efforts to achieve lasting peace in Sudan, says senior diplomat", "outlet": "The National" },
+    { "id": "world-w8", "url": "https://www.skynewsarabia.com/world/1903347-تهمتان-لرئيس-باراغواي-المعزول-خلفية-انهيار-بنك-أوينو", "title": "تهمتان لرئيس باراغواي المعزول خلفية انهيار بنك أوينو", "outlet": "Sky News Arabia" },
+    { "id": "world-w9", "url": "https://www.npr.org/2026/06/10/g-s1-127013/xi-jinping-visits-pyongyang-north-korea", "title": "China re-centers North Korea ties as nuclear silence reshapes balance", "outlet": "NPR" },
+    { "id": "world-w10", "url": "https://thequantuminsider.com/2026/02/06/google-calls-on-governments-and-industry-to-prepare-now-for-quantum-era-cybersecurity/", "title": "Google Calls on Governments And Industry to Prepare Now For Quantum-Era Cybersecurity", "outlet": "The Quantum Insider" }
+  ]
+}

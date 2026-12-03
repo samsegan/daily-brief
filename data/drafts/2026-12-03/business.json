@@ -1,0 +1,218 @@
+{
+  "stories": [
+    {
+      "id": "nvidia-drop-huang-senate-hearing",
+      "headline": "Nvidia's slide holds back Wall Street as Huang heads to a public Senate hearing",
+      "region": "Tech",
+      "importance": 5,
+      "summary": "U.S. stocks finished mixed on Wednesday: most shares rose, but a drop in Nvidia after chief executive Jensen Huang's testimony to House committees kept the main indexes in check. The S&P 500 ended almost flat, the Nasdaq fell 0.45% and the Dow rose 0.63%. The Justice Department has served Nvidia with subpoenas over possible illegal chip exports, and Huang is expected to testify in public before a Senate committee on Thursday.",
+      "why_it_matters": "Nvidia is the most valuable company in the U.S. stock market, so its swings move the index funds that many retirement accounts hold. The hearings will also shape how tightly Washington restricts sales of advanced AI chips abroad.",
+      "background": "Nvidia makes the chips that run most advanced artificial intelligence systems, and U.S. rules restrict sales of the most powerful ones to China. Huang stepped down as chief executive in November after reports of an affair with Alice Huang, a former executive of Megaspeed, a Singapore-based Nvidia customer that U.S. officials suspect of passing restricted chips to China; Megaspeed has denied illegally diverting chips. He has since been reinstated. He answered questions from House committees in a closed-door session on Tuesday, and Senate Banking Committee chair Tim Scott had asked him to appear at a public hearing on Dec. 3.",
+      "facts": [
+        { "text": "Much of Wall Street rose on Wednesday, but a drop in Nvidia kept the overall U.S. stock market in check, the Associated Press reported; the Wall Street Journal said stocks finished mixed as a rebound in AI-related shares stalled.", "refs": ["c91cb390a9", "62ffe053e1"] },
+        { "text": "U.S. technology stocks fell after Huang's testimony in Washington, and Nvidia shares were lower following what the Financial Times described as his admission that chips had been smuggled into China.", "refs": ["eb770c1aa0"] },
+        { "text": "The Justice Department served subpoenas on Nvidia over potential illegal chip exports.", "refs": ["5e2b72ee7f", "0c5cc49e5d"] },
+        { "text": "Fox Business reported that the subpoenas relate to the data center company of the woman alleged to be a Chinese spy.", "refs": ["172ee0a9cd"] },
+        { "text": "Huang is expected to testify at a Senate hearing on Thursday.", "refs": ["97d9296123", "ba807e6228", "6c786f7f78"] },
+        { "text": "Senate Banking Committee chair Tim Scott asked Huang in November to appear voluntarily at a public hearing on Dec. 3, Al Jazeera reported.", "refs": ["business-w1"] },
+        { "text": "Congress plans to question Commerce Secretary Howard Lutnick about Nvidia and chip export controls, the New York Sun reported.", "refs": ["095e773375"] },
+        { "text": "CNBC reported, citing documents it reviewed, that Nvidia chips were used to train the AI of an Iranian-owned satellite that targeted U.S. military bases.", "refs": ["5c9635a6c4"] },
+        { "text": "Wall Street futures fell early Thursday as investors waited for the Senate hearing, Reuters reported; the Wall Street Journal said Nasdaq futures were flat while other major index futures weakened.", "refs": ["ba807e6228", "c53ba846f7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "eb770c1aa0", "note": "Ties the fall in tech stocks directly to the testimony; its summary calls Huang's statement an admission." },
+        { "ref": "c91cb390a9", "note": "Stresses that most stocks rose and treats Nvidia as the single weight on the market." },
+        { "ref": "095e773375", "note": "Calls the closed-door testimony disappointing and shifts attention to the commerce secretary." },
+        { "ref": "a6f797ce6b", "note": "Sets Huang's current statements against his earlier remarks on China and chips." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c91cb390a9", "takeaway": "Headline only: most stocks up, Nvidia's drop holding the market back.", "read_full": false },
+        { "ref": "62ffe053e1", "takeaway": "Headline and summary only (paywalled): stocks mixed as the AI rebound stalled.", "read_full": false },
+        { "ref": "eb770c1aa0", "takeaway": "Headline and summary only (paywalled): tech stocks and Nvidia lower after the testimony.", "read_full": false },
+        { "ref": "5e2b72ee7f", "takeaway": "Headline only: the Justice Department sent Nvidia subpoenas.", "read_full": false },
+        { "ref": "0c5cc49e5d", "takeaway": "Headline only: subpoenas concern potential illegal chip exports.", "read_full": false },
+        { "ref": "172ee0a9cd", "takeaway": "Headline only: links the subpoenas to the alleged spy's data center company.", "read_full": false },
+        { "ref": "97d9296123", "takeaway": "Headline and summary only (paywalled): profile of Huang as a deal maker; notes Thursday's Senate hearing.", "read_full": false },
+        { "ref": "ba807e6228", "takeaway": "Headline only: futures lower ahead of the Senate hearing.", "read_full": false },
+        { "ref": "6c786f7f78", "takeaway": "Headline only: new questions on chip diversion before the Senate testimony.", "read_full": false },
+        { "ref": "c53ba846f7", "takeaway": "Headline and summary only (paywalled): futures mixed, tech traders waiting.", "read_full": false },
+        { "ref": "095e773375", "takeaway": "Headline only: Congress to question Lutnick after Huang's closed-door session.", "read_full": false },
+        { "ref": "a6f797ce6b", "takeaway": "Summary only: compares what Huang says now with what he said before.", "read_full": false },
+        { "ref": "5c9635a6c4", "takeaway": "Summary only: its own document-based report on Nvidia chips and an Iranian-owned satellite.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "November report on the Senate's request for Huang's testimony; used for the hearing date and background.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bitcoin-two-year-low-cryptography",
+      "headline": "Bitcoin falls to its lowest price since 2024 after a U.S. warning on encryption",
+      "region": "Crypto",
+      "importance": 4,
+      "summary": "Bitcoin dropped to its lowest price since September 2024 after the U.S. government warned of weaknesses in today's encryption systems, the Wall Street Journal reported; the Financial Times attributed the warning to the National Security Agency. The fall spread to other markets: Bloomberg said traders moved out of stocks and into government bonds, while shares of cybersecurity companies rose. CNBC put Bitcoin's decline at 11%.",
+      "why_it_matters": "Encryption protects not only digital currencies but also online banking and private messages, so warnings about its weaknesses reach beyond crypto holders. People who own Bitcoin directly or through funds have seen its price fall by roughly a quarter in a month.",
+      "background": "Bitcoin and other digital currencies rely on cryptography, the mathematics that keeps transactions and accounts secure. The industry has long worried that quantum computers, and more recently AI systems, could find ways to break those protections. An Ethereum Foundation researcher previously warned that AI might threaten Bitcoin's signature system before quantum computers do, a claim Coinbase's head of cryptography called \"fear mongering\", and a group of 21 cryptographers formed a body to review such incidents. Bitcoin had already been falling: it is down about 23% over the past month.",
+      "facts": [
+        { "text": "Bitcoin sank to its lowest price since September 2024 after the U.S. government warned of weaknesses in present-day encryption systems, the Wall Street Journal reported.", "refs": ["4cd40b4620"] },
+        { "text": "The Financial Times reported that a National Security Agency warning set off the fall and that Circle and other U.S. digital asset firms were down in pre-market trading.", "refs": ["96551b876b"] },
+        { "text": "CNBC reported that Bitcoin fell 11%.", "refs": ["4e6aa87cac"] },
+        { "text": "Cybersecurity stocks rose after large technology companies, including Anthropic, Microsoft and OpenAI, said organizations must strengthen their security now, MarketWatch reported.", "refs": ["b44cd09766"] },
+        { "text": "Traders pulled back from risk after Bitcoin's plunge, sending stocks lower and bond prices higher, and government bonds around the world gained on Thursday, according to Bloomberg.", "refs": ["6800270071", "199cc5291f"] },
+        { "text": "Prominent figures in crypto and cybersecurity worry that AI-driven discoveries could undermine the encryption tools digital currencies use, the Wall Street Journal reported.", "refs": ["5fce03c9c3"] },
+        { "text": "An Ethereum Foundation researcher, Justin Drake, earlier warned that AI could threaten Bitcoin's signature system before quantum computers do; Coinbase's head of cryptography called the warning \"fear mongering\", Decrypt reported.", "refs": ["business-w2"] },
+        { "text": "Twenty-one cryptographers formed a Cryptography Incident Review Group after rumors that AI labs had broken encryption; BeInCrypto reported at the time that nothing had been broken.", "refs": ["business-w3"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What pushed Bitcoin down",
+          "positions": [
+            { "claim": "A U.S. government warning about weaknesses in current encryption, and wider fears that AI or quantum computing could break it.", "refs": ["4cd40b4620", "96551b876b", "4e6aa87cac"] },
+            { "claim": "Persistent investor caution about cryptocurrencies and expectations of further U.S. interest-rate increases, according to a separate Wall Street Journal markets report.", "refs": ["6cc820be55"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "5fce03c9c3", "note": "Uses the word doomsday and centers AI as the source of the threat." },
+        { "ref": "4e6aa87cac", "note": "Describes the concern as quantum security rather than AI and leads with the size of the drop." },
+        { "ref": "96551b876b", "note": "Names the NSA warning as the trigger and looks at listed crypto companies." },
+        { "ref": "b44cd09766", "note": "Leads with the gain in cybersecurity stocks, with Bitcoin second." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4cd40b4620", "takeaway": "Headline and summary only (paywalled): two-year low after a government encryption warning.", "read_full": false },
+        { "ref": "96551b876b", "takeaway": "Headline and summary only (paywalled): NSA warning and falls in crypto company shares.", "read_full": false },
+        { "ref": "4e6aa87cac", "takeaway": "Summary only: an 11% fall tied to quantum and AI security worries.", "read_full": false },
+        { "ref": "b44cd09766", "takeaway": "Summary only: cybersecurity stocks up after technology companies' warning.", "read_full": false },
+        { "ref": "5fce03c9c3", "takeaway": "Headline and summary only (paywalled): concern among crypto and security figures about AI discoveries.", "read_full": false },
+        { "ref": "6800270071", "takeaway": "Headline and summary only (paywalled): Wednesday market wrap linking the Bitcoin fall to a move out of risk.", "read_full": false },
+        { "ref": "199cc5291f", "takeaway": "Headline and summary only (paywalled): global bond rally on demand for safer assets.", "read_full": false },
+        { "ref": "6cc820be55", "takeaway": "Headline and summary only (paywalled): attributes the fall to investor caution and rate expectations.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Earlier crypto-press report on a researcher's AI warning and the pushback; background only.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Earlier crypto-press report on cryptographers organizing a review group; background only.", "read_full": false }
+      ],
+      "social": "A Bluesky trending topic about Anthropic detailing an AI cryptography attack had about 2,800 posts."
+    },
+    {
+      "id": "adp-jobs-dollar-fed-week",
+      "headline": "Private employers added 76,000 jobs in November as the dollar hit a 21-month high",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "U.S. private employers added 76,000 jobs in November, the payroll company ADP said Wednesday, a little under forecasts, and Reuters reported that October's figure was revised lower. The dollar still rose to its highest level since March 2025 on expectations of faster Federal Reserve rate increases, and the yen fell past 161 per dollar. The government's November jobs report is due Friday, and the Fed decides on interest rates next week.",
+      "why_it_matters": "Another Fed increase would raise borrowing costs on mortgages, car loans and credit cards, and Friday's jobs report is the last major reading before the decision. A stronger dollar makes imports and travel abroad cheaper for Americans and U.S. exports more expensive.",
+      "background": "ADP processes paychecks for a large share of U.S. companies and publishes a monthly estimate of private hiring two days before the Bureau of Labor Statistics releases the official jobs report. Investors have expected the Fed to raise its benchmark rate in December since a strong October jobs report and high inflation readings this fall. Higher U.S. rates pull money into dollars and weaken other currencies; Japan has in the past bought yen to slow a slide. The 10-year Treasury yield stood at 5.06% and the two-year at 4.84% on Tuesday, both up at least 10 basis points on the day.",
+      "facts": [
+        { "text": "Private employers added 76,000 jobs in November, according to ADP.", "refs": ["1ff2bc5271", "12fad47065"] },
+        { "text": "The gain was below expectations and October's figure was revised lower, Reuters reported.", "refs": ["6467112646"] },
+        { "text": "The Bureau of Labor Statistics releases its November nonfarm payrolls report on Friday.", "refs": ["12fad47065", "8998006ec9"] },
+        { "text": "The dollar rose to its highest level since March 2025 against a basket of currencies, driven by expectations of more rapid Fed rate increases, the Wall Street Journal reported.", "refs": ["fee94861ab"] },
+        { "text": "The yen fell past 161 per dollar, Nikkei Asia reported.", "refs": ["702c2d08a7"] },
+        { "text": "Japan's ability to defend the yen is under scrutiny as the currency slides further past 160, according to Bloomberg.", "refs": ["10854e012a"] },
+        { "text": "Traders are paying the most in eight months for protection against swings in the dollar ahead of U.S. data releases and next week's Fed decision, Bloomberg reported.", "refs": ["343e2f8a04"] },
+        { "text": "Treasury yields turned lower on Thursday as investors waited for Friday's jobs report, the Wall Street Journal reported.", "refs": ["8998006ec9"] },
+        { "text": "After the October jobs report in early November, futures pricing tracked by CME FedWatch put the chance of a quarter-point December increase at about 77%, 24/7 Wall St. reported.", "refs": ["business-w4"] },
+        { "text": "European Central Bank policymaker Yannis Stournaras said the ECB is likely to raise borrowing costs later this month.", "refs": ["34a1b005ee"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "12fad47065", "note": "Calls the 76,000 gain close to expectations." },
+        { "ref": "1ff2bc5271", "note": "Calls the same figure slightly below expectations." },
+        { "ref": "6467112646", "note": "Stresses the shortfall and adds the downward revision to October." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "1ff2bc5271", "takeaway": "Headline only: 76,000 jobs, slightly below expectations.", "read_full": false },
+        { "ref": "6467112646", "takeaway": "Headline only: gains below expectations and October revised lower.", "read_full": false },
+        { "ref": "12fad47065", "takeaway": "Summary only: 76,000 jobs, and the official report follows Friday.", "read_full": false },
+        { "ref": "fee94861ab", "takeaway": "Headline and summary only (paywalled): dollar at a 21-month high on Fed expectations.", "read_full": false },
+        { "ref": "702c2d08a7", "takeaway": "Headline only (paywalled): yen past 161 per dollar.", "read_full": false },
+        { "ref": "10854e012a", "takeaway": "Headline and summary only (paywalled): limits on Japan's ability to support the yen.", "read_full": false },
+        { "ref": "343e2f8a04", "takeaway": "Headline and summary only (paywalled): cost of hedging dollar swings at an eight-month high.", "read_full": false },
+        { "ref": "8998006ec9", "takeaway": "Headline and summary only (paywalled): Treasury yields lower Thursday ahead of the jobs report.", "read_full": false },
+        { "ref": "34a1b005ee", "takeaway": "Summary only (paywalled video): an ECB policymaker expects a December increase.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Early-November report on rate-increase odds after the October jobs data; background only.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "salesforce-macys-snowflake-earnings",
+      "headline": "Salesforce and Macy's shares drop on cautious forecasts; Snowflake jumps",
+      "region": "Earnings",
+      "importance": 3,
+      "summary": "Salesforce shares fell about 10% after the software company beat sales and profit estimates but forecast slower growth for the current quarter. Macy's dropped 15% as its outlook fell short of Wall Street's hopes despite a sixth straight quarter of sales growth at comparable stores. Snowflake rose about 10% on a sales forecast that outweighed a miss on earnings.",
+      "why_it_matters": "The reactions show investors punishing companies for cautious outlooks even when current results are good, which adds to swings in funds that hold these stocks. Macy's and UPS also give an early read on holiday shopping.",
+      "background": "Companies report results every three months and give forecasts for the period ahead, and share prices often react more to the forecast than to the results. Salesforce sells software that businesses use to manage sales and customer service; Snowflake sells data storage and analysis tools; Macy's is one of the largest U.S. department store chains. Investors have spent recent weeks questioning whether heavy spending on artificial intelligence will produce the growth that share prices assume.",
+      "facts": [
+        { "text": "Salesforce shares fell about 10% after the company beat revenue and earnings estimates but issued a forecast for the current quarter that disappointed investors.", "refs": ["61299a45f0", "bb23a3641a"] },
+        { "text": "Salesforce projected a fourth-quarter slowdown as the boost from acquisitions fades, MarketWatch reported.", "refs": ["1f1541869e"] },
+        { "text": "Macy's stock dropped 15% as its guidance underwhelmed Wall Street; the retailer reported its sixth consecutive quarter of comparable sales growth, CNBC reported.", "refs": ["5eff824d7b"] },
+        { "text": "Snowflake shares rose about 10% after third-quarter revenue beat estimates and the company gave a strong forecast.", "refs": ["1b1e301319", "5860d931f8"] },
+        { "text": "Snowflake missed on earnings because less profitable AI workloads weighed on results, while product-revenue growth sped up for a fourth straight quarter, MarketWatch reported.", "refs": ["5860d931f8"] },
+        { "text": "The slide in U.S. stocks suggests investors are growing more wary about how long strong earnings will last, Reuters reported.", "refs": ["0ad54437d1"] },
+        { "text": "UPS's chief executive said early holiday package volume is at or above retailers' forecasts, according to Reuters.", "refs": ["f689893b0f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "1f1541869e", "note": "Presents the Salesforce drop as a sign of wider worry about growth from AI." },
+        { "ref": "61299a45f0", "note": "Keeps to the size of the drop and the weak forecast." },
+        { "ref": "5eff824d7b", "note": "Leads with the stock drop; the summary notes the sales growth streak." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "61299a45f0", "takeaway": "Summary only: results beat estimates, forecast disappointed, shares down 10%.", "read_full": false },
+        { "ref": "1f1541869e", "takeaway": "Summary only: slowdown forecast as acquisition gains fade.", "read_full": false },
+        { "ref": "bb23a3641a", "takeaway": "Summary only: investors concerned about light sales projections.", "read_full": false },
+        { "ref": "5eff824d7b", "takeaway": "Summary only: Macy's down 15% on guidance, with comparable sales still growing.", "read_full": false },
+        { "ref": "1b1e301319", "takeaway": "Summary only: Snowflake up 10% on revenue beat and forecast.", "read_full": false },
+        { "ref": "5860d931f8", "takeaway": "Summary only: sales forecast outweighed an earnings miss.", "read_full": false },
+        { "ref": "0ad54437d1", "takeaway": "Headline only: analysis of investor wariness about earnings.", "read_full": false },
+        { "ref": "f689893b0f", "takeaway": "Headline only: UPS chief on early holiday shipping volume.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ford-recall-carbon-monoxide",
+      "headline": "Ford recalls more than 704,000 SUVs over a possible carbon monoxide leak",
+      "region": "Autos",
+      "importance": 3,
+      "summary": "Ford is recalling more than 704,000 vehicles in the U.S. because carbon monoxide could leak into the cabin, which could cause injury or death. The recall covers certain 2020-2022 Escape and 2021-2024 Bronco Sport models with 1.5-liter engines, and the defect may be linked to two deaths. Ford said owners can keep driving but should watch for signs such as the smell of exhaust fumes.",
+      "why_it_matters": "Owners of the affected Escape and Bronco Sport models should check whether their vehicle is included and watch for exhaust smells inside the car. Carbon monoxide has no odor of its own and can be fatal.",
+      "background": "Automakers must recall vehicles when they or the National Highway Traffic Safety Administration find a safety defect, and repairs are free to owners. Carbon monoxide is a gas in engine exhaust that can cause illness or death when it builds up in an enclosed space. The same Escape and Bronco Sport model years with 1.5-liter engines were recalled in 2025 because fuel injectors could crack and leak fuel, creating a fire risk.",
+      "facts": [
+        { "text": "Ford is recalling more than 704,000 vehicles in the U.S. because of a potential carbon monoxide leak inside the cabin that could result in injury or death.", "refs": ["87ec507db0", "ab2e96598f"] },
+        { "text": "The National Highway Traffic Safety Administration said the recall includes certain 2020 through 2022 Ford Escape and 2021 through 2024 Ford Bronco Sport vehicles with 1.5-liter engines.", "refs": ["0960241766"] },
+        { "text": "The problem can let exhaust fumes into the vehicle and may be linked to two deaths.", "refs": ["00fcc77de5", "6fabea5fc7", "fd0d6f90b1"] },
+        { "text": "Ford said owners \"can continue to drive their vehicles\" but urged them to stay alert for issues including the smell of exhaust fumes, the BBC reported.", "refs": ["16cad8012a"] },
+        { "text": "In 2025 Ford recalled more than 694,000 Bronco Sport and Escape SUVs with 1.5-liter engines because a fuel injector could crack and leak fuel, CBS News reported.", "refs": ["business-w5"] },
+        { "text": "Separately, the safety agency opened a review of a defect petition covering more than 261,000 Jeep vehicles over electric brake booster failure, Reuters reported.", "refs": ["7e798d1678"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "fd0d6f90b1", "note": "Puts the two deaths and the word poisoning in the headline." },
+        { "ref": "87ec507db0", "note": "Describes the leak as potential and leaves the deaths out of the headline." },
+        { "ref": "6fabea5fc7", "note": "Says the risk is potentially linked to two deaths." },
+        { "ref": "16cad8012a", "note": "Headline stays on the recall; the summary leads with Ford's assurance that the vehicles can still be driven." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "87ec507db0", "takeaway": "Summary only (wire story): size of the recall and the risk.", "read_full": false },
+        { "ref": "ab2e96598f", "takeaway": "Headline only: the wire report on the recall.", "read_full": false },
+        { "ref": "0960241766", "takeaway": "Summary only: model years and engine covered, per the safety agency.", "read_full": false },
+        { "ref": "00fcc77de5", "takeaway": "Headline and summary only (paywalled): fumes entering the cabin and a possible link to two deaths.", "read_full": false },
+        { "ref": "6fabea5fc7", "takeaway": "Headline only: possible link to two deaths.", "read_full": false },
+        { "ref": "fd0d6f90b1", "takeaway": "Headline only: owners alerted after two deaths.", "read_full": false },
+        { "ref": "16cad8012a", "takeaway": "Summary only: Ford's advice to owners.", "read_full": false },
+        { "ref": "7e798d1678", "takeaway": "Headline only: a separate Jeep defect petition.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "2025 report on an earlier recall of the same models; background only.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate", "title": "US Senate summons Nvidia's Huang, Lutnick to testify", "outlet": "Al Jazeera" },
+    { "id": "business-w2", "url": "https://decrypt.co/380402/morning-minute-ethereum-researcher-says-ai-may-break-crypto-encryption-before-quantum", "title": "Morning Minute: Ethereum Researcher Says AI May Break Crypto Encryption Before Quantum", "outlet": "Decrypt" },
+    { "id": "business-w3", "url": "https://beincrypto.com/cryptography-experts-prepare-encryption-crisis-cirg/", "title": "Why Are 21 Cryptography Experts Preparing for an Encryption Crisis?", "outlet": "BeInCrypto" },
+    { "id": "business-w4", "url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/", "title": "Odds of a December Rate Hike Jump to 77% After a Blowout Jobs Report", "outlet": "24/7 Wall St." },
+    { "id": "business-w5", "url": "https://www.cbsnews.com/news/ford-recall-bronco-sport-cracked-fuel-injector", "title": "Ford recalls more than 694,000 Bronco Sport and Escape SUVs over fuel leak risk", "outlet": "CBS News" }
+  ]
+}

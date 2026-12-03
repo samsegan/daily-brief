@@ -1,0 +1,71 @@
+{
+  "overview": "OpenAI, Anthropic, Google, Cloudflare and other US technology companies issued a late-night call on Wednesday for organizations to adopt a stronger form of encryption \"as soon as possible\" because of advances in artificial intelligence, and bitcoin fell to its lowest price since September 2024 on Thursday morning, according to The Wall Street Journal. In Washington, the Senate unanimously passed a second bill to force the release of more Jeffrey Epstein files, sending it to President Trump, and the Supreme Court appeared divided in arguments over whether states can ban AR-15-style rifles. A federal appeals court cleared the way for the Army to execute Nidal Hasan, the former major convicted of killing 13 people at Fort Hood in 2009, on Saturday; he has asked the Supreme Court to step in. Abroad, Russian attacks on Kyiv and Kharkiv killed 14 people on Wednesday, Ukrainian officials said. Secretary of State Marco Rubio warned at NATO against letting Russia's war in Ukraine spread as Poland urged allies to consider shooting down missiles and drones that threaten alliance territory, and in Israel, Gadi Eisenkot's effort to form a government that would replace Prime Minister Benjamin Netanyahu's ran into a new demand from a coalition partner.",
+  "markets": {
+    "summary": "US stocks finished mixed on Wednesday: the Dow Jones Industrial Average rose 0.63%, the S&P 500 was nearly flat and the Nasdaq Composite fell 0.45% as a drop in Nvidia shares held back the broader market, the Associated Press reported. The Financial Times reported that technology shares fell after Nvidia chief executive Jensen Huang's testimony in Washington. Payroll company ADP said private employers added 76,000 jobs in November, slightly below forecasts, ahead of Friday's official jobs report. The dollar rose to its highest level since March 2025 against a group of other currencies as traders bet the Federal Reserve will raise interest rates, The Wall Street Journal reported, and the Japanese yen weakened past 160 to the dollar. On Thursday morning, bitcoin dropped about 11%, CNBC reported, after a US government warning about weaknesses in today's encryption, the mathematical scrambling that secures cryptocurrencies along with most online banking and messaging.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Fell 0.45% on Wednesday as Nvidia shares dropped following chief executive Jensen Huang's testimony to Congress, stalling the recovery in artificial-intelligence stocks; software maker Salesforce also sank after the close on a weak sales forecast, per CNBC."
+      },
+      {
+        "symbol": "DGS10",
+        "why": "The 10-year Treasury yield, the rate the government pays to borrow for a decade and a benchmark for mortgages, rose 13 basis points (0.13 percentage point) to 5.06% in the latest reading as investors bet the Federal Reserve will raise rates next week."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Bitcoin closed Wednesday near $59,300, down about 23% in a month, and then fell roughly 11% on Thursday morning to its lowest since September 2024, per CNBC and The Wall Street Journal, on fears that advances in AI could break the encryption that protects digital currencies."
+      },
+      {
+        "symbol": "DEXJPUS",
+        "why": "The yen weakened past 160 to the dollar this week, a four-month low, as strong US data lifted the dollar, The Wall Street Journal reported; the quote table's latest reading of 159.28 is from Nov. 23 and does not yet show the move. Traders are watching for Japan's government to step in to support its currency."
+      }
+    ],
+    "concept": {
+      "term": "Currency intervention",
+      "explanation": "Currency intervention is when a government or central bank buys or sells its own money in the foreign-exchange market to push its value up or down. Japan, for example, can sell some of the US dollars it holds in reserve and buy yen when the yen falls too far too fast, as traders are watching for now that it has weakened past 160 to the dollar. What moves it is how quickly a currency is sliding, how large the country's reserves are, and whether interest-rate gaps between countries, such as higher US rates pulling money into dollars, are working against it. It reaches your wallet through prices: a strong dollar makes imported goods and trips abroad cheaper for Americans, while it makes US exports more expensive for foreign buyers, and a sudden intervention can swing exchange rates within minutes."
+    },
+    "watch": [
+      "Thu Dec 3: Nvidia chief executive Jensen Huang testifies at a public Senate hearing",
+      "Fri Dec 4: November jobs report, 8:30 a.m. ET",
+      "Tue-Wed Dec 8-9: Federal Reserve meeting; interest-rate decision Wednesday at 2 p.m. ET",
+      "Thu Dec 10: November consumer price index (inflation)"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Trump school lunches",
+      "context": "The Trump administration proposed new school-meal standards calling for more protein, less added sugar and fewer highly processed foods, along with a first federal definition of ultraprocessed food.",
+      "signal": "google"
+    },
+    {
+      "title": "Tech companies' encryption warning",
+      "context": "Bluesky users posted about the call from OpenAI, Anthropic, Google and Cloudflare for organizations to adopt post-quantum cryptography, a stronger form of encryption, because of advances in AI.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Warren Buffett",
+      "context": "The Berkshire Hathaway investor's Wikipedia page drew 1.9 million views after his death on Tuesday at 96, and pages about his family members were also among the most read.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Michael Caine dies at 93",
+      "context": "Readers kept looking up the British actor and his wife, Shakira Caine, after his death; his page drew more than 1.5 million views.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Nvidia and Jensen Huang",
+      "context": "Thousands of Bluesky posts discussed the allegations around Nvidia's chief executive, who has been testifying to Congress about chips diverted to China.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Russian strikes hit Kharkiv and Kyiv",
+      "context": "Bluesky users shared reports of Russian attacks on the two Ukrainian cities, which killed 14 people on Wednesday, according to Ukrainian officials.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Spanish general election",
+      "context": "The conservative People's Party, led by Alberto Núñez Feijóo, won the most seats in Spain's parliament, raising questions about what follows Prime Minister Pedro Sánchez's government.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}
