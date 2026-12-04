@@ -1,0 +1,223 @@
+{
+  "stories": [
+    {
+      "id": "bitcoin-encryption-selloff",
+      "headline": "Bitcoin falls to a two-year low after warnings that AI could weaken encryption",
+      "region": "Crypto",
+      "importance": 5,
+      "summary": "Bitcoin dropped by double digits on Thursday and kept falling on Friday, reaching its lowest level in more than two years, after U.S. government agencies and large technology firms warned that advances in artificial intelligence could threaten the encryption that digital currencies rely on. Shares of crypto-linked companies including Coinbase, Strategy and Circle fell with it, while the broader U.S. stock market finished Thursday mixed.",
+      "why_it_matters": "Anyone holding bitcoin, crypto funds or shares of crypto companies saw sharp losses in two days, and the warnings concern the same kind of encryption that protects other online systems, which organisations are being urged to update.",
+      "background": "Bitcoin and most other cryptocurrencies depend on cryptography: mathematical locks that prove who owns a coin and make transactions hard to forge. Researchers have long said that sufficiently powerful computers or new mathematical methods could one day break some of those locks. In recent weeks, reports of AI-assisted advances in cryptography research raised that concern, and this week the National Security Agency and a group of technology companies urged organisations to move to stronger encryption. Bitcoin has no central authority that can order an upgrade, so any change needs broad agreement among the people who run its network. The price had already been falling; it is down about 31% over the past month.",
+      "facts": [
+        { "text": "Bitcoin fell to its lowest level in more than two years on Thursday, Dec. 3, with the size of the intraday drop reported as 12% by the Wall Street Journal and as much as 15% by the New York Post.", "refs": ["4cd40b4620", "6af4fb8d88", "c7d05156d2"] },
+        { "text": "Bitcoin extended its losses on Friday to what the Wall Street Journal called a 28-month low.", "refs": ["9decc382f4", "1335d88569"] },
+        { "text": "The Financial Times and the Wall Street Journal tied the selloff to a warning from the National Security Agency about the encryption technology behind digital assets; the New York Times said federal agencies warned that AI could threaten the systems digital assets rely on.", "refs": ["96551b876b", "4cd40b4620", "5b9381f684"] },
+        { "text": "The BBC reported that some of the world's biggest technology firms have urged organisations to update their encryption systems.", "refs": ["436042d156"] },
+        { "text": "Shares of Circle, Coinbase and Strategy fell, the Financial Times reported; crypto trade outlets put the declines at roughly 8% to 12% for Coinbase and 13% to 17% for Strategy at different points in the day.", "refs": ["96551b876b", "business-w1", "business-w2"] },
+        { "text": "Other large cryptocurrencies, including ether and solana, also fell, the New York Post reported.", "refs": ["6af4fb8d88"] },
+        { "text": "U.S. stocks were mixed on Thursday: the Nasdaq Composite rose 0.34% and the Dow Jones Industrial Average fell 0.20%.", "refs": ["c53ba846f7", "c7d05156d2"] },
+        { "text": "Treasury and European government bond yields fell on Friday as stock and cryptocurrency markets stayed unsettled, the Wall Street Journal reported.", "refs": ["776ce75dea"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How immediate the threat to bitcoin is",
+          "positions": [
+            { "claim": "Crypto executives quoted by the Financial Times describe an 'existential' risk, saying bitcoin is especially exposed because no single person or group can decide to change it.", "refs": ["3f0765d8b4"] },
+            { "claim": "Bitcoin supporters cited by Bloomberg say the market is overreacting to a risk that lies in the future.", "refs": ["32e8c7f0e9"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "96551b876b", "note": "Names the NSA warning as the trigger and points to the hit to listed crypto companies." },
+        { "ref": "351d517058", "note": "Attributes the fall to AI breakthroughs rather than to a government warning." },
+        { "ref": "6af4fb8d88", "note": "Uses 'takes beating' and adds a large holder moving coins, an angle the other headlines do not carry." },
+        { "ref": "b73edc2b20", "note": "Puts rising stocks first and treats bitcoin's fall as the second half of the market story." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4cd40b4620", "takeaway": "Headline and summary only (paywalled): a 12% fall after a government agency warning on encryption.", "read_full": false },
+        { "ref": "9decc382f4", "takeaway": "Headline and summary only (paywalled): losses extended to a 28-month low on Friday.", "read_full": false },
+        { "ref": "c53ba846f7", "takeaway": "Headline and summary only (paywalled): U.S. stocks mixed while crypto assets sold off.", "read_full": false },
+        { "ref": "776ce75dea", "takeaway": "Headline and summary only (paywalled): bond yields fell as crypto and stock jitters continued.", "read_full": false },
+        { "ref": "96551b876b", "takeaway": "Headline and summary only (paywalled): NSA warning and the slump in Circle, Coinbase and Strategy.", "read_full": false },
+        { "ref": "3f0765d8b4", "takeaway": "Headline and summary only (paywalled): executives call the risk existential because bitcoin has no central decision-maker.", "read_full": false },
+        { "ref": "5b9381f684", "takeaway": "Headline and summary only (paywalled): federal agencies' warning about AI and encryption.", "read_full": false },
+        { "ref": "436042d156", "takeaway": "Headline and summary: tech firms urging organisations to update encryption.", "read_full": false },
+        { "ref": "6af4fb8d88", "takeaway": "Headline and summary: a fall of as much as 15%, with ether and solana also down.", "read_full": false },
+        { "ref": "c7d05156d2", "takeaway": "Headline only: bitcoin at a two-year low while Wall Street swung with Nvidia's stock.", "read_full": false },
+        { "ref": "1335d88569", "takeaway": "Headline only: world shares mixed on Friday as bitcoin kept falling.", "read_full": false },
+        { "ref": "351d517058", "takeaway": "Headline only: links the fall to AI breakthroughs and crypto security fears.", "read_full": false },
+        { "ref": "b73edc2b20", "takeaway": "Headline only: stocks rose while bitcoin fell on encryption worries.", "read_full": false },
+        { "ref": "32e8c7f0e9", "takeaway": "Headline and summary only (paywalled newsletter): bulls call the selloff an overreaction.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "trump-warsh-call-fed-hike",
+      "headline": "Trump says Fed chair called him and urges lower rates days before an expected hike",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "President Trump said Federal Reserve Chair Kevin Warsh phoned him Thursday morning to talk about the strength of the economy, and Trump then argued that a strong economy calls for lower interest rates. The Fed is widely expected to raise rates at its Dec. 8-9 meeting, which would be its second increase this year. New data showed weekly jobless claims at their lowest since 1969, and the November jobs report was due Friday morning.",
+      "why_it_matters": "The Fed's rate sets the direction for mortgages, car loans and credit cards; the 30-year mortgage rate is already 7.21%, and another hike would keep borrowing costs high or push them higher.",
+      "background": "The Federal Reserve sets a short-term interest rate to keep inflation low and employment high, and it is designed to make those decisions independently of the White House. Kevin Warsh became Fed chair this year after President Trump nominated him. Trump has repeatedly called for lower rates, while the Fed raised rates in September, citing inflation. Earlier reporting by the Wall Street Journal and Bloomberg said Trump and Warsh have spoken by phone several times since Warsh took office. The Fed's final meeting of 2026 is on Dec. 8-9.",
+      "facts": [
+        { "text": "Trump said Warsh called him Thursday morning and that they discussed the strong economy and the labor market.", "refs": ["0c7f126d0c", "19a73cd60c", "a62a32aee4"] },
+        { "text": "Trump said interest rates should be lower and criticised what he called the Fed's 'inflation yips'.", "refs": ["e5a1f0b403", "69a96a51b2", "business-w3"] },
+        { "text": "The Fed is expected to raise interest rates next week, for the second time this year, the New York Times reported.", "refs": ["63cb0ffd9b", "9920a7b41e"] },
+        { "text": "The Fed's policy meeting is scheduled for Dec. 8-9.", "refs": ["business-w4"] },
+        { "text": "New claims for unemployment benefits fell to 181,000 in the week ended Nov. 28, the lowest since 1969, according to the Labor Department.", "refs": ["69a96a51b2", "business-w5", "business-w6"] },
+        { "text": "The November jobs report was due at 8:30 a.m. ET on Friday, Dec. 4; economists surveyed by Dow Jones expected about 86,000 new jobs and an unemployment rate of 4.1%, CNBC reported.", "refs": ["business-w7", "business-w8"] },
+        { "text": "The dollar rose on Friday as traders bet on further U.S. rate increases, the Wall Street Journal reported.", "refs": ["adb2113c6d"] },
+        { "text": "The yen weakened again, reviving warnings that Japan could intervene in currency markets ahead of the Fed and Bank of Japan meetings.", "refs": ["3ff7cac5a0", "668ecd044e"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What a strong economy means for interest rates",
+          "positions": [
+            { "claim": "Trump says the strong economy calls for lower rates.", "refs": ["e5a1f0b403", "69a96a51b2"] },
+            { "claim": "The Fed is expected to raise rates, with the solid labor market giving it room to focus on inflation, the New York Times reported.", "refs": ["9920a7b41e", "63cb0ffd9b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "e5a1f0b403", "note": "Leads with Trump's argument and his 'inflation yips' phrase." },
+        { "ref": "0c7f126d0c", "note": "Sticks to the fact of the call and its subject, without the rate demand." },
+        { "ref": "63cb0ffd9b", "note": "Stresses that the account is Trump's ('Trump Said') and that Warsh called to praise the economy." },
+        { "ref": "19a73cd60c", "note": "Places the call in time: just ahead of the Fed meeting." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0c7f126d0c", "takeaway": "Headline only: Trump says he spoke with Warsh about the strong economy.", "read_full": false },
+        { "ref": "19a73cd60c", "takeaway": "Headline and summary: Trump says Warsh called him; they discussed the economy and labor market.", "read_full": false },
+        { "ref": "e5a1f0b403", "takeaway": "Headline only: Trump's 'inflation yips' remark and his case for lower rates.", "read_full": false },
+        { "ref": "a62a32aee4", "takeaway": "Headline only: Trump reveals a morning call and pushes for lower rates.", "read_full": false },
+        { "ref": "69a96a51b2", "takeaway": "Headline and summary: Trump's call for lower rates alongside jobless claims at a 57-and-a-half-year low.", "read_full": false },
+        { "ref": "63cb0ffd9b", "takeaway": "Headline and summary only (paywalled): the Fed is expected to raise rates despite Trump's push.", "read_full": false },
+        { "ref": "9920a7b41e", "takeaway": "Headline and summary only (paywalled): a solid job market lets the Fed focus on inflation; second hike of 2026 expected.", "read_full": false },
+        { "ref": "adb2113c6d", "takeaway": "Headline and summary only (paywalled): dollar up on rate-rise bets before the jobs data.", "read_full": false },
+        { "ref": "3ff7cac5a0", "takeaway": "Headline and summary only (paywalled): yen slide revives intervention warnings.", "read_full": false },
+        { "ref": "668ecd044e", "takeaway": "Headline and summary only (paywalled): yen could fall further if jobs data support more Fed tightening.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "openai-revenue-tech-slide",
+      "headline": "Report that OpenAI's revenue growth has stalled sends tech shares and stock futures lower",
+      "region": "Tech",
+      "importance": 4,
+      "summary": "U.S. stock futures fell on Friday morning after the Wall Street Journal reported that OpenAI's revenue growth has slowed and is running below the company's own target. SoftBank, one of OpenAI's largest investors, dropped about 7% or more in Tokyo. The report revived doubts about whether heavy spending on artificial intelligence will pay off, hours before the November jobs report.",
+      "why_it_matters": "AI-related companies make up a large share of the stock indexes that most retirement and index funds track, so doubts about AI revenue reach ordinary savers' accounts.",
+      "background": "OpenAI makes ChatGPT and is privately held, so it does not publish regular financial results; investors rely on news reports about its numbers. Chipmakers such as Nvidia and cloud companies have spent heavily on data centers on the expectation that demand from companies like OpenAI will keep growing. Earlier reports this year that OpenAI missed targets, in April and October, also led to falls in technology shares. Japan's SoftBank holds a large stake in OpenAI, so its stock tends to move with news about the company. U.S. stocks had been recovering this week before Friday's report.",
+      "facts": [
+        { "text": "U.S. stock futures were lower on Friday morning after a report on OpenAI's revenue renewed concerns about AI, according to Reuters and the Wall Street Journal.", "refs": ["167a0aaa27", "0276865558"] },
+        { "text": "The Wall Street Journal reported that OpenAI's annualized revenue was about $50 billion, roughly 20% below its target for the fourth quarter.", "refs": ["business-w9", "041768738f"] },
+        { "text": "SoftBank shares fell 7%, the Wall Street Journal reported; Bloomberg said the drop reached as much as 10% during Tokyo trading.", "refs": ["041768738f", "business-w10"] },
+        { "text": "Nasdaq futures fell sharply in early trading, CNBC reported.", "refs": ["business-w11"] },
+        { "text": "Reuters reported that the Fed's rate outlook will test the U.S. stock market's rebound in the coming week.", "refs": ["2068d07d44"] },
+        { "text": "London's FTSE 100 has outperformed the Nasdaq-100 this year and closed at records in the two sessions before Friday.", "refs": ["9b95a5d859", "2f66ffda07"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "167a0aaa27", "note": "Says the report 'rekindles' AI concerns, presenting it as a return of an existing worry." },
+        { "ref": "041768738f", "note": "Leads with 'slowing growth' at OpenAI and a 'tech slide', and ties it to the pending jobs report." },
+        { "ref": "45aeeb6317", "note": "Calls it a 'revenue shortfall' and a 'fresh AI stock selloff', stronger wording than the wire's." },
+        { "ref": "e0d7ad209a", "note": "Keeps the focus on Nvidia's outlook after its chief executive's congressional hearings, not on OpenAI." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "167a0aaa27", "takeaway": "Headline only: futures retreat as an OpenAI report rekindles AI concerns.", "read_full": false },
+        { "ref": "0276865558", "takeaway": "Headline and summary only (paywalled): futures lower on doubts about the tech-led rebound.", "read_full": false },
+        { "ref": "041768738f", "takeaway": "Headline and summary only (paywalled): slowing OpenAI growth, SoftBank down 7%.", "read_full": false },
+        { "ref": "45aeeb6317", "takeaway": "Headline only (paywalled video): OpenAI revenue shortfall report and an AI stock selloff.", "read_full": false },
+        { "ref": "2068d07d44", "takeaway": "Headline only: the Fed outlook as the next test for the stock rebound.", "read_full": false },
+        { "ref": "9b95a5d859", "takeaway": "Headline and summary: the FTSE 100 has beaten the Nasdaq-100 this year amid AI volatility.", "read_full": false },
+        { "ref": "2f66ffda07", "takeaway": "Headline and summary only (paywalled): European markets mixed, FTSE 100 extends record run.", "read_full": false },
+        { "ref": "e0d7ad209a", "takeaway": "Headline only: analysts on Nvidia's stock after the Huang hearings.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "tesla-spacex-merger-talks",
+      "headline": "Tesla chair says no merger deal with SpaceX yet as CNBC reports talks aim for Christmas",
+      "region": "Deals",
+      "importance": 3,
+      "summary": "CNBC reported, citing unnamed sources, that Tesla and SpaceX are negotiating a merger and aim to announce an agreement by Christmas. At Tesla's annual shareholder meeting on Thursday, Chair Robyn Denholm said the company has not reached terms with SpaceX; she said she leads the board committee examining a deal.",
+      "why_it_matters": "Tesla is one of the most widely held U.S. stocks, so a merger with SpaceX would change what millions of index-fund and retail investors own. In today's feeds the story came only from left-leaning outlets (CNBC and the Washington Post), and the timeline rests on CNBC's unnamed sources.",
+      "background": "Elon Musk runs both Tesla, the electric-car maker, and SpaceX, the rocket and satellite company that began trading publicly this year. Because Musk leads both companies, each board set up a committee of independent directors to weigh a possible combination. Tesla's shareholders would have to approve any deal. Tesla held its annual meeting on Dec. 3 in Texas, and the merger itself was not on the ballot.",
+      "facts": [
+        { "text": "CNBC's David Faber reported that Tesla and SpaceX are in 'heated negotiations' and aim to agree to a merger by Christmas, citing sources.", "refs": ["f600e79129"] },
+        { "text": "Tesla Chair Robyn Denholm said at the annual shareholder meeting that the company has not come to terms with SpaceX on a deal.", "refs": ["3435b6a83c"] },
+        { "text": "Denholm said she heads a committee exploring a merger with SpaceX.", "refs": ["1118cefed1"] },
+        { "text": "The two companies have named five directors between them to independent committees weighing a combination, and Tesla shareholders would get a vote, TIKR reported.", "refs": ["business-w12"] },
+        { "text": "Tesla's annual meeting was set for Dec. 3.", "refs": ["business-w13", "3435b6a83c"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How close a deal is",
+          "positions": [
+            { "claim": "Sources told CNBC the companies aim to announce a merger by Christmas.", "refs": ["f600e79129"] },
+            { "claim": "Tesla's chair said no agreement has been reached.", "refs": ["3435b6a83c"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f600e79129", "note": "Leads with the Christmas target from unnamed sources." },
+        { "ref": "3435b6a83c", "note": "Leads with the chair's statement that no agreement exists." },
+        { "ref": "1118cefed1", "note": "Emphasises that a formal committee is exploring a merger, and who leads it." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f600e79129", "takeaway": "Headline and summary: sourced scoop that the companies aim to agree by Christmas.", "read_full": false },
+        { "ref": "3435b6a83c", "takeaway": "Headline and summary: Denholm tells shareholders no terms have been reached.", "read_full": false },
+        { "ref": "1118cefed1", "takeaway": "Headline only (paywalled): Denholm says she leads the committee exploring a merger.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "anthropic-nasdaq-100",
+      "headline": "Anthropic to join the Nasdaq-100 on Dec. 21 under new fast-entry rule",
+      "region": "Markets",
+      "importance": 2,
+      "summary": "Nasdaq said AI company Anthropic will be added to the Nasdaq-100 index on Dec. 21, weeks after its stock-market debut, under a rule that speeds up inclusion for large newly listed companies. Funds that track the index will need to buy the shares.",
+      "why_it_matters": "Many retirement accounts hold funds that track the Nasdaq-100, so those savers will own a small stake in Anthropic without choosing to.",
+      "background": "The Nasdaq-100 is an index of the largest non-financial companies listed on the Nasdaq exchange, and funds worth hundreds of billions of dollars copy it. New companies used to wait months before they could join. Nasdaq proposed a 'fast entry' rule in February 2026 so that very large new listings could be added within weeks. Anthropic, which makes the Claude AI models, listed its shares in November. The Wall Street Journal reported separately on Friday that a run of very large IPOs is adding to the supply of stock investors must absorb.",
+      "facts": [
+        { "text": "Nasdaq said Anthropic will join the Nasdaq-100 in December under an accelerated process for newly listed companies.", "refs": ["eb0d828e49", "5b974ba72a"] },
+        { "text": "The addition takes effect on Dec. 21.", "refs": ["c7c8ad6e4c", "eb0d828e49"] },
+        { "text": "Nasdaq had loosened its entry requirements for the index, the Financial Times reported; the exchange proposed the fast-entry rule in February.", "refs": ["c7c8ad6e4c", "business-w14"] },
+        { "text": "The inclusion comes weeks after Anthropic's market debut, MarketWatch reported.", "refs": ["5b974ba72a"] },
+        { "text": "The Wall Street Journal reported that large IPOs are increasing the supply of shares, which it said has historically weighed on the market.", "refs": ["1685281e4e"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "5b974ba72a", "note": "Presents the move as good news for investors in a stock that has risen quickly." },
+        { "ref": "c7c8ad6e4c", "note": "Points out that the exchange loosened its own entry requirements." },
+        { "ref": "eb0d828e49", "note": "Describes the rule and the timing without characterising the stock." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "eb0d828e49", "takeaway": "Headline and summary: Nasdaq's announcement and the fast-entry process.", "read_full": false },
+        { "ref": "5b974ba72a", "takeaway": "Headline and summary: fast-tracked weeks after the debut, framed as good for shareholders.", "read_full": false },
+        { "ref": "c7c8ad6e4c", "takeaway": "Headline and summary only (paywalled): Dec. 21 date and the loosened entry rules.", "read_full": false },
+        { "ref": "1685281e4e", "takeaway": "Headline and summary only (paywalled): large IPOs add share supply that has weighed on markets before.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://coinpaper.com/39829/crypto-stocks-crash-strategy-falls-17-as-coinbase-and-circle-slide-12", "title": "Crypto Stocks Crash: Strategy Falls 17% as Coinbase and Circle Slide 12%", "outlet": "Coinpaper" },
+    { "id": "business-w2", "url": "https://en.coin-turk.com/strategy-stock-falls-13yuzde-coinbase-drops-8yuzde-as-bitcoin-hits-two-year-low/", "title": "Strategy stock falls 13%, Coinbase drops 8% as Bitcoin hits two-year low", "outlet": "COINTURK" },
+    { "id": "business-w3", "url": "https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates", "title": "President Trump praises Fed Chair Kevin Warsh, blasts 'inflation yips'", "outlet": "Fox Business" },
+    { "id": "business-w4", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "title": "Meeting calendars, statements, and minutes (2021-2027)", "outlet": "Federal Reserve" },
+    { "id": "business-w5", "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969", "title": "Jobless claims hit 181,000, a low since 1969, ahead of November jobs report", "outlet": "Fox Business" },
+    { "id": "business-w6", "url": "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680", "title": "U.S. jobless claims fall unexpectedly, drop to lowest level since 1969", "outlet": "UPI" },
+    { "id": "business-w7", "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html", "title": "The November 2026 jobs report will be released Friday. Here's what to expect", "outlet": "CNBC" },
+    { "id": "business-w8", "url": "https://www.bls.gov/schedule/2026/12_sched.htm", "title": "Schedule of Releases, December 2026", "outlet": "Bureau of Labor Statistics" },
+    { "id": "business-w9", "url": "https://dailyaibrief.com/news/openai-revenue-stalls-50-billion-below-q4-target-KCocvYEA", "title": "OpenAI's revenue stalls at about $50 billion run rate, 20% below its Q4 target, WSJ reports", "outlet": "AI Brief" },
+    { "id": "business-w10", "url": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry", "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry", "outlet": "Bloomberg" },
+    { "id": "business-w11", "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html", "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates", "outlet": "CNBC" },
+    { "id": "business-w12", "url": "https://www.tikr.com/blog/tesla-and-spacex-name-five-directors-for-a-potential-3-5-trillion-merger-tesla-holders-still-get-a-vote", "title": "Tesla and SpaceX Name Five Directors for a Potential $3.5 Trillion Merger. Tesla Holders Still Get a Vote", "outlet": "TIKR" },
+    { "id": "business-w13", "url": "https://www.autoevolution.com/news/tesla-sets-december-3-shareholder-meeting-amid-rumors-of-an-imminent-spacex-merger-277282.html", "title": "Tesla sets December 3 shareholder meeting amid rumors of an imminent SpaceX merger", "outlet": "autoevolution" },
+    { "id": "business-w14", "url": "https://www.bnnbloomberg.ca/business/2026/02/04/nasdaq-proposes-fast-entry-rule-to-speed-up-inclusion-of-large-new-listings/", "title": "Nasdaq proposes fast entry rule to speed up inclusion of large new listings", "outlet": "BNN Bloomberg" }
+  ]
+}

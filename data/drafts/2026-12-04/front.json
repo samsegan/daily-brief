@@ -1,0 +1,77 @@
+{
+  "overview": "Senators from both parties rebuked Nvidia chief executive Jensen Huang at a Senate hearing on Thursday over his relationship with a woman US officials accuse of ties to Chinese intelligence, Reuters reported. Bitcoin fell to its lowest price in about two years after the National Security Agency and large technology companies warned that advances in artificial intelligence threaten today's encryption, and President Trump said Federal Reserve Chair Kevin Warsh had called him ahead of next week's interest-rate meeting. Abroad, Russia's emergencies ministry said five people died in a fire at a nuclear research centre in the Nizhny Novgorod region and that there was no danger to the public, and Indonesian police said 62 people were killed in two days of riots in the Papua region. In New York, the City Council voted to ban the fastest e-bikes over protests from delivery workers, and the Army is preparing to execute Fort Hood gunman Nidal Hasan on Saturday as he makes a final appeal to the Supreme Court.",
+  "markets": {
+    "summary": "US stocks finished mixed on Thursday: the Nasdaq Composite rose 0.34% and the Dow Jones Industrial Average slipped 0.20%, in a session the Associated Press described as zigzagging along with Nvidia's stock. The bigger move was in bitcoin, which fell about 11% to roughly $52,950, a two-year low, after the National Security Agency and big technology companies warned that artificial intelligence could weaken encryption, the mathematical scrambling that protects digital currencies as well as online banking. On Friday morning, futures (contracts that show where stocks are likely to open) fell after a report raised concerns about slowing growth at ChatGPT maker OpenAI, Reuters and The Wall Street Journal reported, and shares of OpenAI investor SoftBank dropped 7%. Investors are waiting for Friday's November jobs report and next week's Federal Reserve meeting; The Wall Street Journal reported that traders are betting on further interest-rate increases, while President Trump said rates should be lower.",
+    "movers": [
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Bitcoin fell 10.68% on Thursday to about $52,950 and is down 31% in a month, after a National Security Agency warning and a call from large technology companies to upgrade encryption raised fears that AI could break the security behind cryptocurrencies."
+      },
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Rose 0.34% on Thursday, the day Nvidia chief executive Jensen Huang testified to a Senate panel, and is still down 2.36% in a month; futures pointed lower on Friday after a report on slowing growth at OpenAI, per Reuters."
+      },
+      {
+        "symbol": "DGS10",
+        "why": "The 10-year Treasury yield, the rate the government pays to borrow for a decade and a benchmark for mortgages, stood at 5.07% in the latest reading, up 16 basis points (0.16 percentage point) in a month as traders bet the Federal Reserve will raise rates."
+      },
+      {
+        "symbol": "NIKKEI225",
+        "why": "Japan's main stock index rose 1.61% on Thursday; the cause is unclear from today's coverage. On Friday, SoftBank, a large investor in OpenAI, fell 7% in Tokyo, The Wall Street Journal reported."
+      }
+    ],
+    "concept": {
+      "term": "Index inclusion",
+      "explanation": "A stock index such as the Nasdaq-100 is a list of companies whose share prices are averaged together to track a slice of the market. When a company is added to the list, as Nasdaq said Anthropic will be this month under a fast-entry rule for newly listed companies, funds that copy the index have to buy its shares, whatever the price. What decides inclusion is mostly size and where the shares trade, and index operators set the rules and the schedule. It reaches your wallet through retirement accounts: if you own an index fund in a 401(k) or IRA, you automatically become a part-owner of each company that joins and stop owning the ones that are dropped."
+    },
+    "watch": [
+      "Fri Dec 4: November jobs report, 8:30 a.m. ET",
+      "Tue-Wed Dec 8-9: Federal Reserve meeting; interest-rate decision Wednesday at 2 p.m. ET",
+      "Thu Dec 10: November consumer price index (inflation), 8:30 a.m. ET",
+      "Thu Dec 17: Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee",
+      "Mon Dec 21: Anthropic joins the Nasdaq-100 index"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Warren Buffett",
+      "context": "The Berkshire Hathaway investor's Wikipedia page drew another 468,000 views after his death at 96, and thousands of Bluesky posts discussed his legacy.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "NSA urges post-quantum encryption shift",
+      "context": "More than 4,400 Bluesky posts discussed the National Security Agency's call, backed by large technology companies, to move to stronger encryption because of advances in AI.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Incident at Sarov nuclear center",
+      "context": "Bluesky users shared reports of a fire at a Russian nuclear research centre in the Nizhny Novgorod region that killed five people; Russia's emergencies ministry said there was no threat to the public.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Jensen Huang's Senate testimony",
+      "context": "Bluesky users posted about the Nvidia chief executive's appearance before a Senate panel, where members of both parties criticized him, and his Wikipedia page drew about 170,000 views.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Nidal Hasan",
+      "context": "Readers looked up the former Army major convicted of the 2009 Fort Hood shooting, who is scheduled to be executed by firing squad on Saturday.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Chi McBride",
+      "context": "The actor's page drew about 351,000 views after the New York Daily News reported that the \"Hawaii Five-0\" star died suddenly at 65.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Michael Caine dies at 93",
+      "context": "The British actor's death remained on Wikipedia's In the news list, and his page drew about 393,000 more views.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Spain's right weighs coalition government",
+      "context": "Bluesky users discussed what government will follow Spain's general election, in which Alberto Núñez Feijóo's People's Party won the most seats.",
+      "signal": "bluesky"
+    }
+  ]
+}

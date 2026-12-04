@@ -1,0 +1,288 @@
+{
+  "stories": [
+    {
+      "id": "huang-senate-hearing-lutnick-subpoena",
+      "headline": "Senators of both parties question Nvidia's Huang for three hours; panel authorizes Lutnick subpoena",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "Nvidia chief executive Jensen Huang testified for about three hours before the Senate Banking Committee on Thursday, where Republicans and Democrats questioned him about restricted AI chips reaching China, his relationship with a woman U.S. officials accuse of ties to Chinese intelligence, and his contacts with President Trump and Vice President Vance. During the hearing the committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick in case he does not appear at a Dec. 17 hearing on the same matter.",
+      "why_it_matters": "Nvidia's chips power most advanced AI systems, and the rules on who may buy them are a central part of U.S. policy toward China. The hearing also showed Senate Republicans willing to press a Trump Cabinet member and the White House's handling of the affair, weeks before Democrats take control of the House.",
+      "background": "Nvidia is the leading maker of the chips used to build artificial intelligence, and U.S. export controls restrict sales of its most advanced products to China. U.S. officials have alleged that a woman with whom Huang had an affair had ties to Chinese intelligence, and a Singapore-based firm linked to her, Megaspeed, has been under scrutiny over possible diversion of chips to China. Huang left the chief executive post and was later reinstated by Nvidia's board; senators have asked why the administration concluded his return posed no security risk. Senate Banking Chairman Tim Scott asked both Huang and Lutnick, whose department enforces export controls, to testify. Earlier this week Huang told House lawmakers in prepared remarks that Nvidia had broken no laws.",
+      "facts": [
+        { "text": "Huang testified publicly for about three hours before the Senate Banking Committee on Thursday.", "refs": ["b8cf1332af", "cbaac858a5", "ba73b0b1be"] },
+        { "text": "Senators from both parties questioned him about Nvidia's chip sales, his relationship with a woman U.S. officials accuse of ties to Chinese intelligence, and his conversations with President Trump.", "refs": ["bda3c37494", "7787bf222c", "91357d3317"] },
+        { "text": "Huang said during the hearing that Nvidia AI chips had been smuggled into China.", "refs": ["91357d3317", "57af847d63"] },
+        { "text": "Huang said he spoke with Trump twice and with Vance once during the turmoil at Nvidia, and that Vance offered to have the administration give assurances to the company's board.", "refs": ["20b45a0bcd", "98e4bfe291", "5641fd3dcb"] },
+        { "text": "Sen. Elizabeth Warren pressed Huang on the Trump administration's conclusion that his return to Nvidia did not pose a national security risk.", "refs": ["650996f410"] },
+        { "text": "Sen. Thom Tillis, a North Carolina Republican, moved during the hearing to subpoena Lutnick, citing a social media post Lutnick made on Wednesday.", "refs": ["74fff97925", "be19376029"] },
+        { "text": "The committee voted to authorize the subpoena, which Chairman Tim Scott can use if Lutnick does not appear voluntarily on Dec. 17.", "refs": ["458972d1c5", "5462d567ea", "c66029a61f"] },
+        { "text": "The Dec. 17 hearing is to address what the Commerce Department understood about Nvidia's awareness of alleged chip smuggling into China, the New York Post reported.", "refs": ["35b9ec112b"] },
+        { "text": "In prepared remarks to House lawmakers earlier in the week, Huang said Nvidia did not break any laws and that he never believed the woman was a Chinese intelligence asset.", "refs": ["us-w1", "us-w2"] },
+        { "text": "Axios reported that some Senate Republicans are open to helping Democrats impeach Lutnick over his handling of the matter.", "refs": ["d60f07fe8c"] },
+        { "text": "The South China Morning Post reported that an earlier warning from Huang, that export controls could strengthen Chinese rival Huawei, was absent from his prepared Senate remarks.", "refs": ["0b346d8ab6"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the woman at the center of the case was working for Chinese intelligence",
+          "positions": [
+            { "claim": "U.S. officials allege she had ties to Chinese intelligence, and senators said the relationship put national security at risk.", "refs": ["7787bf222c", "b8cf1332af"] },
+            { "claim": "Huang has said he never believed she was a spy or an intelligence asset, and that she was not seeking to benefit from the relationship.", "refs": ["7787bf222c", "us-w2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "7787bf222c", "note": "Reuters wire headline centers the affair and the bipartisan 'ridicule and rebuke'." },
+        { "ref": "91357d3317", "note": "Leads with Huang's statement that chips were smuggled into China." },
+        { "ref": "5641fd3dcb", "note": "Frames the hearing as a political problem for Trump and Vance, with Republicans giving Democrats material." },
+        { "ref": "131ee245e7", "note": "Focuses on Trump's continued support for Huang and suggests it may not last." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "7787bf222c", "takeaway": "Reuters wire via Daily Maverick: both parties rebuked Huang over the affair and security risk. Summary only.", "read_full": false },
+        { "ref": "91357d3317", "takeaway": "BBC: leads with the smuggling statement, then the affair and security concerns. Summary only.", "read_full": false },
+        { "ref": "bda3c37494", "takeaway": "NBC video: questions on chip sales, the relationship and talks with Trump. Summary only.", "read_full": false },
+        { "ref": "b8cf1332af", "takeaway": "SCMP (paywalled summary): three hours of testimony on the relationship and security lapses.", "read_full": false },
+        { "ref": "0b346d8ab6", "takeaway": "SCMP (paywalled summary): notes the Huawei warning was missing from prepared remarks.", "read_full": false },
+        { "ref": "cbaac858a5", "takeaway": "NYT podcast (paywalled summary): calls Huang the reinstated chief executive, about three hours of questioning.", "read_full": false },
+        { "ref": "ba73b0b1be", "takeaway": "WSJ (paywalled summary): says Huang struggled to convince senators on national security.", "read_full": false },
+        { "ref": "57af847d63", "takeaway": "CBS video: both sides questioned Huang; he acknowledged chips were smuggled. Summary only.", "read_full": false },
+        { "ref": "20b45a0bcd", "takeaway": "Washington Times: headline only, on Huang's contacts with Trump and Vance.", "read_full": false },
+        { "ref": "98e4bfe291", "takeaway": "Politico: Vance's offer of administration assurances to Nvidia's board. Summary only.", "read_full": false },
+        { "ref": "5641fd3dcb", "takeaway": "Fox News: Trump and Vance's backing of Huang as a liability; GOP senators pressing. Summary only.", "read_full": false },
+        { "ref": "650996f410", "takeaway": "Bloomberg (paywalled summary): Warren's questions on the no-security-risk finding.", "read_full": false },
+        { "ref": "74fff97925", "takeaway": "The Hill: Tillis's subpoena motion and Lutnick's Wednesday post. Summary only.", "read_full": false },
+        { "ref": "be19376029", "takeaway": "NBC video: Tillis calls for the subpoena. Summary only.", "read_full": false },
+        { "ref": "458972d1c5", "takeaway": "Politico: committee vote lets Scott compel Lutnick. Summary only.", "read_full": false },
+        { "ref": "5462d567ea", "takeaway": "Axios: stresses Republicans preparing to compel a Trump Cabinet secretary. Summary only.", "read_full": false },
+        { "ref": "c66029a61f", "takeaway": "CBS: subpoena authorized; Lutnick expected Dec. 17. Summary only.", "read_full": false },
+        { "ref": "35b9ec112b", "takeaway": "New York Post: describes the scope of the Dec. 17 hearing. Summary only.", "read_full": false },
+        { "ref": "d60f07fe8c", "takeaway": "Axios: reports growing GOP willingness to remove Lutnick. Summary only.", "read_full": false },
+        { "ref": "131ee245e7", "takeaway": "Washington Post (paywalled): headline only, on Trump's support for Huang.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "hasan-firing-squad-execution",
+      "headline": "Fort Hood gunman asks Supreme Court to stop firing-squad execution now set for Saturday",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "The Army said the execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood in 2009, has been rescheduled for Saturday after a federal appeals court allowed it to go ahead. Hasan has filed a final appeal to the Supreme Court. The Army has released few details about how the firing squad will be carried out.",
+      "why_it_matters": "This would be the U.S. military's first execution in more than 60 years, and the Army's first by firing squad in more than half a century.",
+      "background": "Hasan, then an Army major, opened fire at Fort Hood, Texas, in November 2009, killing 13 people; a military jury sentenced him to death. Military executions need the president's approval, and President Trump approved this one, by firing squad. The Army originally set the execution for 1 p.m. on Dec. 3 at Fort Hood. A federal judge in Kansas paused it on Monday, the government appealed, and an appeals court has now let it proceed.",
+      "facts": [
+        { "text": "The Army said the execution has been rescheduled to Saturday after a federal appeals court allowed it to proceed.", "refs": ["74f363ff5d"] },
+        { "text": "Hasan has asked the Supreme Court to halt the execution.", "refs": ["5632d2a038", "92626eca72", "68d005cac5"] },
+        { "text": "It would be the Army's first execution by firing squad in more than half a century.", "refs": ["68d005cac5"] },
+        { "text": "Hasan, 56, a former Army psychiatrist, was sentenced to death by a military jury for the 2009 shooting that killed 13 people.", "refs": ["c6453f876d", "68d005cac5"] },
+        { "text": "The Army has disclosed little about how the firing squad execution will be carried out, the Associated Press reported.", "refs": ["5abe05ff45"] },
+        { "text": "The Army had originally scheduled the execution for 1 p.m. on Dec. 3 at Fort Hood.", "refs": ["us-w3"] },
+        { "text": "A federal judge paused the execution on Monday, three days before the original date.", "refs": ["us-w4", "us-w5"] },
+        { "text": "Survivors of the shooting plan to attend the execution, CNN reported.", "refs": ["445f85738a"] },
+        { "text": "California Gov. Gavin Newsom drew criticism after listing the United States alongside countries such as China that use firing squads, Fox News reported.", "refs": ["a320bcda3a"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "445f85738a", "note": "Tells the story through survivors who want to face Hasan." },
+        { "ref": "a320bcda3a", "note": "Leads with criticism of Newsom's comparison rather than the appeal itself." },
+        { "ref": "5abe05ff45", "note": "Emphasizes how little the Army has said about the procedure." },
+        { "ref": "68d005cac5", "note": "Calls the Supreme Court filing 'last-ditch' and stresses the historical rarity." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "74f363ff5d", "takeaway": "PBS news wrap: Army reschedules to Saturday after appeals court ruling. Summary only.", "read_full": false },
+        { "ref": "5632d2a038", "takeaway": "Washington Post (paywalled): headline only, on the Supreme Court request.", "read_full": false },
+        { "ref": "92626eca72", "takeaway": "AP: headline only, Army preparations alongside the final appeal.", "read_full": false },
+        { "ref": "68d005cac5", "takeaway": "France 24: first Army firing squad in over 50 years; last-minute appeal. Summary only.", "read_full": false },
+        { "ref": "c6453f876d", "takeaway": "France 24 video: Hasan's age, background and sentence. Summary only.", "read_full": false },
+        { "ref": "5abe05ff45", "takeaway": "AP via ABC: the Army has revealed little about the procedure. Summary only.", "read_full": false },
+        { "ref": "445f85738a", "takeaway": "CNN: headline only, on survivors preparing to attend.", "read_full": false },
+        { "ref": "a320bcda3a", "takeaway": "Fox News: focuses on reaction to Newsom's remarks about firing squads. Summary only.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "permitting-overhaul-signed",
+      "headline": "Trump signs bipartisan law to speed federal permits for energy and infrastructure projects",
+      "region": "White House",
+      "importance": 4,
+      "summary": "President Trump on Thursday signed a bipartisan bill that overhauls how the federal government approves energy and infrastructure projects, setting a two-year target for major environmental reviews and new deadlines for agency decisions. Trump said the law would bring $1.5 trillion in investment. Federal agencies now have to write the rules that put it into effect.",
+      "why_it_matters": "The law is meant to get power lines, pipelines, and wind, solar and fossil fuel projects built faster, which could affect electricity prices and local environmental reviews. It also includes provisions aimed at keeping new AI data centers from raising household power bills.",
+      "background": "Large energy and infrastructure projects need federal approvals that often take years, mainly because of environmental reviews and lawsuits. Congress has tried for several years to shorten that process. The Senate passed this bill in November and the House followed on Dec. 1. Unions and the clean energy industry backed it, while environmental and tribal groups opposed it, saying it weakens protections.",
+      "facts": [
+        { "text": "Trump signed the bill on Thursday at the Interior Department.", "refs": ["e7f06b4281", "a5fb7eaa37", "80a68f240a"] },
+        { "text": "The law sets a two-year target for major environmental reviews, requires agencies to coordinate approvals and imposes new deadlines on government decisions.", "refs": ["80a68f240a"] },
+        { "text": "It is designed to speed approvals for both renewable and fossil fuel projects.", "refs": ["1a3f427ba7"] },
+        { "text": "Trump said the law would lead to $1.5 trillion in investment.", "refs": ["76aa239c9e", "c9d12ac71c"] },
+        { "text": "The measure includes provisions meant to keep new AI data centers from increasing consumers' electricity bills.", "refs": ["e7f06b4281", "us-w6"] },
+        { "text": "Unions and the clean energy industry supported the bill; environmental and tribal groups opposed it.", "refs": ["1a3f427ba7"] },
+        { "text": "The House passed the bill on Dec. 1, sending it to the president.", "refs": ["us-w6", "us-w7"] },
+        { "text": "CBS News described it as the biggest overhaul of the federal permitting process in decades.", "refs": ["a5fb7eaa37"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0b3a431e11", "note": "Headline stresses fast-tracking 'energy production'." },
+        { "ref": "a5fb7eaa37", "note": "Headline stresses the bipartisan nature of the bill." },
+        { "ref": "76aa239c9e", "note": "Headline leads with Trump's $1.5 trillion investment promise." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e7f06b4281", "takeaway": "PBS: signing at Interior; Trump praised bipartisan support and the data center provision. Summary only.", "read_full": false },
+        { "ref": "a5fb7eaa37", "takeaway": "CBS: calls it the biggest permitting overhaul in decades. Summary only.", "read_full": false },
+        { "ref": "1a3f427ba7", "takeaway": "CBS explainer: who backed and who opposed the bill. Summary only.", "read_full": false },
+        { "ref": "80a68f240a", "takeaway": "The Hindu (wire copy): the two-year review target and agency deadlines. Summary only.", "read_full": false },
+        { "ref": "76aa239c9e", "takeaway": "AP: headline only, with the $1.5 trillion figure.", "read_full": false },
+        { "ref": "c9d12ac71c", "takeaway": "New York Daily News: reprint of the AP headline.", "read_full": false },
+        { "ref": "0b3a431e11", "takeaway": "Washington Times: headline only, framed around energy production.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nsa-ai-encryption-warning",
+      "headline": "NSA and major tech companies urge faster encryption upgrades, citing AI discoveries",
+      "region": "National security",
+      "importance": 4,
+      "summary": "The National Security Agency said Wednesday that leading AI companies had disclosed discoveries affecting the security of some encryption systems now in use, and major technology companies followed with a joint call for organizations to move to newer encryption standards. The warnings came days after the AI company Anthropic published research describing a theoretical weakness in a type of advanced encryption.",
+      "why_it_matters": "Encryption protects online banking, messaging, medical records and government systems. Officials and companies are not saying those systems are broken today, but are telling organizations to speed up upgrades.",
+      "background": "Encryption scrambles data so only the intended reader can see it. Governments and companies have been moving slowly toward newer standards designed to withstand future quantum computers. Earlier this week Anthropic published research on a theoretical way to attack one family of those newer methods, and said the result has no practical effect on today's security systems. The NSA's statement and the companies' joint warning followed on Wednesday and Thursday.",
+      "facts": [
+        { "text": "The NSA said Wednesday that leading AI companies had disclosed \"recent discoveries that impact the security\" of some cryptographic systems in current use.", "refs": ["7ede9d105b"] },
+        { "text": "Major technology companies issued a joint warning urging organizations to adopt new encryption standards.", "refs": ["bbae270672", "2cb629c09e", "a09a9a4ff6"] },
+        { "text": "The companies' warning came hours after the NSA's statement.", "refs": ["bbae270672"] },
+        { "text": "Anthropic published research earlier in the week on a theoretical weakness in advanced encryption and said it has no practical effect on current security systems.", "refs": ["us-w8", "us-w9"] },
+        { "text": "The total value of the cryptocurrency market fell below $2 trillion after the warning, Daily Maverick reported.", "refs": ["d8fcdc980c"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "a09a9a4ff6", "note": "Describes the NSA and companies as 'sounding the alarm' over an AI threat." },
+        { "ref": "66f0546ef2", "note": "Presents tech leaders as responding to a call for upgrades, in calmer terms." },
+        { "ref": "c73fa6ef74", "note": "Says online security 'is in danger' and ties it to 'quantum AI'." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "7ede9d105b", "takeaway": "PBS: quotes the NSA statement on recent discoveries. Summary only.", "read_full": false },
+        { "ref": "bbae270672", "takeaway": "PBS segment: joint company warning hours after the NSA's. Summary only.", "read_full": false },
+        { "ref": "2cb629c09e", "takeaway": "AP: headline only, companies back the U.S. call to upgrade.", "read_full": false },
+        { "ref": "a09a9a4ff6", "takeaway": "Reuters: headline only, NSA and Big Tech on the AI threat to encryption.", "read_full": false },
+        { "ref": "d8fcdc980c", "takeaway": "Daily Maverick: headline only, on the crypto market drop.", "read_full": false },
+        { "ref": "66f0546ef2", "takeaway": "Washington Times: headline only, tech leaders heed the call.", "read_full": false },
+        { "ref": "c73fa6ef74", "takeaway": "Fox Business: headline only, frames it as a danger to online security.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "trump-63-pardons-commutations",
+      "headline": "Trump grants 63 pardons and commutations, including for drug and Clean Air Act convictions",
+      "region": "White House",
+      "importance": 3,
+      "summary": "President Trump signed 63 pardons and commutations on Thursday. Recipients include people convicted on drug charges and of Clean Air Act violations. The Guardian described it as his largest single-day act of clemency since the pardons for Jan. 6 defendants on the first day of his second term.",
+      "why_it_matters": "Pardons erase or shorten federal sentences without court review, so who receives them shows which laws a president is willing to set aside. In today's ingest the story was covered mostly by left-leaning outlets, plus the Washington Times.",
+      "background": "The Constitution lets a president pardon federal crimes or commute sentences. Trump began his second term by pardoning people charged over the Jan. 6, 2021 attack on the Capitol. Alice Johnson, whose own sentence Trump commuted in his first term, now advises him on clemency as the White House 'pardon czar'. The Clean Air Act is the main federal law limiting air pollution.",
+      "facts": [
+        { "text": "Trump signed 63 pardons and commutations on Thursday.", "refs": ["c0441f3720", "908472468a", "74f363ff5d"] },
+        { "text": "Those receiving clemency include people convicted on drug charges and of Clean Air Act violations.", "refs": ["c0441f3720", "908472468a", "777d6d679d"] },
+        { "text": "It was Trump's largest single-day act of clemency since the Jan. 6 pardons, according to the Guardian.", "refs": ["c9734550cc"] },
+        { "text": "Alice Johnson, the White House 'pardon czar', was preparing to call families of recipients, CBS News reported, citing sources.", "refs": ["9822f5b6e1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "777d6d679d", "note": "Presents the pardons as political messaging against an environmental law." },
+        { "ref": "908472468a", "note": "Plain count, singling out the Clean Air Act cases." },
+        { "ref": "c9734550cc", "note": "Stresses scale by comparing with the Jan. 6 pardons." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c0441f3720", "takeaway": "AP: headline only, with the count and the two categories.", "read_full": false },
+        { "ref": "908472468a", "takeaway": "Washington Times: headline only, same count, highlights Clean Air Act cases.", "read_full": false },
+        { "ref": "74f363ff5d", "takeaway": "PBS news wrap: brief mention of the 63 grants. Summary only.", "read_full": false },
+        { "ref": "777d6d679d", "takeaway": "NYT (paywalled summary): says clemency is being used to send political messages.", "read_full": false },
+        { "ref": "c9734550cc", "takeaway": "The Guardian: largest single-day clemency since the Jan. 6 pardons. Summary only.", "read_full": false },
+        { "ref": "9822f5b6e1", "takeaway": "CBS: Alice Johnson's role in notifying families. Summary only.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "washington-i638-sports-ban-paused",
+      "headline": "Washington state judge pauses voter-approved ban on transgender girls in girls' school sports",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "A King County judge on Thursday paused enforcement of Initiative 638, Washington state's voter-approved ban on transgender girls competing in girls' school sports, on the day it was due to take effect. The measure stays on hold while a lawsuit against it continues.",
+      "why_it_matters": "The measure would require girls who want to play school sports to show medical proof of their sex, so the ruling affects families across Washington. It is also an early test of whether such bans survive in court when passed directly by voters.",
+      "background": "Washington voters approved Initiative 638 on Nov. 3 with about 56% of the vote. It bars transgender girls from girls' school teams and requires sex verification for girls who want to compete. The ACLU and other plaintiffs, including a teachers' union and parents, sued in King County Superior Court, arguing it discriminates and invades students' privacy. Arizona, Colorado and Nebraska voters have also passed similar measures.",
+      "facts": [
+        { "text": "A King County judge in Seattle paused enforcement of Initiative 638 on Thursday, the day it was to take effect.", "refs": ["4d1a9804ff", "ddb7b0fac1"] },
+        { "text": "Initiative 638 passed in November with 56% of the vote.", "refs": ["5c62799a47", "us-w10"] },
+        { "text": "Washington, Arizona, Colorado and Nebraska are the first states with voter-approved measures barring transgender girls and women from some school sports.", "refs": ["5c62799a47"] },
+        { "text": "The measure requires girls to show medical proof of their sex to take part, the Associated Press reported.", "refs": ["2dccc303dd"] },
+        { "text": "The ACLU and other plaintiffs asked the court to block the measure before its Dec. 3 start date.", "refs": ["us-w11", "us-w10"] },
+        { "text": "Critics say the measure may be unconstitutional and does not make clear how doctors must examine athletes, the Guardian reported.", "refs": ["ddb7b0fac1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c94721fb0c", "note": "Headline stresses that the judge acted 'despite broad voter approval'." },
+        { "ref": "ddb7b0fac1", "note": "Calls the measure a 'sex-verification law', emphasizing the exam requirement." },
+        { "ref": "c120e593f3", "note": "Uses supporters' term, a 'girls sports initiative', without mentioning transgender athletes." },
+        { "ref": "5c62799a47", "note": "Neutral wording: a 'new ban on transgender girls'." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4d1a9804ff", "takeaway": "NBC: ruling came on the day the law was to take effect. Summary only.", "read_full": false },
+        { "ref": "ddb7b0fac1", "takeaway": "The Guardian: focuses on the sex-verification requirement and critics' objections. Summary only.", "read_full": false },
+        { "ref": "5c62799a47", "takeaway": "PBS: gives the 56% vote and the other three states. Summary only.", "read_full": false },
+        { "ref": "2dccc303dd", "takeaway": "AP: headline only, explainer on the medical proof requirement.", "read_full": false },
+        { "ref": "c94721fb0c", "takeaway": "New York Sun: headline only, stresses voter approval.", "read_full": false },
+        { "ref": "c120e593f3", "takeaway": "The Center Square: headline only, 'girls sports initiative' blocked.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "minnesota-recount-johnson-260",
+      "headline": "Recount confirms Democrat's win in southern Minnesota, giving the party 260 House seats",
+      "region": "Elections",
+      "importance": 3,
+      "summary": "Democrat Jake Johnson, a high school math teacher and first-time candidate, defeated Republican Rep. Brad Finstad in Minnesota's 1st District after a recount Finstad had requested. It was the last undecided House race from the Nov. 3 midterms and brings the incoming Democratic majority to 260 seats.",
+      "why_it_matters": "The result sets the final size of the Democratic majority that takes over the House in January, which determines how easily the party can pass bills and run investigations. In today's ingest the result was covered by left-leaning and center outlets only.",
+      "background": "Democrats won control of the House in the Nov. 3 midterm elections. Minnesota's 1st District, in the southern part of the state, had been held by Finstad, a Republican. The state certified Johnson as the winner by 324 votes, a margin small enough for Finstad to request a publicly funded recount. Officials in 21 counties began recounting more than 325,000 ballots by hand on Monday.",
+      "facts": [
+        { "text": "Johnson defeated Finstad following a recount that Finstad requested.", "refs": ["bb1e28973b", "2b1b3f9881", "3d992902ba"] },
+        { "text": "The win gives Democrats 260 seats in the next House.", "refs": ["a675c70bf9", "65920e3de4", "947c75a756"] },
+        { "text": "Johnson is a high school math teacher who had not run for office before.", "refs": ["a675c70bf9", "947c75a756"] },
+        { "text": "It was the last unresolved House race from the Nov. 3 election, Politico reported.", "refs": ["65920e3de4"] },
+        { "text": "The state had certified Johnson's lead at 324 votes before the recount.", "refs": ["us-w12", "us-w13"] },
+        { "text": "The hand recount covered more than 325,000 ballots.", "refs": ["us-w14"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3bafbca91f", "note": "Frames it as a seat flip and notes the campaign's focus on Trump's economic policies." },
+        { "ref": "65920e3de4", "note": "Stresses the 260-seat total and calls the midterm result historic." },
+        { "ref": "3d992902ba", "note": "Calls the result a 'major upset'." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bb1e28973b", "takeaway": "AP via ABC: Johnson wins narrowly after a recount Finstad requested. Summary only.", "read_full": false },
+        { "ref": "2b1b3f9881", "takeaway": "AP: headline only, the seat flips after the recount.", "read_full": false },
+        { "ref": "3d992902ba", "takeaway": "CBS: projects Johnson the winner after a days-long recount. Summary only.", "read_full": false },
+        { "ref": "a675c70bf9", "takeaway": "NBC: the majority reaches 260; Johnson's background. Summary only.", "read_full": false },
+        { "ref": "65920e3de4", "takeaway": "Politico: the final race of the midterms. Summary only.", "read_full": false },
+        { "ref": "947c75a756", "takeaway": "NYT (paywalled summary): Democrats reach 260 seats.", "read_full": false },
+        { "ref": "3bafbca91f", "takeaway": "The Hill: Decision Desk HQ projection; campaign centered on Trump's economic policies. Summary only.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://gvwire.com/2026/12/01/jensen-huang-tells-lawmakers-nvidia-broke-no-laws/", "title": "Jensen Huang tells lawmakers Nvidia broke no laws", "outlet": "GV Wire" },
+    { "id": "us-w2", "url": "https://thenextweb.com/news/jensen-huang-congress-statement-alice-huang-megaspeed-export-controls", "title": "Jensen Huang tells Congress he gave Alice Huang no sensitive Nvidia data", "outlet": "The Next Web" },
+    { "id": "us-w3", "url": "https://www.army.mil/article/295989/army", "title": "Army Sets Execution Date for Convicted Murderer Nidal Hasan", "outlet": "U.S. Army" },
+    { "id": "us-w4", "url": "https://www.kold.com/2026/11/30/judge-pauses-nidal-hasans-execution-this-week-killing-13-fort-hood-texas-2009/?outputType=amp", "title": "Judge pauses Nidal Hasan's execution this week for killing 13 at Fort Hood in Texas in 2009", "outlet": "KOLD" },
+    { "id": "us-w5", "url": "https://sofrep.com/news/nidal-hasans-firing-squad-execution-halted-by-federal-judge-three-days-before-fort-hood-date/", "title": "Nidal Hasan's firing squad execution halted by federal judge three days before Fort Hood date", "outlet": "SOFREP" },
+    { "id": "us-w6", "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy", "title": "House sends sweeping energy permitting bill to Trump", "outlet": "Axios" },
+    { "id": "us-w7", "url": "https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk", "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk", "outlet": "NHPR" },
+    { "id": "us-w8", "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/", "title": "Anthropic research raises questions about security of post-quantum encryption", "outlet": "Nextgov" },
+    { "id": "us-w9", "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/01/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet", "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet", "outlet": "Associated Press via NY1" },
+    { "id": "us-w10", "url": "https://www.edweek.org/policy-politics/washington-state-sued-over-newly-approved-trans-student-athlete-ban/2026/11", "title": "Washington state sued over newly approved trans student athlete ban", "outlet": "Education Week" },
+    { "id": "us-w11", "url": "https://komonews.com/news/local/king-county-judge-asked-to-halt-initiative-638-girls-sports-rules-before-dec-3-start-rules-and-guidance-on-what-sports-will-be-affected-by-i638-washington-state-washingtons-equal-rights-amendment", "title": "King County judge asked to halt Initiative 638 girls' sports rules before Dec. 3 start", "outlet": "KOMO News" },
+    { "id": "us-w12", "url": "https://www.mprnews.org/story/2026/11/19/brad-finstad-requests-recount-in-1st-congressional-district-after-loss-to-jake-johnson", "title": "Brad Finstad requests recount in 1st Congressional District after loss to Jake Johnson", "outlet": "MPR News" },
+    { "id": "us-w13", "url": "https://www.fox9.com/news/mn-1st-congressional-district-race-results-certified-recount-lingers-nov-19-2026", "title": "MN 1st Congressional District race: Results certified, recount lingers", "outlet": "FOX 9" },
+    { "id": "us-w14", "url": "https://www.fox9.com/news/minnesota-recount-puts-325000-ballots-back-under-microscope", "title": "Minnesota recount puts 325,000 ballots back under the microscope", "outlet": "FOX 9" }
+  ]
+}

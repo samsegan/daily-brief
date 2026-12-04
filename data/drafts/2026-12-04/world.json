@@ -1,0 +1,330 @@
+{
+  "stories": [
+    {
+      "id": "sarov-nuclear-centre-fire",
+      "headline": "Five staff die in fire at Russia's main nuclear weapons research centre",
+      "region": "Europe",
+      "importance": 5,
+      "summary": "Five employees of the Russian Federal Nuclear Centre in Sarov died after a fire broke out on Thursday evening, Russian officials said on Friday. The centre and the emergencies ministry said radiation levels were normal and there was no threat to the public or the environment. Officials have not said what caused the incident.",
+      "why_it_matters": "Sarov is where Russia designs nuclear weapons, so any accident there raises questions about radiation and safety well beyond the site. So far the only information comes from Russian official statements, which say no nuclear material was involved.",
+      "background": "Sarov is a closed city in the Nizhny Novgorod region, east of Moscow, that houses the Russian Federal Nuclear Centre, a research institute run by the state nuclear corporation Rosatom. The Soviet Union's first atomic bomb was developed there, and access to the city is restricted. Because the site is secret, news about accidents usually comes only from short official statements. In 2019, five staff from the same centre died in an explosion during a rocket test in Russia's far north.",
+      "facts": [
+        { "text": "Five staff of the Russian Federal Nuclear Centre in Sarov, in the Nizhny Novgorod region, were killed in a fire, according to Russian officials.", "refs": ["677163f7c6", "c349708815", "8ef83af496"] },
+        { "text": "The incident happened on Thursday evening, and officials said radiation levels were normal and there was no threat to the public.", "refs": ["45013b1bdb", "d8ab81e99b"] },
+        { "text": "The research centre said the emergency occurred at an industrial site unrelated to the nuclear cycle.", "refs": ["4d3c6f7683"] },
+        { "text": "The fire reportedly broke out during routine work, and few other details have been released.", "refs": ["8ef83af496", "world-w2"] },
+        { "text": "Russian authorities said no fissile materials were affected.", "refs": ["232b5a0edb"] },
+        { "text": "The centre said the incident posed no threat to people or the environment.", "refs": ["world-w1", "677163f7c6"] },
+        { "text": "The Sarov facility developed the Soviet Union's first atomic bomb.", "refs": ["6a67300dcb"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c349708815", "note": "Stresses that the incident is 'unspecified' and that the site works on nuclear arms." },
+        { "ref": "677163f7c6", "note": "Calls it a fire at a 'research centre' and puts the official no-danger assurance in the subheading." },
+        { "ref": "232b5a0edb", "note": "Emphasizes the secrecy of the site and its weapons role." },
+        { "ref": "6a67300dcb", "note": "Describes the incident as 'unexplained', highlighting the lack of official detail." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "677163f7c6", "takeaway": "Summary only: death toll and the emergencies ministry's statement that there is no danger.", "read_full": false },
+        { "ref": "c349708815", "takeaway": "Headline only: five staff killed in an unspecified incident.", "read_full": false },
+        { "ref": "45013b1bdb", "takeaway": "Summary only (paywalled): Thursday evening timing, normal radiation, no threat to public.", "read_full": false },
+        { "ref": "8ef83af496", "takeaway": "Summary only: details scarce, incident reportedly during routine work.", "read_full": false },
+        { "ref": "4d3c6f7683", "takeaway": "Summary only: centre says the site was unrelated to the nuclear cycle.", "read_full": false },
+        { "ref": "d8ab81e99b", "takeaway": "Summary only: officials say radiation normal.", "read_full": false },
+        { "ref": "232b5a0edb", "takeaway": "Headline and summary only (paywalled): authorities say no fissile materials affected.", "read_full": false },
+        { "ref": "6a67300dcb", "takeaway": "Summary only: notes the site's history and the lack of an explanation.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "papua-riots-death-toll",
+      "headline": "Indonesian police say 62 killed in two days of riots in Papua",
+      "region": "Asia-Pacific",
+      "importance": 5,
+      "summary": "Riots that began in Indonesia's Papua region on Tuesday have killed at least 62 people and injured 69, national police said on Friday. Thousands of people have been driven from their homes. The violence followed the anniversary of Papua's 1961 independence declaration and an attack on a residence for Papuan students on another island.",
+      "why_it_matters": "This is one of the deadliest outbreaks of unrest in Papua in years, and it has displaced thousands of ordinary residents. It also shows how tensions over the region's status can spread quickly across Indonesia.",
+      "background": "Papua is the western half of the island of New Guinea and Indonesia's easternmost region. It declared independence from Dutch rule on December 1, 1961, but Indonesia took control soon afterwards, and a separatist movement has been active there since. December 1 is marked each year by independence supporters, often with protests. Many people from other parts of Indonesia have settled in Papua, and Papuan students live in cities across the country, so unrest can run in both directions.",
+      "facts": [
+        { "text": "At least 62 people have been killed in riots in the Papua region since Tuesday, a national police spokesperson said on Friday.", "refs": ["303dcbd48d", "57c2375891", "d245010343"] },
+        { "text": "Police said 69 people were injured.", "refs": ["57c2375891"] },
+        { "text": "Thousands of people have been displaced; police put the number at more than 11,000.", "refs": ["ce2ebe9f1b", "world-w3"] },
+        { "text": "The riots were triggered by an attack on a university residence for Papuan students in Kendari, on Sulawesi island, in which one student was killed and several were injured.", "refs": ["7606f0f2e6", "b37f19eb32"] },
+        { "text": "The unrest followed demonstrations marking the anniversary of Papua's 1961 declaration of independence, with mobs burning homes, shops and vehicles.", "refs": ["c16909f591"] },
+        { "text": "On Thursday the reported death toll was at least 38.", "refs": ["c16909f591"] },
+        { "text": "The Indonesian government said it would help return the bodies of victims to their home regions, according to the state news agency Antara.", "refs": ["world-w4"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The death toll",
+          "positions": [
+            { "claim": "At least 62 people were killed, according to national police.", "refs": ["303dcbd48d", "57c2375891"] },
+            { "claim": "The Hindu's headline puts the number killed at 64.", "refs": ["b37f19eb32"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "57c2375891", "note": "Ties the riots directly to the Papua independence movement." },
+        { "ref": "303dcbd48d", "note": "Sticks to the toll and its police source, with no cause in the headline." },
+        { "ref": "ce2ebe9f1b", "note": "Puts the displaced alongside the dead." },
+        { "ref": "7606f0f2e6", "note": "Summary leads with the attack on Papuan students as the trigger." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "303dcbd48d", "takeaway": "Headline only: 62 killed since Tuesday, per police.", "read_full": false },
+        { "ref": "57c2375891", "takeaway": "Summary only: 62 dead and 69 injured over two days, citing national police.", "read_full": false },
+        { "ref": "c16909f591", "takeaway": "Summary only: Thursday report of 38 dead, with mobs burning property after anniversary protests.", "read_full": false },
+        { "ref": "d245010343", "takeaway": "Summary only: carries the Reuters report of the police toll.", "read_full": false },
+        { "ref": "ce2ebe9f1b", "takeaway": "Summary only: adds that thousands were displaced and gives the historical context.", "read_full": false },
+        { "ref": "7606f0f2e6", "takeaway": "Summary only: names the Kendari attack on Papuan students as the trigger.", "read_full": false },
+        { "ref": "b37f19eb32", "takeaway": "Summary only: headline gives 64 dead; describes the Kendari attack and spread of violence.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "kyiv-daytime-strikes",
+      "headline": "Russian strike on Kyiv shopping centre kills four on third day of daytime attacks",
+      "region": "Europe",
+      "importance": 4,
+      "summary": "A Russian strike hit a shopping centre in Kyiv on Thursday, killing four people, on the third consecutive day of daytime attacks on the Ukrainian capital. At least 33 civilians have been killed across the three days, and the city's opera house was damaged in a strike that killed an 80-year-old musician. Separately, US Secretary of State Marco Rubio told NATO counterparts that Russia has not been serious about negotiating an end to the war, according to people familiar with the matter cited by Reuters.",
+      "why_it_matters": "Daytime strikes on a capital city hit people at work, in shops and on the street, and this week's toll is high. Rubio's reported remarks suggest a negotiated end to the war is not close.",
+      "background": "Russia launched a full-scale invasion of Ukraine in February 2022, and the war is now in its fifth year. Russia regularly attacks Ukrainian cities with missiles and drones, mostly at night; this week's attacks on Kyiv came during the day. The United States has been leading efforts to broker a peace deal, with envoys Steve Witkoff and Jared Kushner involved in talks. European governments are supplying Ukraine with air defence systems.",
+      "facts": [
+        { "text": "A Russian strike on a shopping centre in Kyiv on Thursday killed four people.", "refs": ["8bd450ed13", "0658aacbc4", "world-w5"] },
+        { "text": "It was the third straight day of daytime strikes, and attacks over the three days killed at least 33 civilians.", "refs": ["0658aacbc4"] },
+        { "text": "A Russian attack damaged Kyiv's opera house and killed an 80-year-old musician who had long worked there; staff were clearing debris on Thursday.", "refs": ["44b448076a", "10e3241ae3"] },
+        { "text": "The BBC reported that the volume of drones and missiles overwhelmed Kyiv's air defences.", "refs": ["7dac2d359b"] },
+        { "text": "Rubio told NATO foreign ministers on Wednesday that Russia has not been serious about negotiating a settlement, according to four people familiar with the matter.", "refs": ["f3aa503348", "ad27af48a2", "7821e5841e"] },
+        { "text": "Rubio said the US would continue to take part in negotiations, the Kyiv Independent reported.", "refs": ["dca7ea92ff"] },
+        { "text": "The EU announced 1.8 billion euros for SAMP/T air defence missiles for Ukraine, the Kyiv Independent reported.", "refs": ["f7dc64214f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8bd450ed13", "note": "Leads with the mall deaths and places them in a run of attacks." },
+        { "ref": "10e3241ae3", "note": "Focuses on the opera house and one victim rather than the overall toll." },
+        { "ref": "7dac2d359b", "note": "Emphasizes that air defences were overwhelmed and the disruption in the city." },
+        { "ref": "2935d69ce5", "note": "A right-leaning outlet frames Rubio's NATO remarks as openness to deeper NATO involvement, not as a judgment on Russia." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8bd450ed13", "takeaway": "Headline only: four killed at a Kyiv shopping mall after days of attacks.", "read_full": false },
+        { "ref": "0658aacbc4", "takeaway": "Summary only: third day of daytime strikes, at least 33 civilians killed in three days.", "read_full": false },
+        { "ref": "44b448076a", "takeaway": "Summary only: opera house damage and the death of an 80-year-old musician.", "read_full": false },
+        { "ref": "10e3241ae3", "takeaway": "Headline only: AP report on opera house staff clearing debris.", "read_full": false },
+        { "ref": "7dac2d359b", "takeaway": "Summary only: says air defences were overwhelmed.", "read_full": false },
+        { "ref": "f3aa503348", "takeaway": "Summary only: carries the Reuters report on Rubio's remarks to NATO counterparts.", "read_full": false },
+        { "ref": "ad27af48a2", "takeaway": "Headline only: Rubio says Russia not serious about a peace deal, per sources.", "read_full": false },
+        { "ref": "7821e5841e", "takeaway": "Headline and summary only (paywalled): contrasts Rubio's view with that of Trump's envoys.", "read_full": false },
+        { "ref": "dca7ea92ff", "takeaway": "Summary only: relays the WSJ report and Rubio's commitment to keep negotiating.", "read_full": false },
+        { "ref": "f7dc64214f", "takeaway": "Summary only: EU funding for SAMP/T air defence.", "read_full": false },
+        { "ref": "2935d69ce5", "takeaway": "Headline only: frames Rubio's remarks around NATO involvement.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "syrian-officers-killed-saudi-base",
+      "headline": "Syria's navy commander and three other officers killed at Saudi military base",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Four Syrian military officers, including the commander of the navy, were killed on Thursday at a military base in Saudi Arabia. Syrian officials told news agencies they died in a strike by Yemen's Houthi movement, which said it had attacked two Saudi bases. Saudi Arabia's defence ministry said a joint committee would investigate the cause.",
+      "why_it_matters": "The deaths show the fighting between Saudi Arabia and the Houthis is drawing in other countries in the region. A wider war around the Red Sea and the Gulf can affect shipping, energy prices and regional security.",
+      "background": "The Houthis are an Iran-backed armed movement that controls much of Yemen, on Saudi Arabia's southern border. Saudi Arabia fought them for years from 2015, and fighting has escalated again this year, including Houthi missile and drone attacks on Saudi territory. Saudi Arabia has been asking other countries for military support. Syria, under the government that replaced Bashar al-Assad, has grown closer to Saudi Arabia, and reports since October have said Damascus was weighing a deployment, which Syrian officials at one point denied.",
+      "facts": [
+        { "text": "Four Syrian military officers, including the navy commander, were killed on Thursday at a Saudi military base, officials told the Associated Press.", "refs": ["28071d8c23", "f4972659fc", "440f7f75a7"] },
+        { "text": "Syrian officials told Reuters the officers were killed in a Houthi strike while deployed on a mission in Saudi Arabia.", "refs": ["6b728ee899", "79e6a29c5f"] },
+        { "text": "The Houthis said they attacked two Saudi bases.", "refs": ["79e6a29c5f"] },
+        { "text": "The Saudi Defence Ministry said a joint investigation committee had been formed to establish the cause of the incident.", "refs": ["86d0f11ddf"] },
+        { "text": "Saudi Arabia has been trying to rally other countries to back its fight against the Houthis.", "refs": ["5ea51306b4", "world-w9"] },
+        { "text": "Syria has been considering whether to send troops to help Saudi Arabia, the New York Times reported.", "refs": ["a1f0d90f27", "world-w7"] },
+        { "text": "Syria earlier denied having plans to send troops to Yemen.", "refs": ["world-w8"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How the officers died",
+          "positions": [
+            { "claim": "They were killed in a Houthi strike on the base, according to Syrian officials who spoke to Reuters and AP.", "refs": ["6b728ee899", "28071d8c23"] },
+            { "claim": "Syria said the navy chief was killed during a Saudi exercise, the BBC reported; the New York Times described the deaths as occurring in an incident during a training exercise.", "refs": ["79e6a29c5f", "a1f0d90f27"] },
+            { "claim": "Saudi Arabia has not given a cause and said a joint committee is investigating.", "refs": ["86d0f11ddf"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "28071d8c23", "note": "States a Houthi attack as the cause, attributed to officials." },
+        { "ref": "5ea51306b4", "note": "Calls it an 'incident' and does not name the Houthis in the headline." },
+        { "ref": "79e6a29c5f", "note": "Sets Syria's account of an exercise beside the Houthi claim of an attack." },
+        { "ref": "e8ad1f78b3", "note": "Emphasizes the seniority of the officers and that they were deployed to Saudi Arabia." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "28071d8c23", "takeaway": "Headline only: AP report naming the navy commander among four dead in a Houthi attack.", "read_full": false },
+        { "ref": "f4972659fc", "takeaway": "Summary only: carries the AP account, citing officials.", "read_full": false },
+        { "ref": "440f7f75a7", "takeaway": "Summary only: AP wire copy, four officers killed Thursday.", "read_full": false },
+        { "ref": "6b728ee899", "takeaway": "Headline only: Syrian officials say a Houthi strike killed officers on a Saudi mission.", "read_full": false },
+        { "ref": "79e6a29c5f", "takeaway": "Summary only: Syria says exercise, Houthis claim attacks on two bases.", "read_full": false },
+        { "ref": "86d0f11ddf", "takeaway": "Summary only: reports the Saudi joint investigation committee.", "read_full": false },
+        { "ref": "5ea51306b4", "takeaway": "Headline and summary only (paywalled): 'incident' at a base as Saudi Arabia seeks allies.", "read_full": false },
+        { "ref": "a1f0d90f27", "takeaway": "Headline and summary only (paywalled): deaths during a training exercise as Syria weighs sending troops.", "read_full": false },
+        { "ref": "e8ad1f78b3", "takeaway": "Headline only: senior officers killed by a Houthi strike, per Syrian officials.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "israel-eisenkot-coalition",
+      "headline": "Eisenkot's bid to replace Netanyahu back on track after allied lawmakers defy Bennett",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Gadi Eisenkot's effort to form a new Israeli government recovered on Thursday after lawmakers from Naftali Bennett's party broke with Bennett's refusal to join a minority coalition that depends on Arab-led parties. Eisenkot has until Sunday, December 6, to present a government. His talks now also turn on an ultra-Orthodox party, according to AP and the New York Times.",
+      "why_it_matters": "If Eisenkot succeeds, Benjamin Netanyahu would leave office, changing who makes Israel's decisions on Gaza, security and relations with its neighbours. If he fails, Netanyahu could get the chance to stay.",
+      "background": "Benjamin Netanyahu is Israel's longest-serving prime minister and is now serving as caretaker prime minister. Gadi Eisenkot, a former military chief of staff, was given the mandate to form a government and signed coalition deals with several parties, including Naftali Bennett's Together party and Yair Lapid's party. His bloc is short of a majority in the 120-seat parliament, so he plans a minority government that needs Arab-led parties, including the Joint List, to vote for it or abstain. If he misses the deadline, the president can extend it or hand the mandate to someone else.",
+      "facts": [
+        { "text": "A day after signing a coalition deal, Bennett said he would not be part of a minority government that relies on the Joint List to take and keep power; his Together party holds 12 seats, a quarter of Eisenkot's coalition.", "refs": ["18f6d47f96"] },
+        { "text": "A group of lawmakers allied with Bennett broke with his position, putting Eisenkot's bid back on track on Thursday; Bloomberg put the number at six.", "refs": ["d0b728577d", "219b4527ed", "915c382b0d", "160892d4d3"] },
+        { "text": "Eisenkot has promised to present a government before a December 6 deadline, and has sought a confidence vote in parliament within days.", "refs": ["cd1c24209c", "658090f60a"] },
+        { "text": "The coalition talks hinge on two ultra-Orthodox rabbis ahead of Sunday's deadline, AP reported.", "refs": ["5435017c9c", "38bac0c6b2"] },
+        { "text": "Eisenkot reached coalition deals with Bennett and Lapid earlier in the week.", "refs": ["world-w10", "18f6d47f96"] },
+        { "text": "If Eisenkot misses the deadline, President Isaac Herzog could grant an extension or give another candidate the chance, The National reported.", "refs": ["world-w11"] },
+        { "text": "The Times of Israel reported that Lapid and Eisenkot were said to have known for days that Bennett was seeking to block the coalition.", "refs": ["33b8a34417"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "b1e0281e09", "note": "Earlier headline presents the plan as 'derailed' by a 'betrayal'." },
+        { "ref": "d0b728577d", "note": "Calls Bennett's move a 'brief snag' and stresses the bid is back on track." },
+        { "ref": "230b40c4d3", "note": "Frames the story as an effort to 'oust Netanyahu' getting past hurdles." },
+        { "ref": "5435017c9c", "note": "Shifts attention to the ultra-Orthodox rabbis as the deciding factor." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "18f6d47f96", "takeaway": "Summary only: Bennett's new demand and his party's 12 seats.", "read_full": false },
+        { "ref": "cd1c24209c", "takeaway": "Summary only: Bennett's lawmakers enter talks; December 6 deadline; Netanyahu as caretaker.", "read_full": false },
+        { "ref": "d0b728577d", "takeaway": "Headline only: bid back on track after a brief coalition snag.", "read_full": false },
+        { "ref": "658090f60a", "takeaway": "Summary only: minority coalition deals and a confidence vote sought within days.", "read_full": false },
+        { "ref": "219b4527ed", "takeaway": "Summary only: allied lawmakers broke with their leader over reliance on Arab factions.", "read_full": false },
+        { "ref": "915c382b0d", "takeaway": "Summary only (paywalled): six Bennett-aligned lawmakers broke ranks.", "read_full": false },
+        { "ref": "160892d4d3", "takeaway": "Headline and summary only (paywalled): a mutiny in Bennett's party put talks back on track.", "read_full": false },
+        { "ref": "5435017c9c", "takeaway": "Headline only: talks hinge on two ultra-Orthodox rabbis before Sunday.", "read_full": false },
+        { "ref": "38bac0c6b2", "takeaway": "Headline and summary only (paywalled): a deal with an ultra-Orthodox party may be decisive.", "read_full": false },
+        { "ref": "33b8a34417", "takeaway": "Headline only: allies reportedly knew of Bennett's move for days.", "read_full": false },
+        { "ref": "b1e0281e09", "takeaway": "Headline only (paywalled): describes the plan as derailed.", "read_full": false },
+        { "ref": "230b40c4d3", "takeaway": "Summary only: Bennett's twist threatened the effort before it moved past the hurdle.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "venezuela-gonzalez-returns",
+      "headline": "Edmundo González returns to Venezuela after more than two years in exile",
+      "region": "Americas",
+      "importance": 3,
+      "summary": "Edmundo González, widely recognized as the winner of Venezuela's 2024 presidential election, flew back to Venezuela from Spain on Thursday. Supporters met him chanting \"Elections now!\" He returns to a country where Nicolás Maduro is no longer in power and no date has been set for a new election.",
+      "why_it_matters": "González's return puts the main opposition figures back inside Venezuela and adds pressure for an election date. For Venezuelans, including millions who left the country, it is a test of whether opponents of the old government can now operate freely.",
+      "background": "González, a retired diplomat, ran for president in July 2024 as the opposition's candidate after its most popular leader, María Corina Machado, was barred. Electoral authorities declared Nicolás Maduro the winner, but the opposition published tallies it said showed González won, and many governments recognized him. He left for Spain in September 2024 to avoid arrest. Maduro has since left power and Venezuela is in a political transition; Machado returned to the country in October.",
+      "facts": [
+        { "text": "González arrived on Thursday at an airport outside Caracas on a flight from Spain, where he went into exile in September 2024.", "refs": ["c84eb7be57", "8af701cf0f", "c30560a8d1"] },
+        { "text": "He left Venezuela more than two years ago to avoid arrest.", "refs": ["a46ebe4b59"] },
+        { "text": "Supporters welcomed him with chants of \"Elections now!\"; no election date has been set.", "refs": ["c9c6d8915d"] },
+        { "text": "Many see him as the rightful winner of the disputed 2024 election, which Maduro claimed.", "refs": ["008f234d12", "2643a66f87"] },
+        { "text": "His return follows that of his ally María Corina Machado, who came back from exile in October.", "refs": ["8a7f8ac5a0", "world-w12"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "a46ebe4b59", "note": "Calls him 'Venezuela's election winner' without qualification." },
+        { "ref": "c30560a8d1", "note": "Describes him only as a 'former opposition presidential candidate'." },
+        { "ref": "008f234d12", "note": "Uses 'exiled opposition leader' and puts the election claim in the subheading." },
+        { "ref": "c9c6d8915d", "note": "Stresses the length of exile and the supporters' demand for elections." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c84eb7be57", "takeaway": "Summary only: arrival near Caracas from Spain; exile since September 2024.", "read_full": false },
+        { "ref": "8af701cf0f", "takeaway": "Headline only: AP report of his return from exile.", "read_full": false },
+        { "ref": "c30560a8d1", "takeaway": "Headline only: former opposition candidate returns.", "read_full": false },
+        { "ref": "a46ebe4b59", "takeaway": "Summary only: he left to avoid arrest more than two years ago.", "read_full": false },
+        { "ref": "c9c6d8915d", "takeaway": "Summary only: supporters chant for elections; Maduro gone, no vote scheduled.", "read_full": false },
+        { "ref": "008f234d12", "takeaway": "Summary only: seen by many as the rightful 2024 winner.", "read_full": false },
+        { "ref": "2643a66f87", "takeaway": "Summary only: a hero's welcome amid a political transition.", "read_full": false },
+        { "ref": "8a7f8ac5a0", "takeaway": "Headline and summary only (paywalled): notes Machado returned first.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ethiopia-presidential-system",
+      "headline": "Ethiopian lawmakers approve constitutional change that would make Abiy president",
+      "region": "Africa",
+      "importance": 3,
+      "summary": "Ethiopia's two houses of parliament approved a constitutional amendment on Thursday that replaces the country's parliamentary system with a presidential one. Under the changes, Prime Minister Abiy Ahmed would be sworn in as president next April for a six-year term and could seek re-election once. Ethiopian outlet Addis Standard reported that the validity and inclusiveness of the process have been questioned.",
+      "why_it_matters": "The change concentrates executive power in one office in Africa's second most populous country, and could keep Abiy in charge into the late 2030s. It affects how more than 100 million people are governed and how regions such as Tigray are represented.",
+      "background": "Abiy Ahmed has been Ethiopia's prime minister since 2018 and won the Nobel Peace Prize in 2019 for making peace with Eritrea. A war in the northern Tigray region from 2020 to 2022 killed large numbers of people and left lasting tensions. Ethiopia currently has a parliamentary system in which the prime minister holds power and the president is ceremonial. A national dialogue backed the idea of an executive presidency in August, and critics have described it as a way for Abiy to consolidate power.",
+      "facts": [
+        { "text": "Ethiopian lawmakers approved constitutional changes replacing the parliamentary system with a presidential one, under which Prime Minister Abiy Ahmed will become president.", "refs": ["81298c465c", "cf67140782", "6ac825af04"] },
+        { "text": "Under the changes, Abiy would be sworn in next April for a six-year term and could stand for re-election once.", "refs": ["5256a530d3"] },
+        { "text": "The House of Peoples' Representatives and the House of Federation approved the amendment at a special joint session on Thursday.", "refs": ["ae41959860"] },
+        { "text": "Addis Standard reported that the process's constitutional validity and inclusiveness have been questioned, after the Council of Constitutional Inquiry interpreted the rules in a way that excluded Tigray.", "refs": ["ae41959860"] },
+        { "text": "A national dialogue endorsed an executive presidency in August, prompting concerns from critics about a concentration of power.", "refs": ["world-w14"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "81298c465c", "note": "Presents Abiy becoming president as the direct outcome of the changes." },
+        { "ref": "5256a530d3", "note": "Says Ethiopia 'backs plans', focusing on the term and re-election rules." },
+        { "ref": "ae41959860", "note": "Foregrounds the exclusion of Tigray and questions about the procedure." },
+        { "ref": "cf67140782", "note": "Describes the vote in procedural terms as a change of system." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "81298c465c", "takeaway": "Headline only: Abiy to become president after constitutional changes.", "read_full": false },
+        { "ref": "5256a530d3", "takeaway": "Summary only: April swearing-in, six-year term, one re-election.", "read_full": false },
+        { "ref": "6ac825af04", "takeaway": "Headline only: AP report on lawmakers' approval.", "read_full": false },
+        { "ref": "cf67140782", "takeaway": "Summary only: parliamentary system replaced by a presidential one.", "read_full": false },
+        { "ref": "ae41959860", "takeaway": "Summary only: joint session vote, with validity and Tigray's exclusion questioned.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "canada-carney-climate-target",
+      "headline": "Carney says Canada will miss its 2030 emissions target and unveils investment-led climate plan",
+      "region": "Americas",
+      "importance": 3,
+      "summary": "Canadian Prime Minister Mark Carney said on Thursday that Canada will miss the emissions target set under his predecessor, Justin Trudeau. He presented a climate plan built on investment and incentives rather than bans and regulations. Hours later, the House of Commons passed his bill to speed up approval of major projects such as pipelines.",
+      "why_it_matters": "Canada is one of the world's largest oil and gas producers, so its choices affect global emissions as well as energy jobs and prices at home. The shift means fewer rules on industry and more public money for energy projects.",
+      "background": "Under Justin Trudeau, Canada pledged to cut greenhouse gas emissions by 40 to 45 percent below 2005 levels by 2030. Mark Carney, a former central banker and UN climate finance envoy, became prime minister in 2025 and has said he wants to make Canada an energy superpower. His government has removed or loosened several Trudeau-era climate measures while promoting large energy and infrastructure projects. Independent analyses and the government's own projections had already indicated the 2030 target would be missed.",
+      "facts": [
+        { "text": "Carney said on Thursday that Canada will miss the climate targets set by his predecessor, Justin Trudeau.", "refs": ["1017faf043", "c3d758200f", "2aa26ac7f2", "world-w15"] },
+        { "text": "His new climate plan puts investment and incentives ahead of bans and regulations.", "refs": ["ef90185495", "1017faf043", "6ea7d841ee"] },
+        { "text": "Hours later, the House of Commons passed Bill C-39, which fast-tracks approvals for major projects such as pipelines.", "refs": ["ef90185495", "c87da565e9", "a29e51161d"] },
+        { "text": "Carney said the certainties behind the previous climate plan are now \"long gone\", the Guardian reported.", "refs": ["a29e51161d"] },
+        { "text": "Carney said the previous climate goals do not meet the current challenges facing Canada, the BBC reported.", "refs": ["c87da565e9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "2aa26ac7f2", "note": "Says Carney 'concedes' a miss and 'shifts' approach." },
+        { "ref": "bdc87d1227", "note": "A right-leaning outlet says he 'abandons' the targets outright." },
+        { "ref": "6ea7d841ee", "note": "Leads with the new plan's clean-energy incentives, not the missed target." },
+        { "ref": "c3d758200f", "note": "Sets the missed goals against worsening climate change." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "1017faf043", "takeaway": "Summary only: AP wire on the missed targets and investment-over-regulation strategy.", "read_full": false },
+        { "ref": "2aa26ac7f2", "takeaway": "Headline only: AP report that Carney concedes the target will be missed.", "read_full": false },
+        { "ref": "c3d758200f", "takeaway": "Headline only: Canada will miss environmental goals as climate change worsens.", "read_full": false },
+        { "ref": "ef90185495", "takeaway": "Summary only (paywalled): the plan and the Commons vote on the major projects bill.", "read_full": false },
+        { "ref": "6ea7d841ee", "takeaway": "Headline and summary only (paywalled): plan centres on clean-energy incentives, a departure from Trudeau.", "read_full": false },
+        { "ref": "c87da565e9", "takeaway": "Summary only: says Carney abandons the 2030 target as Bill C-39 clears a key vote.", "read_full": false },
+        { "ref": "a29e51161d", "takeaway": "Summary only: 'ditches' the target; quotes Carney on certainties being 'long gone'.", "read_full": false },
+        { "ref": "bdc87d1227", "takeaway": "Headline only (paywalled): says Carney abandons Canada's climate targets.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "world-w1", "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre", "title": "Fire at Russian nuclear research centre kills five, no wider risk reported", "outlet": "Al Jazeera" },
+    { "id": "world-w2", "url": "https://www.turkiyetoday.com/world/russias-top-nuclear-weapons-research-center-reports-serious-incident-3233805", "title": "'Serious incident' at Russia's nuclear weapons research center leaves 5 dead", "outlet": "Türkiye Today" },
+    { "id": "world-w3", "url": "https://www.malaymail.com/news/world/2026/12/04/indonesia-papua-riots-leave-62-dead-more-than-11000-displaced-police-say/245925", "title": "Indonesia Papua riots leave 62 dead, more than 11,000 displaced, police say", "outlet": "Malay Mail" },
+    { "id": "world-w4", "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62", "title": "Govt to help repatriate Papua unrest victims as death toll hits 62", "outlet": "ANTARA News" },
+    { "id": "world-w5", "url": "https://www.irishtimes.com/world/europe/2026/12/03/at-least-25-killed-and-opera-house-germany-embassy-damaged-as-russia-pounds-ukraine/", "title": "Four killed in Kyiv shopping area as daytime Russian attacks on Ukraine continue", "outlet": "The Irish Times" },
+    { "id": "world-w7", "url": "https://www.axios.com/2026/10/07/saudi-arabia-syria-houthis-yemen-troops", "title": "Syria considering sending troops to Yemen to fight Houthis", "outlet": "Axios" },
+    { "id": "world-w8", "url": "https://www.newarab.com/news/syria-denies-plans-send-troops-yemen", "title": "Syria denies plans to send troops to Yemen", "outlet": "The New Arab" },
+    { "id": "world-w9", "url": "https://abcnews.com/International/wireStory/saudi-arabia-turns-syria-fighting-houthis-escalates-137956922", "title": "Saudi Arabia turns to Syria for help as fighting with Houthis escalates", "outlet": "ABC News (AP)" },
+    { "id": "world-w10", "url": "https://aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid", "title": "Israel's Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid", "outlet": "Al Jazeera" },
+    { "id": "world-w11", "url": "https://www.thenationalnews.com/news/mena/2026/12/01/eisenkot-edges-closer-to-new-israeli-government/", "title": "Eisenkot edges closer to new Israeli government", "outlet": "The National" },
+    { "id": "world-w12", "url": "https://www.aljazeera.com/news/2026/10/25/venezuelas-opposition-leader-maria-corina-machado-returns-from-exile", "title": "Venezuela's opposition leader Maria Corina Machado returns from exile", "outlet": "Al Jazeera" },
+    { "id": "world-w14", "url": "https://africanews.com/2026/08/31/ethiopia-backs-executive-presidency-plan-raising-fears-of-power-grab", "title": "Ethiopia backs executive presidency plan, raising fears of power grab", "outlet": "Africanews" },
+    { "id": "world-w15", "url": "https://www.ctvnews.ca/politics/article/carney-concedes-emissions-targets-will-not-be-met-touts-new-energy-plan/", "title": "Carney concedes emissions targets will not be met, touts new energy plan", "outlet": "CTV News" }
+  ]
+}

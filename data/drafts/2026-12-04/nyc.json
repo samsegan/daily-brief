@@ -1,0 +1,216 @@
+{
+  "stories": [
+    {
+      "id": "council-ebike-ban",
+      "headline": "City Council votes to ban the fastest e-bikes as delivery workers protest",
+      "region": "City Council",
+      "importance": 5,
+      "summary": "The City Council on Thursday passed six bills regulating e-bikes and mopeds, including a ban on the fastest class of e-bike now legal on city streets and a requirement that delivery apps verify their moped riders use registered vehicles. Delivery workers protested the vote. The bills now go to Mayor Zohran Mamdani, and the Council may take up 17 more e-bike bills next year.",
+      "why_it_matters": "The rules change what tens of thousands of delivery workers can ride to earn a living and are aimed at crashes and fires that affect anyone who walks or bikes in the city.",
+      "background": "E-bikes and mopeds have multiplied on city streets with the growth of app-based food delivery, and most delivery workers rely on them. New York sorts e-bikes into classes by top speed; the fastest legal class, Class 3, can reach 25 mph. Council members introduced nearly two dozen bills this year in response to complaints about crashes and battery fires. Streetsblog reported in November that the package was delayed after the Democratic Socialists of America raised concerns about protections for workers. Workers' groups, including Los Deliveristas Unidos, have argued the package puts the cost of switching bikes on riders.",
+      "facts": [
+        { "text": "The Council approved six e-bike and moped bills on Thursday, out of nearly two dozen that members have introduced.", "refs": ["bcdae9a093", "3211c84f0c"] },
+        { "text": "One measure bans the fastest e-bikes currently legal on city streets.", "refs": ["338d7e748a", "05093b577d", "882d896004"] },
+        { "text": "Another measure requires app companies to verify that delivery workers riding mopeds are using registered vehicles.", "refs": ["338d7e748a"] },
+        { "text": "Delivery workers protested the vote.", "refs": ["338d7e748a", "ae70a3bcb4"] },
+        { "text": "The package includes a buyback or trade-in program for the banned bikes.", "refs": ["a40cd76874"] },
+        { "text": "Nineteen people have died in crashes involving e-bikes in the city so far this year, the BBC reported.", "refs": ["882d896004"] },
+        { "text": "Seventeen more e-bike bills may be taken up next year.", "refs": ["3211c84f0c"] },
+        { "text": "Local TV reports said the ban covers both the sale and, after a transition period, the operation of Class 3 e-bikes.", "refs": ["nyc-w1", "nyc-w2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether workers get enough time to switch bikes",
+          "positions": [
+            { "claim": "A delivery workers' group said before the vote that the transition period is too short.", "refs": ["nyc-w3"] },
+            { "claim": "Sponsor Crystal Hudson said in November that the bills work together and that the delay before the riding ban takes effect gives workers time to change vehicles.", "refs": ["nyc-w4"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "05093b577d", "note": "Ties the ban to rising fears about street safety." },
+        { "ref": "ae70a3bcb4", "note": "Calls the bikes 'illegally fast' and puts the delivery workers' protest in the headline." },
+        { "ref": "a40cd76874", "note": "Pairs the ban with the buyback offer and does not mention the protest." },
+        { "ref": "3211c84f0c", "note": "Treats the vote as the Council answering a common complaint from residents." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bcdae9a093", "takeaway": "Headline and summary only (paywalled): six of nearly two dozen bills approved.", "read_full": false },
+        { "ref": "a40cd76874", "takeaway": "Headline only: ban plus buybacks.", "read_full": false },
+        { "ref": "05093b577d", "takeaway": "Summary only: links the ban to crashes and fires.", "read_full": false },
+        { "ref": "ae70a3bcb4", "takeaway": "Headline only: the vote happened as delivery workers protested.", "read_full": false },
+        { "ref": "3211c84f0c", "takeaway": "Summary only: six bills passed, 17 more possible next year.", "read_full": false },
+        { "ref": "338d7e748a", "takeaway": "Summary only: details the ban and the moped verification rule, and the workers' opposition.", "read_full": false },
+        { "ref": "882d896004", "takeaway": "Summary only: international framing around the 19 deaths this year.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "schools-midyear-cuts",
+      "headline": "Schools chancellor says mid-year budget cuts are under discussion",
+      "region": "Schools",
+      "importance": 4,
+      "summary": "Schools Chancellor Kamar Samuels acknowledged Thursday that the city is discussing mid-year budget cuts for public schools. He and Mayor Zohran Mamdani said no decision has been made, and Samuels met with Council Speaker Julie Menin. Samuels is also preparing to release a broader education plan.",
+      "why_it_matters": "A cut in the middle of the school year would land on school budgets that principals have already spent against, which can mean losing programs or staff hours that families count on.",
+      "background": "City schools are funded largely by enrollment, and enrollment has been falling. Since the pandemic, the city has mostly followed a 'hold harmless' practice of not clawing back money mid-year from schools that enroll fewer students than projected. Chalkbeat reported in June that school budgets would not be cut for this school year despite enrollment declines, and in March that the Education Department had trimmed $58 million under a mayoral savings order. Samuels is Mamdani's chancellor and is finishing his first year in the job. The City Council, led by Speaker Menin, negotiates the city budget with the mayor.",
+      "facts": [
+        { "text": "Samuels said mid-year budget cuts for schools are under discussion.", "refs": ["8b33d1a87f", "b6a42635fe"] },
+        { "text": "Samuels and Mamdani said no decision has been made.", "refs": ["b6a42635fe"] },
+        { "text": "Samuels met with Council Speaker Menin.", "refs": ["b6a42635fe"] },
+        { "text": "Samuels is set to announce an education plan after what Gothamist described as a challenging first year.", "refs": ["0a52b99af5"] },
+        { "text": "Chalkbeat reported in June that school budgets would be held steady for this school year despite falling enrollment.", "refs": ["nyc-w5"] },
+        { "text": "The Education Department cut $58 million earlier this year to comply with a mayoral savings order, Chalkbeat reported in March.", "refs": ["nyc-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8b33d1a87f", "note": "Says the chancellor 'admits' cuts are possible, presenting it as a concession." },
+        { "ref": "b6a42635fe", "note": "Says cuts are 'under discussion' and adds the meeting with the Council speaker." },
+        { "ref": "0a52b99af5", "note": "Looks ahead to the education plan and asks whether it will satisfy critics; the budget is not in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8b33d1a87f", "takeaway": "Headline only: chancellor acknowledges possible mid-year cuts.", "read_full": false },
+        { "ref": "b6a42635fe", "takeaway": "Summary only: no decision yet, per the chancellor and mayor; Menin meeting.", "read_full": false },
+        { "ref": "0a52b99af5", "takeaway": "Summary only: previews the chancellor's education plan as a reset.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "subway-debris-delays",
+      "headline": "Track debris trips train brakes, snarling subway service for hours",
+      "region": "Transit",
+      "importance": 3,
+      "summary": "Subway service across Manhattan was delayed or suspended for hours on Thursday after several trains struck debris on the tracks and their emergency brakes activated, according to the MTA. The trouble began during the morning rush near 135th Street on the A, B, C and D lines and spread to other lines. The MTA said it was investigating how the debris got there.",
+      "why_it_matters": "A single incident uptown stalled commutes on several lines well into the afternoon, and the cause has not been explained.",
+      "background": "The A, B, C and D lines share tracks along Central Park West and into Harlem, so a blockage there affects four lines at once. Subway trains have a safety device that automatically applies the emergency brakes when something on the track strikes it. When several trains stop this way, crews must inspect each one before it can move, and other lines are rerouted around the blockage. The MTA, a state authority, runs the subway.",
+      "facts": [
+        { "text": "The MTA said the emergency brakes on several trains were tripped after the trains struck debris on the tracks.", "refs": ["1b62c681dd", "f267fb5396"] },
+        { "text": "Service on the A, B, C and D lines was suspended on the Upper West Side on Thursday morning.", "refs": ["47e35baa55"] },
+        { "text": "The MTA said it was investigating an incident at 135th Street.", "refs": ["1b62c681dd"] },
+        { "text": "Delays began during the morning rush and stretched into the afternoon.", "refs": ["f267fb5396"] },
+        { "text": "Other subway lines were also disrupted as the MTA worked to restore service.", "refs": ["1b62c681dd", "nyc-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "1b62c681dd", "note": "Calls the day an 'MTA meltdown'." },
+        { "ref": "f267fb5396", "note": "Names the cause, track debris, and the summary asks why it happened." },
+        { "ref": "47e35baa55", "note": "Service-alert style: which lines and where." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "47e35baa55", "takeaway": "Headline only: A, B, C and D suspended on the Upper West Side.", "read_full": false },
+        { "ref": "1b62c681dd", "takeaway": "Summary only: MTA's account of debris and tripped brakes, with the 135th Street investigation.", "read_full": false },
+        { "ref": "f267fb5396", "takeaway": "Headline and summary only (paywalled): delays from rush hour into the afternoon.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "basement-apartment-rules",
+      "headline": "Mamdani administration proposes revised rules to legalize basement apartments",
+      "region": "Housing",
+      "importance": 3,
+      "summary": "Mayor Zohran Mamdani on Thursday announced revised Department of Buildings rules meant to make it easier for homeowners to legalize existing basement and cellar apartments. The proposal reworks a plan from the Adams administration that had stalled. The rules are proposed, not final.",
+      "why_it_matters": "Thousands of New Yorkers live in basement units that are illegal and often unsafe; a workable path to legalization affects their safety and whether they can stay, and whether owners can come forward without being penalized.",
+      "background": "Many New Yorkers rent basement and cellar apartments that do not meet the building code, which leaves tenants without protections and owners exposed to fines. The danger drew attention in 2021, when people drowned in basement units during flooding from the remnants of Hurricane Ida. The state later authorized the city to run a legalization pilot in certain neighborhoods, and the Adams administration published proposed rules in late 2025. Housing groups said those rules were too burdensome for homeowners. The Department of Buildings writes and enforces the rules.",
+      "facts": [
+        { "text": "The Mamdani administration announced revised proposed Department of Buildings rules for legalizing basement and cellar apartments on Thursday.", "refs": ["323bbc1876", "d194a5b298", "nyc-w8"] },
+        { "text": "The proposal revises an Adams-era plan that had stalled.", "refs": ["d194a5b298", "323bbc1876"] },
+        { "text": "THE CITY reported that building officials want homeowners to be able to come forward without fear of being punished later.", "refs": ["d194a5b298"] },
+        { "text": "The mayor's office said the plan is meant to make basement apartments safer and protect residents from displacement.", "refs": ["nyc-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d194a5b298", "note": "Describes a 'revamp' of rules for 'illegal units', focusing on homeowners' fear of penalties." },
+        { "ref": "323bbc1876", "note": "Says Mamdani 'revives' a stalled plan, contrasting him with his predecessor." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d194a5b298", "takeaway": "Summary only: explains the changes from the homeowner's side.", "read_full": false },
+        { "ref": "323bbc1876", "takeaway": "Summary only: covers the mayor's announcement and the path for tenants.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "senate-leader-race-mamdani",
+      "headline": "Mamdani weighs in on race to lead the State Senate",
+      "region": "Albany",
+      "importance": 3,
+      "summary": "Mayor Zohran Mamdani has told lawmakers he supports Sen. Shelley Mayer of Westchester for State Senate majority leader, the New York Times and City & State reported. City & State described Mayer as gaining ground over rivals including Sens. Jamaal Bailey and Zellnor Myrie. Some Democrats did not welcome the mayor's involvement, according to the Times. Senate Democrats choose the leader.",
+      "why_it_matters": "The Senate majority leader helps decide what the city gets from Albany, from taxes and school aid to housing law, so who wins shapes how much of the mayor's agenda can pass.",
+      "background": "Andrea Stewart-Cousins, who led Senate Democrats for more than a decade, died on Nov. 27 at 76, days after being chosen for another term as leader. Her death opened a contest among Democratic senators to succeed her. The majority leader controls which bills reach the Senate floor and negotiates the state budget with the governor and the Assembly speaker. Much of Mamdani's program, including tax changes, needs approval in Albany. Mayer chairs the Senate Democrats' campaign committee and was a close ally of Stewart-Cousins.",
+      "facts": [
+        { "text": "Mamdani began telling lawmakers that he supports Mayer for majority leader, the Times reported.", "refs": ["2132445adb"] },
+        { "text": "City & State reported that Mayer is gaining in the race with help from Mamdani.", "refs": ["2bc9d4c868"] },
+        { "text": "Bailey and Myrie are among the other contenders.", "refs": ["2bc9d4c868"] },
+        { "text": "Some Democrats did not welcome the mayor's involvement, the Times reported.", "refs": ["2132445adb"] },
+        { "text": "Stewart-Cousins died on Nov. 27 at 76.", "refs": ["nyc-w9", "nyc-w10"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How far the mayor's involvement goes",
+          "positions": [
+            { "claim": "The Times and City & State report that Mamdani has told lawmakers he supports Mayer.", "refs": ["2132445adb", "2bc9d4c868"] },
+            { "claim": "The New York Post, citing sources, reported that Mamdani had earlier favored Bailey and that his push for Mayer met resistance; it quoted the mayor calling its account 'not accurate' and saying he would leave the choice to the Senate.", "refs": ["nyc-w11"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "2bc9d4c868", "note": "Leads with Mayer 'surging' and treats the mayor's help as an asset." },
+        { "ref": "2132445adb", "note": "Leads with the mayor using his influence; the summary notes the resistance from some Democrats." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "2bc9d4c868", "takeaway": "Headline and summary only: Mayer ahead, with the field of rivals named.", "read_full": false },
+        { "ref": "2132445adb", "takeaway": "Headline and summary only (paywalled): the mayor's outreach and the objections to it.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nypd-officer-dwi-crash",
+      "headline": "Off-duty NYPD officer charged with drunken driving after pedestrian is critically hurt",
+      "region": "Manhattan",
+      "importance": 2,
+      "summary": "An off-duty NYPD officer, Kerry Virgilio, 32, was charged with drunken driving after prosecutors said she struck a pedestrian with her SUV in Manhattan while driving from a holiday party. The man was critically injured and is in a coma. Virgilio pleaded not guilty and was released pending trial.",
+      "why_it_matters": "The case tests how the department and prosecutors handle an officer accused of the kind of offense police are charged with enforcing.",
+      "background": "Prosecutors say the crash happened after the officer left a holiday party at a Manhattan bar. The Manhattan district attorney's office filed a criminal complaint describing her condition at the scene. Under New York law, a driver accused of drunken driving who seriously injures someone can face a vehicular assault charge in addition to driving while intoxicated. The charges are allegations, and the case is at an early stage.",
+      "facts": [
+        { "text": "An off-duty NYPD officer was charged with drunken driving after striking a pedestrian with her vehicle in Manhattan.", "refs": ["ec6403de07", "615f4bbb1c", "4f7a8d4bf8"] },
+        { "text": "Prosecutors said she was driving from a holiday party; Gothamist reported she told authorities she had left a party at the bar Tara Mor.", "refs": ["ec6403de07", "615f4bbb1c"] },
+        { "text": "amNY identified the officer as Kerry Virgilio, 32, and said the criminal complaint describes her as smelling of alcohol and having bloodshot eyes.", "refs": ["4f7a8d4bf8"] },
+        { "text": "The pedestrian was critically injured and is in a coma.", "refs": ["615f4bbb1c", "8ab33e4e5e", "76e15db828"] },
+        { "text": "She pleaded not guilty and was released pending trial, according to court records cited by the New York Post.", "refs": ["8ab33e4e5e"] },
+        { "text": "The vehicle was a Ford Bronco, prosecutors said.", "refs": ["ec6403de07", "nyc-w12"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "76e15db828", "note": "States that the officer was drunk as fact, without 'allegedly'." },
+        { "ref": "4f7a8d4bf8", "note": "Uses 'allegedly' and leads with details from the court documents." },
+        { "ref": "8ab33e4e5e", "note": "Headline says she 'drunkenly crashes'; the summary stresses her not-guilty plea and release." },
+        { "ref": "ec6403de07", "note": "Leads with the charge and attributes the account to prosecutors." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "76e15db828", "takeaway": "Headline only: the crash followed a Midtown bar holiday party.", "read_full": false },
+        { "ref": "4f7a8d4bf8", "takeaway": "Summary only: names the officer and cites the criminal complaint.", "read_full": false },
+        { "ref": "ec6403de07", "takeaway": "Headline and summary only (paywalled): the charge and the prosecutors' account.", "read_full": false },
+        { "ref": "615f4bbb1c", "takeaway": "Summary only: the victim is in a coma; names the bar.", "read_full": false },
+        { "ref": "8ab33e4e5e", "takeaway": "Summary only: the plea and her release pending trial.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://www.fox5ny.com/news/new-york-city-council-e-bike-ban-vote-dec-2026", "title": "NYC Council passes e-bike safety package, bans Class 3 e-bike sales", "outlet": "FOX 5 New York" },
+    { "id": "nyc-w2", "url": "https://abc7ny.com/post/nyc-city-council-set-vote-bike-safety-bills-class-3-ban/20112966/", "title": "NYC City Council approves e-bike safety bills, Class 3 e-bike ban", "outlet": "ABC7 New York" },
+    { "id": "nyc-w3", "url": "https://nyc.streetsblog.org/2026/12/02/city-council-to-ban-class-3-e-bikes", "title": "City Council Poised To Ban The Fastest E-Bikes, But Workers Group Says The Transition Period Is Too Short", "outlet": "Streetsblog NYC" },
+    { "id": "nyc-w4", "url": "https://nyc.streetsblog.org/2026/11/16/council-delays-e-bike-legislation-as-politically-powerful-dsa-raises-worker-protection-concerns", "title": "Council Delays E-Bike Legislation As Politically Powerful DSA Raises Worker Protection Concerns", "outlet": "Streetsblog NYC" },
+    { "id": "nyc-w5", "url": "https://www.chalkbeat.org/newyork/2026/06/07/nyc-school-budgets-hold-harmless-extended-despite-enrollment-drops-2026/", "title": "NYC school budgets won't face cuts next year (for now) despite falling enrollment", "outlet": "Chalkbeat New York" },
+    { "id": "nyc-w6", "url": "https://www.chalkbeat.org/newyork/2026/03/25/nyc-schools-budget-cuts-mamdani-doe-cuts-58-million/", "title": "NYC schools cut $58 million to comply with Mamdani savings order. More trims are coming.", "outlet": "Chalkbeat New York" },
+    { "id": "nyc-w7", "url": "https://pix11.com/news/local-news/multiple-subway-lines-suspended-in-nyc/", "title": "NYC subway service disrupted as MTA works to restore normal service", "outlet": "PIX11" },
+    { "id": "nyc-w8", "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-plan-to-make-basement-apartments-safer-and", "title": "Mayor Mamdani Unveils Plan to Make Basement Apartments Safer and Protect Thousands of New Yorkers From Displacement", "outlet": "NYC Mayor's Office" },
+    { "id": "nyc-w9", "url": "https://www.cityandstateny.com/personality/2026/11/andrea-stewart-cousins-dies-76/417444/", "title": "Andrea Stewart-Cousins dies at 76", "outlet": "City & State NY" },
+    { "id": "nyc-w10", "url": "https://www.wamc.org/2026-11-30/ny-senate-leader-andrea-stewart-cousins-death-leaves-dems-scrambling-to-figure-out-whats-next", "title": "NY Senate leader Andrea Stewart-Cousins' death leaves Dems scrambling to figure out what's next", "outlet": "WAMC" },
+    { "id": "nyc-w11", "url": "https://www.yahoo.com/news/politics/articles/mamdani-flip-flops-push-nys-194833592.html", "title": "Mamdani flip-flops in push for new NYS Senate boss as mayor's meddling backfires: sources", "outlet": "New York Post (via Yahoo News)" },
+    { "id": "nyc-w12", "url": "https://nyc.streetsblog.org/2026/12/03/drunk-driving-cop-arrested-after-slamming-her-ford-bronco-into-pedestrian-who-remains-in-coma-da", "title": "Drunk-Driving Cop Arrested After Slamming Her Ford Bronco Into Pedestrian Who Remains In Coma: DA", "outlet": "Streetsblog NYC" }
+  ]
+}
