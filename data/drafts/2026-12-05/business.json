@@ -1,0 +1,204 @@
+{
+  "stories": [
+    {
+      "id": "tech-stocks-slide-nvidia-openai",
+      "headline": "Tech stocks lead Wall Street lower as Nvidia misses a filing deadline and OpenAI's revenue is questioned",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "U.S. stocks fell on Friday, led by technology shares and Nvidia in particular. Outlets tied the drop to Nvidia chief executive Jensen Huang's testimony on Capitol Hill, the company's delay of a quarterly filing with the Securities and Exchange Commission, and a Wall Street Journal report that OpenAI is behind its internal revenue targets. The Nasdaq Composite closed down 2.37% and the Dow 0.77%, and a Federal Reserve rate decision follows on Dec. 9.",
+      "why_it_matters": "Large technology companies make up a big share of the index funds held in retirement accounts, so a sustained drop in AI-related shares shows up directly in 401(k) balances. The OECD also warned on Friday that a sell-off in AI shares could slow the wider economy.",
+      "background": "Nvidia makes the chips most widely used to run artificial-intelligence systems, and its shares have been central to the stock market's gains during the AI boom. Its chief executive, Jensen Huang, resigned last month amid a scandal over extramarital affairs, one of them with a woman described as an alleged Chinese intelligence asset; he was reinstated on Nov. 23, and the board is investigating. This week he testified for about 12 hours behind closed doors in the House and then at a Senate hearing. On Friday Nvidia said it could not file its quarterly report on time because it had found weaknesses in its internal controls over financial reporting. Separately, the Wall Street Journal reported that OpenAI, the maker of ChatGPT and a major buyer of AI computing, is lagging its own revenue targets.",
+      "facts": [
+        { "text": "Technology shares led U.S. stocks lower on Friday, with Nvidia among the biggest decliners.", "refs": ["0276865558", "dfe69008c7", "d606ba462c"] },
+        { "text": "The Wall Street Journal attributed the fall to Jensen Huang's testimony on Capitol Hill and its own report that OpenAI is lagging internal revenue targets.", "refs": ["0276865558", "ac660d77fb"] },
+        { "text": "Nvidia said on Friday that it missed the deadline for its quarterly report after identifying material weaknesses in its internal controls over financial reporting.", "refs": ["0c4eda774f", "9588e3032d", "9de0db8dc9", "b8f4fc2844"] },
+        { "text": "Nvidia's late-filing notice to the SEC says the company reached that determination on Dec. 3 after discussions with its audit committee, and that the weaknesses did not result in a misstatement of its previously issued financial statements.", "refs": ["business-w1"] },
+        { "text": "The New York Times reported that investors were also unsettled by weaker-than-expected labor market data released the same morning.", "refs": ["d606ba462c"] },
+        { "text": "Nikkei Asia reported that Chinese technology stocks also fell, linking the move to the Nvidia scandal.", "refs": ["ed6f69ccce"] },
+        { "text": "The OECD raised its global growth forecast on Friday but warned that a sell-off in AI shares could hamper growth, CNBC reported.", "refs": ["10196f4d53"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "ac660d77fb", "note": "Puts OpenAI's revenue first and the Nvidia controversy second, treating the day as a test of confidence in the AI boom." },
+        { "ref": "87a9f1cb8f", "note": "Leads with the size of the Nasdaq's pre-market point drop and names both Nvidia and OpenAI as worries." },
+        { "ref": "dfe69008c7", "note": "Describes 'ongoing AI concerns' in general terms rather than pinning the fall on one company or event." },
+        { "ref": "d606ba462c", "note": "Calls it 'tech sector worries' and gives the weak jobs data equal weight as a cause." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0276865558", "takeaway": "Headline and summary only (paywalled): ties the tech slide to Huang's testimony and the paper's own OpenAI report.", "read_full": false },
+        { "ref": "ac660d77fb", "takeaway": "Headline and summary only (paywalled): end-of-day wrap describing a 'crisis of confidence' in the AI boom.", "read_full": false },
+        { "ref": "dfe69008c7", "takeaway": "Headline and summary only: says several separate AI and tech issues weighed on Nvidia and the wider market.", "read_full": false },
+        { "ref": "87a9f1cb8f", "takeaway": "Headline only: pre-market report of a 500-point Nasdaq slide on Nvidia and OpenAI worries.", "read_full": false },
+        { "ref": "d606ba462c", "takeaway": "Headline and summary only (paywalled): adds the weak jobs data as a second cause of the drop.", "read_full": false },
+        { "ref": "ed6f69ccce", "takeaway": "Headline only (paywalled): reports the spillover into Chinese technology shares.", "read_full": false },
+        { "ref": "0c4eda774f", "takeaway": "Headline and summary only: Nvidia missed the SEC deadline while it investigates its chief executive.", "read_full": false },
+        { "ref": "9588e3032d", "takeaway": "Headline and summary only (paywalled): says the filing delay widens the crisis around Huang.", "read_full": false },
+        { "ref": "9de0db8dc9", "takeaway": "Headline and summary only (paywalled): says Nvidia is 'unable to file' as the board's probe widens.", "read_full": false },
+        { "ref": "b8f4fc2844", "takeaway": "Headline only (paywalled): reports the delay and the material weaknesses.", "read_full": false },
+        { "ref": "10196f4d53", "takeaway": "Headline and summary only: OECD lifts its growth forecast but flags an AI sell-off as a risk.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Nvidia's own late-filing notice, as summarized in search results: states the weaknesses and says past statements were not misstated.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "november-jobs-report",
+      "headline": "U.S. economy unexpectedly lost 6,000 jobs in November",
+      "region": "Jobs",
+      "importance": 5,
+      "summary": "The November jobs report showed U.S. employers cut 6,000 jobs, against economists' forecast of a gain of about 90,000. The unemployment rate edged down to 4%, partly because more people left the labor force. Treasury yields fell after the report, and the Federal Reserve meets next week.",
+      "why_it_matters": "A month of job losses means fewer openings and less bargaining power for workers; the Washington Post reported that wage growth is at its lowest since the height of the pandemic. The report also lands days before a Federal Reserve decision that affects borrowing costs.",
+      "background": "The monthly jobs report from the Labor Department counts how many jobs employers added or cut and what share of people looking for work cannot find it. It is one of the main numbers the Federal Reserve watches when setting interest rates. CNN reported that November's decline reverses strong gains in October. CBS News said the figures suggest employers may be starting to pull back on hiring as they deal with elevated interest rates and inflation.",
+      "facts": [
+        { "text": "U.S. employers shed 6,000 jobs in November.", "refs": ["510634679c", "398661677b", "8283d05129", "4139db2cf7"] },
+        { "text": "Economists had expected a gain of 90,000 jobs, PBS NewsHour reported.", "refs": ["4139db2cf7"] },
+        { "text": "The unemployment rate ticked down to 4%, in part because more Americans dropped out of the labor force.", "refs": ["4139db2cf7"] },
+        { "text": "The 10-year Treasury yield fell on Friday after the report.", "refs": ["8283d05129"] },
+        { "text": "CNN reported that the November figure reverses strong job gains in October.", "refs": ["38c44b558c"] },
+        { "text": "The Washington Post reported that wage growth is at its lowest level since the height of the pandemic.", "refs": ["af2369204f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "398661677b", "note": "States the number and calls it a hiring slowdown." },
+        { "ref": "1866321840", "note": "Uses 'shockingly weak' and turns to what it means for readers personally." },
+        { "ref": "4139db2cf7", "note": "Leads with an economist's comparison to the 1920s, the most alarmed framing of the group." },
+        { "ref": "624c59230f", "note": "Features a commentator saying the economy is strong despite the report, playing down the headline number." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "510634679c", "takeaway": "Headline and summary only: says employers may be braking on hiring because of high rates and inflation.", "read_full": false },
+        { "ref": "398661677b", "takeaway": "Headline only: reports the 6,000 loss as unexpected.", "read_full": false },
+        { "ref": "8283d05129", "takeaway": "Headline and summary only: covers the bond market's reaction, with yields lower.", "read_full": false },
+        { "ref": "4139db2cf7", "takeaway": "Headline and summary only: gives the forecast, the jobless rate and the labor-force explanation.", "read_full": false },
+        { "ref": "38c44b558c", "takeaway": "Headline only: contrasts November with a strong October.", "read_full": false },
+        { "ref": "1866321840", "takeaway": "Headline only: consumer-oriented explainer on the weak data.", "read_full": false },
+        { "ref": "624c59230f", "takeaway": "Headline only: video segment with a commentator who says the economy remains strong.", "read_full": false },
+        { "ref": "af2369204f", "takeaway": "Headline only (paywalled): focuses on slowing wage growth.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bitcoin-encryption-selloff",
+      "headline": "Bitcoin falls below $50,000 on fears that AI could break the encryption behind cryptocurrencies",
+      "region": "Crypto",
+      "importance": 4,
+      "summary": "Bitcoin dropped below $50,000 this week, its lowest level in more than two years, after U.S. federal agencies warned that artificial intelligence could threaten the encryption that digital assets depend on. Bloomberg reported it later fell below $42,000. Other cryptocurrencies fell too, and Binance announced a $10 million program to help the industry prepare.",
+      "why_it_matters": "Many ordinary investors now hold bitcoin directly or through funds sold by mainstream brokerages, and Bloomberg reported that the slide has erased the gains made since Wall Street opened the market to those investors. The same encryption concerns apply beyond crypto: the BBC reported that large technology firms have urged organizations to update their encryption systems.",
+      "background": "Bitcoin is a digital currency whose ownership records are protected by cryptography rather than by a bank or government. The selloff began after federal agencies warned that AI could threaten those cryptographic systems, according to the New York Times; Fox Business described the trigger as a National Security Agency warning about quantum computing. The Financial Times reported that bitcoin is seen as especially exposed because no single person or group can decide to change it, and CNBC reported that any fix requires agreement across its decentralized community. Trade publication Decrypt has reported that an Ethereum researcher, Justin Drake, argued AI might break crypto encryption before quantum computers do.",
+      "facts": [
+        { "text": "Bitcoin fell below $50,000, a level outlets described as its lowest in about two years.", "refs": ["d63231c03f", "436042d156", "f72950c679", "9decc382f4", "3f0765d8b4"] },
+        { "text": "The fall followed warnings from U.S. federal agencies that AI could threaten the systems digital assets rely on, the New York Times reported.", "refs": ["5b9381f684"] },
+        { "text": "Bloomberg reported that bitcoin later fell below $42,000 for the first time in almost three years.", "refs": ["f7735f1e8e"] },
+        { "text": "Holders realized $4 billion in losses on Thursday, which data firm Glassnode called bitcoin's 'largest capitulation day ever,' CNBC reported.", "refs": ["f72950c679"] },
+        { "text": "Some of the world's largest technology firms have urged organizations to update their encryption systems, the BBC reported.", "refs": ["436042d156"] },
+        { "text": "Binance launched a $10 million program to help the crypto industry prepare for AI-driven encryption threats, Reuters reported.", "refs": ["ad130aab94"] },
+        { "text": "The price drop may have pushed a $200 million bitcoin-backed loan taken out by Trump Media past a threshold that lets a lender liquidate the collateral, according to Bloomberg's calculations.", "refs": ["13003ff530", "c68a62385f"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What technology the warning was about",
+          "positions": [
+            { "claim": "Most outlets describe a fear that artificial intelligence could crack the encryption.", "refs": ["5b9381f684", "d63231c03f", "3f0765d8b4", "f72950c679"] },
+            { "claim": "Fox Business headlines attribute the fall to a National Security Agency warning about quantum computing.", "refs": ["37d5910856", "5972678f51"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "5b9381f684", "note": "Stresses the threat to the 'foundations of encryption' and credits federal agencies' warnings." },
+        { "ref": "37d5910856", "note": "Names the NSA and quantum computing rather than AI as the source of the scare." },
+        { "ref": "7f49608cf6", "note": "Treats it as a trading question, asking whether the price will rebound, without naming a cause." },
+        { "ref": "3f0765d8b4", "note": "Emphasizes bitcoin's lack of central decision-making as the reason it is especially exposed." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5b9381f684", "takeaway": "Headline and summary only (paywalled): ties the plunge to federal agencies' warnings about AI.", "read_full": false },
+        { "ref": "436042d156", "takeaway": "Headline and summary only: two-year low, with tech firms urging encryption upgrades.", "read_full": false },
+        { "ref": "f7735f1e8e", "takeaway": "Headline and summary only (paywalled): reports the lowest price cited, below $42,000.", "read_full": false },
+        { "ref": "f72950c679", "takeaway": "Headline and summary only: cites Glassnode's figure for realized losses.", "read_full": false },
+        { "ref": "3f0765d8b4", "takeaway": "Headline and summary only (paywalled): explains why bitcoin's governance makes a fix hard.", "read_full": false },
+        { "ref": "9decc382f4", "takeaway": "Headline and summary only (paywalled): lowest level since January 2024.", "read_full": false },
+        { "ref": "d63231c03f", "takeaway": "Headline only: wire report linking the fall to AI advances.", "read_full": false },
+        { "ref": "37d5910856", "takeaway": "Headline only: attributes the drop to an NSA quantum computing warning.", "read_full": false },
+        { "ref": "5972678f51", "takeaway": "Headline only: two-year low over quantum computing concerns.", "read_full": false },
+        { "ref": "7f49608cf6", "takeaway": "Headline and summary only: frames $50,000 as a key price level being tested.", "read_full": false },
+        { "ref": "58bf9e3145", "takeaway": "Headline and summary only: says the challenge is getting a decentralized community to agree on a fix.", "read_full": false },
+        { "ref": "ad130aab94", "takeaway": "Headline only: Binance's $10 million preparedness program.", "read_full": false },
+        { "ref": "13003ff530", "takeaway": "Headline and summary only (paywalled): calculates the effect on Trump Media's bitcoin-backed loan.", "read_full": false },
+        { "ref": "c68a62385f", "takeaway": "Headline and summary only: says a lender could liquidate the bitcoin backing the loan.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search-result summary only: reports a researcher's view that AI could break crypto encryption before quantum computers.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-rate-hike-expected",
+      "headline": "Fed still expected to raise interest rates on Dec. 9 despite weak jobs data",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "The Federal Reserve is expected to raise interest rates at its meeting ending Dec. 9, with two more increases anticipated in 2027, according to Reuters. Reuters reported after Friday's weak jobs report that the Fed was seen sticking with the increase. Investors have been moving cash into money market funds ahead of the decision.",
+      "why_it_matters": "A Fed increase tends to push up rates on credit cards, car loans and adjustable mortgages, and raises what savers earn on cash. The 30-year mortgage rate already stands at 7.21%.",
+      "background": "The Federal Reserve sets a short-term interest rate that influences borrowing costs across the economy; it raises the rate to slow inflation and lowers it to support hiring. The effective federal funds rate was 3.89% this week. Schwab's summary of the Fed's October meeting said the central bank held rates steady then, with two policymakers dissenting in favor of an increase, and that futures markets afterward put the chance of a December increase at 83%. Other central banks are moving the same way: India's raised its rate by half a point to 6%, and Reuters reported that the Bank of Canada is expected to raise rates on Dec. 9 as well.",
+      "facts": [
+        { "text": "The Fed is expected to raise interest rates next week, and two further increases are anticipated in 2027, Reuters reported.", "refs": ["33a39fbd17", "28644fdc1b"] },
+        { "text": "The Washington Post also reported that an increase is expected on Dec. 9.", "refs": ["3ca9655f9f"] },
+        { "text": "Flows into U.S. money market funds reached a six-and-a-half-year high on expectations of Fed increases, Reuters reported.", "refs": ["4488d52839"] },
+        { "text": "A former St. Louis Fed president told Fox Business he does not think a half-point move will be considered.", "refs": ["d8c3c208f7"] },
+        { "text": "The Fed held rates steady in October with two policymakers dissenting in favor of an increase, according to Schwab.", "refs": ["business-w3"] },
+        { "text": "The Bank of Canada is expected to raise rates on Dec. 9 and again next year, Reuters reported.", "refs": ["c4a0ea0080"] },
+        { "text": "The Reserve Bank of India raised its repo rate by 50 basis points to 6%, The Hindu reported.", "refs": ["49ee4414bc"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "28644fdc1b", "note": "'Sticking to' implies the weak jobs number raised a question that the Fed is expected to look past." },
+        { "ref": "3ca9655f9f", "note": "Treats the increase as settled and turns to personal-finance advice." },
+        { "ref": "d8c3c208f7", "note": "Focuses on ruling out a larger half-point move rather than on whether there will be an increase." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "33a39fbd17", "takeaway": "Headline only: an increase next week and two more in 2027.", "read_full": false },
+        { "ref": "28644fdc1b", "takeaway": "Headline only: the Fed is seen holding to its planned increase.", "read_full": false },
+        { "ref": "4488d52839", "takeaway": "Headline only: money market fund inflows at a multi-year high.", "read_full": false },
+        { "ref": "3ca9655f9f", "takeaway": "Headline only (paywalled): consumer guide to preparing for the increase.", "read_full": false },
+        { "ref": "d8c3c208f7", "takeaway": "Headline only: a former Fed official's view on the size of the move.", "read_full": false },
+        { "ref": "c4a0ea0080", "takeaway": "Headline only: a Bank of Canada increase is expected the same day.", "read_full": false },
+        { "ref": "49ee4414bc", "takeaway": "Headline and summary only: explains India's half-point increase and what it means for borrowers.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search-result summary only: October meeting recap with the dissents and market odds at the time.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "sk-hynix-new-york-plant",
+      "headline": "SK Hynix drops plans for a $45 billion chip factory in New York",
+      "region": "Trade",
+      "importance": 3,
+      "summary": "South Korean chipmaker SK Hynix has dropped plans for a chip factory in New York valued at about $45 billion, Reuters and Nikkei Asia reported. The New York Post, citing unnamed sources, said a dispute over China-related technology ended the plan, which involved the company's U.S. subsidiary.",
+      "why_it_matters": "A $45 billion factory would have brought construction and manufacturing work to upstate New York; that investment is now off the table. Only center and right-leaning outlets in the digest covered it.",
+      "background": "SK Hynix is one of the world's largest makers of memory chips. Its U.S.-based subsidiary Solidigm, which makes flash memory, had been weighing a factory in the United States; in October SK Hynix halted a planned share listing of Solidigm while confirming the unit's plan to build a U.S. plant, according to Korea Herald and TechSpot reports. Those reports described a roughly $45 billion project under discussion with the U.S. Commerce Department, with a site in Marcy, New York, as the leading candidate. Solidigm's existing production is in Dalian, China.",
+      "facts": [
+        { "text": "SK Hynix dropped plans for a $45 billion chip factory in New York.", "refs": ["c5e88310df", "5ef60b39a4"] },
+        { "text": "The New York Post, citing sources, reported that a clash over China-related technology ended the plan for SK Hynix's U.S. subsidiary to build the plant.", "refs": ["7acc3cf63b"] },
+        { "text": "In October, SK Hynix halted a planned initial public offering of its Solidigm unit while saying Solidigm would build a new U.S. plant.", "refs": ["business-w4", "business-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c5e88310df", "note": "States the cancellation and the dollar figure without giving a cause." },
+        { "ref": "7acc3cf63b", "note": "Puts the cause first, a 'China tech spat', and attributes it to sources." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c5e88310df", "takeaway": "Headline only: wire report of the cancellation.", "read_full": false },
+        { "ref": "5ef60b39a4", "takeaway": "Headline only (paywalled): same news, valued at $45bn.", "read_full": false },
+        { "ref": "7acc3cf63b", "takeaway": "Headline and summary only: attributes the cancellation to a China technology dispute, citing sources.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Search-result summary only: October report that the Solidigm IPO was scrapped but the U.S. plant plan kept.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search-result summary only: Korean report on the halted IPO and the plant plan.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm", "title": "NVIDIA Corp - Form NT 10-Q", "outlet": "SEC" },
+    { "id": "business-w2", "url": "https://decrypt.co/380402", "title": "Morning Minute: AI Could Break Crypto Encryption Before Quantum, Says Ethereum Researcher", "outlet": "Decrypt" },
+    { "id": "business-w3", "url": "https://www.schwab.com/learn/story/fomc-meeting", "title": "FOMC meeting", "outlet": "Charles Schwab" },
+    { "id": "business-w4", "url": "https://techspot.com/news/114321-sk-hynix-build-us-fab-solidigm-but-scraps.html", "title": "SK hynix will build a US fab for Solidigm, but scraps IPO plans", "outlet": "TechSpot" },
+    { "id": "business-w5", "url": "https://biz.heraldcorp.com/article/10913166", "title": "Pre-IPO and IPO plans halted Friday", "outlet": "Korea Herald" }
+  ]
+}

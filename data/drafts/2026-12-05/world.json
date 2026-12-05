@@ -1,0 +1,346 @@
+{
+  "stories": [
+    {
+      "id": "hormuz-f16-down",
+      "headline": "US F-16 goes down over the Strait of Hormuz; pilot rescued, cause unclear",
+      "region": "Middle East",
+      "importance": 5,
+      "summary": "A US Air Force F-16 went down near the Strait of Hormuz on Friday and its pilot was pulled from the water and is in good condition, according to US officials and President Trump. Trump said it is not known what happened to the plane. An Iranian news agency first said Iran had shot the jet down and then withdrew that claim, and Iran's military later said the jet was hit by friendly fire.",
+      "why_it_matters": "The strait remains closed to normal commercial shipping during a war now past nine months, and tankers in the area are still being attacked, which affects fuel supplies and prices. The loss of a US jet there, whatever the cause, comes as neither side is signalling an end to the fighting.",
+      "background": "The United States and Iran have been at war for more than nine months, according to The Hindu, and the Strait of Hormuz is at the centre of it. Iran regularly targets vessels in the region in an effort to blockade commercial shipping, The Hindu reports, and Tehran has set conditions for reopening the strait. US aircraft have been lost before in this war: in April an F-15E was shot down over Iran and its crew was recovered, Defense News reported at the time. Leaders at a forum in Doha this week voiced frustration that the war is dragging on, according to a Washington Post headline.",
+      "facts": [
+        { "text": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday, two US officials told CBS News.", "refs": ["81f7068694"] },
+        { "text": "The US military said the pilot was in good condition, and President Trump said the pilot \"is in great shape\".", "refs": ["06fcf5597f", "00d160a730", "154987c61f"] },
+        { "text": "Trump said \"nobody knows exactly what happened to the plane\", including whether it was shot down or had a mechanical problem.", "refs": ["00d160a730", "154987c61f"] },
+        { "text": "Officials said the pilot was in the water for less than an hour before being rescued, The New York Times reported.", "refs": ["dff0d3f9cf"] },
+        { "text": "Trump said the pilot was rescued near Oman.", "refs": ["92323995ab"] },
+        { "text": "A drone boat helped in the rescue, according to The Washington Post's headline.", "refs": ["d199d1a2e8"] },
+        { "text": "Iran's Mehr news agency retracted on Saturday its claim that Iran had downed the jet; an official said an operational error had led to the incident being misidentified.", "refs": ["92323995ab"] },
+        { "text": "Iran said it would allow \"no exceptions\" and \"no discounts\" on its conditions for reopening the strait, and Trump said new Israeli strikes would \"make sense\", CBS News reported.", "refs": ["9a8d471593"] },
+        { "text": "Two tankers caught fire off the United Arab Emirates after attacks, maritime agencies said.", "refs": ["2591227374"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What brought the jet down",
+          "positions": [
+            { "claim": "Trump said nobody knows exactly what happened, and US officials have not given a cause; The New York Times reported it was unclear whether an Iranian missile hit the jet.", "refs": ["00d160a730", "154987c61f", "dff0d3f9cf"] },
+            { "claim": "Iran's military said the jet was brought down by friendly fire.", "refs": ["2c47798527"] },
+            { "claim": "Iran's Mehr news agency initially said Iran had shot the jet down, then retracted the claim.", "refs": ["92323995ab"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "06fcf5597f", "note": "Says the fighter was \"downed near Iran\" and leads with the pilot's condition, citing the US military." },
+        { "ref": "dff0d3f9cf", "note": "Says the jet \"crashes\", wording that does not imply it was shot down, and leads with the rescue." },
+        { "ref": "2c47798527", "note": "Leads with the Iranian military's friendly-fire claim rather than the rescue." },
+        { "ref": "9a8d471593", "note": "Sets the crash aside and leads with Iran's conditions for ending the war and reopening the strait." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "81f7068694", "takeaway": "Early report sourced to two US officials; headline and summary only.", "read_full": false },
+        { "ref": "06fcf5597f", "takeaway": "Headline only: US military says the pilot is in good condition.", "read_full": false },
+        { "ref": "00d160a730", "takeaway": "Headline and summary: built around Trump's remarks on the pilot and the unknown cause.", "read_full": false },
+        { "ref": "154987c61f", "takeaway": "Headline and summary: Trump's remarks, plus the note that the war has passed nine months.", "read_full": false },
+        { "ref": "dff0d3f9cf", "takeaway": "Headline and summary only (paywalled): rescue timeline and the open question of an Iranian missile.", "read_full": false },
+        { "ref": "d199d1a2e8", "takeaway": "Headline only (paywalled): the only outlet in the digest to mention a drone boat in the rescue.", "read_full": false },
+        { "ref": "92323995ab", "takeaway": "Live page summary: Mehr's retraction and Trump's confirmation of a rescue near Oman.", "read_full": false },
+        { "ref": "2c47798527", "takeaway": "Headline only: carries the Iranian military's friendly-fire claim.", "read_full": false },
+        { "ref": "9a8d471593", "takeaway": "Headline and summary: Iran's terms for reopening the strait and Trump on Israeli strikes.", "read_full": false },
+        { "ref": "2591227374", "takeaway": "Headline and summary: separate tanker fires off the UAE and Iran's targeting of shipping.", "read_full": false },
+        { "ref": "ba28a20abf", "takeaway": "Headline only (paywalled): frustration at the Doha Forum over the length of the war.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "sarov-nuclear-center-blast",
+      "headline": "Explosion and fire kill five at Russia's main nuclear weapons research center",
+      "region": "Europe",
+      "importance": 4,
+      "summary": "Five people died in an explosion and fire at Russia's main nuclear weapons research center in the closed city of Sarov, Russian authorities said Friday. Officials said the accident happened in a workshop making conventional weapons, that no radiation was released and that the situation was under control. Outside experts quoted by Deutsche Welle said some questions remain.",
+      "why_it_matters": "Any accident at a nuclear weapons site raises the question of radiation risk for people nearby and across borders. So far the only information comes from Russian officials, who say there is none.",
+      "background": "Sarov is a secretive city that houses Russia's main center for nuclear weapons research and development. Information about what happens there comes almost entirely from Russian authorities, here the Emergency Ministry. The center's staff have been involved in a deadly accident before: in 2019, five employees of the state nuclear company Rosatom died in an explosion at a military test range in northern Russia, an event that raised questions abroad about Russia's weapons program, Voice of America reported at the time.",
+      "facts": [
+        { "text": "An explosion and fire killed five people at Russia's main nuclear weapons research center in Sarov, authorities said Friday.", "refs": ["33dc3986b3", "21a6cb4d89", "0d850c6b7a"] },
+        { "text": "Authorities said the accident happened in a workshop making conventional weapons and released no radiation.", "refs": ["33dc3986b3"] },
+        { "text": "Russia's Emergency Ministry said radiation levels were normal and there was no threat.", "refs": ["0d850c6b7a", "21a6cb4d89"] },
+        { "text": "Authorities said the situation was under control, The New York Times reported.", "refs": ["8195d70d5d"] },
+        { "text": "Experts told Deutsche Welle the incident is not comparable to the Chernobyl disaster but that questions remain.", "refs": ["e57a5cbaea"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0d850c6b7a", "note": "Calls the event a fire rather than an explosion and stresses the site's weapons role." },
+        { "ref": "f064b98eb0", "note": "Puts the officials' assurance that no radiation leaked in the headline itself." },
+        { "ref": "e57a5cbaea", "note": "Frames the story as a question about what really happened, signalling doubt about the official account." },
+        { "ref": "442b46ac51", "note": "Says the explosion \"rocks\" the facility, stronger wording than the wire's \"blast\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "33dc3986b3", "takeaway": "Carries the AP report: the fullest summary, including the conventional-weapons workshop detail.", "read_full": false },
+        { "ref": "f064b98eb0", "takeaway": "AP headline only: death toll and the no-radiation assurance.", "read_full": false },
+        { "ref": "21a6cb4d89", "takeaway": "Headline and summary: attributes toll and \"no threat\" to emergency officials.", "read_full": false },
+        { "ref": "0d850c6b7a", "takeaway": "Headline and summary: cites the Emergency Ministry on a fire and normal radiation levels.", "read_full": false },
+        { "ref": "8195d70d5d", "takeaway": "Headline and summary only (paywalled): officials say the situation is under control.", "read_full": false },
+        { "ref": "e57a5cbaea", "takeaway": "Headline and summary: explainer quoting experts on what is and is not known.", "read_full": false },
+        { "ref": "442b46ac51", "takeaway": "Headline and summary: quotes the official line of no environmental or radiation consequences.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pakistan-barrick-mine-attack",
+      "headline": "Militants kill five and take hostages at Barrick's gold and copper mine in Pakistan",
+      "region": "Asia-Pacific",
+      "importance": 4,
+      "summary": "Gunmen attacked a mining camp in Pakistan's Balochistan province at a copper and gold project operated by the Canadian company Barrick, killing four civilians and a member of the security forces, provincial authorities said. More than 950 people, including foreign nationals, were brought to safety, and about two dozen people, some of them foreigners, were still being held on Saturday. Separatists in Balochistan claimed responsibility, The Wall Street Journal reported.",
+      "why_it_matters": "About two dozen workers are still being held, including foreign nationals. The attack also raises new doubts about a major foreign mining investment in Pakistan that was already under security review.",
+      "background": "Balochistan is a province of Pakistan where separatist militants have carried out earlier attacks, including on mining sites. Barrick, a Canadian mining company, has a copper and gold project there called Reko Diq. Earlier attacks in the province led Barrick to announce a review of that project, and Pakistan's government responded by reassuring investors about security, Arab News reported earlier this year. The mining trade outlet Mining.com has reported that separatist violence was disrupting Barrick's plans for Reko Diq.",
+      "facts": [
+        { "text": "Gunmen attacked a mining camp in Balochistan, killing four civilians and one member of the security forces, a Pakistani official said.", "refs": ["fb2c1dbb17", "2dff3cc8cd", "84bf75d4cb"] },
+        { "text": "The mine is a copper and gold project operated by Canada's Barrick.", "refs": ["4312311408", "e7a6797fd9", "aeb7ff9729"] },
+        { "text": "More than 950 people, including foreign nationals, were brought to safety, provincial authorities said.", "refs": ["84bf75d4cb", "4312311408", "e7a6797fd9"] },
+        { "text": "About two dozen people, including foreign nationals, were still being held hostage on Saturday, a top official said.", "refs": ["fb2c1dbb17", "2dff3cc8cd", "84bf75d4cb"] },
+        { "text": "Separatists in Balochistan claimed responsibility for the attack, The Wall Street Journal reported.", "refs": ["aeb7ff9729"] },
+        { "text": "A provincial official blamed the attack on separatist militants.", "refs": ["44f422902b"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "4312311408", "note": "Packs the deaths, the hostages and the 950 rescued into one headline and names Barrick." },
+        { "ref": "e7a6797fd9", "note": "Leads with the 950 rescued and leaves the hostages out of the headline." },
+        { "ref": "44f422902b", "note": "Leads with \"dozens held hostage\" and does not name the company." },
+        { "ref": "8eb03689c4", "note": "Leads with the killings and the seizure of hostages; no mention of the rescue." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4312311408", "takeaway": "Headline only: toll, foreign hostages and 950 rescued at Barrick's mine.", "read_full": false },
+        { "ref": "fb2c1dbb17", "takeaway": "AP headline: five killed, about two dozen still held, attributed to a Pakistani official.", "read_full": false },
+        { "ref": "2dff3cc8cd", "takeaway": "Summary of the AP report: breakdown of the dead and the hostage count.", "read_full": false },
+        { "ref": "84bf75d4cb", "takeaway": "Headline and summary only (paywalled): calls the attackers insurgents; gives toll, rescued and held.", "read_full": false },
+        { "ref": "aeb7ff9729", "takeaway": "Headline and summary only (paywalled): reports the separatists' claim of responsibility.", "read_full": false },
+        { "ref": "e7a6797fd9", "takeaway": "Headline and summary: emphasizes the rescue and Barrick's role as operator.", "read_full": false },
+        { "ref": "44f422902b", "takeaway": "Headline and summary: a provincial official blames separatist militants.", "read_full": false },
+        { "ref": "8eb03689c4", "takeaway": "Headline only (paywalled): five killed and hostages seized.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "indonesia-papua-riots",
+      "headline": "Indonesian police say at least 62 people killed in riots linked to Papua independence",
+      "region": "Asia-Pacific",
+      "importance": 4,
+      "summary": "At least 62 people have been killed since Tuesday in riots in Indonesia's Papua region and other cities, a national police spokesperson said Friday. The violence followed the Dec. 1 anniversary of Papua's independence declaration and an attack on a residence for Papuan students on the island of Sulawesi that killed one student. Thousands of people have been displaced, police said.",
+      "why_it_matters": "This is a large loss of civilian life in a few days, with thousands forced from their homes. The violence spread beyond Papua to other Indonesian cities.",
+      "background": "Papua is Indonesia's easternmost region and has an independence movement, The Guardian reports. Dec. 1 is the anniversary of Papua's independence declaration. This year violence broke out on that date and the following days in Papua and in other parts of Indonesia, after an attack on a university residence for Papuan students in Kendari, on Sulawesi, The Hindu and France 24 report. The figures on deaths and injuries come from Indonesia's national police.",
+      "facts": [
+        { "text": "At least 62 people have been killed in riots in Indonesia's Papua region since Tuesday, a national police spokesperson said Friday.", "refs": ["d245010343", "1975c673c7", "ea38989567"] },
+        { "text": "Police said more than 50 of the dead were civilians, the BBC reported.", "refs": ["725d3593bf"] },
+        { "text": "Police said 69 people were injured and thousands were displaced across multiple cities.", "refs": ["57c2375891", "b37f19eb32"] },
+        { "text": "The unrest followed an attack on a university residence for Papuan students in Kendari, on Sulawesi island, that killed one student and injured several.", "refs": ["b37f19eb32", "ea38989567"] },
+        { "text": "The violence began after the anniversary of Papua's independence declaration.", "refs": ["57c2375891", "1975c673c7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The death toll",
+          "positions": [
+            { "claim": "At least 62 killed, per a national police spokesperson on Friday.", "refs": ["d245010343", "1975c673c7", "ea38989567"] },
+            { "claim": "64 killed, per police figures reported by The Guardian and The Hindu.", "refs": ["57c2375891", "b37f19eb32"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "57c2375891", "note": "Ties the riots to the independence movement in the headline." },
+        { "ref": "d245010343", "note": "Calls them \"Papua riots\" and sticks to the police toll, with no mention of independence." },
+        { "ref": "1975c673c7", "note": "Uses \"unrest\" rather than \"riots\" and links it to the independence anniversary." },
+        { "ref": "9410fa6c91", "note": "Treats the deaths as a brief item in a newsletter led by US news." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d245010343", "takeaway": "Headline and summary: police toll of at least 62 since Tuesday.", "read_full": false },
+        { "ref": "1975c673c7", "takeaway": "Headline and summary: toll rises to 62, tied to the independence anniversary.", "read_full": false },
+        { "ref": "ea38989567", "takeaway": "Headline and summary: 62 killed over two days; trigger was the attack on a Papuan student dormitory.", "read_full": false },
+        { "ref": "725d3593bf", "takeaway": "Headline and summary: timeline piece; says more than 50 of the dead were civilians.", "read_full": false },
+        { "ref": "57c2375891", "takeaway": "Headline and summary: gives 64 dead, 69 injured and thousands displaced, citing police.", "read_full": false },
+        { "ref": "b37f19eb32", "takeaway": "Headline and summary: 64 dead; names the Kendari attack as the trigger.", "read_full": false },
+        { "ref": "9410fa6c91", "takeaway": "Headline and summary only (paywalled): one-line mention in a daily newsletter.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "china-fujian-tunnel-fire",
+      "headline": "Truck fire in a highway tunnel in China's Fujian province kills 26",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "Twenty-six people died after a truck caught fire inside an expressway tunnel in Fujian province and trapped other vehicles, Chinese state media reported Saturday. Most of the victims were on a bus that was blocked inside the tunnel, according to media reports cited by Deutsche Welle. State media said a tyre on the truck caught fire and ignited its cargo.",
+      "why_it_matters": "CBS News reports it is the deadliest road tunnel fire on record since 1999. Fires in tunnels leave drivers and passengers very little time or room to get out.",
+      "background": "The fire happened in a tunnel on an expressway in Fujian, a province in southeastern China. All the information so far comes from Chinese state media, including the broadcaster CCTV, which foreign outlets are quoting. Early reports said the cause was not clear; later state media accounts described a heavy semi-trailer truck whose tyre caught fire.",
+      "facts": [
+        { "text": "A truck fire in a highway tunnel in Fujian province killed 26 people, the state broadcaster CCTV reported.", "refs": ["128216ed31", "7849b54dd8", "fc0dd9e4ff"] },
+        { "text": "The fire trapped vehicles inside the tunnel, state media reported.", "refs": ["fc0dd9e4ff", "42572ecb77"] },
+        { "text": "State media said a tyre on a heavy semi-trailer truck caught fire and ignited its cargo, The Guardian reported.", "refs": ["42572ecb77"] },
+        { "text": "Most of the victims were on a bus that was blocked inside the tunnel after the truck caught fire, media reported, according to Deutsche Welle.", "refs": ["105d271a78"] },
+        { "text": "CBS News reported it was the deadliest recorded road tunnel fire since 1999.", "refs": ["6036ac4355"] },
+        { "text": "An early Associated Press report carried by The Hindu said it was not immediately clear what caused the fire.", "refs": ["6603341b7f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "128216ed31", "note": "Names the province and attributes the toll to CCTV in the headline." },
+        { "ref": "fc0dd9e4ff", "note": "Passive wording, \"fire breaks out\", with no mention of the truck in the headline." },
+        { "ref": "105d271a78", "note": "Says \"dozens killed\" rather than giving the number." },
+        { "ref": "42572ecb77", "note": "Puts the truck first as the cause and specifies an expressway tunnel." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "128216ed31", "takeaway": "Headline only: 26 dead in Fujian, sourced to CCTV.", "read_full": false },
+        { "ref": "7849b54dd8", "takeaway": "Headline and summary: a lorry caught fire inside the tunnel, per state media.", "read_full": false },
+        { "ref": "fc0dd9e4ff", "takeaway": "Headline and summary: truck fire trapped vehicles; attributed to state media.", "read_full": false },
+        { "ref": "42572ecb77", "takeaway": "Headline and summary: the most detail on the cause, a tyre fire that spread to the cargo.", "read_full": false },
+        { "ref": "105d271a78", "takeaway": "Headline and summary: says most victims were bus passengers.", "read_full": false },
+        { "ref": "6036ac4355", "takeaway": "Headline and summary: adds the comparison to earlier tunnel fires.", "read_full": false },
+        { "ref": "6603341b7f", "takeaway": "Headline and summary: early version saying the cause was not yet clear.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "putin-skips-g20-kyiv-strikes",
+      "headline": "Trump says Putin will not attend Florida G20; Russian missiles kill two in Kyiv",
+      "region": "Europe",
+      "importance": 3,
+      "summary": "President Trump said Friday he does not expect Russian President Vladimir Putin to come to the G20 summit in Florida later this month, and Moscow said its foreign minister will lead the Russian delegation. Ukraine has not been invited to the summit, its embassy in Washington said. Overnight, a Russian missile attack on Kyiv killed two people and wounded at least 17, Ukrainian officials said.",
+      "why_it_matters": "A meeting of the Russian and Ukrainian leaders at the summit had been floated as a chance to move toward ending a war now nearly five years old. With Putin staying away and strikes on Kyiv continuing, that chance looks smaller.",
+      "background": "Russia's war in Ukraine began nearly five years ago, and Russia has been largely shunned by Western governments since, The Hindu notes. The G20 summit, a meeting of the Group of 20 nations, is being hosted by Trump this month in Florida, at his resort, according to The Hill. Putin last attended a G20 summit in 2019. He met Trump in China a month ago, the South China Morning Post reports. Ukrainian President Volodymyr Zelensky had said he was ready to meet Putin at the summit, the Kyiv Independent reports.",
+      "facts": [
+        { "text": "Trump said Friday he does not expect Putin to attend the G20 summit in Florida, saying \"I believe he's being represented by a top person\".", "refs": ["77b29b19b9", "347d3690d8", "4b3d35070a"] },
+        { "text": "Moscow announced that its foreign minister would lead the Russian delegation.", "refs": ["824376d3f4", "394828a050"] },
+        { "text": "Putin last attended a G20 summit in 2019.", "refs": ["422af9efe8"] },
+        { "text": "Ukraine has not received an invitation to the summit, the Ukrainian Embassy in the US told Voice of America, the Kyiv Independent reported.", "refs": ["394828a050"] },
+        { "text": "A Russian attack on Kyiv from late Friday into Saturday killed two people and wounded at least 17, Ukrainian officials said.", "refs": ["0f092b5021", "85e02d5028"] },
+        { "text": "Six homes in Kyiv's Dniprovskyi district were hit, authorities said, according to the Kyiv Independent.", "refs": ["85e02d5028"] },
+        { "text": "Zelensky said four people were killed by Russian attacks across Ukraine, Reuters reported.", "refs": ["1b00d5042f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "77b29b19b9", "note": "Notes in the headline that the summit is at Trump's own resort." },
+        { "ref": "4aa786319a", "note": "Balances the no-show with the point that Russia will still send a top official." },
+        { "ref": "fac6cd1183", "note": "Says Putin is \"set to skip\" a \"Trump-hosted\" summit, framing it as his choice." },
+        { "ref": "394828a050", "note": "Leads with Ukraine's missing invitation rather than Putin's absence." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "77b29b19b9", "takeaway": "Headline and summary: Trump's exchange with reporters, with the direct quote.", "read_full": false },
+        { "ref": "347d3690d8", "takeaway": "AP headline only: Putin not expected, Russia to send a top official.", "read_full": false },
+        { "ref": "4aa786319a", "takeaway": "Headline only: carries the AP report.", "read_full": false },
+        { "ref": "4b3d35070a", "takeaway": "Headline only: Trump does not think Putin will attend.", "read_full": false },
+        { "ref": "422af9efe8", "takeaway": "Headline and summary: adds that Putin last attended in 2019 and the length of the war.", "read_full": false },
+        { "ref": "824376d3f4", "takeaway": "Headline and summary only (paywalled): Moscow names its foreign minister; recalls the Trump-Putin meeting in China.", "read_full": false },
+        { "ref": "fac6cd1183", "takeaway": "Headline and summary: calls the absence a blow to hopes of a breakthrough on the war.", "read_full": false },
+        { "ref": "394828a050", "takeaway": "Headline and summary: Ukraine has no invitation; Zelensky had offered to meet Putin there.", "read_full": false },
+        { "ref": "0f092b5021", "takeaway": "Headline and summary: AP report on the Kyiv attack, two dead and at least 17 wounded.", "read_full": false },
+        { "ref": "85e02d5028", "takeaway": "Headline and summary: local detail on the homes hit in Dniprovskyi district.", "read_full": false },
+        { "ref": "1b00d5042f", "takeaway": "Headline only: Zelensky's nationwide toll of four.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "cuba-havana-leaflet-flight",
+      "headline": "Canadian pilot drops anti-government leaflets over Havana; Cuba condemns airspace violation",
+      "region": "Americas",
+      "importance": 3,
+      "summary": "A Canadian man flew a small seaplane over Havana on Friday and dropped leaflets calling for free elections, free speech and other rights, then flew back to Florida, according to several outlets. Cuban President Miguel Díaz-Canel called the flight a counterrevolutionary provocation and a violation of Cuban airspace, and a Cuban military jet flew over the capital afterward. A US State Department official said the US government was not involved.",
+      "why_it_matters": "An unauthorized flight from Florida over Havana adds a new point of friction between Cuba and the United States at a time when relations are already strained. For Cubans, it put a call for elections and free speech into the streets of the capital.",
+      "background": "Cuba has a communist government, led by President Miguel Díaz-Canel, and Friday's leaflets called for free elections and a free press there. The New York Times describes the government as already under intense pressure from Washington. Earlier this year the Miami public radio station WLRN reported on a US fuel blockade of the island, and Semafor reported that Cuba warned of a \"bloodbath\" if Washington intervened militarily. The pilot, identified by The Guardian as Steven Mylrea, flew with his dog in an ultralight seaplane.",
+      "facts": [
+        { "text": "Leaflets demanding rights including free elections and free speech were dropped over Havana from the air on Friday.", "refs": ["86887f0c1f", "3ddd2a579d", "93de04f9df"] },
+        { "text": "The pilot was a Canadian man flying with his dog, the Associated Press reported; The Guardian named him as Steven Mylrea and said he flew an ultralight seaplane and returned to an airport in Florida.", "refs": ["c4e789c2b1", "b9b998e27f"] },
+        { "text": "The leaflets were titled \"The Declaration of Independence of the Cuban People\" and called for freedom of expression, religious freedom and a free press, Deutsche Welle reported.", "refs": ["d55b4c5a97"] },
+        { "text": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and a violation of Cuban airspace.", "refs": ["68b8037d46", "96d1dd37a9", "b59dab5a20"] },
+        { "text": "A military jet flew over Havana shortly afterward; CNN reported that Cuba scrambled a fighter jet.", "refs": ["d55b4c5a97", "799c7f09c1"] },
+        { "text": "A US State Department official said there was no US government involvement in the flight.", "refs": ["7230688774", "96d1dd37a9"] },
+        { "text": "The plane, painted with a heart and a peace symbol, also dropped packets of instant mashed potatoes.", "refs": ["96d1dd37a9", "7230688774"] },
+        { "text": "The pilot also carried satellite phones and beef jerky that he planned to drop on the island, The New York Times reported.", "refs": ["68a9d203f2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many planes were involved",
+          "positions": [
+            { "claim": "Two small planes dropped the leaflets, according to NPR and ABC News; CBS News said witnesses saw two planes.", "refs": ["86887f0c1f", "93de04f9df", "158392e4fa"] },
+            { "claim": "One small plane, according to PBS NewsHour, Deutsche Welle, France 24 and The New York Times.", "refs": ["3ddd2a579d", "d55b4c5a97", "96d1dd37a9", "68a9d203f2"] }
+          ]
+        },
+        {
+          "topic": "How the flight ended",
+          "positions": [
+            { "claim": "The pilot returned to an airport in Florida, per The Guardian.", "refs": ["b9b998e27f"] },
+            { "claim": "The pilot crash-landed in Florida, per a Washington Post headline.", "refs": ["c35ab6e02e"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "ad0fb5c289", "note": "Describes the leaflets as a call for free elections and does not mention Cuba's objection." },
+        { "ref": "68a9d203f2", "note": "Says the leaflets called for the overthrow of the government, a stronger description than \"free elections\"." },
+        { "ref": "68b8037d46", "note": "Leads with Cuba's condemnation and the airspace violation." },
+        { "ref": "96d1dd37a9", "note": "Leads with the mashed potatoes, playing up the oddity of the flight." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "86887f0c1f", "takeaway": "Headline and summary: two planes, the leaflets' demands and Díaz-Canel's response.", "read_full": false },
+        { "ref": "93de04f9df", "takeaway": "Headline and summary: two small planes and the rights demanded.", "read_full": false },
+        { "ref": "158392e4fa", "takeaway": "Headline and summary: witnesses and the gathering of people and security officials near the Capitol.", "read_full": false },
+        { "ref": "3ddd2a579d", "takeaway": "Headline and summary: later version referring to one small plane.", "read_full": false },
+        { "ref": "c4e789c2b1", "takeaway": "AP headline only: identifies the pilot as a Canadian flying with his dog.", "read_full": false },
+        { "ref": "b9b998e27f", "takeaway": "Headline and summary: names the pilot and describes the aircraft and return to Florida.", "read_full": false },
+        { "ref": "d55b4c5a97", "takeaway": "Headline and summary: the leaflets' title and contents, and the military jet.", "read_full": false },
+        { "ref": "68b8037d46", "takeaway": "Headline and summary: Díaz-Canel's statement.", "read_full": false },
+        { "ref": "96d1dd37a9", "takeaway": "Headline and summary: the plane's markings, the mashed potatoes and the US denial.", "read_full": false },
+        { "ref": "b59dab5a20", "takeaway": "Headline only: Cuba condemns an airspace violation.", "read_full": false },
+        { "ref": "799c7f09c1", "takeaway": "Headline only: Cuba scrambled a fighter jet.", "read_full": false },
+        { "ref": "7230688774", "takeaway": "Headline and summary only (paywalled): the State Department official's denial of US involvement.", "read_full": false },
+        { "ref": "68a9d203f2", "takeaway": "Headline and summary only (paywalled): the pilot's aims and the supplies he carried.", "read_full": false },
+        { "ref": "c35ab6e02e", "takeaway": "Headline only (paywalled): says the pilot crash-landed in Florida.", "read_full": false },
+        { "ref": "ad0fb5c289", "takeaway": "Headline only: leaflets call for free elections.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "gambia-presidential-election",
+      "headline": "Gambians vote for president as Adama Barrow seeks a third term",
+      "region": "Africa",
+      "importance": 2,
+      "summary": "Gambians voted Saturday in a presidential election in which incumbent Adama Barrow is seeking a third term. Barrow faces challengers including his former deputy and a younger former mayor, and final results are expected Sunday, France 24 reports. Voters cast ballots by dropping marbles into drums, a system the country has used for more than half a century.",
+      "why_it_matters": "The vote tests whether a president who came to power by defeating a dictator, and who promised term limits, will stay on for a third term. Voters are weighing that against high prices, power cuts and unemployment.",
+      "background": "Barrow first won office a decade ago by defeating a dictator at the ballot box, RFI reports. He promised to limit presidential terms, and that promise has not been kept, according to RFI. The electoral commission cleared him to run for a third term in November along with eight other candidates, Reuters reported.",
+      "facts": [
+        { "text": "Gambians voted for president on Saturday, with incumbent Adama Barrow seeking a third term.", "refs": ["670cfb8e14", "67b0c64a72", "4f78dae859"] },
+        { "text": "Voters cast their ballots using marbles dropped into drums.", "refs": ["67b0c64a72", "33dac5edbf"] },
+        { "text": "Final results are expected on Sunday, France 24 reported.", "refs": ["33dac5edbf"] },
+        { "text": "Barrow faces his one-time deputy and a younger former mayor, in a race shaped by rising prices and blackouts, RFI reported.", "refs": ["9284adaf6b"] },
+        { "text": "Polls show Barrow on course to win despite voter concern about inflation and unstable electricity supply, Deutsche Welle reported.", "refs": ["4f78dae859"] },
+        { "text": "The electoral commission cleared Barrow and eight other candidates to run, Reuters reported on Nov. 16.", "refs": ["world-w6"] },
+        { "text": "Some in Gambia want to replace the marble voting system, in use for more than half a century, The New York Times reported.", "refs": ["5c23c2cf8c"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "67b0c64a72", "note": "Leads with the marble voting method." },
+        { "ref": "9284adaf6b", "note": "Leads with the economic complaints voters are weighing: blackouts and high prices." },
+        { "ref": "4f78dae859", "note": "Plain headline on the third-term bid; summary stresses that polls favour Barrow." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "670cfb8e14", "takeaway": "Headline only: Barrow seeks a third term as the country votes.", "read_full": false },
+        { "ref": "67b0c64a72", "takeaway": "Headline and summary: AP report centred on the marble ballots.", "read_full": false },
+        { "ref": "33dac5edbf", "takeaway": "Headline and summary: Barrow favoured; results due Sunday; unemployment, migration and stalled reform as issues.", "read_full": false },
+        { "ref": "9284adaf6b", "takeaway": "Headline and summary: RFI preview on the challengers and the unkept term-limit promise.", "read_full": false },
+        { "ref": "4f78dae859", "takeaway": "Headline and summary: polls point to a third Barrow victory.", "read_full": false },
+        { "ref": "5c23c2cf8c", "takeaway": "Headline and summary only (paywalled): the debate over replacing the marble system.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "world-w1", "url": "https://www.defensenews.com/news/your-military/2026/04/05/us-special-forces-rescue-f-15-airman-from-iran/", "title": "US special forces rescue F-15 airman from Iran", "outlet": "Defense News" },
+    { "id": "world-w2", "url": "https://www.voanews.com/europe/russian-explosion-fuels-questions-about-weapons-program", "title": "Russian explosion fuels questions about weapons program", "outlet": "Voice of America" },
+    { "id": "world-w3", "url": "https://www.arabnews.pk/node/2633290", "title": "Pakistan reassures investors after Barrick announces review of Reko Diq project after attacks", "outlet": "Arab News" },
+    { "id": "world-w4", "url": "https://www.mining.com/pakistan-separatists-unravel-barricks-reko-diq-plans/", "title": "Pakistan separatists unravel Barrick's Reko Diq plans", "outlet": "Mining.com" },
+    { "id": "world-w5", "url": "https://www.wlrn.org/light/americas/2026-03-19/as-cuba-suffers-the-u-s-fuel-blockade-activists-plan-to-bring-aid-to-havana", "title": "As Cuba suffers the U.S. fuel blockade, activists plan to bring aid to Havana", "outlet": "WLRN" },
+    { "id": "world-w6", "url": "https://www.timeslive.co.za/news/africa/2026-11-16-gambia-clears-barrow-to-run-for-third-presidential-term-approves-eight-other-candidates/", "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates", "outlet": "Reuters via TimesLIVE" },
+    { "id": "world-w7", "url": "https://www.modernghana.com/news/1549137/incumbent-eternal-runner-up-young-gun-gambias.amp", "title": "Incumbent, eternal runner-up, young gun: Gambia's (AFP report on the presidential candidates)", "outlet": "AFP via Modern Ghana" },
+    { "id": "world-w8", "url": "https://www.semafor.com/article/05/19/2026/cuba-warns-of-bloodbath-if-washington-intervenes-militarily", "title": "Cuba warns of bloodbath if Washington intervenes militarily", "outlet": "Semafor" }
+  ]
+}

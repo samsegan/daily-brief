@@ -1,0 +1,76 @@
+{
+  "overview": "A federal judge sentenced former national security adviser John Bolton to six months in prison on Friday for mishandling classified information, and the Supreme Court declined to stop the Army's planned firing-squad execution of Fort Hood gunman Nidal Hasan, set for Saturday. The economy unexpectedly lost 6,000 jobs in November, and US stocks fell as worries about Nvidia and OpenAI spread through technology shares and bitcoin dropped below $50,000. Abroad, a US F-16 went down near the Strait of Hormuz and its pilot was rescued, with the cause still unclear, while militants attacked a Barrick gold and copper mine in Pakistan, killing five people and taking hostages, Reuters reported. In New York, Senate Democrats unanimously chose Shelley Mayer of Westchester as majority leader, and city health officials linked nine buildings' cooling towers, including the Guggenheim Museum's, to this summer's Legionnaires' outbreaks.",
+  "markets": {
+    "summary": "US stocks fell on Friday, led by technology companies: the Nasdaq Composite, which is heavy with tech shares, lost 2.37% and the Dow Jones Industrial Average lost 0.77%. The Wall Street Journal tied the drop to a report that ChatGPT maker OpenAI is behind its own revenue targets and to Nvidia chief executive Jensen Huang's testimony in Congress, and The New York Times said weaker-than-expected jobs data also unsettled investors. The Labor Department's November report showed the economy lost 6,000 jobs when economists had expected a gain of about 90,000, PBS NewsHour reported; Treasury yields, the interest rates the government pays to borrow, fell after the report, according to CNBC. Bitcoin kept sliding and traded below $50,000 for the first time in about two years on fears that artificial intelligence could break the encryption that secures cryptocurrencies. Even so, Reuters reported that the Federal Reserve is still expected to raise interest rates at its meeting next week.",
+    "movers": [
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Bitcoin fell 17.13% to about $43,900 in the latest reading and has lost 45% in a month, after federal agencies and technology companies warned that AI could threaten the encryption digital currencies rely on."
+      },
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Fell 2.37% on Friday as Nvidia shares led a slide in technology stocks following its chief executive's testimony in Congress, a delayed regulatory filing and a report that OpenAI is missing internal revenue targets, per The Wall Street Journal."
+      },
+      {
+        "symbol": "NIKKEI225",
+        "why": "Japan's main stock index dropped 2.70% on Friday; Nikkei Asia reported that Asian technology shares slid on the Nvidia controversy, though today's coverage does not spell out the cause for Tokyo specifically."
+      },
+      {
+        "symbol": "UNRATE",
+        "why": "The unemployment rate edged down to 4.0% in November even though the economy lost jobs, in part because more people stopped looking for work and so were no longer counted as unemployed, PBS NewsHour reported."
+      }
+    ],
+    "concept": {
+      "term": "Labor force participation",
+      "explanation": "The labor force is everyone who either has a job or is actively looking for one, and the participation rate is the share of adults in that group. It explains how November's report could show jobs lost and unemployment falling at the same time: the unemployment rate only counts people who are looking, so when people give up the search, retire or stay home, they drop out of the count and the rate can fall without anyone being hired. What moves participation is an aging population, the cost of child care, school enrollment, immigration and how easy jobs are to find. It reaches your wallet because a shrinking pool of workers can push wages up in some fields while slowing the economy overall, and the Federal Reserve weighs it when deciding where to set interest rates."
+    },
+    "watch": [
+      "Tue-Wed Dec 8-9: Federal Reserve meeting; interest-rate decision Wednesday at 2 p.m. ET",
+      "Wed Dec 9: Bank of Canada interest-rate decision",
+      "Thu Dec 10: November consumer price index (inflation), 8:30 a.m. ET",
+      "Thu Dec 17: Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Why is bitcoin crashing",
+      "context": "The question drew more than 5,000 Google searches as bitcoin fell below $50,000 on fears that AI could crack the encryption behind cryptocurrencies.",
+      "signal": "google"
+    },
+    {
+      "title": "Jensen Huang",
+      "context": "The Nvidia chief executive's page drew about 176,000 views after the House released a transcript of his closed-door testimony, and Bluesky users traded joke titles for a biography of his fall.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Nidal Hasan",
+      "context": "Readers looked up the former Army major convicted of killing 13 people at Fort Hood in 2009 after the Supreme Court declined to halt his execution by firing squad, scheduled for Saturday.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Trump names Waltz press secretary",
+      "context": "Bluesky users discussed President Trump's choice of UN Ambassador Mike Waltz, who left his national security adviser post after adding a journalist to a Signal chat, as the next White House press secretary.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Warren Buffett",
+      "context": "The Berkshire Hathaway investor's page drew about 209,000 more views in the days after his death at 96, as outlets published lessons from his approach to money.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Forest renamed after John Wayne",
+      "context": "Bluesky users reacted to President Trump's order renaming a California national forest for the actor, days after Orange County removed his name from its airport.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "ICE officer shoots man in San Antonio",
+      "context": "Bluesky users shared reports that an Immigration and Customs Enforcement officer shot a man at a San Antonio shopping center on Friday; police said he was hospitalized.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Michael Caine dies at 93",
+      "context": "The British actor's death stayed on Wikipedia's In the news list, and his page drew about 208,000 views.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}
