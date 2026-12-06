@@ -1,0 +1,218 @@
+{
+  "stories": [
+    {
+      "id": "brooklyn-subway-attack-liang-death",
+      "headline": "Man beaten on Brooklyn subway platform dies; thousands rally in his memory",
+      "region": "Brooklyn",
+      "importance": 5,
+      "summary": "Liang Jiecai, a 42-year-old Chinese immigrant who was assaulted at a Brooklyn subway station in late November, died Friday after days in a coma, according to his family and the Brooklyn district attorney's office. Three youths, the youngest of them 12, have been charged in the attack. On Saturday, thousands of people rallied in Brooklyn in his memory, joined by several elected officials.",
+      "why_it_matters": "The death of a rider after an attack by minors as young as 12 is feeding debate over subway safety, how the courts handle very young suspects, and whether attacks on Asian New Yorkers are being treated as hate crimes. Today's ingested coverage comes from left-leaning outlets only.",
+      "background": "Liang, who worked as a chef, was attacked on Nov. 25 at the Fort Hamilton Parkway station in Brooklyn, according to ABC News and Newsweek. He was taken to Maimonides Medical Center and did not regain consciousness, his family said. Police arrested three youths, ages 12, 16 and 17. Council Member Susan Zhuang, who represents southern Brooklyn, has called for hate crime charges, and Mayor Zohran Mamdani has condemned the attack. Outlets render the victim's name both as Liang Jiecai and as Jie Cai Liang.",
+      "facts": [
+        { "text": "Liang Jiecai, 42, died Friday; he had been in a coma since the attack, his family said.", "refs": ["9ce2cd78e0", "985296721f", "nyc-w1"] },
+        { "text": "Prosecutors said he was attacked by three youths, one of them 12 years old.", "refs": ["9ce2cd78e0", "022c3eb8a4"] },
+        { "text": "The three people arrested are 12, 16 and 17 years old, and the attack took place Nov. 25 at the Fort Hamilton Parkway station, according to ABC News and Newsweek.", "refs": ["nyc-w1", "nyc-w2"] },
+        { "text": "Thousands of people rallied Saturday for Liang; many carried signs reading \"Stop Asian Hate\" and \"Safety for All,\" and several elected officials attended, Gothamist reported.", "refs": ["985296721f"] },
+        { "text": "Newsweek reported that the suspects are expected to face upgraded charges now that Liang has died, and that Council Member Susan Zhuang has called for hate crime counts.", "refs": ["nyc-w2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "022c3eb8a4", "note": "An explainer headline that identifies Liang as a Chinese immigrant and stresses the age of the youngest suspect." },
+        { "ref": "985296721f", "note": "Leads with the size of the public response and the anti-Asian-hate message of the rally rather than the criminal case." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "9ce2cd78e0", "takeaway": "Headline and summary only (paywalled): reports the death, citing the family and prosecutors.", "read_full": false },
+        { "ref": "022c3eb8a4", "takeaway": "Headline and summary only (paywalled): a what-we-know explainer on the attack and the suspects.", "read_full": false },
+        { "ref": "985296721f", "takeaway": "Feed summary only: covers Saturday's rally, its signs and the officials who attended.", "read_full": false },
+        { "ref": "nyc-w1", "takeaway": "Search result only: ABC News report that the district attorney's office confirmed the death on Dec. 4.", "read_full": false },
+        { "ref": "nyc-w2", "takeaway": "Search result only: Newsweek on the death, the suspects' ages and calls for hate crime charges.", "read_full": false }
+      ],
+      "social": "Gothamist described rally-goers carrying photos of Liang and of other Asian victims of attacks, alongside signs reading \"Stand Together.\""
+    },
+    {
+      "id": "omari-harrell-crossroads-protest",
+      "headline": "Protesters rally at Brooklyn juvenile center where 15-year-old died in custody",
+      "region": "Brooklyn",
+      "importance": 4,
+      "summary": "Protesters gathered outside the Crossroads Juvenile Center in Brownsville, demanding accountability for the death of 15-year-old Omari Harrell, who died there on Nov. 28. According to the New York Post, they blamed city agencies and called for an overhaul of the Administration for Children's Services, which runs the facility, and of the NYPD. The cause of death has not been made public, and city and state investigations are under way.",
+      "why_it_matters": "The city is responsible for the safety of children it holds in detention, and this death, which the agency has described as the first in its secure juvenile facilities, has prompted a state review of the whole system. In today's ingest only the right-leaning New York Post covered the latest protest; local TV and other outlets covered earlier rallies.",
+      "background": "Omari Harrell, 15, of Bushwick, was found unresponsive in his room at Crossroads, one of the city's two secure juvenile detention centers, on the morning of Nov. 28. Reports say he had been hospitalized for stab wounds about ten days earlier, before he was detained. His mother has said he was sleeping on the floor because the facility was overcrowded, an account officials have not confirmed; a state comptroller report issued weeks earlier found the two centers were holding more young people than they have beds for. The Administration for Children's Services, led by Commissioner Rebecca Jones Gaston, said it is cooperating with investigators. Public Advocate Jumaane Williams and Attorney General Letitia James have each stepped in.",
+      "facts": [
+        { "text": "Protesters rallied outside the ACS-run juvenile center and called for an overhaul of the Administration for Children's Services and the NYPD, the New York Post reported.", "refs": ["721f437c25"] },
+        { "text": "Harrell, 15, died Nov. 28 at the Crossroads Juvenile Center in Brownsville, and investigations into his death are under way, NY1 reported.", "refs": ["nyc-w3"] },
+        { "text": "An earlier march to the facility took place on Tuesday, Dec. 1; Harrell's family attended but did not speak, according to NY1.", "refs": ["nyc-w4"] },
+        { "text": "Attorney General Letitia James said her office would investigate the city's juvenile detention system.", "refs": ["nyc-w6"] },
+        { "text": "Public Advocate Jumaane Williams called for an independent investigation into the death.", "refs": ["nyc-w7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Status of the family's legal action",
+          "positions": [
+            { "claim": "The family plans a wrongful death lawsuit, per NY1.", "refs": ["nyc-w5"] },
+            { "claim": "The family has filed a $25 million lawsuit, per ABC stations.", "refs": ["nyc-w8"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "721f437c25", "note": "Describes the demonstrators as \"angry,\" puts \"justice\" in quotation marks, and stresses that the center is run by ACS." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "721f437c25", "takeaway": "Headline and summary only: covers the protest and the demands aimed at ACS and the NYPD.", "read_full": false },
+        { "ref": "nyc-w3", "takeaway": "Search result only: NY1 on the death and the investigations that followed.", "read_full": false },
+        { "ref": "nyc-w4", "takeaway": "Search result only: NY1 on the Dec. 1 march to the facility.", "read_full": false },
+        { "ref": "nyc-w5", "takeaway": "Search result only: NY1 on the family's planned wrongful death suit.", "read_full": false },
+        { "ref": "nyc-w6", "takeaway": "Search result only: report on the attorney general's review of the juvenile detention system.", "read_full": false },
+        { "ref": "nyc-w7", "takeaway": "Search result only: amNY on the public advocate's call for an independent investigation.", "read_full": false },
+        { "ref": "nyc-w8", "takeaway": "Search result only: ABC station report describing a $25 million lawsuit by the family.", "read_full": false }
+      ],
+      "social": "Reaction has largely taken the form of street protests: a march on Dec. 1 and the rally the Post reported, where demonstrators blamed city agencies for the death."
+    },
+    {
+      "id": "ny-rape-law-voluntary-intoxication",
+      "headline": "Times examines why a bill to change New York's rape law has stalled for seven years",
+      "region": "Albany",
+      "importance": 4,
+      "summary": "The New York Times reports on how Democrats in Albany have kept a bill changing the state's rape law from advancing for seven years. The bill would let prosecutors bring charges when a victim was too intoxicated to consent even if the victim chose to drink or take drugs. Supporters told the Times it might have helped prosecutors bring charges in the Cornell University rape inquiry.",
+      "why_it_matters": "Under current New York law, whether a sexual assault can be prosecuted may turn on whether the victim became intoxicated voluntarily, a rule that applies to cases in the five boroughs as much as upstate. Only the Times covered this in today's ingest.",
+      "background": "New York law treats a person as unable to consent because of intoxication mainly when the substance was given without their agreement. A bill to extend that to voluntary intoxication has been introduced repeatedly since 2019; it has passed the State Senate but has not received a floor vote in the Assembly, where Speaker Carl Heastie has said the Democratic conference lacked the votes. The issue drew new attention this fall when the Tompkins County district attorney initially declined to bring charges in an alleged rape involving Cornell students, citing the existing law. Gov. Kathy Hochul then said she would work with lawmakers to change it. The state's criminal defense lawyers' association disputes that the law contains a loophole.",
+      "facts": [
+        { "text": "The bill has been stalled for seven years, and supporters say it might have aided prosecutors in the Cornell University rape inquiry, the Times reported.", "refs": ["40002e683b"] },
+        { "text": "The State Senate passed the measure 60-0 in June 2026, but it has not received an Assembly floor vote.", "refs": ["nyc-w9", "nyc-w10"] },
+        { "text": "Assembly Speaker Carl Heastie said there were not enough votes in the Democratic majority conference to pass the bill.", "refs": ["nyc-w10"] },
+        { "text": "Gov. Kathy Hochul said in October that she would work with the Legislature to change the law.", "refs": ["nyc-w9"] },
+        { "text": "Hochul named Attorney General Letitia James as special prosecutor in the Cornell investigation, amNY reported.", "refs": ["nyc-w11"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether current law contains a \"loophole\"",
+          "positions": [
+            { "claim": "Supporters of the bill say the law prevents charges when a victim drank or took drugs voluntarily, and that the bill might have aided prosecutors in the Cornell inquiry.", "refs": ["40002e683b"] },
+            { "claim": "The New York State Association of Criminal Defense Lawyers disputes that there is a voluntary intoxication loophole.", "refs": ["nyc-w10"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "40002e683b", "note": "Names Democrats as the party that \"blocked\" the change; Heastie has described it as a lack of votes in his conference." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "40002e683b", "takeaway": "Headline and summary only (paywalled): traces the bill's seven-year history and ties it to the Cornell case.", "read_full": false },
+        { "ref": "nyc-w9", "takeaway": "Search result only: City & State on Hochul's commitment to change the law.", "read_full": false },
+        { "ref": "nyc-w10", "takeaway": "Search result only: Newsweek on the bill's history, Heastie's explanation and the defense bar's objection.", "read_full": false },
+        { "ref": "nyc-w11", "takeaway": "Search result only: amNY on Hochul and James's roles in the Cornell investigation.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "astoria-bagel-shop-killing",
+      "headline": "Queens mother killed inside Astoria bagel shop; suspect dies after fleeing to subway tracks",
+      "region": "Queens",
+      "importance": 3,
+      "summary": "A 23-year-old woman was stabbed to death Friday morning inside a bagel shop in Astoria in what police called a domestic attack. The suspect, the father of her child, died after ending up on nearby subway tracks, according to police accounts reported by local outlets. The New York Post identified the victim as Judea Mattry and the attacker as Jareem Wheeler.",
+      "why_it_matters": "The killing happened in a neighborhood shop during the morning rush, in front of at least one child, and follows what the victim's current partner described to the Post as a history of abuse.",
+      "background": "Police said the attack happened around 8:15 a.m. Friday at a bagel shop on 36th Avenue in Astoria, near the 36th Avenue subway station. The man fled and was hit by a train shortly afterward. Follow-up reporting on Saturday focused on the relationship between the two: the Post interviewed a man it described as the victim's boyfriend, who said her former partner had abused her, and the Daily News reported that the attacker had wanted to get back together with her.",
+      "facts": [
+        { "text": "A 23-year-old woman was fatally stabbed inside a bagel shop on 36th Avenue in Astoria around 8:15 a.m. Friday; police described it as a domestic attack.", "refs": ["nyc-w12", "nyc-w13"] },
+        { "text": "The suspect, a 24-year-old man, died after being struck by a train, according to police accounts reported by Fox 5 and amNY.", "refs": ["nyc-w12", "nyc-w13"] },
+        { "text": "The New York Post identified the victim as Judea Mattry and the attacker as Jareem Wheeler, the father of her daughter.", "refs": ["797e1c444b"] },
+        { "text": "The man wanted to get back together with the woman, who was the mother of his children, the Daily News reported.", "refs": ["594af6471e"] },
+        { "text": "A man the Post identified as Mattry's boyfriend told the paper that her relationship with Wheeler had been abusive.", "refs": ["797e1c444b"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The relationship between the victim and the attacker",
+          "positions": [
+            { "claim": "He was her ex and the father of her daughter; she had a new boyfriend.", "refs": ["797e1c444b"] },
+            { "claim": "He was believed to be her boyfriend, per police sources cited by Fox 5.", "refs": ["nyc-w12"] }
+          ]
+        },
+        {
+          "topic": "Which children witnessed the attack",
+          "positions": [
+            { "claim": "She was killed in front of her daughter.", "refs": ["797e1c444b"] },
+            { "claim": "The attack happened in front of her two young children.", "refs": ["nyc-w12"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "797e1c444b", "note": "Built around the boyfriend's account and his word \"psychopath\" for the attacker; stresses that the daughter saw the killing." },
+        { "ref": "594af6471e", "note": "Centers on the attacker's motive, saying he wanted to reunite with the mother of his children." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "797e1c444b", "takeaway": "Headline and summary only: interview with the victim's boyfriend about past abuse; names both people.", "read_full": false },
+        { "ref": "594af6471e", "takeaway": "Headline only: reports the attacker wanted to resume the relationship.", "read_full": false },
+        { "ref": "nyc-w12", "takeaway": "Search result only: Fox 5 on the stabbing, the time and place, and the suspect's death.", "read_full": false },
+        { "ref": "nyc-w13", "takeaway": "Search result only: amNY's Friday report describing the case as a murder-suicide involving the N train.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ocean-hill-barber-shop-shooting",
+      "headline": "Man arrested after rapper is shot inside Brooklyn barber shop",
+      "region": "Brooklyn",
+      "importance": 2,
+      "summary": "A 27-year-old drill rapper was critically wounded Friday evening when he was shot inside a barber shop in Ocean Hill, Brooklyn, police said. The Daily News reported Saturday that a 52-year-old man has been arrested in the shooting.",
+      "why_it_matters": "The shooting took place inside an open neighborhood business in the early evening; an arrest within a day means the case now moves to the courts.",
+      "background": "Police sources identified the victim to amNY as Keemari Porter, 27, who performs under the name Kush Binflockin. He was shot inside DL Pro Cuts at 377 Thomas Boyland St., near Eastern Parkway. Drill is a style of rap with a large following in Brooklyn and the Bronx. The digest's summaries do not give the name of the man arrested, the charges or a motive.",
+      "facts": [
+        { "text": "A man was shot inside a barber shop at 377 Thomas Boyland St. in Ocean Hill on Friday evening and critically injured, police said.", "refs": ["171ee79c47"] },
+        { "text": "Sources identified the victim to amNY as Keemari Porter, 27, a drill rapper known as Kush Binflockin.", "refs": ["171ee79c47"] },
+        { "text": "A 52-year-old man was arrested in the shooting, and the victim was hit in the neck, the Daily News reported.", "refs": ["e49f5f3f8a"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "171ee79c47", "note": "Leads with the victim's condition and his identity as a drill rapper, attributed to police." },
+        { "ref": "e49f5f3f8a", "note": "Leads with the arrest and the ages of both men." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "171ee79c47", "takeaway": "Feed summary only: the initial police account, with the victim's name and the shop's address.", "read_full": false },
+        { "ref": "e49f5f3f8a", "takeaway": "Headline only: reports the arrest of a 52-year-old man.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pioneer-works-press-play-canceled",
+      "headline": "Brooklyn arts fair Press Play canceled after backlash over Palantir party at Pioneer Works",
+      "region": "Brooklyn",
+      "importance": 2,
+      "summary": "Press Play, an annual arts fair at the Red Hook nonprofit Pioneer Works, has been canceled after artists and vendors withdrew in large numbers, Gothamist reported. The withdrawals followed the venue's decision to rent its space to the technology company Palantir for a holiday party on Dec. 3.",
+      "why_it_matters": "The episode shows how a nonprofit cultural space's choices about private rentals can cost it the artists and public events it exists to host. Only Gothamist covered the cancellation in today's ingest.",
+      "background": "Pioneer Works is a nonprofit arts center in Red Hook that hosts exhibitions, concerts, artist residencies and Press Play, a yearly fair for independent publishers, record labels and artists. Palantir is a data-analytics company whose customers include military and government agencies. According to Hyperallergic, the venue hosted a Palantir holiday party on Dec. 3; artists in residence said they had not been told in advance, three artists removed their work in protest, and a part-time employee resigned.",
+      "facts": [
+        { "text": "Press Play was canceled after artists and vendors began dropping out of the event en masse, Gothamist reported.", "refs": ["b4c8868865"] },
+        { "text": "Pioneer Works hosted a holiday party for Palantir on Dec. 3, and three artists pulled their work from the venue in protest, Hyperallergic reported.", "refs": ["nyc-w14"] },
+        { "text": "Artists in residence said in a statement that they were not told beforehand that the space was being rented to Palantir, according to Hyperallergic.", "refs": ["nyc-w14"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "b4c8868865", "note": "Presents the cancellation as \"fallout\" from the party, tying the two events together in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b4c8868865", "takeaway": "Feed summary only: reports the cancellation and the mass withdrawal of artists and vendors.", "read_full": false },
+        { "ref": "nyc-w14", "takeaway": "Search result only: Hyperallergic on the residents' statement, the withdrawn works and a staff resignation.", "read_full": false }
+      ],
+      "social": "The reaction came mainly from the venue's own community: resident artists issued a statement condemning the rental, per Hyperallergic, and participants withdrew from the fair, per Gothamist."
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://goodmorningamerica.com/news/story/chef-assaulted-new-york-city-subway-platform-dies-138670549", "title": "Chef assaulted on New York City subway platform dies", "outlet": "ABC News" },
+    { "id": "nyc-w2", "url": "https://newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061", "title": "NYC subway attack victim dies before family secures US visas", "outlet": "Newsweek" },
+    { "id": "nyc-w3", "url": "https://ny1.com/nyc/all-boroughs/news/2026/11/30/investigations-underway-after-15-year-old-dies-at-crossroads-juvenile-center-in-brooklyn", "title": "Investigations underway after 15-year-old dies at Crossroads Juvenile Center in Brooklyn", "outlet": "NY1" },
+    { "id": "nyc-w4", "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/02/rally-held-for-the-teen-who-died-in-juvenile-detention-center-in-brooklyn", "title": "Rally held for the teen who died in juvenile detention center in Brooklyn", "outlet": "NY1" },
+    { "id": "nyc-w5", "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/03/family-plans-wrongful-death-lawsuit-after-teen-dies-at-crossroads-juvenile-center", "title": "Family plans wrongful death lawsuit after teen dies at Crossroads Juvenile Center", "outlet": "NY1" },
+    { "id": "nyc-w6", "url": "https://www.fingerlakes1.com/2026/12/01/new-york-investigates-nyc-juvenile-detention-system-after-teen-dies-in-custody/", "title": "New York investigates NYC juvenile detention system after teen dies in custody", "outlet": "FingerLakes1.com" },
+    { "id": "nyc-w7", "url": "https://www.amny.com/news/public-advocate-investigation-death-15-year-old/", "title": "Public advocate calls for investigation into death of 15-year-old", "outlet": "amNY" },
+    { "id": "nyc-w8", "url": "https://abc7news.com/story/family-files-25m-lawsuit-teen-omari-harrell-dies-juvenile-detention-center-brooklyn-new-york-city/20115006/", "title": "Family files $25M lawsuit after 15-year-old dies at juvenile detention center in NYC", "outlet": "ABC7" },
+    { "id": "nyc-w9", "url": "https://www.cityandstateny.com/policy/2026/10/hochul-commits-changing-state-rape-law-after-cornell-case/416394/", "title": "Hochul commits to changing state rape law after Cornell case", "outlet": "City & State New York" },
+    { "id": "nyc-w10", "url": "https://www.newsweek.com/how-new-york-failed-to-change-consent-laws-as-cornell-case-raises-scrutiny-12535213", "title": "How New York failed to change consent laws as Cornell case raises scrutiny", "outlet": "Newsweek" },
+    { "id": "nyc-w11", "url": "https://www.amny.com/news/cornell-7-case-hochul-james-rape-investigation/", "title": "Cornell 7 case: Hochul, James and the rape investigation", "outlet": "amNY" },
+    { "id": "nyc-w12", "url": "https://fox5ny.com/news/woman-fatally-stabbed-near-36th-avenue-subway-station-queens-person-interest-custody", "title": "Mother fatally stabbed in Astoria bagel shop; suspect dies after jumping onto tracks", "outlet": "Fox 5 New York" },
+    { "id": "nyc-w13", "url": "https://www.amny.com/news/queens-murder-suicide-n-train-12042026/", "title": "Queens murder-suicide: N train", "outlet": "amNY" },
+    { "id": "nyc-w14", "url": "https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/", "title": "Artists withdraw work from Pioneer Works in protest of Palantir party", "outlet": "Hyperallergic" }
+  ]
+}
