@@ -1,0 +1,76 @@
+{
+  "overview": "Nidal Hasan, the former Army major who killed 13 people at Fort Hood in 2009, was executed by firing squad on Saturday after last-minute legal challenges failed. Sen. Chuck Schumer's office said he will not seek re-election in 2028, and President Trump named U.N. Ambassador Mike Waltz as White House press secretary. Abroad, Pakistan said eight hostages, three of them foreigners, were killed in a militant attack on the Reko Diq mine in Balochistan, and a U.S. F-16 went down near the Strait of Hormuz with its pilot rescued. On Wall Street, the two big U.S. stock exchanges begin nearly round-the-clock trading tonight, ahead of a Federal Reserve meeting at which a rate increase is expected.",
+  "markets": {
+    "summary": "U.S. markets were closed for the weekend after a rough Friday for technology shares: the Nasdaq Composite fell 2.37% and the Dow lost 0.77%. Nvidia dropped nearly 8% after Semafor reported the chipmaker was likely to miss a deadline for its quarterly financial filing, which Nvidia had not confirmed, and other chip stocks fell with it. The same day, the Labor Department reported that employers cut 6,000 jobs in November when economists had expected a gain, yet the Federal Reserve is still expected to raise interest rates at its meeting Tuesday and Wednesday, The Washington Post reports. Bitcoin kept sliding over the weekend and has lost about 43% in a month, a drop the Financial Times and CNBC tie to fears that artificial intelligence could break the encryption that secures it. Starting Sunday evening, the New York Stock Exchange and Nasdaq let investors trade 23 hours a day, five days a week.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Fell 2.37% on Friday and is down about 6% in a month; Nvidia and other chip stocks dropped after a Semafor report that Nvidia was likely to file its quarterly report late."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Down about 43% in a month; the Financial Times and CNBC attribute the fall to fears that AI could crack Bitcoin's encryption."
+      },
+      {
+        "symbol": "NIKKEI225",
+        "why": "Japan's main index dropped 2.7% in its latest session. Today's coverage does not give a clear cause."
+      },
+      {
+        "symbol": "DGS10",
+        "why": "The 10-year Treasury yield is at 5.08%, up 13 basis points (0.13 percentage point) in a month, as the Fed is expected to raise rates this week."
+      }
+    ],
+    "concept": {
+      "term": "Dot plot",
+      "explanation": "Four times a year, including at this week's meeting, each Federal Reserve policymaker anonymously marks where they think the Fed's interest rate should be at the end of the next few years. The Fed publishes those marks as a chart of dots. It is not a promise, but investors read it as a hint about how many rate increases or cuts are coming, and the dots shift when inflation or the job market surprises officials. That matters to you because expectations for the Fed's rate feed quickly into what banks charge on mortgages, car loans and credit cards and what they pay on savings."
+    },
+    "watch": [
+      "Sun Dec 6: NYSE and Nasdaq begin 23-hour, five-day-a-week trading in the evening",
+      "Tue Dec 8 - Wed Dec 9: Federal Reserve meeting; rate decision and new projections Wednesday at 2 p.m. ET",
+      "Thu Dec 10: November Consumer Price Index (inflation) report, 8:30 a.m. ET",
+      "Tue Dec 15: November Producer Price Index (wholesale inflation) report"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Nidal Hasan",
+      "context": "The Fort Hood gunman's Wikipedia page drew more than 500,000 views after he was executed by firing squad on Saturday.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Schumer to retire in 2028",
+      "context": "Bluesky users are reacting to news that Sen. Chuck Schumer of New York will not seek re-election in 2028.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Warren Buffett",
+      "context": "Readers are still looking up the investor, who died Tuesday at 96, as tributes and retrospectives continue.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Michael Caine",
+      "context": "The British actor died at 93, sending people to his biography.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Mike Waltz",
+      "context": "People are reading up on the U.N. ambassador after President Trump named him White House press secretary.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "ICE plans social media monitoring",
+      "context": "One of the most-discussed news topics on Bluesky, with about 6,000 posts about Immigration and Customs Enforcement monitoring social media.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "2026 Papua riots",
+      "context": "Wikipedia's news section highlights riots in Western New Guinea that it says left 62 people dead after a pro-independence protester was killed.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Bowl projections 2026",
+      "context": "College football fans are searching for projected bowl matchups as the regular season wraps up.",
+      "signal": "google"
+    }
+  ]
+}

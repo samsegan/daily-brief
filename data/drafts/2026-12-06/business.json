@@ -1,0 +1,196 @@
+{
+  "stories": [
+    {
+      "id": "nvidia-ai-stock-selloff",
+      "headline": "Nasdaq drops 2.4% as Nvidia and other AI stocks slide on a late-filing report",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "The Nasdaq Composite fell 2.37% on Friday and the Dow fell 0.77% as Nvidia, Broadcom and AMD each lost roughly 8%. The drop followed a Semafor report that Nvidia was likely to miss Friday's deadline for its quarterly 10-Q filing, and a Wall Street Journal report that OpenAI was running below its internal revenue target. Nvidia had not confirmed a delay at the time of the reports; a late-filing notice would give it a few extra days.",
+      "why_it_matters": "AI companies make up a large share of the big stock indexes, so a sharp fall in a few chip names shows up in most index funds and retirement accounts. The ingested coverage here is thin (one lean-left and one center outlet), so most detail comes from wire and trade reports found by search.",
+      "background": "Nvidia makes most of the chips used to train and run artificial intelligence systems, and it has been one of the most valuable companies in the stock market. Public companies must file a detailed quarterly report, called a 10-Q, with the Securities and Exchange Commission by a set deadline. Nvidia's chief executive, Jensen Huang, was questioned by a Senate committee on Dec. 3 about chip exports to China, and the company's shares had already been falling that week. OpenAI, the maker of ChatGPT, is a major buyer of AI computing, so signs that its revenue is growing more slowly raise questions about future demand for chips. The Nasdaq is down about 6% over the past month.",
+      "facts": [
+        { "text": "The Nasdaq Composite closed Friday, Dec. 4, down 2.37% at 24,186.78 and the Dow Jones Industrial Average closed down 0.77% at 50,760.79; one market report put the S&P 500's fall at 1.47%.", "refs": ["business-w5", "business-w4"] },
+        { "text": "Semafor reported that Nvidia was likely to miss Friday's regulatory deadline to file its quarterly 10-Q report; the reason was not disclosed and Nvidia had not commented or announced a delay.", "refs": ["business-w6", "business-w7"] },
+        { "text": "Nvidia shares fell about 7.7% after the report, to roughly $139 from Thursday's close of $150.57.", "refs": ["business-w6", "business-w5"] },
+        { "text": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly flat from two months earlier and nearly 20% below its internal target.", "refs": ["business-w7"] },
+        { "text": "Broadcom fell almost 8%, Advanced Micro Devices about 8% and Intel about 7%.", "refs": ["business-w7", "business-w4"] },
+        { "text": "The Associated Press reported that the drop in Nvidia and other AI stocks erased Wall Street's gain for the week.", "refs": ["business-w4"] },
+        { "text": "CNBC's Investing Club said cybersecurity stocks kept rising during the week while Nvidia fell again and Salesforce's results disappointed investors.", "refs": ["0d670274fa"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0d670274fa", "note": "Puts the cybersecurity rally first and treats Nvidia's fall as one of three stock moves, not as the main event." },
+        { "ref": "f131b82556", "note": "A commentary on how Huang came across at the Senate hearing, focused on his demeanor more than on the stock or the filing." },
+        { "ref": "7f22b44c23", "note": "Steps back from the day's news to argue that stocks, tech in particular, are still expensive relative to earnings." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0d670274fa", "takeaway": "Headline and summary only: a weekly stock roundup pairing Nvidia's losses with gains in cybersecurity shares.", "read_full": false },
+        { "ref": "f131b82556", "takeaway": "Headline and summary only: opinion column on Huang's Senate appearance; not used for facts.", "read_full": false },
+        { "ref": "7f22b44c23", "takeaway": "Headline and summary only (paywalled): a valuation column, used for framing only.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "AP market wrap found by search: AI stock losses wiped out the week's gain.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result: ties the selloff to both the Nvidia filing report and the OpenAI revenue report.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result: details of the reported filing delay and the share-price move.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-december-hike-jobs",
+      "headline": "Fed is expected to raise rates this week, days after a report showing job losses",
+      "region": "Fed",
+      "importance": 5,
+      "summary": "The Federal Reserve meets Dec. 8-9 and is expected to raise its benchmark rate by a quarter point, which would be its second increase this year, the Washington Post and others report. On Friday the Labor Department said employers cut 6,000 jobs in November, when economists had expected a gain of about 90,000, while the unemployment rate slipped to 4.0%. President Trump has pressed for lower rates.",
+      "why_it_matters": "A higher Fed rate tends to push up what people pay on credit cards, car loans and adjustable mortgages; the average 30-year mortgage rate is already 7.21%. Among ingested outlets, only the Washington Post (lean left) has a Fed preview today; the jobs numbers were reported by outlets across the spectrum.",
+      "background": "The Federal Reserve sets a short-term interest rate that influences borrowing costs across the economy; it raises the rate to slow inflation and lowers it to support hiring. Kevin Warsh became Fed chair this year after President Trump chose him to replace Jerome Powell, and Trump has said he wants lower rates. In September the Fed raised its target range to 3.75%-4.00%, its first increase since 2023, in a unanimous vote, with Warsh citing the effect of the war in Iran on prices. It held rates steady in October, with two officials dissenting in favor of another increase. The Fed now faces inflation that it calls elevated alongside a labor market that lost jobs last month.",
+      "facts": [
+        { "text": "The Washington Post reported that the Fed is expected to raise rates again this week, which it said puts Chair Kevin Warsh at odds with President Trump.", "refs": ["f9599793e6"] },
+        { "text": "Nonfarm payrolls fell by 6,000 in November, the first monthly decline since July; economists had forecast a gain of roughly 86,000 to 90,000.", "refs": ["business-w8", "business-w9"] },
+        { "text": "The unemployment rate fell to 4.0% from 4.1%, largely because the labor force shrank by 178,000.", "refs": ["business-w8", "business-w9"] },
+        { "text": "Revisions lowered the September and October payroll counts by a combined 78,000.", "refs": ["business-w9"] },
+        { "text": "The Fed's final rate decision of the year is due Dec. 9, and policymakers are expected to raise rates by a quarter point.", "refs": ["business-w8", "f9599793e6"] },
+        { "text": "The Fed raised its target range by a quarter point to 3.75%-4.00% on Sept. 16 in a unanimous vote; Trump criticized the move and attributed it to Warsh having a \"very tough board.\"", "refs": ["business-w10"] },
+        { "text": "At the October meeting the Fed held rates steady; Governor Lisa Cook and Cleveland Fed President Beth Hammack dissented in favor of a quarter-point increase.", "refs": ["business-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "f9599793e6", "note": "Frames the expected increase as a conflict between Warsh and the president who appointed him, more than as a response to inflation." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f9599793e6", "takeaway": "Headline only (paywalled): previews the meeting through the Warsh-Trump disagreement.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result: jobs report story leading with the unexpected loss of 6,000 jobs.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result: jobs report details, including the labor force decline and revisions.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result: September's unanimous rate increase and Trump's response.", "read_full": false },
+        { "ref": "business-w11", "takeaway": "Search result: October hold, with a December increase described as highly likely.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bitcoin-encryption-selloff",
+      "headline": "Bitcoin falls to about $41,000, roughly half its level a month ago, on AI encryption fears",
+      "region": "Crypto",
+      "importance": 4,
+      "summary": "Bitcoin fell another 13.8% on Saturday to about $41,400, Reuters reported, and CNBC said it later traded below $41,000. The selloff began after a National Security Agency warning on Dec. 3 that recent discoveries by AI companies could threaten encryption systems, and a call from large technology firms to upgrade encryption quickly. No attack on Bitcoin has been shown, and the NSA said the threat was not immediate or widespread.",
+      "why_it_matters": "People who hold bitcoin directly or through funds have lost close to half the value of those holdings in a month. The same encryption questions apply beyond crypto, to the systems that protect banking and other online data.",
+      "background": "Bitcoin is a digital currency whose ownership records are protected by cryptography, the math that keeps a holder's private key secret. Earlier in the week Anthropic said its AI systems had found a way to break a form of encryption designed to resist quantum computers; the company and outside cryptographers said the finding had little practical impact. On Dec. 3 the NSA said undisclosed discoveries by leading AI companies could pose a significant threat to encryption, and eight technology firms jointly urged faster upgrades. Bitcoin has no central authority that can order a security upgrade, so changes need broad agreement among its users. The price fell below $50,000 on Dec. 4 for the first time since 2024.",
+      "facts": [
+        { "text": "Reuters reported bitcoin down 13.8% at $41,399 on Saturday, Dec. 5.", "refs": ["8c5f393e4d"] },
+        { "text": "CNBC reported bitcoin trading below $41,000 over the weekend, about half its price a month earlier; the Financial Times reported it below $42,000.", "refs": ["b61a4d35d9", "3f0765d8b4"] },
+        { "text": "The NSA said recent, undisclosed discoveries by leading AI companies could pose \"a significant threat\" to encryption systems, and also said this was not an immediate and widespread threat.", "refs": ["business-w12"] },
+        { "text": "Large technology firms called on organizations to update their encryption systems \"as soon as possible.\"", "refs": ["business-w13", "business-w12"] },
+        { "text": "Bitcoin fell below $50,000 on Dec. 4 for the first time since August 2024, and the combined value of cryptocurrencies dropped below $2 trillion.", "refs": ["business-w13"] },
+        { "text": "The Financial Times reported that bitcoin is seen as especially exposed because no single person or group has the power to decide on changes to it.", "refs": ["3f0765d8b4"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How real the threat to Bitcoin is",
+          "positions": [
+            { "claim": "Bitcoin faces an existential threat from AI cracking its encryption, as CNBC and the Financial Times describe investors' fears.", "refs": ["b61a4d35d9", "3f0765d8b4"] },
+            { "claim": "The NSA said the discoveries are not an immediate and widespread threat, and Anthropic and outside cryptographers said the finding had little practical impact.", "refs": ["business-w12"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "8c5f393e4d", "note": "A bare price headline: the size of the drop and the level, with no cause given." },
+        { "ref": "3f0765d8b4", "note": "Names the cause in the headline and stresses Bitcoin's lack of a decision-maker as the weak point." },
+        { "ref": "b61a4d35d9", "note": "Emphasizes the scale over a month, with the price cut in half, and describes the situation as an existential crisis." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8c5f393e4d", "takeaway": "Headline only: wire price update on Saturday's fall.", "read_full": false },
+        { "ref": "3f0765d8b4", "takeaway": "Headline and summary only (paywalled): explains why Bitcoin's governance makes an upgrade hard.", "read_full": false },
+        { "ref": "b61a4d35d9", "takeaway": "Headline and summary only: weekend update saying the selling has not let up.", "read_full": false },
+        { "ref": "business-w12", "takeaway": "Search result: the NSA warning, its caveat and Anthropic's response.", "read_full": false },
+        { "ref": "business-w13", "takeaway": "Search result: Friday's fall below $50,000 and the tech firms' call for upgrades.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "stock-trading-23-hours",
+      "headline": "US stock exchanges begin trading 23 hours a day, five days a week",
+      "region": "Markets",
+      "importance": 4,
+      "summary": "Starting Sunday at 9 p.m. Eastern, Nasdaq and NYSE Arca add an overnight session that lets investors trade US stocks from Sunday evening to Friday evening, with a one-hour pause each day. The New York Times called it a momentous shift in how the venues work. The Wall Street Journal and NPR report that many traders and Wall Street firms plan to hold back at first.",
+      "why_it_matters": "Anyone with a brokerage account that offers the new session can react to overnight news without waiting for the 9:30 a.m. open. Fewer people trade overnight, which can mean worse prices for small investors.",
+      "background": "US stock exchanges have long centered on a regular session from 9:30 a.m. to 4 p.m. Eastern, with limited early and late trading around it. Demand from investors in Asia and from retail traders using apps led smaller venues to offer overnight trading in recent years. Nasdaq announced plans for a near round-the-clock schedule and won Securities and Exchange Commission approval in April; the New York Stock Exchange's parent is doing the same through its electronic NYSE Arca exchange. The schedule is known as 23/5: 23 hours a day, five days a week. The regular daytime session remains the main period for setting opening and closing prices.",
+      "facts": [
+        { "text": "Nasdaq and the New York Stock Exchange's electronic venue are extending trading to 23 hours a day, five days a week, starting Sunday, Dec. 6.", "refs": ["f50f1afa84", "b41d932939", "1231bac298"] },
+        { "text": "Nasdaq's new overnight session runs from 9 p.m. to 4 a.m. Eastern, and trading pauses from 8 to 9 p.m. each evening.", "refs": ["business-w1", "business-w2"] },
+        { "text": "The NYSE trading floor is not extending its hours; NYSE-listed stocks can trade overnight on NYSE Arca, Nasdaq and other electronic venues.", "refs": ["business-w2"] },
+        { "text": "The Securities and Exchange Commission approved Nasdaq's plan on April 10.", "refs": ["business-w2"] },
+        { "text": "The Wall Street Journal reported that many traders plan to wait before using the overnight session, and NPR reported that many on Wall Street are unhappy with the change.", "refs": ["28b1cf6305", "b41d932939"] },
+        { "text": "Bloomberg and the Financial Times reported that the longer hours are aimed at investors outside the US, in Asia in particular, who until now had to work around Wall Street's schedule.", "refs": ["cf773dc274", "1231bac298"] },
+        { "text": "Many banks and asset managers say overnight trading volume may be too thin at first, which can widen the gap between buying and selling prices.", "refs": ["business-w3"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "f50f1afa84", "note": "Presents the change as a historic shift for the two exchanges." },
+        { "ref": "28b1cf6305", "note": "Plays down the launch by leading with traders who plan to stay away for now." },
+        { "ref": "b41d932939", "note": "Addresses ordinary investors directly, then stresses the unhappiness on Wall Street." },
+        { "ref": "cf773dc274", "note": "Written for Asian investors, treating the change as a practical convenience." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f50f1afa84", "takeaway": "Headline and summary only (paywalled): the basic news, 23 hours a day and five days a week.", "read_full": false },
+        { "ref": "1231bac298", "takeaway": "Headline and summary only (paywalled): the exchanges are catering to global investors.", "read_full": false },
+        { "ref": "cf773dc274", "takeaway": "Headline and summary only (paywalled): explainer for investors in Asia.", "read_full": false },
+        { "ref": "28b1cf6305", "takeaway": "Headline and summary only (paywalled): many traders are taking it slowly.", "read_full": false },
+        { "ref": "b41d932939", "takeaway": "Headline and summary only: explains 23/5 and reports resistance on Wall Street.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Nasdaq's own page on the new hours, found by search.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result: launch details, the SEC approval date and what the NYSE floor is doing.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result: concerns about thin overnight trading.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nvidia-huang-clearance-cia",
+      "headline": "CIA director says lawmakers were briefed on security concerns involving Nvidia and China",
+      "region": "Tech",
+      "importance": 3,
+      "summary": "The CIA director confirmed that lawmakers were briefed on national security concerns involving Nvidia and China, and was pressed about chief executive Jensen Huang's security clearance, Fox Business reported. It follows a Dec. 3 Senate Banking Committee hearing where senators from both parties questioned Huang about chips reaching China and about a relationship with a Chinese national. The committee has scheduled a Dec. 17 hearing with the Commerce Secretary.",
+      "why_it_matters": "Nvidia is one of the most widely held stocks, and limits on where it can sell chips affect its sales and the wider AI industry. Among ingested outlets only CNN (lean left, an analysis piece) and Fox Business (lean right) covered this angle.",
+      "background": "The US restricts sales of the most advanced AI chips to China on national security grounds, and Nvidia is the leading maker of those chips. Huang testified in public before the Senate Banking Committee on Dec. 3, after a closed session with House committees earlier in the week. Senators asked about chips being diverted to China and about his personal relationship with a Chinese national, which had been reported by the New York Times. Huang said he held a government security clearance to visit laboratories using Nvidia-built computers. Nvidia and the Justice Department are both looking into whether chips were illegally diverted.",
+      "facts": [
+        { "text": "Fox Business reported that the CIA director confirmed lawmakers were briefed on national security concerns involving Nvidia and China, and that he was pressed on Huang's security clearance.", "refs": ["471cae725c", "b1bd6f26af"] },
+        { "text": "Senators from both parties questioned Huang at a Senate Banking Committee hearing on Dec. 3 about possible diversion of Nvidia chips to China and about his relationship with a Chinese national.", "refs": ["business-w14", "business-w15"] },
+        { "text": "Huang told senators it was \"possible\" that Nvidia chips had been diverted to China.", "refs": ["business-w14"] },
+        { "text": "Huang testified that he did not report the relationship to the government, that he did not believe the woman was a spy, and that he was unsure whether he still held his clearance.", "refs": ["business-w16", "business-w15"] },
+        { "text": "Senators voted to subpoena the Commerce Secretary if he does not appear at a public hearing scheduled for Dec. 17.", "refs": ["business-w15"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "9f86dac2ad", "note": "An analysis that treats Huang's uncertainty about his own clearance as a warning sign in itself." },
+        { "ref": "471cae725c", "note": "Leads with the CIA director's confirmation that Congress was briefed, centering the government's concerns about China." },
+        { "ref": "f131b82556", "note": "Commentary on Huang's manner at the hearing, describing him as humbled, with little on the security questions." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "471cae725c", "takeaway": "Headline only: the CIA director confirms a briefing to lawmakers.", "read_full": false },
+        { "ref": "b1bd6f26af", "takeaway": "Headline only: the CIA director is questioned about Huang's clearance.", "read_full": false },
+        { "ref": "9f86dac2ad", "takeaway": "Headline only: analysis piece, used for framing and not for facts.", "read_full": false },
+        { "ref": "business-w14", "takeaway": "Search result: hearing report leading with Huang's concession on chip diversion.", "read_full": false },
+        { "ref": "business-w15", "takeaway": "Search result: bipartisan questioning and the subpoena vote.", "read_full": false },
+        { "ref": "business-w16", "takeaway": "Search result: focuses on the unreported relationship and clearance rules.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.nasdaq.com/23-5-trading", "title": "23/5 trading", "outlet": "Nasdaq" },
+    { "id": "business-w2", "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/", "title": "Nasdaq and NYSE Arca Are Set to Launch 23-Hour Stock Trading on Dec. 6", "outlet": "24/7 Wall St." },
+    { "id": "business-w3", "url": "https://finimize.com/content/us-stock-exchanges-start-235-trading-this-sunday-night", "title": "US stock exchanges start 23/5 trading this Sunday night", "outlet": "Finimize" },
+    { "id": "business-w4", "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/", "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week", "outlet": "Associated Press" },
+    { "id": "business-w5", "url": "https://www.techflowpost.com/en-US/newsletter/148346/us-stocks-close-nasdaq-down-2-37-nvidia-down-7-8", "title": "US stocks close: Nasdaq down 2.37%, Nvidia down 7.8%", "outlet": "TechFlow" },
+    { "id": "business-w6", "url": "https://www.ibtimes.com/nvidia-stock-falls-after-possible-sec-filing-delay-3810517", "title": "Nvidia stock falls after possible SEC filing delay", "outlet": "International Business Times" },
+    { "id": "business-w7", "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/", "title": "Nvidia, OpenAI earnings revelations send tech stocks lower", "outlet": "SiliconANGLE" },
+    { "id": "business-w8", "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026", "title": "US economy unexpectedly shed 6,000 jobs in November", "outlet": "Fox Business" },
+    { "id": "business-w9", "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/", "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%", "outlet": "Stock Analysis" },
+    { "id": "business-w10", "url": "https://www.semafor.com/article/09/16/2026/fed-raises-interest-rates-in-unanimous-vote", "title": "Warsh breaks with Trump to raise rates", "outlet": "Semafor" },
+    { "id": "business-w11", "url": "https://portfolio-adviser.com/warsh-sticks-to-the-script-as-fed-holds-rates-but-december-hike-highly-likely/", "title": "Warsh sticks to the script as Fed holds rates but December hike highly likely", "outlet": "Portfolio Adviser" },
+    { "id": "business-w12", "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings", "title": "Bitcoin plunges on encryption warnings", "outlet": "Al Jazeera" },
+    { "id": "business-w13", "url": "https://www.itv.com/news/2026-12-04/bitcoin-plunges-to-two-year-low-as-investors-rattled-by-ai-warnings", "title": "Bitcoin plunges to two-year low as investors rattled by AI warnings", "outlet": "ITV News" },
+    { "id": "business-w14", "url": "https://axios.com/2026/12/03/jensen-huang-hearing", "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China", "outlet": "Axios" },
+    { "id": "business-w15", "url": "https://idahocapitalsun.com/2026/12/03/repub/us-senators-from-both-parties-grill-nvidia-boss-over-relationship-with-chinese-national/", "title": "US senators from both parties grill Nvidia boss over relationship with Chinese national", "outlet": "States Newsroom" },
+    { "id": "business-w16", "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/", "title": "Nvidia CEO says he never reported affair, raised Chinese spying concerns", "outlet": "Defense One" }
+  ]
+}
