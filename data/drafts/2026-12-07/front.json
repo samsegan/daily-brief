@@ -1,0 +1,70 @@
+{
+  "overview": "Israeli opposition leader Gadi Eisenkot told the country's president he has formed a government to replace Prime Minister Benjamin Netanyahu, and he faces a confidence vote in parliament this week. In Washington, Sen. Chuck Schumer's announcement that he will not run again in 2028 opened a contest over who will lead Senate Democrats after him. The U.S. military said an F-16 that went down near the Strait of Hormuz on Friday was hit after \"incorrect targeting\" by another American aircraft, and Yemen's Houthis claimed an attack that struck a skyscraper in Saudi Arabia's capital. On Wall Street, the first 23-hour trading session on the major U.S. exchanges ran overnight, with Nvidia shares falling again ahead of a Federal Reserve meeting at which a rate increase is expected.",
+  "markets": {
+    "summary": "The big U.S. stock exchanges ran their first overnight session under a new schedule that keeps trading open 23 hours a day, five days a week, and Bloomberg reported it finished without a hitch. Technology shares were the most traded: Nvidia fell about 4% before the regular opening bell, the Financial Times reported, extending Friday's drop after a delay to the chipmaker's quarterly financial report, while futures (contracts that show where the S&P 500 and Dow are likely to open) drifted, according to Reuters. That follows a Friday in which the Nasdaq Composite lost 2.37% and the Dow 0.77%. The Federal Reserve meets Tuesday and Wednesday, and Reuters reports it is still expected to raise interest rates even though employers cut 6,000 jobs in November; Treasury yields, the interest the government pays to borrow, were little changed, The Wall Street Journal said. Bitcoin rose 6.6% but stayed below $50,000 after losing about 39% in a month.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Fell 2.37% on Friday and is down about 6% in a month. Nvidia, its most heavily traded stock, dropped again in Monday's early session after a delay to its quarterly report, the Financial Times reported."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Up 6.6% to about $45,900 but still down roughly 39% in a month. Binance's co-chief executive told CNBC that fears of quantum computers breaking Bitcoin's security rest on unfounded rumors; the cause of the bounce itself is not clear from today's coverage."
+      },
+      {
+        "symbol": "DGS10",
+        "why": "The 10-year Treasury yield stands at 5.08%, up 13 basis points (0.13 percentage point) in a month, with yields steady as investors wait for the rate increase expected from the Fed on Wednesday."
+      },
+      {
+        "symbol": "DCOILBRENTEU",
+        "why": "Brent crude is down about 18% in a month in the latest available reading (Dec. 1). Russia said Monday that OPEC+ will keep its current production quotas into 2027, Reuters reported."
+      }
+    ],
+    "concept": {
+      "term": "10-Q filing",
+      "explanation": "A 10-Q is the detailed financial report that every company with publicly traded stock must file with the Securities and Exchange Commission after each of its first three quarters of the year (the fourth is covered by a fuller annual report, the 10-K). It goes beyond the headline sales and profit numbers in an earnings announcement, with full financial statements, a discussion of risks and any legal troubles. Large companies get 40 days after the quarter ends to file, and missing that deadline tends to unsettle investors because it can hint that the company or its auditors are still working through a question about the numbers, which is why reports of a delay at Nvidia have weighed on its shares. If you own index funds or a retirement account, you likely own companies like this, so a late filing at one very large company can move the value of your savings."
+    },
+    "watch": [
+      "Tue Dec 8 - Wed Dec 9: Federal Reserve meeting; rate decision and updated projections Wednesday afternoon",
+      "Thu Dec 10: November consumer price index (inflation report) and weekly jobless claims",
+      "This week: confidence vote in Israel's parliament on Gadi Eisenkot's proposed government"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Why are flags at half-staff today",
+      "context": "Monday is the 85th anniversary of the Dec. 7, 1941 attack on Pearl Harbor, a remembrance day on which U.S. flags are flown at half-staff.",
+      "signal": "google"
+    },
+    {
+      "title": "Nidal Hasan",
+      "context": "The former Army major who killed 13 people at Fort Hood in 2009 was executed by firing squad on Saturday, the U.S. military's first execution since 1961, and people are reading up on him and the shooting.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Chuck Schumer",
+      "context": "The Senate Democratic leader from New York said on Sunday that he will not seek re-election in 2028, drawing readers to his biography.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Warren Buffett",
+      "context": "The investor and philanthropist died last week at 96, and tributes and retrospectives are still drawing readers.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Michael Caine",
+      "context": "The British actor has died at 93, according to Wikipedia's In the news section.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Eisenkot government confidence vote",
+      "context": "Bluesky users are discussing Gadi Eisenkot's announcement that he has formed a government to replace Benjamin Netanyahu, which Israel's parliament must still approve.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Papua riots",
+      "context": "Wikipedia's In the news section reports that riots in Western New Guinea, which began after a mob killed a pro-independence protester, have left 62 people dead.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}

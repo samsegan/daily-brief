@@ -1,0 +1,157 @@
+{
+  "stories": [
+    {
+      "id": "fed-hike-after-jobs-loss",
+      "headline": "Fed expected to raise rates Wednesday despite a surprise drop in November jobs",
+      "region": "Fed",
+      "importance": 5,
+      "summary": "The Federal Reserve announces its last rate decision of the year on Wednesday, and outlets across the digest report that investors expect another increase. Friday's jobs report showed employers cut a net 6,000 jobs in November when economists had forecast a gain; Reuters reports the data may reopen the Fed's debate about the labor market but will not stop the hike. November consumer prices are due Thursday, the day after the decision.",
+      "why_it_matters": "A higher Fed rate feeds into what people pay on credit cards, car loans and mortgages, at a moment when hiring has stalled. How fast the Fed keeps raising in 2027 will shape both borrowing costs and job prospects.",
+      "background": "The Federal Reserve sets a short-term interest rate that influences borrowing costs across the economy; it raises the rate to slow inflation and lowers it to support hiring. The Fed, now chaired by Kevin Warsh, has been raising rates to bring inflation down, and its policy committee meets Tuesday and Wednesday. The monthly jobs report from the Bureau of Labor Statistics is one of the main readings the Fed watches. Longer-term Treasury yields, which drive mortgage rates, have been rising, a shift the Financial Times describes as the end of a generation of falling borrowing costs.",
+      "facts": [
+        { "text": "Employers cut a net 6,000 jobs in November, according to the Labor Department report released Dec. 4; economists had expected a gain.", "refs": ["fcd6c8e2ea", "business-w1", "business-w2"] },
+        { "text": "The unemployment rate fell to 4.0%.", "refs": ["business-w3"] },
+        { "text": "Revisions removed a combined 78,000 jobs from the September and October payroll counts, NBC New York reported.", "refs": ["business-w2"] },
+        { "text": "Reuters reports the jobs data may revive debate inside the Fed about the health of the labor market but will not stop a rate increase.", "refs": ["14abcc9223"] },
+        { "text": "Treasury yields were stable to slightly higher on Monday as investors anticipated a rate increase at Wednesday's decision, the Wall Street Journal reported.", "refs": ["094ccb4589"] },
+        { "text": "The New York Times reports that debate is growing over how fast the Fed will raise rates in 2027, and that Chair Kevin Warsh has been reluctant to share his own policy preferences.", "refs": ["c89acc35ac"] },
+        { "text": "Asset managers went into the week with large bets on a stronger dollar, and the jobs miss raises questions about the 2027 rate path, CNBC reported.", "refs": ["fcd6c8e2ea"] },
+        { "text": "Morgan Stanley strategists led by Mike Wilson said Wednesday's meeting is likely to give the recent stock rally a further push, Bloomberg reported.", "refs": ["8c1fb78ba6"] },
+        { "text": "S&P 500 and Dow futures were little changed Monday morning as investors reassessed artificial-intelligence stocks ahead of the Fed meeting, Reuters reported.", "refs": ["0266d611e2"] },
+        { "text": "The Bureau of Labor Statistics is scheduled to publish the November consumer price index on Thursday, Dec. 10, at 8:30 a.m. Eastern.", "refs": ["business-w4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "14abcc9223", "note": "Treats the hike as settled; the jobs report is a side debate that 'won't stop' it." },
+        { "ref": "c89acc35ac", "note": "Looks past Wednesday to 2027 and puts the uncertainty on the Fed chair's reticence." },
+        { "ref": "fcd6c8e2ea", "note": "Frames the jobs miss as a threat to a crowded investor bet on the dollar." },
+        { "ref": "8c1fb78ba6", "note": "Presents the meeting as a likely boost for stocks, through one bank's forecast." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "14abcc9223", "takeaway": "Headline only: jobs data may reopen the labor-market debate but the hike goes ahead.", "read_full": false },
+        { "ref": "c89acc35ac", "takeaway": "Headline and summary only (paywalled): the argument over the 2027 pace and Warsh's silence.", "read_full": false },
+        { "ref": "fcd6c8e2ea", "takeaway": "Summary only: ties the 6,000-job decline to positioning in the dollar.", "read_full": false },
+        { "ref": "094ccb4589", "takeaway": "Headline and summary only (paywalled): bond market steady ahead of an expected hike.", "read_full": false },
+        { "ref": "8c1fb78ba6", "takeaway": "Headline and summary only (paywalled): Morgan Stanley's upbeat call on stocks.", "read_full": false },
+        { "ref": "0266d611e2", "takeaway": "Headline only: futures drift before the Fed.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: jobs-report story leading with the unexpected loss.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result only: hiring stalled, with downward revisions to earlier months.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: payroll loss alongside a lower unemployment rate.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Official release calendar for the consumer price index.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nvidia-slide-filing-delay",
+      "headline": "Nvidia falls again as investors weigh a delayed filing and probes around its chip sales",
+      "region": "Earnings",
+      "importance": 4,
+      "summary": "Nvidia shares fell about 4% in Monday's pre-market trading after the company delayed its quarterly report, the Financial Times reported, extending a 7.8% drop on Friday. The Wall Street Journal said investors are examining the company's accounts and the congressional appearances of chief executive Jensen Huang. Separately, CBS News reported, citing sources, that the Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations; no charges have been reported.",
+      "why_it_matters": "Nvidia is one of the largest holdings in index funds and retirement accounts, so its swings move the wider market: the Nasdaq fell 2.37% on Friday. Coverage in the digest comes from center and left-leaning outlets; no right-leaning outlet in today's bundle covered it.",
+      "background": "Nvidia makes the chips that run most artificial-intelligence systems and has been central to the stock market's gains in recent years. U.S. law restricts sales of its most advanced chips to China. The Commerce and Justice departments have been investigating whether Megaspeed, a Singapore-based cloud-computing company, and other firms broke those export rules in their dealings with Nvidia. Jensen Huang, Nvidia's chief executive, testified before the Senate last week, and a report on Friday said the company would miss the deadline for its quarterly filing with securities regulators.",
+      "facts": [
+        { "text": "Nvidia shares fell about 4% in pre-market trading on Monday after a delay to its quarterly report, the Financial Times reported.", "refs": ["256a016885"] },
+        { "text": "The Wall Street Journal reported that investors were scrutinizing Nvidia's accounts and Jensen Huang's congressional appearances as the shares extended their losses.", "refs": ["853ca6893f"] },
+        { "text": "Nvidia shares closed down 7.8% on Friday, Axios reported.", "refs": ["business-w5"] },
+        { "text": "Semafor reported on Friday that Nvidia was likely to delay its quarterly financial report.", "refs": ["business-w6"] },
+        { "text": "The Justice Department is investigating Alice Huang, a former Megaspeed executive, for potential foreign-agent violations, CBS News reported, citing sources.", "refs": ["bf1ae65ada", "dc611c8016"] },
+        { "text": "CBS's sources said that investigation is separate from an existing federal probe into possible export-control violations involving the transfer of AI technology to China.", "refs": ["bf1ae65ada", "d82258bbee"] },
+        { "text": "Nvidia was the most actively traded stock by value in the first extended overnight session, the Japan Times reported.", "refs": ["1eb107502c"] },
+        { "text": "Concerns about Nvidia's role at the center of the AI industry weighed on sentiment even as U.S. stock indexes steadied, the Wall Street Journal reported.", "refs": ["c9a07b9d1b"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "256a016885", "note": "Ties the drop to one cause: the delayed quarterly report." },
+        { "ref": "853ca6893f", "note": "Widens the lens to the company's accounts and Jensen Huang's future." },
+        { "ref": "bf1ae65ada", "note": "Leads with the new foreign-agent investigation, attributed to unnamed sources." },
+        { "ref": "f131b82556", "note": "A commentary on how Huang came across in the Senate rather than what he said." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "256a016885", "takeaway": "Headline and summary only (paywalled): 4% pre-market fall after the report delay.", "read_full": false },
+        { "ref": "853ca6893f", "takeaway": "Headline and summary only (paywalled): accounts and Huang's testimony in focus.", "read_full": false },
+        { "ref": "bf1ae65ada", "takeaway": "Summary only: original report of the foreign-agent investigation, citing sources.", "read_full": false },
+        { "ref": "dc611c8016", "takeaway": "Summary only: relays the CBS report and identifies Alice Huang as a former Megaspeed executive.", "read_full": false },
+        { "ref": "d82258bbee", "takeaway": "Summary only: wire story placing the new probe beside the export-control investigation.", "read_full": false },
+        { "ref": "1eb107502c", "takeaway": "Summary only: Nvidia led overnight trading by value.", "read_full": false },
+        { "ref": "c9a07b9d1b", "takeaway": "Headline and summary only (paywalled): indexes steady, Nvidia a drag on sentiment.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search result only: Friday's fall and continued scrutiny of Huang.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result only: wire relay of Semafor's report on the filing delay.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "wall-street-23-hour-trading",
+      "headline": "U.S. stock exchanges begin trading 23 hours a day",
+      "region": "Markets",
+      "importance": 4,
+      "summary": "Major U.S. stock exchanges began offering trading 23 hours a day, five days a week, with a new overnight session that opened Sunday evening. Bloomberg reported the first overnight session finished without problems, and Nikkei Asia described a quiet start in Japan. Technology stocks, led by Nvidia, accounted for most of the activity, the Japan Times reported.",
+      "why_it_matters": "People with brokerage accounts may now be able to buy and sell U.S. stocks overnight through their broker, and prices can move while most Americans are asleep. Overnight sessions have fewer buyers and sellers, which can mean wider price swings.",
+      "background": "U.S. stock exchanges have long held their main session from 9:30 a.m. to 4 p.m. Eastern, with shorter pre-market and after-hours windows. Demand to trade U.S. shares from Asia and from individual investors has grown, and some private trading venues already ran overnight. Regulators approved overnight sessions on Nasdaq and NYSE Arca earlier this year. Individual investors reach the session only through brokers that are exchange members.",
+      "facts": [
+        { "text": "The New York Stock Exchange and Nasdaq now allow trading 23 hours a day, five days a week, the New York Times reported.", "refs": ["f50f1afa84", "5b7ca63d52"] },
+        { "text": "NPR, interviewing a Bloomberg reporter, said five major U.S. exchanges are making the switch.", "refs": ["fe77762f56"] },
+        { "text": "The new overnight sessions on Nasdaq and NYSE Arca run Sunday through Thursday nights, Axios reported before the launch.", "refs": ["business-w7"] },
+        { "text": "Bloomberg reported that the first overnight session finished without a hitch.", "refs": ["e6bb9d498b"] },
+        { "text": "Nikkei Asia reported a quiet start to the extended hours in Japan.", "refs": ["1b46e36fff"] },
+        { "text": "Nvidia was the most active stock by trading value, followed by Micron Technology, Sandisk and Anthropic, the Japan Times reported.", "refs": ["1eb107502c"] },
+        { "text": "The change lets investors in Asian financial centers trade U.S. shares more easily during their own working day, the BBC reported.", "refs": ["5b7ca63d52", "86ca18580f"] },
+        { "text": "Reuters reported that the move increases pressure on rival trading venues.", "refs": ["d5e6750b97"] },
+        { "text": "The European Energy Exchange said it will lengthen trading in natural gas derivatives from 10 to 19 hours a day starting in February, Bloomberg reported.", "refs": ["0e4c9c651b"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "f50f1afa84", "note": "Calls it a momentous shift in how the exchanges work." },
+        { "ref": "1b46e36fff", "note": "Plays down the debut: a quiet start, seen from Asia." },
+        { "ref": "d5e6750b97", "note": "Emphasizes competition: what the change means for rival venues." },
+        { "ref": "2ff82d1fb1", "note": "A column warning that trading at all hours can cost individual investors money." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f50f1afa84", "takeaway": "Headline and summary only (paywalled): the scope of the change, 23 hours and five days.", "read_full": false },
+        { "ref": "fe77762f56", "takeaway": "Summary only: an interview on why five exchanges are extending hours.", "read_full": false },
+        { "ref": "5b7ca63d52", "takeaway": "Summary only: stresses easier access for investors in Asia.", "read_full": false },
+        { "ref": "d5e6750b97", "takeaway": "Headline only: the pressure on competitors.", "read_full": false },
+        { "ref": "1eb107502c", "takeaway": "Summary only: which stocks traded most in the first session.", "read_full": false },
+        { "ref": "e6bb9d498b", "takeaway": "Headline and summary only (paywalled): the first night ran smoothly.", "read_full": false },
+        { "ref": "1b46e36fff", "takeaway": "Headline only (paywalled): quiet start in Japan.", "read_full": false },
+        { "ref": "86ca18580f", "takeaway": "Headline and summary only (paywalled): U.S. trading now starts in the Asian morning.", "read_full": false },
+        { "ref": "0e4c9c651b", "takeaway": "Headline and summary only (paywalled): a European exchange is also lengthening hours.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result only: pre-launch explainer on the overnight session.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lilly-retatrutide-beats-zepbound",
+      "headline": "Eli Lilly says its next obesity drug beat Zepbound in a head-to-head trial",
+      "region": "Earnings",
+      "importance": 3,
+      "summary": "Eli Lilly's experimental obesity drug retatrutide produced more weight loss than the company's own Zepbound in a direct late-stage trial, the first drug to do so, CNBC reported. Lilly plans to ask the Food and Drug Administration to approve it for obesity in the first quarter of 2027.",
+      "why_it_matters": "If approved, the drug would give patients a stronger option than the current leading weight-loss medicines, though price and insurance coverage are not yet known. In today's bundle only CNBC, a left-leaning outlet, covered it.",
+      "background": "Zepbound, made by Eli Lilly, is one of the most widely used weight-loss drugs in the United States, alongside Novo Nordisk's Wegovy. Retatrutide is a weekly injection that acts on three gut-hormone targets, one more than Zepbound. Lilly has reported results from several late-stage trials of the drug this year, including one in which it outperformed Ozempic in people with type 2 diabetes. A late-stage, or phase 3, trial is the final round of testing before a company seeks approval.",
+      "facts": [
+        { "text": "Retatrutide is the first drug to beat Zepbound on weight loss in a direct late-stage trial, CNBC reported.", "refs": ["63140d5e21", "business-w8"] },
+        { "text": "Lilly plans to file for FDA approval of the drug for obesity in the first quarter of 2027.", "refs": ["63140d5e21"] }
+      ],
+      "disputed": [],
+      "framing": [],
+      "left_out": [],
+      "coverage": [
+        { "ref": "63140d5e21", "takeaway": "Summary only: the trial result and Lilly's filing timeline.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result only: headline confirms greater weight loss than Zepbound in a late-stage trial.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026", "title": "US economy unexpectedly shed 6,000 jobs in November", "outlet": "Fox Business" },
+    { "id": "business-w2", "url": "https://www.nbcnewyork.com/news/national-international/jobs-report-november-2026-hiring-unemployment-rate/6579589/", "title": "Jobs report November 2026: hiring, unemployment rate", "outlet": "NBC New York" },
+    { "id": "business-w3", "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/", "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%", "outlet": "Stock Analysis" },
+    { "id": "business-w4", "url": "https://www.bls.gov/schedule/news_release/cpi.htm", "title": "Schedule of Releases for the Consumer Price Index", "outlet": "Bureau of Labor Statistics" },
+    { "id": "business-w5", "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock", "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges", "outlet": "Axios" },
+    { "id": "business-w6", "url": "https://www.devdiscourse.com/article/international/4016771-nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports", "title": "Nvidia likely to delay its quarterly financial report, Semafor reports", "outlet": "Devdiscourse" },
+    { "id": "business-w7", "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec", "title": "Overnight stock trading is coming: what to know", "outlet": "Axios" },
+    { "id": "business-w8", "url": "https://www.aol.com/articles/lillys-next-gen-drug-tops-115557677.html", "title": "Lilly's next-gen drug shows greater weight loss than Zepbound in late-stage trial", "outlet": "AOL" }
+  ]
+}
