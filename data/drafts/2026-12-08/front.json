@@ -1,0 +1,33 @@
+{
+  "overview": "Congress faces a Friday deadline to fund the government, and President Trump said a shutdown could lead him to pull U.S. troops from Europe and Asia and cut aid to Ukraine; Reuters and The Hill reported a Pentagon memo preparing for a halt to Ukraine support. Tesla and SpaceX ended merger talks after failing to agree on a price, and U.S. stocks fell Monday as Tesla dropped about 10% and Nvidia slid after delaying its quarterly filing. Abroad, Israel's parliament has a week to vote on a coalition led by Gadi Eisenkot that would replace Benjamin Netanyahu, and Germany's far-right AfD fell just short in a first-round vote to lead the state of Saxony-Anhalt. In New York, a 17-year-old was indicted on murder charges in the subway beating death of chef Jacky Liang, a killing that Reuters reports China has protested.",
+  "markets": {
+    "summary": "U.S. stocks fell on Monday, with the S&P 500 down about 1% and the tech-heavy Nasdaq down about 1.5%. The Associated Press tied the drop to Nvidia and other artificial-intelligence stocks, and to Tesla, which fell about 10% after it and SpaceX called off merger talks. Nvidia lost about 6% after it missed a deadline for its quarterly report and disclosed \"material weaknesses\", meaning gaps in the internal checks that keep its financial statements reliable. Monday was also the first day of 23-hour weekday trading on U.S. exchanges. Investors are now waiting on the Federal Reserve, which meets Tuesday and Wednesday and which the New York Times reports is preparing to raise interest rates again.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Fell 1.49% on Monday as Tesla dropped about 10% after its merger talks with SpaceX ended and Nvidia fell about 6% after delaying its quarterly filing." },
+      { "symbol": "SP500", "why": "Fell 1.02% on Monday, pulled down by the same large technology stocks, and is down about 2% over the past month." },
+      { "symbol": "DGS10", "why": "The 10-year Treasury yield stood at 5.01% in the latest reading, from Friday, up 11 basis points (hundredths of a percentage point) in a month as investors expect the Fed to raise rates this week." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin rose 1.9% on the day but is down about 38% over the past month; today's coverage does not give a clear cause for the slide." }
+    ],
+    "concept": {
+      "term": "Material weakness",
+      "explanation": "A material weakness is a company's own admission that its internal checks on bookkeeping have a gap serious enough that its financial statements could contain a significant error. U.S. public companies must test those checks and disclose any such gap; it does not mean the numbers are wrong, only that the safeguards meant to catch mistakes or misconduct were not working. Investors tend to sell on the news because they can no longer take reported profits at face value, and filings are often delayed while auditors recheck the books. It reaches your wallet through any index fund or retirement account that holds the stock, which is most of them when the company is as large as Nvidia."
+    },
+    "watch": [
+      "Wed Dec 9: Federal Reserve interest rate decision, at the end of its two-day meeting",
+      "Wed Dec 9: Broadcom and Adobe report earnings after the market closes",
+      "Thu Dec 10: November consumer price index (inflation) report, 8:30 a.m. ET",
+      "Thu Dec 10: Costco reports earnings after the market closes",
+      "Fri Dec 11: Deadline for Congress to fund the government and avoid a shutdown"
+    ]
+  },
+  "trending": [
+    { "title": "Killing of Jacky Jie Cai Liang", "context": "The Wikipedia article on the Brooklyn chef beaten on a subway platform drew about 165,000 views as a 17-year-old was indicted on murder charges.", "signal": "wikipedia" },
+    { "title": "Trump ties troop pullout to shutdown", "context": "Bluesky users are reacting to the president's statement that a government shutdown could lead to U.S. troops leaving Europe and Asia and to cuts in Ukraine aid.", "signal": "bluesky" },
+    { "title": "Gadi Eisenkot", "context": "People are reading up on the former Israeli military chief whose coalition faces a parliamentary vote within a week that would make him prime minister.", "signal": "wikipedia" },
+    { "title": "Warren Buffett", "context": "The investor's death at 96 is listed in Wikipedia's In the news box, and outlets are publishing retrospectives on his investments.", "signal": "wikipedia_news" },
+    { "title": "Michael Caine", "context": "The British actor's death at 93 is in Wikipedia's In the news box, and Banksy unveiled a London street-art tribute using two security cameras as his eyes.", "signal": "wikipedia_news" },
+    { "title": "NASA releases Roman telescope's first images", "context": "NASA published the first pictures from its new Nancy Grace Roman space telescope, and people are sharing them on Bluesky.", "signal": "bluesky" },
+    { "title": "NSA urges post-quantum encryption shift", "context": "More than 5,000 Bluesky posts discuss a National Security Agency call to move to encryption designed to withstand future quantum computers.", "signal": "bluesky" },
+    { "title": "UK sets date for under-16s social media ban", "context": "Britain said its ban on social media for children under 16 will begin in May 2027, prompting debate on Bluesky.", "signal": "bluesky" }
+  ]
+}

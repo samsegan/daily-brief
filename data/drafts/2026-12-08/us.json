@@ -1,0 +1,299 @@
+{
+  "stories": [
+    {
+      "id": "shutdown-threat-troops-ukraine",
+      "headline": "Trump ties troop withdrawals and Ukraine aid to Friday's shutdown deadline",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "President Trump said he would pull U.S. troops from Europe and Asia and cut military aid to Ukraine if Congress lets government funding lapse on Friday, Dec. 11. Defense Secretary Pete Hegseth has prepared a memo that would suspend Pentagon support for Ukraine in a shutdown. Senate Majority Leader John Thune is assembling a large funding package, while House Republicans are looking at a narrower stopgap bill.",
+      "why_it_matters": "A shutdown would interrupt federal services and paychecks, and this time the White House is also attaching consequences for U.S. allies and for Ukraine's war effort. A proposed delay to food-aid cuts is part of the bargaining.",
+      "background": "Federal agencies are funded only through Dec. 11, so Congress has to pass a new spending bill by Friday or parts of the government close. This is a lame-duck session: Democrats won the November midterms and take control of the Senate in January, and both parties are trying to settle spending before then. Lawmakers have been weighing two routes, a short stopgap bill or a much larger package that also carries the annual defense policy bill and the farm bill. The United States is also in a war with Iran and has been a major supplier of military aid to Ukraine, which is why the president's warnings reach beyond domestic agencies.",
+      "facts": [
+        { "text": "Trump threatened to withdraw U.S. troops from Europe and Asia and to cut military aid to Ukraine if Congress does not reach a funding deal and the government shuts down.", "refs": ["e77353dec6", "344577be55", "f84bbe58dd"] },
+        { "text": "Current government funding runs out on Friday, Dec. 11.", "refs": ["a1caa0546b", "57c5480536", "d25d88ca7e"] },
+        { "text": "The Hill reported that it obtained a one-page memo prepared by Hegseth that would suspend all Pentagon activities in support of Ukraine if a shutdown begins Friday.", "refs": ["71c9d6e955"] },
+        { "text": "CBS News and Reuters reported that the draft order also covers redeploying some U.S. troops from Europe.", "refs": ["8141ca2f47", "b39f8dbf35"] },
+        { "text": "The Kyiv Independent, citing The Wall Street Journal, reported that Hegseth is also weighing a halt to intelligence sharing with Ukraine.", "refs": ["b7eb71491b"] },
+        { "text": "Trump said a failure to pass funding could also affect Japan and other allies, the Japan Times reported.", "refs": ["c6fb2a72ea"] },
+        { "text": "Thune is preparing a package to fund the government by Friday and is offering to delay cuts to the Supplemental Nutrition Assistance Program (SNAP) for two years, a concession that House conservatives oppose, The Hill reported.", "refs": ["78439e6587"] },
+        { "text": "Thune has said the Senate may fold the annual defense policy bill and the farm bill into one measure, according to The Hill.", "refs": ["5d1530751c"] },
+        { "text": "Politico reported that House Republicans want to move a stripped-down stopgap bill instead of the larger Senate deal.", "refs": ["8ff3de57a8"] },
+        { "text": "Roll Call reported on Dec. 3 that lawmakers were choosing between a narrow stopgap and a broad package that could also carry health care measures and tax breaks.", "refs": ["us-w1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "57c5480536", "note": "Puts the Pentagon's preparations first and describes the move as pressure on both parties to reach a budget deal." },
+        { "ref": "c6fb2a72ea", "note": "Calls the threat brinkmanship aimed at Democrats and stresses the effect on Japan and other allies." },
+        { "ref": "bf5aa2c1e0", "note": "Narrows the story to Ukraine aid and leaves the troop withdrawals out of the headline." },
+        { "ref": "78439e6587", "note": "Covers the same deadline from inside the Senate, leading with a Republican concession rather than the president's threat." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e77353dec6", "takeaway": "Live page pairing Trump's threat with Zelensky's civil defence summit in Finland.", "read_full": false },
+        { "ref": "344577be55", "takeaway": "Short summary of the threat to cut Ukraine aid and pull overseas troops.", "read_full": false },
+        { "ref": "f84bbe58dd", "takeaway": "Notes the withdrawals would include troops in NATO member countries.", "read_full": false },
+        { "ref": "a1caa0546b", "takeaway": "Sets the threat against the unresolved spending dispute and Friday deadline.", "read_full": false },
+        { "ref": "57c5480536", "takeaway": "Focuses on Pentagon preparations and the Dec. 11 deadline.", "read_full": false },
+        { "ref": "71c9d6e955", "takeaway": "Own reporting on the text of Hegseth's memo.", "read_full": false },
+        { "ref": "8141ca2f47", "takeaway": "Reports the draft order covers both Ukraine support and troops in Europe.", "read_full": false },
+        { "ref": "b39f8dbf35", "takeaway": "Headline only: Pentagon readying an aid halt and European drawdown, citing a memo.", "read_full": false },
+        { "ref": "b7eb71491b", "takeaway": "Relays the Wall Street Journal's report, adding intelligence sharing.", "read_full": false },
+        { "ref": "c6fb2a72ea", "takeaway": "Asia-focused account of what the threat means for allies.", "read_full": false },
+        { "ref": "d25d88ca7e", "takeaway": "Carries The Hill's memo story and notes Congress is still negotiating.", "read_full": false },
+        { "ref": "78439e6587", "takeaway": "Details Thune's SNAP concession and conservative objections.", "read_full": false },
+        { "ref": "5d1530751c", "takeaway": "Explainer on what Senate Republicans want in the package.", "read_full": false },
+        { "ref": "8ff3de57a8", "takeaway": "Morning agenda item on the Senate-House split over the size of the bill.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Earlier background on the two possible paths for a spending bill.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "tiktok-settlement-dc-projects",
+      "headline": "Trump says he is 'entitled' to spend TikTok settlement money on his Washington arch",
+      "region": "White House",
+      "importance": 4,
+      "summary": "The Trump administration has acknowledged that money from Justice Department settlements, including $300 million paid by TikTok, was placed in a National Park Service account for the president's building projects in Washington. Trump defended the arrangement on Monday, saying he was entitled to use the money. Democrats have said they will investigate.",
+      "why_it_matters": "Settlement money paid to the federal government is public money, and the dispute is over whether a president can steer it to projects of his choosing without Congress approving the spending.",
+      "background": "Trump has proposed several construction projects in the capital, including a 250-foot triumphal arch near Arlington National Cemetery, which is being challenged in court. TikTok agreed to pay the government to settle Justice Department claims that it broke children's privacy laws. Earlier this year ABC News reported that White House officials were discussing whether that money could legally pay for the Washington projects. The National Park Service, which manages much of the federal land in the capital, oversees the construction.",
+      "facts": [
+        { "text": "The administration acknowledged that Justice Department settlement money, including $300 million from TikTok, was placed in a special National Park Service account for the president's D.C.-area projects.", "refs": ["60049dd3a0", "0d452cbfb3"] },
+        { "text": "The TikTok payment settled federal claims under children's privacy laws, CBS News reported.", "refs": ["e5a98b3d7c"] },
+        { "text": "Speaking on the red carpet at the Kennedy Center Honors on Monday, Trump said, \"I'm entitled to use it for the enhancement of Washington.\"", "refs": ["7a0bc4d8ac", "beb63a6f44"] },
+        { "text": "Two lawmakers raised questions last week about a $345 million donation to the National Park Service whose source had not been explained, The Hindu reported.", "refs": ["c50d672fb1"] },
+        { "text": "The planned arch would stand 250 feet tall near Arlington National Cemetery and faces legal challenges, Fox News reported.", "refs": ["66181a81c0"] },
+        { "text": "Democrats said they would investigate the use of the TikTok funds, according to The Washington Post.", "refs": ["bc249594b5"] },
+        { "text": "ABC News reported earlier this year that the administration was nearing a settlement with TikTok of about $400 million and that officials had discussed whether the money could legally fund the D.C. projects.", "refs": ["us-w2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How much money is involved",
+          "positions": [
+            { "claim": "$300 million from the TikTok settlement, per CBS News and NBC News.", "refs": ["e5a98b3d7c", "beb63a6f44"] },
+            { "claim": "A $345 million donation to the National Park Service, the figure lawmakers asked about last week, per The Hindu.", "refs": ["c50d672fb1"] },
+            { "claim": "About $400 million, the settlement size ABC News reported while it was still being negotiated.", "refs": ["us-w2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "66181a81c0", "note": "Leads with Trump's defense and his statement that the money can be used; the settlement's origin is secondary." },
+        { "ref": "b1e53029c6", "note": "Puts 'entitled' up front and calls the projects his 'personal memorials'." },
+        { "ref": "60049dd3a0", "note": "Says the funds were 'funneled', stressing how the money moved rather than what Trump said." },
+        { "ref": "7a0bc4d8ac", "note": "Quotes Trump's remark with little added characterization." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "60049dd3a0", "takeaway": "Video report on the administration's acknowledgment and the Park Service account.", "read_full": false },
+        { "ref": "e5a98b3d7c", "takeaway": "Explains what the TikTok payment settled and where it is going.", "read_full": false },
+        { "ref": "7a0bc4d8ac", "takeaway": "Built around Trump's 'entitled' quote.", "read_full": false },
+        { "ref": "beb63a6f44", "takeaway": "Video of Trump's remarks at the Kennedy Center Honors.", "read_full": false },
+        { "ref": "c50d672fb1", "takeaway": "Adds the lawmakers' earlier questions about a $345 million donation.", "read_full": false },
+        { "ref": "66181a81c0", "takeaway": "Trump's defense plus the arch's size, site and legal challenges.", "read_full": false },
+        { "ref": "bc249594b5", "takeaway": "Headline only (paywalled): Democrats promise an investigation.", "read_full": false },
+        { "ref": "0d452cbfb3", "takeaway": "Summary only (paywalled): podcast on settlement money going to the capital projects.", "read_full": false },
+        { "ref": "b1e53029c6", "takeaway": "Headline only: Trump insists he can use the settlement.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Earlier reporting on the settlement talks and the legal question.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-arizona-voter-citizenship",
+      "headline": "Supreme Court hears challenge to Arizona's proof-of-citizenship voting laws",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "The Supreme Court hears arguments Tuesday over two Arizona laws backed by Republicans: one requiring documents proving U.S. citizenship to register to vote, and one directing officials to remove suspected noncitizens from the rolls, including shortly before an election. The question is whether federal voter registration law blocks them.",
+      "why_it_matters": "The decision will shape what paperwork states can demand before someone registers and how close to an election they can strike names from the rolls, which affects eligible voters who lack documents or are flagged in error.",
+      "background": "Arizona has tried for two decades to require documentary proof of citizenship from people registering to vote. In 2013 the Supreme Court ruled that the state could not impose that requirement on people using the federal registration form. Arizona passed new laws in 2022, voting-rights groups including Mi Familia Vota sued, and the Republican National Committee is defending the laws. The case turns on the National Voter Registration Act, a 1993 federal law that sets rules for registration and for maintaining voter lists.",
+      "facts": [
+        { "text": "The justices hear arguments Tuesday in a dispute over two Arizona voting laws.", "refs": ["ffdf37b693", "397528f85f", "91a875e44a"] },
+        { "text": "The laws require documentary proof of U.S. citizenship to register and provide for removing suspected noncitizens from voter rolls, including in the weeks before an election.", "refs": ["91a875e44a", "f8100ab5a8", "ef704f3678"] },
+        { "text": "The case is Republican National Committee v. Mi Familia Vota, and it asks whether the laws violate the National Voter Registration Act, according to Ballotpedia.", "refs": ["us-w3"] },
+        { "text": "The court agreed on June 29 to take the case, Ballotpedia reported.", "refs": ["us-w3"] },
+        { "text": "SCOTUSblog noted that a 2018 consent decree Arizona signed could give the justices a way to decide the case without reaching the broader question.", "refs": ["us-w4"] },
+        { "text": "The Hill reported that the argument follows a midterm cycle in which Trump tried, with limited success, to influence how elections are run.", "refs": ["397528f85f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "ef704f3678", "note": "Calls the purges 'last-minute' and, in its summary, 'error-prone'; focuses on voters who could be removed." },
+        { "ref": "397528f85f", "note": "Describes the laws as 'proof-of-citizenship requirements' and does not mention purges in the headline." },
+        { "ref": "b43c5433c7", "note": "Emphasizes the timing of purges and the effect on 2028." },
+        { "ref": "91a875e44a", "note": "Frames it as a test of how much power states have over registration." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ffdf37b693", "takeaway": "Preview noting the two restrictions were imposed by Arizona Republicans.", "read_full": false },
+        { "ref": "397528f85f", "takeaway": "Preview tying the case to Trump's efforts on election rules.", "read_full": false },
+        { "ref": "91a875e44a", "takeaway": "Explains both the purge and proof-of-citizenship questions.", "read_full": false },
+        { "ref": "f8100ab5a8", "takeaway": "Summary only (paywalled): states the legal question under federal law.", "read_full": false },
+        { "ref": "ef704f3678", "takeaway": "Preview centered on advocates' warnings about purges.", "read_full": false },
+        { "ref": "b43c5433c7", "takeaway": "Headline only: last-minute purges and 2028.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Case name, legal question and timeline.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Legal preview, including the consent decree.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "schumer-agenda-retirement",
+      "headline": "Schumer lays out Senate Democrats' agenda for their new majority",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "Chuck Schumer, who becomes Senate majority leader in January, used a floor speech Monday to list what Democrats plan to bring up first, including bills on stock trading, health care and tariffs. He said he did not expect President Trump to sign many of them. Schumer has also said he will not run again in 2028, and attention has turned to who will seek his New York seat.",
+      "why_it_matters": "The list shows what the Senate will vote on next year, and which fights over health costs, taxes and the Iran war Democrats intend to carry into the 2028 election.",
+      "background": "Democrats won control of the Senate in November's midterm elections and take over when the new Congress is sworn in in January. Schumer, a New York Democrat who has led his party in the Senate since 2017, was reelected leader last week after a contested vote. Because Trump can veto legislation, much of what a Democratic Senate passes is unlikely to become law before 2029. Schumer's announcement that he will retire after this term has set off early maneuvering for his New York seat.",
+      "facts": [
+        { "text": "Schumer announced on the Senate floor Monday a set of priorities for when Democrats take control of the chamber next year.", "refs": ["b4d2e71bdd", "0d9adb3200"] },
+        { "text": "He told the Associated Press that the new majority will start with bills on stock trading, health care and tariffs.", "refs": ["58febd4367", "9bfb8e4833"] },
+        { "text": "The Guardian reported the plans also include rewriting the tax code, ending the Iran war and regulating artificial intelligence.", "refs": ["b4d2e71bdd"] },
+        { "text": "Schumer said he did not want to \"overpromise\" and acknowledged that many of the proposals would not be signed into law.", "refs": ["0d9adb3200", "12f75603d8"] },
+        { "text": "Schumer has said he will not seek reelection in 2028.", "refs": ["9692f5bb72", "e259961826"] },
+        { "text": "Rep. Alexandria Ocasio-Cortez has been weighing a Senate bid, The Hill reported.", "refs": ["9692f5bb72"] },
+        { "text": "Supermarket owner John Catsimatidis said Monday he is considering a Republican run for the seat and would spend more than $50 million of his own money, amNY reported.", "refs": ["c20ca4e021"] },
+        { "text": "Senate Democrats reelected Schumer as their leader last week; he defeated Sen. Chris Van Hollen of Maryland in a closed-door vote.", "refs": ["us-w5", "us-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "50fc6de5ad", "note": "Casts the agenda as 'Project 2029', a plan aimed at the next presidency rather than at this one." },
+        { "ref": "0d9adb3200", "note": "Stresses Schumer's caution about overpromising." },
+        { "ref": "6a683ffefa", "note": "Skips the agenda and focuses on Ocasio-Cortez as a possible successor." },
+        { "ref": "b4d2e71bdd", "note": "Lists the policy items, from health care to AI." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b4d2e71bdd", "takeaway": "Policy-by-policy account of the floor speech.", "read_full": false },
+        { "ref": "0d9adb3200", "takeaway": "Emphasizes Schumer's doubts that Trump will cooperate.", "read_full": false },
+        { "ref": "58febd4367", "takeaway": "Headline only: AP interview on the first bills.", "read_full": false },
+        { "ref": "9bfb8e4833", "takeaway": "Carries the AP interview, including Schumer's comments on war funding.", "read_full": false },
+        { "ref": "12f75603d8", "takeaway": "Notes the proposals are meant to frame the presidential election.", "read_full": false },
+        { "ref": "50fc6de5ad", "takeaway": "Describes a three-part legislative strategy.", "read_full": false },
+        { "ref": "9692f5bb72", "takeaway": "On the retirement and Ocasio-Cortez's decision.", "read_full": false },
+        { "ref": "e259961826", "takeaway": "Summary only (paywalled): what a Senate run by Ocasio-Cortez would mean for 2028.", "read_full": false },
+        { "ref": "c20ca4e021", "takeaway": "Local report on Catsimatidis weighing a run.", "read_full": false },
+        { "ref": "6a683ffefa", "takeaway": "Headline only: succession talk.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Report on last week's leadership vote.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Report on the contested leadership vote.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-washington-parents-standing",
+      "headline": "Justices weigh whether parents can sue over Washington's runaway youth laws",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "The Supreme Court heard arguments Monday on whether parents can challenge Washington state laws governing when shelters must tell parents about runaway children, including children seeking gender-related care. Lower courts threw the case out, saying the parents had not shown they were harmed. PBS NewsHour reported that the justices appeared open to letting the challenge go forward.",
+      "why_it_matters": "The ruling will decide when parents can go to court over state policies that affect their authority over their children, a question that reaches well beyond this law.",
+      "background": "Washington generally requires youth shelters to notify parents when a runaway child arrives. The state changed its laws so that notification can be withheld in some circumstances, including when a young person is seeking gender-affirming care. A group of parents and an advocacy organization sued, arguing the laws override parental rights. The issue before the justices is not whether the laws are constitutional but whether these parents have standing, meaning a concrete enough injury to bring a lawsuit at all.",
+      "facts": [
+        { "text": "The court heard arguments Monday on whether parents have legal standing to challenge Washington's notification rules for runaway youth.", "refs": ["9d7c490627", "c2d22076a4", "73d67df4fc"] },
+        { "text": "PBS NewsHour reported that the court appeared open to allowing the parents' challenge.", "refs": ["ee92ad7e95"] },
+        { "text": "Justice Elena Kagan pressed the parents' lawyer, Gene Schaerr, to identify an injury his clients had suffered, Fox News reported.", "refs": ["4f6ef41ee5"] },
+        { "text": "Lower courts ruled that the parents' claims were too speculative to give them standing, and Washington Solicitor General Noah Purcell was set to defend that result, according to a preview carried by Oregon Public Broadcasting.", "refs": ["us-w7"] },
+        { "text": "Parental rights advocates said they were confident after the arguments, The Center Square reported.", "refs": ["a4519dfa53"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "73d67df4fc", "note": "Calls the statute a 'trans youth protection law'." },
+        { "ref": "b71e6c20b4", "note": "Puts 'parental rights' first and describes the children as runaways seeking transgender care." },
+        { "ref": "2c03ddc9fe", "note": "Describes the measures as 'laws for runaway youth', with no mention of gender in the headline." },
+        { "ref": "4f6ef41ee5", "note": "Presents the argument as a clash between Justices Alito and Kagan." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "9d7c490627", "takeaway": "States the standing question plainly.", "read_full": false },
+        { "ref": "2c03ddc9fe", "takeaway": "Preview of the dispute over notification rules.", "read_full": false },
+        { "ref": "c2d22076a4", "takeaway": "Headline only: AP on whether parents can challenge the law.", "read_full": false },
+        { "ref": "73d67df4fc", "takeaway": "Places the case among other disputes over transgender youth.", "read_full": false },
+        { "ref": "ee92ad7e95", "takeaway": "Brief item saying the court appeared open to the parents.", "read_full": false },
+        { "ref": "4f6ef41ee5", "takeaway": "Focuses on exchanges among the justices.", "read_full": false },
+        { "ref": "b71e6c20b4", "takeaway": "Headline only: parental rights emphasis.", "read_full": false },
+        { "ref": "a4519dfa53", "takeaway": "Headline only: reaction from parental rights advocates.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Local preview with the case history and the state's position.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nvidia-teter-transcript",
+      "headline": "House panels release Nvidia lawyer's testimony on China dealings",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "Two House committees on Monday released a 183-page transcript of their closed-door interview with Nvidia general counsel Tim Teter. It shows Nvidia accepted undisclosed conditions from Chinese regulators to win approval for a deal, and that Teter could not explain why chief executive Jensen Huang took personal devices to China. Lawmakers said they still have questions, and Huang faces more questioning in the coming days.",
+      "why_it_matters": "Nvidia makes the chips behind most advanced AI systems, and Congress is deciding how tightly to control their sale to China. The company is also widely held in retirement and index funds.",
+      "background": "Nvidia is the leading maker of AI chips, and U.S. export rules restrict which of them can be sold to China. The House Foreign Affairs Committee and the House select committee on China are investigating how the company handled those rules and its dealings with Chinese firms and regulators. Huang was interviewed by lawmakers earlier, and lawmakers said last week that Teter's account contradicted his in places. The inquiry also touches on Megaspeed, a company linked to concerns about chips being diverted to China.",
+      "facts": [
+        { "text": "House lawmakers released a 183-page transcript Monday of Teter's closed-door interview with leaders of the House Foreign Affairs and China committees.", "refs": ["d4abaa1f5c", "2559ff63ac"] },
+        { "text": "Teter said he did not \"know what Jensen was thinking\" in taking personal devices to China, according to the transcript.", "refs": ["41cbf729bd"] },
+        { "text": "The testimony shows Nvidia agreed to \"non public\" conditions with Chinese regulators to get approval for a key deal.", "refs": ["573c840d90", "fa609b9d0e"] },
+        { "text": "The BBC reported that the conditions related to Nvidia's acquisition of an Israeli company.", "refs": ["556a7988fb"] },
+        { "text": "Teter said Nvidia blocked several prospective deals involving Supermicro after examining who would buy the servers, CNBC reported.", "refs": ["b956f1a2a6"] },
+        { "text": "Lawmakers said the interview left them with \"more questions\", The Hill reported.", "refs": ["d4abaa1f5c"] },
+        { "text": "The Wall Street Journal reported that Teter and Huang diverged on questions about Megaspeed and other matters; lawmakers had said on Dec. 3 that Teter contradicted Huang.", "refs": ["328ea0c40b", "us-w8"] },
+        { "text": "Huang is due to face further questioning within days, France 24 reported.", "refs": ["fa609b9d0e"] },
+        { "text": "Separately, Sen. Richard Blumenthal, a Democrat, asked Nvidia about its $25 million donation toward the White House ballroom and whether it brought favorable treatment.", "refs": ["d0de78ecd4", "8b191f9944"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "41cbf729bd", "note": "Leads with the personal-devices question and what Teter could not explain." },
+        { "ref": "556a7988fb", "note": "Leads with the undisclosed agreement with China." },
+        { "ref": "abaa02d18b", "note": "Calls it 'the Nvidia scandal' and presents it through the committee chairman's national security concerns." },
+        { "ref": "1c32a4d771", "note": "Focuses on Teter's reaction to Huang's personal conduct." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d4abaa1f5c", "takeaway": "On the transcript's release and lawmakers' reaction.", "read_full": false },
+        { "ref": "2559ff63ac", "takeaway": "Publishes the transcript.", "read_full": false },
+        { "ref": "41cbf729bd", "takeaway": "Focuses on Huang's personal devices in China.", "read_full": false },
+        { "ref": "573c840d90", "takeaway": "Headline only: AP on the 'non public' conditions.", "read_full": false },
+        { "ref": "fa609b9d0e", "takeaway": "On the undisclosed conditions and Huang's upcoming questioning.", "read_full": false },
+        { "ref": "556a7988fb", "takeaway": "Ties the conditions to an acquisition of an Israeli firm.", "read_full": false },
+        { "ref": "b956f1a2a6", "takeaway": "Focuses on Supermicro and chip-diversion concerns.", "read_full": false },
+        { "ref": "328ea0c40b", "takeaway": "Summary only (paywalled): where Teter's and Huang's accounts differ.", "read_full": false },
+        { "ref": "1c32a4d771", "takeaway": "On Teter's testimony about Huang's personal relationship with a former Megaspeed executive.", "read_full": false },
+        { "ref": "abaa02d18b", "takeaway": "Interview with the China committee chairman.", "read_full": false },
+        { "ref": "d0de78ecd4", "takeaway": "On Blumenthal's questions about the ballroom donation.", "read_full": false },
+        { "ref": "8b191f9944", "takeaway": "Headline only: Blumenthal's criticism of the donation.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Earlier report on lawmakers saying Teter contradicted Huang.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "aviation-safety-deal",
+      "headline": "Lawmakers agree on aircraft-tracking rules after 2025 Washington midair collision",
+      "region": "Congress",
+      "importance": 2,
+      "summary": "Key lawmakers announced a compromise aviation safety bill on Monday that would require military and civilian aircraft flying in crowded airspace to carry equipment that helps pilots locate nearby aircraft, with an exception for high-security missions. Congress is expected to vote on it. One estimate puts the cost of equipping military aircraft at $6.4 billion.",
+      "why_it_matters": "The rules are meant to prevent collisions near busy airports by making sure every aircraft, including military ones, can be seen by the pilots around it.",
+      "background": "In January 2025 an Army helicopter and a passenger jet collided near Washington's Reagan National Airport, killing everyone on both aircraft. Investigators and lawmakers focused on location-broadcasting technology known as ADS-B, which the helicopter was not transmitting. The House and Senate each passed their own safety bills, and negotiators announced a framework for merging them in November. A central sticking point has been how far the rules should apply to military flights.",
+      "facts": [
+        { "text": "Key lawmakers announced a compromise aviation safety bill on Monday after months of negotiations.", "refs": ["59aeb3bc9d", "91744fc5af"] },
+        { "text": "The bill would require all military and civilian aircraft in crowded airspace to carry systems that help pilots locate nearby aircraft, except on high-security missions.", "refs": ["59aeb3bc9d"] },
+        { "text": "The New York Times reported that the deal stiffens location-broadcasting requirements for pilots, including the military.", "refs": ["91744fc5af"] },
+        { "text": "Congress has not published a cost estimate for the deal; a military estimate puts it at $6.4 billion, The Center Square reported.", "refs": ["f124799216"] },
+        { "text": "Senate and House committee leaders announced a framework for the legislation in November, according to the Senate Commerce Committee.", "refs": ["us-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "59aeb3bc9d", "note": "Frames the bill around preventing another collision." },
+        { "ref": "f124799216", "note": "Leads with the cost and the lack of an official price tag." },
+        { "ref": "91744fc5af", "note": "Emphasizes the agreement among lawmakers and that it covers the military." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "59aeb3bc9d", "takeaway": "Explains what the bill requires and its exception.", "read_full": false },
+        { "ref": "be0f520cee", "takeaway": "Headline only: AP version of the same report.", "read_full": false },
+        { "ref": "91744fc5af", "takeaway": "Summary only (paywalled): the deal and its military provisions.", "read_full": false },
+        { "ref": "f124799216", "takeaway": "Headline only: cost estimate.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Committee announcement of the earlier framework.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up", "title": "Size and shape of spending package a wild card as talks ramp up", "outlet": "Roll Call" },
+    { "id": "us-w2", "url": "https://www.goodmorningamerica.com/news/story/trump-administration-eyeing-400m-settlement-tiktok-dc-beautification-132707914", "title": "Trump administration eyeing $400M settlement from TikTok for DC beautification: Sources", "outlet": "ABC News" },
+    { "id": "us-w3", "url": "https://news.ballotpedia.org/2026/12/04/u-s-supreme-court-to-hear-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws/", "title": "U.S. Supreme Court to hear arguments in case challenging Arizona's documentary proof of citizenship, voter list maintenance laws", "outlet": "Ballotpedia News" },
+    { "id": "us-w4", "url": "https://scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/", "title": "Justices to consider voting requirements in Arizona", "outlet": "SCOTUSblog" },
+    { "id": "us-w5", "url": "https://www.thestandard.com.hk/world/article/350181/US-Senate-Democrats-reelect-Schumer-leader-vows-economic-populism", "title": "US Senate Democrats reelect Schumer leader, vows economic populism", "outlet": "The Standard" },
+    { "id": "us-w6", "url": "https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote", "title": "Schumer tapped to lead Senate Dems, vows to fight 'Trumpism' and push economic populism", "outlet": "Fox News" },
+    { "id": "us-w7", "url": "https://opb.org/article/2026/12/06/us-supreme-court-washington-runaway-youth", "title": "US Supreme Court to hear challenge to Washington runaway youth law", "outlet": "Oregon Public Broadcasting" },
+    { "id": "us-w8", "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say", "title": "Nvidia's top lawyer contradicted CEO Huang in testimony, US lawmakers say", "outlet": "Al Jazeera" },
+    { "id": "us-w9", "url": "https://www.commerce.senate.gov/?p=58660", "title": "Key Senate and House Leaders Agree on ADS-B Safety Legislation Framework", "outlet": "Senate Commerce Committee" }
+  ]
+}

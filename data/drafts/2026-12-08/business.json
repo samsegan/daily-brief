@@ -1,0 +1,205 @@
+{
+  "stories": [
+    {
+      "id": "stocks-fall-nvidia-tesla",
+      "headline": "Stocks fall as Nvidia's delayed filing and Tesla's failed merger hit tech shares",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "U.S. stocks fell on Monday, with the S&P 500 down about 1% and the Nasdaq down about 1.5%, as Nvidia and other AI-linked shares dropped and Tesla lost about 10%. Nvidia fell about 6% after it delayed its quarterly report and disclosed weaknesses in its financial controls. Futures pointed to a modest tech rebound on Tuesday, with the Federal Reserve's rate decision due Wednesday.",
+      "why_it_matters": "Nvidia and Tesla are among the largest holdings in index funds and retirement accounts, so sharp drops in them pull down most people's stock savings even if they own neither company directly.",
+      "background": "Nvidia makes the chips that power most artificial intelligence systems and is one of the most valuable companies in the world, so its shares carry heavy weight in the main stock indexes. Its board opened an investigation in November into chief executive Jensen Huang's relationship with a former executive of another company, and Huang briefly left the CEO job before being reinstated about two weeks ago, according to press reports. On Friday the company told regulators it could not file its quarterly report on time. Separately, Tesla and SpaceX said Monday they had ended talks on a merger. Both events landed while investors were already questioning how fast AI spending can keep growing.",
+      "facts": [
+        { "text": "U.S. stocks fell on Monday, led lower by Nvidia and other AI-related shares, while Tesla dropped about 10%.", "refs": ["3d91894604", "0266d611e2"] },
+        { "text": "Nvidia shares fell about 6% on Monday, following a drop of nearly 8% on Friday.", "refs": ["256a016885", "12c321982c", "business-w4"] },
+        { "text": "Nvidia told the Securities and Exchange Commission late Friday that it could not file its quarterly report on time and that it had found \"material weaknesses\" in its internal controls over financial reporting.", "refs": ["9b6061cc78", "12c321982c", "business-w3"] },
+        { "text": "Nvidia said the weaknesses were related to chief executive Jensen Huang's affair, the BBC reported.", "refs": ["9b6061cc78"] },
+        { "text": "The Wall Street Journal reported that the collapse of merger talks between Tesla and SpaceX added to a continuing move by investors out of technology stocks.", "refs": ["232bb70e88"] },
+        { "text": "Reuters reported that Italy warned a \"tech bubble\" has parallels with the 2008 financial crisis.", "refs": ["bf86af244e"] },
+        { "text": "A CNBC analysis found President Trump stood to lose up to $104 million on Nvidia-linked stocks before he helped reinstate Huang as chief executive.", "refs": ["6035f23e58"] },
+        { "text": "Stock futures pointed to a modest rebound in technology shares on Tuesday, and Asian markets mostly rose.", "refs": ["cb815d8e17", "692fa1e2d9", "be58e02e4a", "48022169ac"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "12c321982c", "note": "Uses \"plunge\" and puts Huang's \"affairs\" in the headline alongside the accounting disclosure." },
+        { "ref": "256a016885", "note": "Describes the drop as a reaction to a delayed quarterly report and does not mention the affair in the headline." },
+        { "ref": "0266d611e2", "note": "Attributes the market decline to worries about AI growth in general rather than to Nvidia's filing." },
+        { "ref": "232bb70e88", "note": "Puts the Tesla-SpaceX collapse at the center of the day's selling." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3d91894604", "takeaway": "Headline only: wire market wrap naming Nvidia, AI stocks and Tesla as the drag.", "read_full": false },
+        { "ref": "0266d611e2", "takeaway": "Headline only: market wrap citing AI growth worries and Tesla.", "read_full": false },
+        { "ref": "232bb70e88", "takeaway": "Headline and summary only (paywalled): ties the fall to the failed Musk merger and a flight from tech.", "read_full": false },
+        { "ref": "9b6061cc78", "takeaway": "Summary only: links the delayed filing and control weaknesses to Huang's affair.", "read_full": false },
+        { "ref": "12c321982c", "takeaway": "Summary only: reports the 6% drop, the missed Friday deadline and the company's wording on controls.", "read_full": false },
+        { "ref": "256a016885", "takeaway": "Headline and summary only (paywalled): Nvidia's 6% fall put pressure on U.S. tech stocks.", "read_full": false },
+        { "ref": "6035f23e58", "takeaway": "Summary only: its own analysis of Trump family financial ties to Nvidia.", "read_full": false },
+        { "ref": "cb815d8e17", "takeaway": "Headline only: futures edge up as AI firms recover, with the Fed in focus.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result: account of Nvidia's late-filing notice and the board investigation.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Search result: Monday's roughly 6% slide after a near-8% fall on Friday.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "tesla-spacex-merger-off",
+      "headline": "Tesla and SpaceX end merger talks after failing to agree on a price",
+      "region": "Deals",
+      "importance": 5,
+      "summary": "Tesla and SpaceX said Monday they had ended talks on combining Elon Musk's two largest companies after committees of their directors could not agree on terms, including how to value each company. Tesla shares fell about 10%. The companies did not say whether talks could resume.",
+      "why_it_matters": "Tesla is one of the most widely held stocks in the country, so a 10% one-day drop shows up in many retirement and index-fund accounts.",
+      "background": "Elon Musk runs both Tesla, the electric-car maker, and SpaceX, the rocket and satellite company, which is now also publicly traded. In October each company set up a special committee of independent directors to explore combining the two, a deal the Financial Times valued at about $3.6 trillion and the Associated Press said could have been the biggest merger ever. The main open question was the exchange ratio: how many shares of one company each share of the other would be worth. The committees negotiated for weeks and ended the talks without agreeing on that.",
+      "facts": [
+        { "text": "Tesla and SpaceX ended merger talks after their special committees failed to agree on terms, including valuation.", "refs": ["a7509e10e7", "288f590fec", "11e5e351eb", "aeb6710353"] },
+        { "text": "The end of the talks was disclosed in regulatory filings.", "refs": ["d78c8723b8", "business-w1"] },
+        { "text": "Tesla shares fell about 10% on Monday.", "refs": ["3d91894604", "business-w2"] },
+        { "text": "The Associated Press described the combination as potentially the biggest merger ever, and the Financial Times put its value at $3.6 trillion.", "refs": ["288f590fec", "aeb6710353"] },
+        { "text": "The two companies formed special committees to weigh a merger in October.", "refs": ["business-w5"] },
+        { "text": "The Wall Street Journal reported that without Tesla, SpaceX must finance a large build-out of AI infrastructure on its own.", "refs": ["f645701d30"] },
+        { "text": "CNBC reported that traders on the prediction market Kalshi still put a 55% chance on a merger happening before 2028 after the filings showed the talks had ended.", "refs": ["87db738e78"] },
+        { "text": "Tesla's battery chief has left the company, Reuters reported, citing Bloomberg News.", "refs": ["f4215ab182"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "288f590fec", "note": "Stresses the scale of what was lost, calling it potentially the biggest merger ever." },
+        { "ref": "f645701d30", "note": "Looks at the outcome from SpaceX's side: it now pays for its AI plans alone." },
+        { "ref": "0707a10b0e", "note": "Looks at it from Tesla's side: investors need another reason to buy the stock." },
+        { "ref": "5d0d72a457", "note": "States briefly that the plans were called off, without citing the valuation dispute in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a7509e10e7", "takeaway": "Summary only: the committees could not agree on terms, including valuation.", "read_full": false },
+        { "ref": "288f590fec", "takeaway": "Headline only: wire story on the size of the abandoned deal and the price disagreement.", "read_full": false },
+        { "ref": "11e5e351eb", "takeaway": "Headline only: describes the end as sudden and the cause as a valuation deadlock.", "read_full": false },
+        { "ref": "aeb6710353", "takeaway": "Headline and summary only (paywalled): puts the deal's size at $3.6 trillion.", "read_full": false },
+        { "ref": "d78c8723b8", "takeaway": "Headline and summary only (paywalled): cites filings for the breakdown.", "read_full": false },
+        { "ref": "f645701d30", "takeaway": "Headline and summary only (paywalled): the cost to SpaceX of going without Tesla.", "read_full": false },
+        { "ref": "0707a10b0e", "takeaway": "Summary only: Tesla needs a new growth story.", "read_full": false },
+        { "ref": "87db738e78", "takeaway": "Summary only: prediction-market odds stayed high after the filings.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result: describes a brief Form 8-K and the dissolving of the special committees.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result: Tesla's 10% share drop on the news.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search result: October report on the committees being formed.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-december-meeting",
+      "headline": "Fed opens two-day meeting expected to end with another rate increase",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "The Federal Reserve's rate-setting committee meets Tuesday and Wednesday and is widely expected to raise interest rates by a quarter point. Chairman Kevin Warsh has said little about his own view, and President Trump is publicly asking him to cut rates instead, according to the Washington Free Beacon. The decision is due Wednesday afternoon.",
+      "why_it_matters": "The Fed's rate feeds into what people pay on mortgages, car loans and credit cards, and what they earn on savings; a higher rate makes borrowing more expensive.",
+      "background": "The Federal Reserve sets a target for short-term interest rates to keep inflation low and employment high. Kevin Warsh became chairman in 2026 after being chosen by President Trump. Inflation has been running well above the Fed's 2% goal, which is why much of the committee favors higher rates, while the most recent jobs report showed employers cutting jobs in November. At its October meeting the Fed left rates unchanged, with two members voting for an increase. The meeting on Dec. 8-9 is the last of the year.",
+      "facts": [
+        { "text": "The Federal Open Market Committee meets Dec. 8 and 9, and the Fed is expected to raise interest rates.", "refs": ["12e837e0c3", "c89acc35ac", "280c6fb591", "ff089cc566"] },
+        { "text": "President Trump is publicly asking Warsh to cut rates while other committee members have been pushing for increases, the Washington Free Beacon reported.", "refs": ["12e837e0c3"] },
+        { "text": "The New York Times reported that Warsh has been reluctant to share his policy preferences and that debate is growing over how fast rates should rise in 2027.", "refs": ["c89acc35ac"] },
+        { "text": "In October the Fed held its target range at 3.75% to 4% on a 10-2 vote, with two members favoring an increase.", "refs": ["business-w7"] },
+        { "text": "Previews of the meeting describe a quarter-point increase, to a range of 4% to 4.25%, as the expected outcome, with the decision due at 2 p.m. Eastern on Wednesday.", "refs": ["business-w6"] },
+        { "text": "The November jobs report showed a loss of 6,000 jobs, and inflation was running at 3.8%.", "refs": ["business-w8"] },
+        { "text": "CNBC reported that Warsh wants to change how the Fed debates and communicates policy and faces resistance inside the central bank.", "refs": ["566ab3009f"] },
+        { "text": "Treasury yields turned higher on Tuesday as investors weighed the Fed's outlook, The Wall Street Journal reported.", "refs": ["f37a31c1c3"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "12e837e0c3", "note": "Casts the meeting as a conflict between the president and the rest of the Fed, with Warsh in the middle." },
+        { "ref": "c89acc35ac", "note": "Focuses on uncertainty about next year's pace and on Warsh's silence, not on Trump." },
+        { "ref": "280c6fb591", "note": "Treats this week's increase as settled and points to later decisions as the hard part." },
+        { "ref": "49ed646647", "note": "Describes Warsh's quiet as a deliberate strategy." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c89acc35ac", "takeaway": "Headline and summary only (paywalled): debate over the 2027 pace and Warsh's reticence.", "read_full": false },
+        { "ref": "12e837e0c3", "takeaway": "Summary only: Trump's public call for cuts against a committee leaning toward increases.", "read_full": false },
+        { "ref": "280c6fb591", "takeaway": "Summary only: the increase is the easy call; what follows is harder.", "read_full": false },
+        { "ref": "ff089cc566", "takeaway": "Headline only: the Fed is poised to raise rates again.", "read_full": false },
+        { "ref": "566ab3009f", "takeaway": "Summary only: Warsh's push to change internal debate and communication.", "read_full": false },
+        { "ref": "f37a31c1c3", "takeaway": "Headline and summary only (paywalled): bond market positioning ahead of the decision.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result: preview with the expected size and timing of the decision.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result: account of the October hold and the two dissents.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result: the November job loss and inflation figures.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "china-november-trade",
+      "headline": "China's imports grow at fastest pace since 2021 as export growth slows",
+      "region": "Trade",
+      "importance": 3,
+      "summary": "China reported Tuesday that its exports rose about 30% in November from a year earlier, a slower pace than expected, while imports grew faster than exports for a second straight month. The country remains on track to exceed last year's $1.19 trillion trade surplus.",
+      "why_it_matters": "China's trade numbers show how much the world is buying from its factories and how much China is buying back, which affects prices and jobs in the United States and elsewhere.",
+      "background": "China is the world's largest exporter of goods, and it publishes trade figures every month. A trade surplus means a country sells more abroad than it buys. China's surplus passed $1 trillion last year, which has drawn complaints from the United States and Europe that Chinese goods are crowding out local producers. Economists watch imports as a sign of how strong demand is inside China.",
+      "facts": [
+        { "text": "China's exports rose more than 30% in November from a year earlier.", "refs": ["43b294233c", "business-w9"] },
+        { "text": "Export growth slowed more than expected, while imports rose at the fastest pace since May 2021 and outpaced exports for a second month, CNBC reported.", "refs": ["6c596c1fdd"] },
+        { "text": "Imports rose 41.8% and exports 30.2%, according to reports on the customs data.", "refs": ["business-w9"] },
+        { "text": "China is on track to surpass last year's $1.19 trillion trade surplus, The Wall Street Journal reported.", "refs": ["43b294233c"] },
+        { "text": "China's soybean imports in November fell to the lowest level for that month in eight years.", "refs": ["2a1ff7be97"] },
+        { "text": "China's iron ore imports fell from a year earlier for a third straight month.", "refs": ["c4812dcb70"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "43b294233c", "note": "Says the export machine \"roared on\", stressing the 30% jump and the record surplus." },
+        { "ref": "6c596c1fdd", "note": "Leads with the same export figure as a slowdown and gives the headline to import growth." },
+        { "ref": "2a1ff7be97", "note": "Picks out a commodity where imports fell, against the overall rise." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "43b294233c", "takeaway": "Headline and summary only (paywalled): strong exports and a surplus heading past last year's.", "read_full": false },
+        { "ref": "6c596c1fdd", "takeaway": "Summary only: exports slowed more than forecast; imports at a five-year high.", "read_full": false },
+        { "ref": "2a1ff7be97", "takeaway": "Headline only: soybean imports at an eight-year low for November.", "read_full": false },
+        { "ref": "c4812dcb70", "takeaway": "Headline only: third monthly annual decline in iron ore imports.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result: the headline export and import growth rates.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "23-hour-stock-trading",
+      "headline": "U.S. stock exchanges begin trading 23 hours a day on weekdays",
+      "region": "Markets",
+      "importance": 3,
+      "summary": "Nasdaq and NYSE Arca opened overnight trading sessions this week, keeping U.S. stock trading running nearly around the clock from Sunday night to Friday evening. Early reports describe overnight volume as well below daytime levels, with some firms in Asia seeing more activity than they expected.",
+      "why_it_matters": "People with brokerage accounts may soon be able to buy and sell stocks overnight, but fewer traders at those hours can mean worse prices and bigger swings.",
+      "background": "U.S. stock exchanges have long run their main session from 9:30 a.m. to 4 p.m. Eastern, with limited trading before and after. Exchanges sought regulators' approval to add an overnight session, partly to serve investors in Asia and Europe during their own daytime and to compete with private platforms that already offered overnight trading. The new schedule runs from Sunday at 9 p.m. Eastern to Friday at 8 p.m., with a one-hour pause each evening. The New York Stock Exchange's trading floor keeps its regular hours.",
+      "facts": [
+        { "text": "U.S. exchanges including Nasdaq and NYSE Arca began overnight sessions, making stock trading available about 23 hours a day during the week.", "refs": ["7e63296597", "fb4f67c977", "ee794c6526"] },
+        { "text": "The longer hours could mean less liquidity, which may lead to larger short-term price moves, an expert told CBS News.", "refs": ["09060af13b"] },
+        { "text": "Bloomberg reported that activity at some financial firms in Asia exceeded expectations during Monday's first session.", "refs": ["10c7a0fbc5"] },
+        { "text": "Overnight volumes ran below daytime levels in the first sessions.", "refs": ["business-w10"] },
+        { "text": "Trading pauses for one hour, from 8 p.m. to 9 p.m. Eastern, Monday through Thursday.", "refs": ["business-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "10c7a0fbc5", "note": "Emphasizes \"early promise\" and demand from Asian investors." },
+        { "ref": "333ddfcc66", "note": "Frames the launch as a test of whether there is enough overnight liquidity." },
+        { "ref": "fceef46bf2", "note": "Centers on the risks for individual investors." },
+        { "ref": "7eeaa0cd2c", "note": "Pairs the launch with retail investors' interest in large AI companies." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "7e63296597", "takeaway": "Headline only: wire explainer on near-24-hour weekday trading.", "read_full": false },
+        { "ref": "ee794c6526", "takeaway": "Headline only: the first day of 23-hour trading.", "read_full": false },
+        { "ref": "09060af13b", "takeaway": "Summary only: how it works and an expert's warning on liquidity.", "read_full": false },
+        { "ref": "fb4f67c977", "takeaway": "Summary only: how the launch is going amid a falling market.", "read_full": false },
+        { "ref": "10c7a0fbc5", "takeaway": "Headline and summary only (paywalled): reception among Asian investors.", "read_full": false },
+        { "ref": "333ddfcc66", "takeaway": "Headline only: the overnight liquidity question.", "read_full": false },
+        { "ref": "fceef46bf2", "takeaway": "Summary only: risks for retail traders.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result: overnight volumes below daytime levels.", "read_full": false },
+        { "ref": "business-w11", "takeaway": "Search result: pre-launch explainer on the schedule.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.gadgetreview.com/tesla-and-spacex-terminate-merger-talks-over-valuation-dissolving-special-committees-in-a-brief-form-8-k-filing", "title": "Tesla and SpaceX Terminate Merger Talks Over Valuation - Dissolving Special Committees in a Brief Form 8-K Filing", "outlet": "Gadget Review" },
+    { "id": "business-w2", "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/", "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse", "outlet": "Electrek" },
+    { "id": "business-w3", "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation", "title": "Nvidia misses 10-Q deadline after finding 'material weaknesses' in controls", "outlet": "The Next Web" },
+    { "id": "business-w4", "url": "https://www.cityam.com/nvidia-shares-slide-as-huang-scandal-delays-quarterly-financial-filing/", "title": "Nvidia shares slide as Huang scandal delays quarterly financial filing", "outlet": "City A.M." },
+    { "id": "business-w5", "url": "https://247wallst.com/investing/2026/10/21/tesla-and-spacex-just-formed-special-committees-to-weigh-a-merger/", "title": "Tesla and SpaceX Just Formed Special Committees to Weigh a Merger", "outlet": "24/7 Wall St." },
+    { "id": "business-w6", "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview", "title": "Fed Decision 9 December 2026: Warsh Press Conference Preview", "outlet": "Admiral Markets" },
+    { "id": "business-w7", "url": "https://admiralmarkets.com/analytics/traders-blog/warsh-press-conference-october-2026", "title": "Warsh Press Conference: Fed Holds Rates at 3.75% to 4% as Cook and Hammack Vote for a Hike", "outlet": "Admiral Markets" },
+    { "id": "business-w8", "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/", "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December", "outlet": "24/7 Wall St." },
+    { "id": "business-w9", "url": "https://mlq.ai/news/chinas-november-exports-rise-302-as-imports-jump-418/", "title": "China's November exports rise 30.2% as imports jump 41.8%", "outlet": "MLQ.ai" },
+    { "id": "business-w10", "url": "https://www.stonex.com/en/insights/23-5-trading-opens-u-s-stocks-overnight-but-volumes-run-below-daytime/", "title": "23/5 Trading Opens U.S. Stocks Overnight but Volumes Run Below Daytime", "outlet": "StoneX" },
+    { "id": "business-w11", "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec", "title": "Overnight stock trading is coming: what to know", "outlet": "Axios" }
+  ]
+}
