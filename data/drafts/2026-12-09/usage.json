@@ -1,0 +1,26 @@
+{
+ "parts": [
+  {
+   "label": "session",
+   "since": "2026-12-09T11:37:32.549Z",
+   "until": "2026-12-09T11:43:02.277Z",
+   "total_tokens": 6280243,
+   "cost_usd": 5.51,
+   "models": [
+    {
+     "model": "claude-opus-5-5",
+     "requests": 86,
+     "tokens": {
+      "input": 196,
+      "cache_write_5m": 366195,
+      "cache_write_1h": 73461,
+      "cache_read": 5762620,
+      "output": 77771,
+      "web_searches": 38
+     },
+     "cost_usd": 5.5074
+    }
+   ]
+  }
+ ]
+}

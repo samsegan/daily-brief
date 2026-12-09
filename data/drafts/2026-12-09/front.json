@@ -1,0 +1,76 @@
+{
+  "overview": "The Federal Reserve announces its final interest-rate decision of the year Wednesday afternoon, with markets widely expecting a quarter-point increase, while Nvidia faces a deadline for its delayed quarterly report and federal prosecutors charged a Chinese executive with helping divert its chips to China. In Washington, Alexandria Ocasio-Cortez is running for Chuck Schumer's Senate seat, House and Senate Republicans are split on how to avoid a government shutdown when funding runs out Friday, and the Supreme Court heard cases on Arizona's voter-citizenship rules and deportations to third countries. Abroad, Germany's far-right AfD took power in a state for the first time, in Saxony-Anhalt, and a Houthi strike damaged Riyadh's Kingdom Tower. In New York, Mayor Zohran Mamdani rallied for higher taxes on wealthy residents, asking Albany to go beyond Gov. Kathy Hochul's plan.",
+  "markets": {
+    "summary": "U.S. stocks rose Tuesday, led by tech shares, while futures slipped early Wednesday ahead of the Fed's decision, where a quarter-point rate increase is widely expected and investors will watch what officials project for 2027. Nvidia remains the market's biggest worry: its delayed quarterly report is due Wednesday, congressional testimony has raised questions about what CEO Jensen Huang knew about chip smuggling to China, and S&P said it is reviewing Nvidia's AA credit rating. Treasuries gained as some investors sought safety from the AI stock trade, though the 10-year yield, which drives mortgage and loan rates, is still near 5%. The yen weakened to around 160 per dollar, a level where Japan has stepped in to support its currency before, and Lululemon shares fell after hours when the retailer cut its outlook.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "The tech-heavy Nasdaq rose 0.8% Tuesday as tech shares rebounded ahead of the Fed decision, though futures pointed lower Wednesday on Nvidia worries."
+      },
+      {
+        "symbol": "DGS10",
+        "why": "The 10-year Treasury yield sits at 5.01%, up 0.15 percentage point over the past month, keeping borrowing costs high going into the Fed meeting."
+      },
+      {
+        "symbol": "DEXJPUS",
+        "why": "The dollar bought about 160.5 yen, near levels that have put traders on watch for Japanese intervention as the Fed decision approaches."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Bitcoin is down about 38% over the past month; no single cause stands out in today's coverage."
+      }
+    ],
+    "concept": {
+      "term": "Credit rating",
+      "explanation": "A credit rating is a grade, like AA or BBB, that agencies such as S&P and Moody's give a company or government to signal how likely it is to repay its debts. Ratings move when an agency's view of a borrower's finances, management or risks changes, which is why S&P put Nvidia's AA rating under review amid scrutiny of its CEO. A lower rating usually means the borrower has to pay more interest on new bonds. The same idea reaches your wallet through your own credit score: a weaker score means pricier loans and cards, and downgrades of big companies can ripple into the funds in retirement accounts."
+    },
+    "watch": [
+      "Wed Dec 9, 2:00 p.m. ET: Federal Reserve rate decision, new economic projections and press conference",
+      "Wed Dec 9: Deadline for Nvidia's delayed quarterly report",
+      "Thu Dec 10: November consumer price index (CPI) inflation report",
+      "Fri Dec 11: Federal funding deadline; a lapse would start a government shutdown"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Fed rate decision",
+      "context": "The Federal Reserve announces its last rate decision of 2026 Wednesday afternoon, and people are searching for what it means for loans and savings.",
+      "signal": "google"
+    },
+    {
+      "title": "Shutdown",
+      "context": "Federal funding runs out Dec. 11, and President Trump said he could pull troops from overseas if the government shuts down.",
+      "signal": "google"
+    },
+    {
+      "title": "Trump ties troop pullout to shutdown",
+      "context": "Bluesky users widely shared reports that the president threatened to withdraw troops abroad and cut Ukraine aid if funding lapses.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Trump aide emails Fed on rate cuts",
+      "context": "Posts circulated a report that a Trump aide emailed Fed board members about cutting rates, days before the central bank's decision.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez",
+      "context": "The New York congresswoman's Wikipedia page drew heavy traffic as coverage focused on a possible Senate run against Chuck Schumer.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Frank Miller",
+      "context": "Bluesky posts said the comics writer and artist behind 'Sin City' and 'The Dark Knight Returns' had died, sending readers to his Wikipedia page; we could not confirm the reports.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Michael Caine",
+      "context": "The British actor, who died Dec. 1 at 93, remains among the most-read Wikipedia pages as tributes continue.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "2026 Papua riots",
+      "context": "Riots in Indonesia's Papua region after a pro-independence protester was killed have left 62 people dead, according to Wikipedia's news summary.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}
