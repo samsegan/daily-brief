@@ -1,0 +1,77 @@
+{
+  "overview": "The Federal Reserve raised interest rates by a quarter point Wednesday, to a range of 4.00% to 4.25%, in a unanimous vote and signaled more increases next year, despite President Trump's public calls for a large cut. In Washington, the House passed a stopgap bill to fund the government through March, but the Senate has not agreed to it and funding runs out at the end of Friday; the attorney general confirmed that FBI Director Kash Patel made an unannounced trip to Russia, and Nvidia cut CEO Jensen Huang's salary to $1 while warning of possible fines. Abroad, Israel's parliament is due to vote Thursday on a government led by Gadi Eisenkot that would end Benjamin Netanyahu's tenure, Houthi forces hit a second Riyadh skyscraper, and Colombia's president said a drone targeted his helicopter. In New York, Mayor Zohran Mamdani and the City Council reached a deal on a bill regulating Amazon's delivery operations, and the mayor announced a $162 million plan on street homelessness.",
+  "markets": {
+    "summary": "The Fed raised its benchmark rate by a quarter of a percentage point Wednesday, its second increase this year, and officials pointed to two more next year, saying inflation is still too high. The move was expected, and Reuters reported that the S&P 500 finished nearly flat; the Nasdaq rose 0.16% and the Dow was essentially unchanged. Stock futures fell early Thursday after Nvidia warned in a filing that it could face significant fines, and as investors weighed the Fed's 'hawkish' stance, meaning a lean toward higher rates. The dollar strengthened and the yen fell to its weakest level since July, while oil settled about $1 lower after a report showed a large build in U.S. crude stockpiles. Thursday's November consumer price report is the next test of whether inflation is cooling.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "The tech-heavy Nasdaq rose 0.16% Wednesday after the Fed's widely expected rate increase, but it is down 4.7% over the past month as worries about AI spending and Nvidia weigh on tech shares."
+      },
+      {
+        "symbol": "DGS2",
+        "why": "The 2-year Treasury yield, which tracks where investors think the Fed is headed, stood at 4.83% before the decision, up about a third of a percentage point in a month as expectations for rate increases built."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Bitcoin slipped below $50,000 and is down about 34% over the past month; today's coverage does not point to a single cause."
+      },
+      {
+        "symbol": "DHHNGSP",
+        "why": "The Henry Hub natural gas spot price jumped nearly 22% in the latest reading, from Dec. 8; the cause is not clear from today's coverage."
+      }
+    ],
+    "concept": {
+      "term": "Federal funds rate",
+      "explanation": "The federal funds rate is the interest rate banks charge each other for overnight loans, and it is the main lever the Federal Reserve uses to steer the economy. The Fed sets a target range for it, now 4.00% to 4.25%, raising it when inflation is too high and lowering it when the economy needs a boost. It reaches your wallet quickly: credit card and adjustable-rate loan costs usually rise within weeks of an increase, and savings accounts tend to pay a bit more. Mortgage rates are tied more closely to longer-term Treasury yields, so they don't always move in step."
+    },
+    "watch": [
+      "Thu Dec 10: November consumer price index (CPI) inflation report",
+      "Thu Dec 10: Israel's parliament votes on a new government led by Gadi Eisenkot",
+      "Fri Dec 11: Federal funding deadline; a lapse would start a government shutdown",
+      "Sat Dec 12: Louisiana runoffs for the year's last two U.S. House races",
+      "Next week: New York City Council vote expected on the Amazon delivery worker bill"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Kash Patel's visit to Russia",
+      "context": "Bluesky users are discussing the FBI director's unannounced trip to Moscow, the first by an FBI chief since 2013, whose purpose has not been explained.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "AI attacks hit state unemployment systems",
+      "context": "Posts shared reports that attacks using artificial intelligence hit unemployment systems in at least 17 states over six days, leading at least seven to take their portals offline.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Killing of Jacky Jie Cai Liang",
+      "context": "The Wikipedia page on the Chinese immigrant chef fatally beaten on the New York subway drew heavy traffic as his death set off a national debate over safety and juvenile justice.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez",
+      "context": "Readers are looking up the New York congresswoman after her decision to run for Senate instead of president in 2028.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Andrew Tate charged in UK",
+      "context": "British prosecutors charged the influencer with four new counts of sexual activity with a 15-year-old girl, drawing wide reaction on Bluesky.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Rubio demands Zelenskyy gratitude",
+      "context": "Secretary of State Marco Rubio called Ukraine's president 'ungrateful' after Zelenskyy said the Trump administration does not want Ukraine to win the war, and Bluesky users are reacting.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Strongest El Niño on record",
+      "context": "Wikipedia's news summary notes the World Meteorological Organization declared the current El Niño the strongest since modern records began in 1950, as Bluesky users post about unseasonably warm December weather.",
+      "signal": "wikipedia_news"
+    },
+    {
+      "title": "Gambian presidential election",
+      "context": "President Adama Barrow won a third consecutive term, according to Wikipedia's news summary.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}

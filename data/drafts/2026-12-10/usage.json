@@ -1,0 +1,26 @@
+{
+ "parts": [
+  {
+   "label": "session",
+   "since": "2026-12-10T11:37:33.076Z",
+   "until": "2026-12-10T11:43:55.086Z",
+   "total_tokens": 6877083,
+   "cost_usd": 12.53,
+   "models": [
+    {
+     "model": "claude-fable-5-2",
+     "requests": 75,
+     "tokens": {
+      "input": 159,
+      "cache_write_5m": 423226,
+      "cache_write_1h": 168526,
+      "cache_read": 6188754,
+      "output": 96418,
+      "web_searches": 51
+     },
+     "cost_usd": 12.5344
+    }
+   ]
+  }
+ ]
+}

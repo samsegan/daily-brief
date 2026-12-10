@@ -1,0 +1,240 @@
+{
+  "stories": [
+    {
+      "id": "fed-december-rate-hike",
+      "headline": "Fed raises rates a quarter point and signals more increases in 2027",
+      "region": "Fed",
+      "importance": 5,
+      "summary": "The Federal Reserve voted unanimously on Wednesday to raise its benchmark interest rate by a quarter point, to a range of 4% to 4.25%, and officials projected at least two more increases next year. Chair Kevin Warsh said inflation remains too high. President Trump, who had called for cuts, criticized the decision on Truth Social.",
+      "why_it_matters": "A higher Fed rate feeds quickly into credit card and other variable-rate borrowing costs, and the signal of more increases suggests loans will stay expensive into 2027. The vote also shows the central bank acting against the stated wishes of the president who chose its chair.",
+      "background": "The Federal Reserve sets a target for short-term interest rates, which influences what banks charge for credit cards, car loans and business loans. Kevin Warsh became chair this year after President Trump nominated him, and Trump has repeatedly called for lower rates. Instead, with inflation running well above the Fed's 2% goal, the Fed raised rates in September to a range of 3.75% to 4%, its first increase in more than three years, then held steady in October while two officials dissented in favor of another increase. Wednesday's move is the second increase of 2026. Officials also publish projections of where they expect rates to go, known as the dot plot.",
+      "facts": [
+        { "text": "The Fed raised its benchmark rate by a quarter of a percentage point to a range of 4% to 4.25%, in a unanimous 12-0 vote.", "refs": ["business-w1", "business-w2", "4d6e5be7c0", "00fc809302"] },
+        { "text": "Officials' projections pointed to at least two more rate increases in 2027, one more than they projected in September.", "refs": ["business-w2", "business-w1", "007143ad85"] },
+        { "text": "Warsh said inflation is too high, and said the Fed is \"not behind the curve.\"", "refs": ["5776d82f36", "fe371c6965"] },
+        { "text": "Warsh indicated the Fed may stop publishing the dot plot of officials' rate projections.", "refs": ["2db98f76e5"] },
+        { "text": "Trump wrote on Truth Social that the Fed has the \"yips\" on inflation.", "refs": ["business-w3"] },
+        { "text": "Fortune reported that a Trump aide emailed Fed governors four days before the meeting demanding a \"giant\" cut.", "refs": ["business-w1"] },
+        { "text": "The S&P 500 closed nearly unchanged at 7,258.07 on Wednesday and the Nasdaq Composite rose 0.16% to 24,063.38.", "refs": ["business-w4", "4d27a4bcf3"] },
+        { "text": "The 10-year Treasury yield fell by as much as 10 basis points to 4.92% after the decision, Bloomberg reported.", "refs": ["4d6e5be7c0"] },
+        { "text": "The dollar moved toward a 21-month high and the yen fell to its weakest level since July.", "refs": ["0af6a8c39e", "760a6c6b04"] },
+        { "text": "Morgan Stanley, Barclays and UBS raised their forecasts to at least two Fed rate increases next year, Reuters reported.", "refs": ["business-w5"] },
+        { "text": "The Fed raised rates to 3.75%-4% on Sept. 16 and held them there on Oct. 28, when Lisa Cook and Beth Hammack dissented in favor of a quarter-point increase.", "refs": ["business-w6", "business-w7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many more rate increases are coming in 2027",
+          "positions": [
+            { "claim": "The Fed's projections point to two more increases next year.", "refs": ["007143ad85", "business-w2"] },
+            { "claim": "Wall Street economists were split after Warsh's press conference between one, two or three more increases, MarketWatch reported.", "refs": ["007143ad85"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "7669aef2f9", "note": "Headline centers on the Fed 'defying' Trump's demand for a cut." },
+        { "ref": "5776d82f36", "note": "Headline sticks to the decision, the outlook and Warsh's inflation comment, with no mention of Trump." },
+        { "ref": "fe371c6965", "note": "Headline leads with Warsh's defense that the Fed is not behind the curve." },
+        { "ref": "aa7083c147", "note": "Frames the increase through its cost to people carrying credit card debt." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5776d82f36", "takeaway": "Headline only: the hike, more increases expected, and Warsh calling inflation too high.", "read_full": false },
+        { "ref": "4d27a4bcf3", "takeaway": "Headline only: stocks ended near flat after the decision.", "read_full": false },
+        { "ref": "ee088f3771", "takeaway": "Headline and summary only (paywalled): the Fed has more work to do on inflation despite Trump's calls for cuts.", "read_full": false },
+        { "ref": "7669aef2f9", "takeaway": "Headline only (paywalled): frames the hike as defiance of Trump.", "read_full": false },
+        { "ref": "4d6e5be7c0", "takeaway": "Summary only (paywalled): unanimous vote and a drop in the 10-year yield.", "read_full": false },
+        { "ref": "007143ad85", "takeaway": "Summary only: economists divided on how many more hikes follow.", "read_full": false },
+        { "ref": "fe371c6965", "takeaway": "Headline only: Warsh says the Fed is not behind the curve.", "read_full": false },
+        { "ref": "2db98f76e5", "takeaway": "Headline only: Warsh signals the dot plot may be retired.", "read_full": false },
+        { "ref": "aa7083c147", "takeaway": "Headline only: the increase falls hardest on credit card borrowers.", "read_full": false },
+        { "ref": "0af6a8c39e", "takeaway": "Headline only: dollar near 21-month highs after the hike.", "read_full": false },
+        { "ref": "760a6c6b04", "takeaway": "Headline and summary only: yen at its weakest since July.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: new range, unanimous vote, and the reported email to governors.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result only: two more hikes signaled for 2027 despite Trump's objections.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: Trump's Truth Social response.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "stock-futures-nvidia-nscale",
+      "headline": "Stock futures fall after Nvidia warns of possible fines and a data-center builder pauses work",
+      "region": "Markets",
+      "importance": 4,
+      "summary": "U.S. stock futures fell Thursday morning, led by the Nasdaq, as investors weighed the Fed's signal of more rate increases against new worries about artificial-intelligence companies. Nvidia disclosed in a quarterly filing that it could face \"material\" fines tied to possible export-control violations, and data-center company Nscale said it would temporarily pause construction of a West Virginia campus being built for Anthropic because financing is not yet in place.",
+      "why_it_matters": "AI-related companies make up a large share of the stock indexes that most retirement accounts track, so trouble in that group moves ordinary savers' balances. A stalled multibillion-dollar data center is a sign that money for the AI buildout is getting harder to raise.",
+      "background": "Much of the stock market's rise in recent years has come from companies that make or buy chips and data centers for artificial intelligence. That group has been in a weeks-long selloff as investors question whether the spending can be financed and repaid; the Nasdaq Composite is down about 4.7% over the past month. Nvidia is the largest maker of AI chips and has been under scrutiny over U.S. rules limiting chip exports. Nscale is a U.K.-based, Nvidia-backed data-center builder whose West Virginia project is tied to a compute contract with the AI company Anthropic worth about $45 billion.",
+      "facts": [
+        { "text": "Nasdaq 100 futures were down about 1.1% and S&P 500 futures about 0.7% early Thursday, with Nasdaq futures leading declines.", "refs": ["business-w5", "c9289e2ca1", "d4a9aa405a"] },
+        { "text": "Nvidia said in its quarterly 10-Q filing that it could face \"material\" fines involving an unidentified customer and potential violations of U.S. export controls, Reuters reported.", "refs": ["business-w5", "business-w8"] },
+        { "text": "Nscale said it would temporarily pause work at its West Virginia AI campus because of financing delays, and said it expects financing to close in the first quarter of 2027.", "refs": ["2b2068e6c7", "business-w9", "9af6679c85"] },
+        { "text": "The campus is being built for Anthropic under a deal MarketWatch put at $44.6 billion.", "refs": ["9af6679c85"] },
+        { "text": "Bloomberg reported that Nscale has had trouble raising capital, has put off a planned IPO and has delayed paying invoices.", "refs": ["business-w10"] },
+        { "text": "Chip stocks including Intel, Micron and AMD fell more than 2% in premarket trading, and Adobe fell after a 2027 revenue outlook that disappointed investors.", "refs": ["business-w5", "3d58a3c1d3"] },
+        { "text": "On Wednesday the S&P 500 fell as much as 1.4% during the session before recovering to close flat.", "refs": ["business-w11", "business-w4"] },
+        { "text": "Asian stock markets mostly rose after the Fed decision, with AI-related shares gaining.", "refs": ["2d264528ff", "c4b89636fb"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Nvidia's share move before the open",
+          "positions": [
+            { "claim": "Nvidia shares were up 0.3% in premarket trading, per Reuters.", "refs": ["business-w5"] },
+            { "claim": "Nvidia shares declined in premarket trading, per Yahoo Finance.", "refs": ["business-w8"] }
+          ]
+        },
+        {
+          "topic": "Size of Anthropic's commitment to Nscale",
+          "positions": [
+            { "claim": "$44.6 billion, per MarketWatch.", "refs": ["9af6679c85"] },
+            { "claim": "$45 billion over six years, per CoinDesk.", "refs": ["business-w12"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "d4a9aa405a", "note": "Names Nvidia's warning first, then the Fed, as the cause of the drop." },
+        { "ref": "f0e10793c0", "note": "Pins the fall in futures on the data-center financing holdup." },
+        { "ref": "9af6679c85", "note": "Puts the dollar value of the Anthropic deal at the center and calls it 'on the line'." },
+        { "ref": "2b2068e6c7", "note": "Describes the pause as temporary and caused by financing delays, without the deal size." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d4a9aa405a", "takeaway": "Headline only: futures drop on Nvidia's warning and the Fed.", "read_full": false },
+        { "ref": "c9289e2ca1", "takeaway": "Summary only (paywalled): Nasdaq futures lead declines on AI worries and the Fed.", "read_full": false },
+        { "ref": "f0e10793c0", "takeaway": "Headline only (paywalled): futures fall after the data-center firm's financing holdup.", "read_full": false },
+        { "ref": "2b2068e6c7", "takeaway": "Headline only: Nscale's temporary pause over financing delays.", "read_full": false },
+        { "ref": "9af6679c85", "takeaway": "Summary only: ties the pause to the Anthropic contract.", "read_full": false },
+        { "ref": "3d58a3c1d3", "takeaway": "Summary only: Adobe's weak 2027 outlook sends its stock down.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search result only: Reuters futures report with the Nvidia filing detail and premarket moves.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result only: Bloomberg's reporting on Nscale's cash strain.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result only: Nscale expects financing in the first quarter of 2027.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "broadcom-q4-earnings",
+      "headline": "Broadcom beats forecasts and raises its AI revenue target as chip demand holds",
+      "region": "Earnings",
+      "importance": 3,
+      "summary": "Broadcom reported record quarterly revenue of $35.4 billion on Wednesday and raised its target for AI revenue in fiscal 2027 to $125 billion from $115 billion. Sales of its AI chips rose 245% from a year earlier. Separately, chipmaker TSMC said its November revenue rose 63.5% from a year earlier.",
+      "why_it_matters": "The results are evidence that orders for AI hardware are still growing even as investors sell AI-related stocks over financing worries, which matters to anyone with index funds heavily weighted toward technology companies.",
+      "background": "Broadcom designs custom chips and networking gear that large technology companies use to build AI data centers, making it one of the main suppliers to the AI buildout alongside Nvidia. TSMC, based in Taiwan, manufactures most of the world's advanced chips, including those Broadcom and Nvidia design. Broadcom's report arrived during an extended selloff in AI stocks driven by doubts about how the buildout will be paid for. In September the company had forecast about $115 billion in AI chip revenue for fiscal 2027.",
+      "facts": [
+        { "text": "Broadcom reported fourth-quarter revenue of $35.4 billion, up 97% from a year earlier, and adjusted earnings of $3.91 a share, above Wall Street estimates.", "refs": ["business-w13", "e761496d24", "business-w14"] },
+        { "text": "AI semiconductor revenue rose 245% to $22.3 billion.", "refs": ["e761496d24", "a0a9334d3c", "business-w14"] },
+        { "text": "Broadcom raised its fiscal 2027 AI revenue outlook to $125 billion from $115 billion.", "refs": ["e86d91b09f", "business-w14"] },
+        { "text": "The company forecast first-quarter revenue of $38.7 billion, above the $37.2 billion average analyst estimate compiled by LSEG, including $26.0 billion of AI chip revenue.", "refs": ["e761496d24", "business-w13"] },
+        { "text": "Broadcom raised its quarterly dividend 11% to $0.72 a share and authorized up to $20 billion in share buybacks through 2027.", "refs": ["business-w13"] },
+        { "text": "Broadcom shares rose after the report, MarketWatch reported.", "refs": ["a0a9334d3c"] },
+        { "text": "TSMC's November revenue rose 63.5% from a year earlier on AI demand.", "refs": ["50dd2eea96", "26a3ceca09"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e761496d24", "note": "Leads with the earnings beat and the 245% jump in AI chip sales." },
+        { "ref": "e86d91b09f", "note": "Leads with the raised full-year AI forecast rather than the quarter." },
+        { "ref": "a0a9334d3c", "note": "Adds an analyst's claim that SpaceX is an unnamed customer, which the other headlines do not mention." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e761496d24", "takeaway": "Headline and summary only: beat, strong guidance, set against the AI selloff.", "read_full": false },
+        { "ref": "e86d91b09f", "takeaway": "Headline only: raised fiscal 2027 AI revenue forecast.", "read_full": false },
+        { "ref": "a0a9334d3c", "takeaway": "Summary only: stock rises on the upbeat forecast; reports an analyst's guess at a customer.", "read_full": false },
+        { "ref": "50dd2eea96", "takeaway": "Headline only: TSMC's November revenue up 63.5%.", "read_full": false },
+        { "ref": "26a3ceca09", "takeaway": "Summary only: TSMC sales jump on AI chip demand.", "read_full": false },
+        { "ref": "business-w13", "takeaway": "Search result only: company release with revenue, guidance, dividend and buyback.", "read_full": false },
+        { "ref": "business-w14", "takeaway": "Search result only: earnings-call summary with the raised AI target.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "november-cpi-preview",
+      "headline": "November inflation report due Thursday, with cheaper gasoline expected to pull the headline rate down",
+      "region": "Inflation",
+      "importance": 3,
+      "summary": "The Bureau of Labor Statistics is due to release November consumer prices at 8:30 a.m. Eastern on Thursday, a day after the Fed's rate increase. Forecasters expect a small monthly decline in overall prices, driven by lower gasoline prices, while prices excluding food and energy are expected to keep rising. The figures were not yet out when this brief was written.",
+      "why_it_matters": "The report shows whether everyday costs are easing and will shape how many more rate increases the Fed makes. A drop caused only by gasoline may not last, and heating oil costs are up sharply heading into winter.",
+      "background": "The Consumer Price Index tracks what households pay for goods and services and is the most widely followed measure of inflation. Economists also watch 'core' CPI, which strips out food and energy because those prices swing widely. Inflation has stayed well above the Fed's 2% target this year, which is why the Fed has raised rates twice since September. Overall prices rose 0.4% in October.",
+      "facts": [
+        { "text": "Lower gasoline prices likely gave some relief from inflation in November, Reuters reported.", "refs": ["a5f719ff91"] },
+        { "text": "The consensus forecast compiled by FactSet is for overall prices to fall 0.1% in November from October, after a 0.4% rise in October, according to Morningstar.", "refs": ["business-w15"] },
+        { "text": "Average gasoline prices fell about 15% in November, according to AAA data cited by Morningstar.", "refs": ["business-w15"] },
+        { "text": "The Wall Street Journal's markets coverage put the expected annual inflation rate for November at 3.7%.", "refs": ["f0e10793c0"] },
+        { "text": "Bloomberg reported that a rally in Treasuries stalled ahead of the report, with investors split over whether Warsh's message went far enough.", "refs": ["6ac085e50f"] },
+        { "text": "Heating oil costs have risen more than 50%, The Washington Post reported.", "refs": ["2f926ead28"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The expected annual inflation rate for November",
+          "positions": [
+            { "claim": "3.7%, per The Wall Street Journal's live markets coverage.", "refs": ["f0e10793c0"] },
+            { "claim": "3.6%, per a JPMorgan forecast as summarized by Moomoo, which also said the decline is driven entirely by energy.", "refs": ["business-w16"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "a5f719ff91", "note": "Stresses 'relief' for consumers from lower gasoline prices." },
+        { "ref": "6ac085e50f", "note": "Casts the report as a 'test' for the Fed's inflation fight and for the bond market." },
+        { "ref": "2f926ead28", "note": "Focuses on a cost that is rising, heating oil, rather than the gasoline decline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a5f719ff91", "takeaway": "Headline only: gasoline likely eased November inflation.", "read_full": false },
+        { "ref": "f0e10793c0", "takeaway": "Headline and summary only (paywalled): November inflation expected at 3.7%.", "read_full": false },
+        { "ref": "6ac085e50f", "takeaway": "Summary only (paywalled): Treasury rally stalls before the CPI data.", "read_full": false },
+        { "ref": "2f926ead28", "takeaway": "Headline only (paywalled): heating oil up more than 50%.", "read_full": false },
+        { "ref": "business-w15", "takeaway": "Search result only: consensus forecast and the gasoline decline.", "read_full": false },
+        { "ref": "business-w16", "takeaway": "Search result only: secondhand summary of a JPMorgan forecast.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "gold-slide-after-fed",
+      "headline": "Gold falls below $3,800 after the Fed hike, heading for its worst year in over a decade",
+      "region": "Commodities",
+      "importance": 2,
+      "summary": "Gold prices fell below $3,800 a troy ounce after the Fed raised rates, The Wall Street Journal reported, and CNBC said the metal is on track for its worst year since 2013. Some forecasters see room for a recovery: an industry body said gold could gain up to 20% next year if a weaker economy leads to rate cuts.",
+      "why_it_matters": "Many people bought gold as a hedge while it was setting records; the reversal shows that rising interest rates and a stronger dollar can cut the value of that holding quickly.",
+      "background": "Gold pays no interest, so it tends to lose appeal when interest rates and the dollar rise, because investors can earn more holding bonds or cash. The metal hit a record high earlier and has since fallen by about a third, according to MarketWatch. In mid-November it touched a one-year low as Treasury yields and the dollar climbed. The Fed has raised rates twice since September and signaled more increases in 2027.",
+      "facts": [
+        { "text": "Gold fell below $3,800 a troy ounce after the Fed's rate increase, The Wall Street Journal reported.", "refs": ["955476ca4d"] },
+        { "text": "Gold is heading for its worst annual performance since 2013, according to CNBC.", "refs": ["60e89fed44"] },
+        { "text": "Gold has fallen about a third from its record high, MarketWatch reported.", "refs": ["b381e410ba"] },
+        { "text": "An industry body said gold could gain up to 20% next year if a stock-market correction and weaker U.S. growth lead to rate cuts and a lower dollar.", "refs": ["669eef8a27"] },
+        { "text": "Morgan Stanley strategists cited central bank buying, cleaner positioning and government debt concerns as support for gold.", "refs": ["b381e410ba"] },
+        { "text": "UBS cut its year-end gold price forecast to $4,250 an ounce on Dec. 1, Kitco reported.", "refs": ["business-w17"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "955476ca4d", "note": "Reports the day's fall and links it to the Fed's signals." },
+        { "ref": "60e89fed44", "note": "Emphasizes the scale of the yearly loss while raising the idea of a bottom." },
+        { "ref": "b381e410ba", "note": "Leads with the size of the drop, then pivots to the case for a rebound." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "955476ca4d", "takeaway": "Summary only (paywalled): gold below $3,800 after the hike.", "read_full": false },
+        { "ref": "669eef8a27", "takeaway": "Summary only (paywalled): industry body sees up to a 20% gain next year.", "read_full": false },
+        { "ref": "60e89fed44", "takeaway": "Summary only: worst year since 2013, with analysts looking for a floor.", "read_full": false },
+        { "ref": "b381e410ba", "takeaway": "Summary only: down a third from the record; Morgan Stanley's rebound case.", "read_full": false },
+        { "ref": "business-w17", "takeaway": "Search result only: UBS forecast cut.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/", "title": "Fed unanimously hikes rates to 4%-4.25% and signals two more next year, four days after Trump's aide emailed governors demanding 'giant' cut", "outlet": "Fortune" },
+    { "id": "business-w2", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html", "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump's protests", "outlet": "CNBC" },
+    { "id": "business-w3", "url": "https://finance.yahoo.com/economy/policy/articles/fed-unanimously-votes-raise-interest-190916141.html", "title": "Trump Says Fed Has Inflation 'Yips' After Defying Him On Interest Rate Hike", "outlet": "Yahoo Finance" },
+    { "id": "business-w4", "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html", "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates", "outlet": "CNBC" },
+    { "id": "business-w5", "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748", "title": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment", "outlet": "Reuters via Investing.com" },
+    { "id": "business-w6", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm", "title": "Federal Reserve issues FOMC statement, September 16, 2026", "outlet": "Federal Reserve" },
+    { "id": "business-w7", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm", "title": "Federal Reserve issues FOMC statement, October 28, 2026", "outlet": "Federal Reserve" },
+    { "id": "business-w8", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-nvidia-095731878.html", "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike", "outlet": "Yahoo Finance" },
+    { "id": "business-w9", "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/", "title": "Nscale pauses work on Anthropic data center in West Virginia, expects financing in Q1 2027", "outlet": "Stock Analysis" },
+    { "id": "business-w10", "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic", "title": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch", "outlet": "Bloomberg" },
+    { "id": "business-w11", "url": "https://mlq.ai/news/sp-500-ends-flat-after-fed-hike-erasing-a-14-drop-micron-jumps-11/", "title": "S&P 500 ends flat after Fed hike, erasing a 1.4% drop; Micron jumps 11%", "outlet": "MLQ.ai" },
+    { "id": "business-w12", "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower", "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower", "outlet": "CoinDesk" },
+    { "id": "business-w13", "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026", "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend", "outlet": "Broadcom" },
+    { "id": "business-w14", "url": "https://www.gurufocus.com/news/9249090/broadcom-inc-avgo-q4-2026-earnings-call-highlights-record-354-billion-revenue-ai-semiconductor-sales-surge-245-and-fy2027-ai-guidance-raised-to-125-billion", "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35.4 Billion Revenue, AI Semiconductor Sales Surge 245% and FY2027 AI Guidance Raised to $125 Billion", "outlet": "GuruFocus" },
+    { "id": "business-w15", "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated", "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated", "outlet": "Morningstar" },
+    { "id": "business-w16", "url": "https://www.moomoo.com/news/post/1007223445/jpmorgan-chase-warns-that-the-us-november-cpi-may-show", "title": "JPMorgan Chase warns that the U.S. November CPI may show a \"false cooldown\"", "outlet": "Moomoo" },
+    { "id": "business-w17", "url": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz", "title": "Gold's 'disappointing year' prompts UBS to cut year-end price forecast to $4,250/oz", "outlet": "Kitco" }
+  ]
+}

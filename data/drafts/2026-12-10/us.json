@@ -1,0 +1,984 @@
+{
+  "stories": [
+    {
+      "id": "shutdown-house-stopgap-senate-stall",
+      "headline": "House passes stopgap to March 19 as Senate's larger package stalls two days before shutdown deadline",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "The House on Wednesday passed a short-term bill to keep the government funded through March 19, while a broader year-end package failed a procedural vote in the Senate. Funding lapses at the end of the day Friday. Politico reported that Senate Majority Leader John Thune is now preparing a vote on the House bill.",
+      "why_it_matters": "If no bill is signed by Friday night, federal agencies begin shutting down, which in past lapses has meant delayed paychecks for federal workers and disrupted services. The dispute holding up a deal is over the Iran war and Pentagon money, not routine agency budgets.",
+      "background": "Congress funds the government through spending bills, and when it cannot agree on full-year bills it passes short extensions called stopgaps or continuing resolutions. The current stopgap, passed in September, runs out Friday, Dec. 11. Republicans control both chambers until January, but the two chambers chose different routes: the House a narrow extension into late March, the Senate a large year-end bill combining government funding with other policy. Talks among Senate Democrats, Republicans and the White House over limits on military strikes against Iran and tens of billions of dollars in new Defense Department funding broke down Wednesday, according to The Hill. Most bills need 60 votes to advance in the Senate, so the majority needs some Democratic support.",
+      "facts": [
+        {
+          "text": "The House passed a bill Wednesday to fund the government through March 19.",
+          "refs": [
+            "6855da2fef",
+            "ed226fb323",
+            "f3cc192731"
+          ]
+        },
+        {
+          "text": "Government funding lapses at the end of the day Friday unless Congress acts.",
+          "refs": [
+            "ad09d6acd0",
+            "a71e1c3cbf",
+            "6d33fd9539"
+          ]
+        },
+        {
+          "text": "The Senate failed to advance its broader year-end funding package in a procedural vote Wednesday.",
+          "refs": [
+            "bfc79e15b1",
+            "6042f9818b",
+            "f3cc192731"
+          ]
+        },
+        {
+          "text": "The Guardian reported that four Republicans joined Democrats in opposing the Senate package.",
+          "refs": [
+            "f3cc192731"
+          ]
+        },
+        {
+          "text": "Negotiations among Senate Democrats, Republicans and the White House over limiting military strikes on Iran and adding tens of billions of dollars in Defense Department funding faltered Wednesday, The Hill reported.",
+          "refs": [
+            "8c100c6a85"
+          ]
+        },
+        {
+          "text": "Politico reported that Senate Republican leaders are preparing a vote on the House-passed stopgap.",
+          "refs": [
+            "44cbe9b2c9"
+          ]
+        },
+        {
+          "text": "The Hill reported that President Trump has publicly stayed out of the dispute between the two chambers.",
+          "refs": [
+            "a71e1c3cbf"
+          ]
+        },
+        {
+          "text": "The stopgap now in force was cleared by the House in September.",
+          "refs": [
+            "us-w1"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "6042f9818b",
+          "note": "Says Senate Democrats blocked the package; does not mention Republican no votes in the headline."
+        },
+        {
+          "ref": "f3cc192731",
+          "note": "Leads with the House vote; its subhead notes four Republicans voted with Democrats against the Senate bill."
+        },
+        {
+          "ref": "a71e1c3cbf",
+          "note": "Centers on the president's absence from the talks, describing Congress as left to 'flail'."
+        },
+        {
+          "ref": "44cbe9b2c9",
+          "note": "Looks ahead to a Senate vote on the House bill and ties the impasse to Iran."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "6855da2fef",
+          "takeaway": "Summary only: House vote and the March 19 end date.",
+          "read_full": false
+        },
+        {
+          "ref": "ed226fb323",
+          "takeaway": "Summary only: House passage while the Senate pursues a broader package.",
+          "read_full": false
+        },
+        {
+          "ref": "f3cc192731",
+          "takeaway": "Summary only: House vote plus the Senate procedural failure with four Republican no votes.",
+          "read_full": false
+        },
+        {
+          "ref": "6042f9818b",
+          "takeaway": "Summary only: frames the Senate vote as a Democratic blockade.",
+          "read_full": false
+        },
+        {
+          "ref": "bfc79e15b1",
+          "takeaway": "Headline only: Senate test vote on the year-end bill failed.",
+          "read_full": false
+        },
+        {
+          "ref": "8c100c6a85",
+          "takeaway": "Summary only: details the Iran and Pentagon funding talks that broke down.",
+          "read_full": false
+        },
+        {
+          "ref": "44cbe9b2c9",
+          "takeaway": "Summary only: Thune setting up a vote on the House stopgap.",
+          "read_full": false
+        },
+        {
+          "ref": "a71e1c3cbf",
+          "takeaway": "Summary only: Trump staying on the sidelines.",
+          "read_full": false
+        },
+        {
+          "ref": "ad09d6acd0",
+          "takeaway": "Summary only: deadline and the Senate setback.",
+          "read_full": false
+        },
+        {
+          "ref": "6d33fd9539",
+          "takeaway": "Summary only: the two chambers' Republican leaders pursuing competing plans.",
+          "read_full": false
+        },
+        {
+          "ref": "bdf42911a2",
+          "takeaway": "Headline and summary only (paywalled): House bill funds government through March; deal not yet reached.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w1",
+          "takeaway": "September report on the House clearing the current stopgap.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-third-country-deportations",
+      "headline": "Supreme Court hears arguments on deporting migrants to countries where they have no ties",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "The Supreme Court heard arguments Wednesday on whether the Trump administration's policy of deporting people to 'third countries' is lawful. Outlets came away with different readings of which way the justices lean. A ruling is expected next year.",
+      "why_it_matters": "The decision will set how much notice and chance to object a person gets before being sent to a country they have never lived in. PBS and NBC report nearly 30,000 people have been removed this way.",
+      "background": "A third-country deportation sends someone to a nation other than their own, usually under an agreement between that nation and the United States. A federal judge in Massachusetts, Brian Murphy, threw out the Homeland Security and ICE memos that set up the policy, according to SCOTUSblog. On Sept. 29 the Supreme Court let the removals continue while it considered the case, with Justices Sotomayor, Kagan and Jackson indicating they would have ruled the other way. The government argues lower courts had no power to hear the challenge; the migrants say they are contesting the legality of the policy, not their removal orders.",
+      "facts": [
+        {
+          "text": "The Supreme Court heard oral arguments Wednesday on the legality of the administration's third-country deportation policy.",
+          "refs": [
+            "edfc5b2411",
+            "c78fc82eda",
+            "f2401bf7dc"
+          ]
+        },
+        {
+          "text": "Nearly 30,000 migrants have been deported to third countries under the policy, PBS NewsHour and NBC News reported.",
+          "refs": [
+            "f2401bf7dc",
+            "5695d26b09"
+          ]
+        },
+        {
+          "text": "The Supreme Court allowed the deportations to continue on a temporary basis in September while it considered the case.",
+          "refs": [
+            "f2401bf7dc",
+            "us-w3",
+            "us-w2"
+          ]
+        },
+        {
+          "text": "The lower-court judge, Brian Murphy of Massachusetts, had vacated the DHS and ICE memos that provided for third-country removals, according to SCOTUSblog.",
+          "refs": [
+            "us-w2"
+          ]
+        },
+        {
+          "text": "The government argues the lower courts lacked power to consider the challenge, SCOTUSblog reported; NPR reported the White House position that judges should have no role in where migrants are sent.",
+          "refs": [
+            "us-w2",
+            "16f52cdf8c"
+          ]
+        },
+        {
+          "text": "More than 30 countries have agreed to accept U.S. deportees, The New York Times reported.",
+          "refs": [
+            "544b2c80d8"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "Which way the justices appeared to lean",
+          "positions": [
+            {
+              "claim": "The court seemed unlikely to stop the deportations, per the AP; CNN's analysis said the court will likely side with the administration.",
+              "refs": [
+                "d9cda260e5",
+                "d1044f77fe"
+              ]
+            },
+            {
+              "claim": "The policy got a 'tough reception', per The Washington Times; The Wall Street Journal said the justices aired concerns and signaled uncertainty about how to proceed.",
+              "refs": [
+                "c472689312",
+                "3bc2863559"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "d9cda260e5",
+          "note": "Headline predicts the outcome: the court 'seems unlikely to stop' the administration."
+        },
+        {
+          "ref": "c472689312",
+          "note": "Headline stresses skeptical questioning of the administration, calling it a 'tough reception'."
+        },
+        {
+          "ref": "3bc2863559",
+          "note": "Emphasizes the justices' concerns and their uncertainty rather than predicting an outcome."
+        },
+        {
+          "ref": "edfc5b2411",
+          "note": "Neutral wording: the court 'grapples' with the policy, without a prediction."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "edfc5b2411",
+          "takeaway": "Summary only: straight account of the argument.",
+          "read_full": false
+        },
+        {
+          "ref": "c78fc82eda",
+          "takeaway": "Summary only: the administration faced questions on removals to countries where migrants have no ties.",
+          "read_full": false
+        },
+        {
+          "ref": "f2401bf7dc",
+          "takeaway": "Summary only: gives the nearly 30,000 figure and the earlier temporary order.",
+          "read_full": false
+        },
+        {
+          "ref": "d9cda260e5",
+          "takeaway": "Headline only: reads the argument as favoring the administration.",
+          "read_full": false
+        },
+        {
+          "ref": "d1044f77fe",
+          "takeaway": "Headline only: analysis predicting the court backs the administration.",
+          "read_full": false
+        },
+        {
+          "ref": "c472689312",
+          "takeaway": "Headline only: reads the argument as going badly for the administration.",
+          "read_full": false
+        },
+        {
+          "ref": "3bc2863559",
+          "takeaway": "Headline and summary only (paywalled): justices uncertain how to address the removals.",
+          "read_full": false
+        },
+        {
+          "ref": "5695d26b09",
+          "takeaway": "Summary only: pre-argument explainer with the almost-30,000 figure.",
+          "read_full": false
+        },
+        {
+          "ref": "16f52cdf8c",
+          "takeaway": "Summary only: morning preview with the White House position.",
+          "read_full": false
+        },
+        {
+          "ref": "544b2c80d8",
+          "takeaway": "Headline and summary only (paywalled): more than 30 countries have deals; details are largely secret.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w2",
+          "takeaway": "Case preview: lower-court ruling and each side's legal argument.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w3",
+          "takeaway": "September report on the order letting removals continue.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "house-stock-purchase-ban",
+      "headline": "House passes bill barring stock purchases by lawmakers, the president, vice president and Supreme Court justices",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "The House on Wednesday evening passed a bill that would ban members of Congress, the president, the vice president and Supreme Court justices from buying stocks. A broader proposal fell short, The Guardian reported. The bill would still need to pass the Senate in the few legislative days left this year.",
+      "why_it_matters": "The bill is aimed at stopping top officials from profiting on information they get through their jobs. Whether it becomes law depends on the Senate acting before this Congress ends.",
+      "background": "Proposals to restrict stock trading by members of Congress have been a campaign issue this year. In July the House passed an earlier version, the Stop Insider Trading Act, 232-198; that bill covered lawmakers and their families but not the president, and included a voter ID provision that most Democrats opposed. Wednesday's bill extends the limits to the top of all three branches. It comes in the lame-duck session, the weeks after the November election and before the new Congress is seated in January, when Democrats are set to take control of the House.",
+      "facts": [
+        {
+          "text": "The House passed a bill Wednesday evening to ban stock purchases by members of Congress, the president, the vice president and Supreme Court justices.",
+          "refs": [
+            "d7505d338d",
+            "98ad6bf70e",
+            "71cff4cb9f"
+          ]
+        },
+        {
+          "text": "The Guardian described the bill as bipartisan and reported that a broader proposal fell short.",
+          "refs": [
+            "8ac69f98ab"
+          ]
+        },
+        {
+          "text": "Fox News identified the bill as the Stop Insider Trading Act and reported that it also covers officials' spouses.",
+          "refs": [
+            "dd88d5b4ff"
+          ]
+        },
+        {
+          "text": "The vote came with few legislative days left before the current Congress ends, CNBC reported.",
+          "refs": [
+            "9b2a40c795"
+          ]
+        },
+        {
+          "text": "In July the House passed an earlier stock bill 232-198 that did not cover the president or vice president.",
+          "refs": [
+            "us-w4"
+          ]
+        },
+        {
+          "text": "Sen. Pete Ricketts, a Republican, is pushing a separate Senate bill to bar lawmakers and presidents from buying stocks, CBS News reported.",
+          "refs": [
+            "73442f469b"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "64d78fd096",
+          "note": "Names Trump in the headline as someone the bill would restrict."
+        },
+        {
+          "ref": "dd88d5b4ff",
+          "note": "Stresses that the ban reaches all three branches and that it passed in the final weeks of the GOP majority."
+        },
+        {
+          "ref": "8ac69f98ab",
+          "note": "Says the bill 'limits' trading and notes in the subhead that a broader proposal failed."
+        },
+        {
+          "ref": "2daba49e9f",
+          "note": "Calls it a 'ban on stock trading' for leaders of all three branches, where others specify purchases."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "d7505d338d",
+          "takeaway": "Summary only: who the purchase ban covers.",
+          "read_full": false
+        },
+        {
+          "ref": "98ad6bf70e",
+          "takeaway": "Summary only: describes it as expanded limits covering presidents and justices.",
+          "read_full": false
+        },
+        {
+          "ref": "71cff4cb9f",
+          "takeaway": "Summary only: lawmakers barred from purchases; also applies to president, vice president and justices.",
+          "read_full": false
+        },
+        {
+          "ref": "8ac69f98ab",
+          "takeaway": "Summary only: bipartisan bill; broader proposal fell short.",
+          "read_full": false
+        },
+        {
+          "ref": "dd88d5b4ff",
+          "takeaway": "Summary only: names the bill and notes spouses are covered.",
+          "read_full": false
+        },
+        {
+          "ref": "9b2a40c795",
+          "takeaway": "Summary only: Republicans racing the calendar.",
+          "read_full": false
+        },
+        {
+          "ref": "64d78fd096",
+          "takeaway": "Headline only: bill restricts Trump and lawmakers themselves.",
+          "read_full": false
+        },
+        {
+          "ref": "2daba49e9f",
+          "takeaway": "Headline only: ban for leaders in all three branches.",
+          "read_full": false
+        },
+        {
+          "ref": "73442f469b",
+          "takeaway": "Summary only: separate Senate proposal from Ricketts.",
+          "read_full": false
+        },
+        {
+          "ref": "f57a87b685",
+          "takeaway": "Headline and summary only (paywalled): measure has drawn broad support.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w4",
+          "takeaway": "July report on the earlier House bill and its 232-198 vote.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "unemployment-systems-ai-attacks",
+      "headline": "AI-driven attacks hit unemployment systems in at least 17 states; seven take portals offline",
+      "region": "",
+      "importance": 4,
+      "summary": "Cyberattacks described as using artificial intelligence hit unemployment insurance systems in at least 17 states over six days, and at least seven states took their portals offline, according to the AP, citing a source, and The Washington Post. Maryland officials said the incident affected multiple states.",
+      "why_it_matters": "People filing for or collecting unemployment benefits in affected states may be unable to use online portals, and The Guardian reports claimants' account details were changed in some cases.",
+      "background": "Each state runs its own unemployment insurance system, which pays benefits to people who lose their jobs, and most claims are filed through online portals. According to The Guardian's account of the reporting, states noticed spikes in claims filed in the names of dead people and changes to existing claimants' details. No outlet's summary identifies who is behind the attacks.",
+      "facts": [
+        {
+          "text": "Attacks hit unemployment systems in at least 17 states over six days, and at least seven states took their portals offline.",
+          "refs": [
+            "de36096646",
+            "cbc6a7c4c6",
+            "036c38c0ea"
+          ]
+        },
+        {
+          "text": "The AP attributed the figures to a single source; The Guardian credited The Washington Post and others.",
+          "refs": [
+            "de36096646",
+            "cbc6a7c4c6"
+          ]
+        },
+        {
+          "text": "States saw spikes in claims by deceased people and changes to claimants' details, The Guardian reported.",
+          "refs": [
+            "cbc6a7c4c6"
+          ]
+        },
+        {
+          "text": "Maryland officials said a cybersecurity incident in the state's unemployment insurance system was affecting 'multiple states across the country,' CBS News reported.",
+          "refs": [
+            "15ec8545d2"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "de36096646",
+          "note": "States the AI attribution in the headline but flags that it rests on one source."
+        },
+        {
+          "ref": "15ec8545d2",
+          "note": "Hedges with 'suspected' AI cyberattacks and gives no state count."
+        },
+        {
+          "ref": "8f242c6cc1",
+          "note": "Calls them 'major cyberattacks' on 'more than a dozen' states, without AI in the headline."
+        },
+        {
+          "ref": "036c38c0ea",
+          "note": "Casts the state systems as the 'victim' of AI attacks."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "de36096646",
+          "takeaway": "Headline only: 17 states, seven portals offline, sourced to one person.",
+          "read_full": false
+        },
+        {
+          "ref": "cbc6a7c4c6",
+          "takeaway": "Summary only: adds what states saw, crediting the Post.",
+          "read_full": false
+        },
+        {
+          "ref": "036c38c0ea",
+          "takeaway": "Summary only: same counts and six-day window.",
+          "read_full": false
+        },
+        {
+          "ref": "15ec8545d2",
+          "takeaway": "Summary only: Maryland officials' statement.",
+          "read_full": false
+        },
+        {
+          "ref": "51ec2c307d",
+          "takeaway": "Headline only: at least 17 states.",
+          "read_full": false
+        },
+        {
+          "ref": "8f242c6cc1",
+          "takeaway": "Headline only (paywalled): more than a dozen states hit.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "patel-moscow-visit",
+      "headline": "Attorney general confirms FBI Director Kash Patel made an unannounced trip to Moscow",
+      "region": "FBI",
+      "importance": 3,
+      "summary": "FBI Director Kash Patel traveled to Moscow and met Russian security officials, a trip the bureau had not announced. Attorney General Todd Blanche confirmed it Wednesday, describing it as talks with law enforcement counterparts. It was the first visit to Russia by an FBI director since Robert Mueller's in 2013.",
+      "why_it_matters": "The head of U.S. domestic law enforcement met Russian security officials during the war in Ukraine without public notice, and the government has given few details about what was discussed.",
+      "background": "The FBI director rarely travels to Russia; the last to do so was Robert Mueller in 2013. Axios first reported the trip Wednesday, and online flight trackers had spotted a U.S. government plane landing in Moscow. Politico reported in July that Patel was planning a trip to Russia. Separately this week, Rep. Jamie Raskin, the likely next Democratic chair of the House Judiciary Committee, asked that Patel testify about recent hacks of FBI data.",
+      "facts": [
+        {
+          "text": "Attorney General Todd Blanche confirmed that Patel traveled to Russia and met Russian officials.",
+          "refs": [
+            "8c94cb312a",
+            "9046a5db94",
+            "930da7b46b"
+          ]
+        },
+        {
+          "text": "Blanche described the trip as discussions with Patel's law enforcement counterparts in Moscow, France 24 reported.",
+          "refs": [
+            "f70cdffdff"
+          ]
+        },
+        {
+          "text": "It was the first visit to Russia by an FBI director since Robert Mueller in 2013.",
+          "refs": [
+            "68519b425e",
+            "ac3396b918",
+            "f70cdffdff"
+          ]
+        },
+        {
+          "text": "Patel arrived in Moscow on Sunday and met several high-ranking Russian security officials, according to NBC News and Axios, citing people familiar with the trip.",
+          "refs": [
+            "592c2a6e28",
+            "b5c13faaf8"
+          ]
+        },
+        {
+          "text": "Axios reported that Patel met Alexander Bortnikov, director of Russia's Federal Security Service, The Guardian said.",
+          "refs": [
+            "7928971079"
+          ]
+        },
+        {
+          "text": "The FBI told NewsNation that Patel had returned from 'a series of counterpart engagements'; Fox News reported the bureau's public statement on his overseas meetings did not mention the Russia stop.",
+          "refs": [
+            "a16f16d651",
+            "9abab6c813"
+          ]
+        },
+        {
+          "text": "The Kyiv Independent reported that the U.S. asked Ukraine not to strike Moscow during the visit, which it dated Dec. 6-8.",
+          "refs": [
+            "fa453952b5"
+          ]
+        },
+        {
+          "text": "Rep. Jamie Raskin called for Patel to testify about FBI hacking incidents and accused him of trying to cover up details of a cyberattack.",
+          "refs": [
+            "21f9229390",
+            "66807a8cd0"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "ac3396b918",
+          "note": "Calls it a 'mystery visit' and says the purpose remains unclear."
+        },
+        {
+          "ref": "a16f16d651",
+          "note": "Uses 'secret trip' while relaying the FBI's own description of routine counterpart meetings."
+        },
+        {
+          "ref": "9abab6c813",
+          "note": "Notes the FBI left the stop out of its public statement on his overseas meetings."
+        },
+        {
+          "ref": "9046a5db94",
+          "note": "Plain wording centered on the attorney general's confirmation."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "8c94cb312a",
+          "takeaway": "Headline only: attorney general confirms the unannounced visit.",
+          "read_full": false
+        },
+        {
+          "ref": "9046a5db94",
+          "takeaway": "Headline only: Blanche confirms Patel met Russian officials.",
+          "read_full": false
+        },
+        {
+          "ref": "930da7b46b",
+          "takeaway": "Summary only: confirmation followed the sighting of a U.S. plane in Moscow.",
+          "read_full": false
+        },
+        {
+          "ref": "f70cdffdff",
+          "takeaway": "Summary only: Blanche's description of the purpose.",
+          "read_full": false
+        },
+        {
+          "ref": "b5c13faaf8",
+          "takeaway": "Summary only: first report of the trip, citing four sources.",
+          "read_full": false
+        },
+        {
+          "ref": "592c2a6e28",
+          "takeaway": "Summary only: Sunday arrival and meetings with security officials.",
+          "read_full": false
+        },
+        {
+          "ref": "68519b425e",
+          "takeaway": "Summary only: video report with the Mueller comparison.",
+          "read_full": false
+        },
+        {
+          "ref": "7928971079",
+          "takeaway": "Summary only: relays the Axios report of a meeting with the FSB director.",
+          "read_full": false
+        },
+        {
+          "ref": "a16f16d651",
+          "takeaway": "Summary only: the FBI's statement.",
+          "read_full": false
+        },
+        {
+          "ref": "9abab6c813",
+          "takeaway": "Summary only: sources confirm; stop omitted from bureau statement.",
+          "read_full": false
+        },
+        {
+          "ref": "fa453952b5",
+          "takeaway": "Summary only: reports a U.S. request to Ukraine during the visit.",
+          "read_full": false
+        },
+        {
+          "ref": "ac3396b918",
+          "takeaway": "Headline and summary only (paywalled): purpose unclear.",
+          "read_full": false
+        },
+        {
+          "ref": "21f9229390",
+          "takeaway": "Summary only: Raskin's demand for testimony on FBI hacks.",
+          "read_full": false
+        },
+        {
+          "ref": "66807a8cd0",
+          "takeaway": "Summary only: Raskin's cover-up accusation.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w5",
+          "takeaway": "July report relaying Politico on a planned Patel trip to Russia.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "aba-law-school-accreditation-revoked",
+      "headline": "Education Department ends the American Bar Association's federal role accrediting law schools",
+      "region": "Education Dept.",
+      "importance": 3,
+      "summary": "The Department of Education on Wednesday withdrew its recognition of the American Bar Association as the accreditor of U.S. law schools, a role it had held for 74 years. The department said the ABA's accrediting arm was not sufficiently independent and had not complied with federal law.",
+      "why_it_matters": "Law schools generally need a federally recognized accreditor for their students to get federal loans. The Guardian reports schools can keep ABA accreditation but may need another accreditor for federal student aid.",
+      "background": "The ABA is the country's largest association of lawyers, and its council on legal education has been the federally recognized accreditor of law schools since 1952. President Trump signed an executive order in April 2025 directing the education secretary to assess whether to end that role, and critics in the administration have objected to the ABA's diversity standards. In August, department staff recommended ending recognition, saying the accrediting council was not 'separate and independent' from the wider ABA, and an advisory panel declined to make a recommendation. The ABA can appeal to Education Secretary Linda McMahon, according to earlier reporting.",
+      "facts": [
+        {
+          "text": "The Department of Education on Wednesday ended the ABA's status as the federally recognized accreditor of law schools, which it had held for 74 years.",
+          "refs": [
+            "24641b9a33",
+            "d17e74c876",
+            "5d34e41902"
+          ]
+        },
+        {
+          "text": "The department said the ABA's accreditation arm was not sufficiently independent and failed to comply with federal law.",
+          "refs": [
+            "b544115c7e",
+            "5d34e41902"
+          ]
+        },
+        {
+          "text": "The department cited more than two dozen instances, the Washington Examiner reported; department staff in August cited shortcomings under more than two dozen criteria.",
+          "refs": [
+            "b544115c7e",
+            "us-w6"
+          ]
+        },
+        {
+          "text": "Schools can still be accredited by the ABA but may need another accreditor for students to receive federal student aid, The Guardian reported.",
+          "refs": [
+            "24641b9a33"
+          ]
+        },
+        {
+          "text": "An Education Department advisory committee declined to issue a recommendation on renewing the ABA's authority, Bloomberg Law reported earlier.",
+          "refs": [
+            "us-w7"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "d17e74c876",
+          "note": "Summary ties the decision to delays over the ABA's diversity rule and calls it an 'escalating feud'."
+        },
+        {
+          "ref": "b544115c7e",
+          "note": "Attributes the action to the Education Department and its independence finding, without 'Trump' in the headline."
+        },
+        {
+          "ref": "c43d107e9e",
+          "note": "Summary places the move within the administration's efforts to reshape higher education."
+        },
+        {
+          "ref": "24641b9a33",
+          "note": "Says the ABA was 'removed' and uses the subhead to explain what it means for student aid."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "24641b9a33",
+          "takeaway": "Summary only: 74-year run ended; explains the student-aid consequence.",
+          "read_full": false
+        },
+        {
+          "ref": "b544115c7e",
+          "takeaway": "Summary only: the department's independence finding and count of instances.",
+          "read_full": false
+        },
+        {
+          "ref": "5d34e41902",
+          "takeaway": "Summary only (AP wire): department's stated reasons.",
+          "read_full": false
+        },
+        {
+          "ref": "d17e74c876",
+          "takeaway": "Summary only: links the move to diversity rule delays.",
+          "read_full": false
+        },
+        {
+          "ref": "595947500d",
+          "takeaway": "Headline only: revocation as part of an escalating feud.",
+          "read_full": false
+        },
+        {
+          "ref": "35514bcd02",
+          "takeaway": "Headline and summary only (paywalled): revocation escalates a long-running feud.",
+          "read_full": false
+        },
+        {
+          "ref": "c43d107e9e",
+          "takeaway": "Headline and summary only (paywalled): a blow to the largest legal organization.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w6",
+          "takeaway": "August report on the staff recommendation and its reasoning.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w7",
+          "takeaway": "Earlier report on the advisory panel declining to recommend.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "democrats-committee-term-limits",
+      "headline": "House and Senate Democrats adopt term limits for their top committee posts",
+      "region": "Congress",
+      "importance": 2,
+      "summary": "House Democrats adopted term limits for their committee leaders, and Senate Democrats set limits for their top committee spots at a caucus meeting Wednesday. The House change came after Minority Leader Hakeem Jeffries endorsed it Tuesday. House Democrats also adopted a crackdown on sexual misconduct, Politico reported.",
+      "why_it_matters": "Committee leaders decide which bills and investigations move forward. With Democrats about to take over House committees in January, the rule changes how long any one member can hold that power.",
+      "background": "Congressional Democrats have long chosen committee leaders largely by seniority, with no cap on how long they could serve; Republicans in both chambers already limit their committee leaders' terms. House Democrats voted down a six-year cap in 2022 by about two to one. Younger members have since pressed for change, in what Axios called a generational revolt, and in November Jeffries had said only that he was open to discussing limits.",
+      "facts": [
+        {
+          "text": "House Democrats adopted term limits for committee leaders.",
+          "refs": [
+            "422b7f7adb",
+            "27ee79725a",
+            "3cc656262a"
+          ]
+        },
+        {
+          "text": "Senate Democrats also set term limits for their top committee positions.",
+          "refs": [
+            "701309ab67",
+            "3cc656262a"
+          ]
+        },
+        {
+          "text": "Minority Leader Hakeem Jeffries backed the House proposal Tuesday.",
+          "refs": [
+            "422b7f7adb",
+            "3e1a72e026",
+            "ea5637ab1d"
+          ]
+        },
+        {
+          "text": "House Democrats also adopted measures on sexual misconduct, Politico reported.",
+          "refs": [
+            "422b7f7adb"
+          ]
+        },
+        {
+          "text": "Senate and House Republicans already limit committee leaders' tenure, Politico reported.",
+          "refs": [
+            "701309ab67"
+          ]
+        },
+        {
+          "text": "House Democrats rejected a committee term-limit proposal in 2022.",
+          "refs": [
+            "us-w8"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "a03844b005",
+          "note": "Says Democrats 'slow-roll' the limits, suggesting the change is gradual."
+        },
+        {
+          "ref": "3cc656262a",
+          "note": "Presents it as ending decades of seniority rules and quotes 'Status quo is not working'."
+        },
+        {
+          "ref": "3e1a72e026",
+          "note": "Casts the change as the product of a 'generational revolt'."
+        },
+        {
+          "ref": "422b7f7adb",
+          "note": "Pairs the term limits with the sexual misconduct rules in one headline."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "422b7f7adb",
+          "takeaway": "Summary only: House adoption, Jeffries's backing, misconduct rules.",
+          "read_full": false
+        },
+        {
+          "ref": "701309ab67",
+          "takeaway": "Summary only: Senate Democrats' limits and the contrast with Republicans.",
+          "read_full": false
+        },
+        {
+          "ref": "3cc656262a",
+          "takeaway": "Summary only: both caucuses adopted first-ever limits.",
+          "read_full": false
+        },
+        {
+          "ref": "27ee79725a",
+          "takeaway": "Summary only: House Democrats agree to limits.",
+          "read_full": false
+        },
+        {
+          "ref": "3e1a72e026",
+          "takeaway": "Summary only: pre-vote account of Jeffries's endorsement.",
+          "read_full": false
+        },
+        {
+          "ref": "ea5637ab1d",
+          "takeaway": "Headline only: Jeffries backs limits.",
+          "read_full": false
+        },
+        {
+          "ref": "a03844b005",
+          "takeaway": "Headline only: describes the limits as slow-rolled.",
+          "read_full": false
+        },
+        {
+          "ref": "e0445c282e",
+          "takeaway": "Headline only (paywalled): vote framed as a nod to a new generation.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w8",
+          "takeaway": "2022 report on the caucus rejecting a six-year cap.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w9",
+          "takeaway": "November note on Jeffries being open to the debate.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "us-w1",
+      "url": "https://marylandmatters.org/2026/09/01/repub/us-house-clears-spending-stopgap-backed-by-trump-averting-government-shutdown/",
+      "title": "US House clears spending stopgap backed by Trump, averting government shutdown",
+      "outlet": "Maryland Matters"
+    },
+    {
+      "id": "us-w2",
+      "url": "https://scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/",
+      "title": "Justices to hear challenge to Trump administration's deportation of immigrants to third-party countries",
+      "outlet": "SCOTUSblog"
+    },
+    {
+      "id": "us-w3",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-lets-trump-continue-deporting-people-to-3rd-countries-while-justices-consider-policy",
+      "title": "Supreme Court lets Trump continue deporting people to 3rd countries while justices consider policy",
+      "outlet": "PBS NewsHour"
+    },
+    {
+      "id": "us-w4",
+      "url": "https://abcnews.com/Politics/house-passes-bill-ban-members-buying-stock/story?id=135001297",
+      "title": "House passes bill that would ban members from buying stock",
+      "outlet": "ABC News"
+    },
+    {
+      "id": "us-w5",
+      "url": "https://www.themoscowtimes.com/2026/07/21/fbi-director-kash-patel-plans-trip-to-russia-in-october-politico-a93296",
+      "title": "FBI Director Kash Patel plans trip to Russia in October: Politico",
+      "outlet": "The Moscow Times"
+    },
+    {
+      "id": "us-w6",
+      "url": "https://thedailyrecord.com/2026/08/21/us-education-department-end-aba-law-school-accreditation/",
+      "title": "Trump administration moves to end attorney group's law school oversight",
+      "outlet": "The Daily Record"
+    },
+    {
+      "id": "us-w7",
+      "url": "https://news.bloomberglaw.com/legal-ethics/aba-law-school-oversight-set-for-chopping-block-as-panel-punts",
+      "title": "ABA law school oversight set for chopping block as panel punts",
+      "outlet": "Bloomberg Law"
+    },
+    {
+      "id": "us-w8",
+      "url": "https://www.rollcall.com/2022/12/13/house-democrats-reject-committee-term-limit-proposal/",
+      "title": "House Democrats reject committee term limit proposal",
+      "outlet": "Roll Call"
+    },
+    {
+      "id": "us-w9",
+      "url": "https://politicalwire.com/2026/11/13/hakeem-jeffries-eases-into-committee-term-limit-debate/",
+      "title": "Hakeem Jeffries eases into committee term limit debate",
+      "outlet": "Political Wire"
+    }
+  ]
+}
