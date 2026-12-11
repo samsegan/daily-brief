@@ -1,0 +1,208 @@
+{
+  "stories": [
+    {
+      "id": "stocks-selloff-inflation-ai",
+      "headline": "Stocks post steep losses after November inflation report; Dow drops more than 1,500 points",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "US stocks fell sharply on Thursday after a government report showed consumer prices rose at a 3.7% annual rate in November. The Dow lost more than 1,500 points and the Dow and Nasdaq each fell more than 3%. Outlets attributed the drop to expectations of further Federal Reserve rate increases and to worries about how the artificial intelligence buildout is being financed; European and Asian markets fell on Friday and US futures pointed lower.",
+      "why_it_matters": "A drop of this size shows up in 401(k) and other retirement balances, and the inflation reading behind it means everyday prices are still rising faster than the Fed wants, which keeps borrowing costs for mortgages, cars and credit cards high.",
+      "background": "The Federal Reserve has raised its benchmark interest rate twice since September to slow inflation, which has stayed well above its 2% goal. Higher rates make borrowing more expensive and tend to weigh on stock prices, especially for companies whose value rests on future growth. Much of the stock market's gain in recent years came from companies tied to artificial intelligence, which are spending heavily on data centers and chips, and investors have grown more concerned about how that spending is financed. Thursday's inflation report was the first major data release after the Fed's rate increase on Wednesday, and investors read it as a sign that more increases are coming.",
+      "facts": [
+        { "text": "The Dow Jones Industrial Average fell more than 1,500 points on Thursday, and both the Dow and the Nasdaq composite lost more than 3%.", "refs": ["abf5e39f8c", "ab08e55136", "30edbf45b1"] },
+        { "text": "The S&P 500 fell 2.9%, the Guardian reported.", "refs": ["d0764ec9fe"] },
+        { "text": "Consumer prices rose at an annual rate of 3.7% in November, according to data released Thursday.", "refs": ["d0764ec9fe"] },
+        { "text": "The New York Post reported that inflation eased slightly in November from the prior month as oil prices fell, while remaining high over the year.", "refs": ["f0e6949a10"] },
+        { "text": "Outlets across the spectrum attributed the selloff to two concerns: that the Fed will keep raising rates, and that spending on the AI buildout may not be sustainable.", "refs": ["d0764ec9fe", "b0cca66803", "30edbf45b1", "802cd3443f", "054f0ef5f0"] },
+        { "text": "Treasury yields fell on Thursday, with the 10-year yield dropping more than the 2-year, the Wall Street Journal reported.", "refs": ["2cdb3d0104"] },
+        { "text": "European indexes fell across all sectors on Friday morning, and Nasdaq futures pointed to further US losses, according to the Wall Street Journal and Bloomberg; Bloomberg put the drop in Nasdaq 100 futures at 1.2%.", "refs": ["d9bac39dc9", "0daec3a267", "8db1b93e71"] },
+        { "text": "NPR reported that investors moved money out of AI companies and toward makers of cybersecurity tools.", "refs": ["ab08e55136"] },
+        { "text": "President Trump blamed the Federal Reserve's board for the market losses, using the word 'INSANE', the New York Post reported.", "refs": ["00eaae8cec", "d85f2e84b1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "30edbf45b1", "note": "Uses 'plummets' and puts the point drop first, then pairs rate fears with AI fears." },
+        { "ref": "d0764ec9fe", "note": "Leads with AI overspending ahead of interest rates as the cause." },
+        { "ref": "0115ee0014", "note": "Frames the risk as the Fed itself ending the bull market by raising rates too far." },
+        { "ref": "00eaae8cec", "note": "Makes Trump's blame of the Fed board the story rather than the inflation data." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d0764ec9fe", "takeaway": "Summary only: gives the 3.7% inflation rate and S&P 500's 2.9% fall, citing AI overspending and rates.", "read_full": false },
+        { "ref": "abf5e39f8c", "takeaway": "Headline and summary only: Dow down more than 1,500 points on hot inflation data.", "read_full": false },
+        { "ref": "b0cca66803", "takeaway": "Video summary only: ties the rout to fears higher rates could derail the AI boom.", "read_full": false },
+        { "ref": "30edbf45b1", "takeaway": "Headline and summary only: inflation data did not ease rate and AI-buildout fears.", "read_full": false },
+        { "ref": "f0e6949a10", "takeaway": "Headline and summary only: stresses that inflation eased slightly on the month as oil fell.", "read_full": false },
+        { "ref": "00eaae8cec", "takeaway": "Headline and summary only: centers on Trump blaming the Fed board for the losses.", "read_full": false },
+        { "ref": "d85f2e84b1", "takeaway": "Headline only (paywalled): pairs the tumble with Trump's blame of the Fed.", "read_full": false },
+        { "ref": "ab08e55136", "takeaway": "Summary only: describes a rotation from AI stocks to cybersecurity companies.", "read_full": false },
+        { "ref": "802cd3443f", "takeaway": "Headline only: cites AI-buildout sustainability and a prolonged rate-hike cycle.", "read_full": false },
+        { "ref": "054f0ef5f0", "takeaway": "Headline only: futures edge lower after a selloff driven by AI and rate-hike bets.", "read_full": false },
+        { "ref": "2cdb3d0104", "takeaway": "Headline and summary only (paywalled): Treasury yields fell and the curve flattened.", "read_full": false },
+        { "ref": "0115ee0014", "takeaway": "Headline and summary only (paywalled): investors fear the Fed may overdo its rate increases.", "read_full": false },
+        { "ref": "d9bac39dc9", "takeaway": "Headline and summary only (paywalled): European indexes opened lower in every sector.", "read_full": false },
+        { "ref": "0daec3a267", "takeaway": "Headline and summary only (paywalled): Nasdaq futures led US indexes lower Friday.", "read_full": false },
+        { "ref": "8db1b93e71", "takeaway": "Summary only (paywalled): selling spread across assets, with Treasuries the exception.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-hike-trump-warsh",
+      "headline": "Fed raises rates a quarter point and signals more; Trump says Warsh 'doesn't want to take on the board'",
+      "region": "Fed",
+      "importance": 5,
+      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter point on Wednesday, its second increase since September, and signaled more increases in 2027. President Trump, who has called for lower rates, said afterward that Chair Kevin Warsh 'doesn't want to take on the board'. The decision was unanimous, according to reports from NPR and Reuters carried by other outlets.",
+      "why_it_matters": "The Fed's rate feeds into what people pay on credit cards, car loans and mortgages, so further increases mean borrowing gets more expensive. The public disagreement between the president and the Fed chair he chose adds uncertainty about where rates go next.",
+      "background": "The Federal Reserve sets a short-term interest rate that influences borrowing costs across the economy; it raises the rate to slow inflation and lowers it to support growth. Trump nominated Kevin Warsh in January to succeed Jerome Powell as chair and has repeatedly pressed for rate cuts. Rate decisions are made by a vote of a committee of Fed governors and regional bank presidents, not by the chair alone. With inflation running well above the Fed's 2% goal, the committee raised rates in September for the first time since 2023 and did so again this week.",
+      "facts": [
+        { "text": "The Fed raised its benchmark rate by a quarter of a percentage point on Wednesday, Dec. 9.", "refs": ["d1d8257718", "business-w1", "business-w2"] },
+        { "text": "The increase put the target range at 4% to 4.25%, NPR reported; it followed a quarter-point increase in September that was the first since July 2023.", "refs": ["business-w1", "business-w3"] },
+        { "text": "The vote was unanimous, according to Reuters and NPR reports.", "refs": ["business-w4", "business-w1"] },
+        { "text": "Fed officials signaled additional rate increases in 2027.", "refs": ["b679117ae5", "business-w2", "business-w5"] },
+        { "text": "Trump said of Warsh that he 'doesn't want to take on the board'.", "refs": ["11eb8c45ea", "1ab6b8d6ee", "5a586f6732"] },
+        { "text": "CNBC reported that Trump's comments showed him standing by Warsh while hinting at new dissatisfaction.", "refs": ["1ab6b8d6ee"] },
+        { "text": "The Fed's board also finalized rules on Thursday that let banks hold less capital, over objections from three governors appointed by Democratic presidents, the Wall Street Journal and New York Times reported.", "refs": ["0477f71a6c", "fe369e3247"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0af718d4ea", "note": "Presents the hike as evidence of Trump's shrinking sway over the Fed." },
+        { "ref": "d635b855b9", "note": "Reads Trump's remark as questioning Warsh's 'courage'; other outlets quote the remark without that word." },
+        { "ref": "87a764a767", "note": "Sets the hike 'over Trump's objections' beside Warsh explaining the decision to the public." },
+        { "ref": "fc0894c781", "note": "Frames the story as Warsh's dilemma: satisfying both investors and the president." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d1d8257718", "takeaway": "Headline only: the quarter-point increase.", "read_full": false },
+        { "ref": "0af718d4ea", "takeaway": "Headline only: the hike as a sign of Trump's reduced influence on the Fed.", "read_full": false },
+        { "ref": "11eb8c45ea", "takeaway": "Headline only: reports Trump's remark about Warsh and the board.", "read_full": false },
+        { "ref": "1ab6b8d6ee", "takeaway": "Headline and summary only: Trump stands by Warsh while hinting at discontent.", "read_full": false },
+        { "ref": "5a586f6732", "takeaway": "Headline only: quotes the same Trump remark.", "read_full": false },
+        { "ref": "d635b855b9", "takeaway": "Headline only: says Trump implied Warsh lacks the 'courage' to oppose the board.", "read_full": false },
+        { "ref": "87a764a767", "takeaway": "Headline only: hike came over Trump's objections as Warsh made a public case.", "read_full": false },
+        { "ref": "b679117ae5", "takeaway": "Headline only: investors weigh growth risks as the Fed signals more hikes.", "read_full": false },
+        { "ref": "fc0894c781", "takeaway": "Headline and summary only (paywalled): Warsh's challenge of keeping investors and Trump satisfied.", "read_full": false },
+        { "ref": "0477f71a6c", "takeaway": "Headline and summary only (paywalled): bank capital rule finalized with three governors questioning it.", "read_full": false },
+        { "ref": "fe369e3247", "takeaway": "Headline and summary only (paywalled): banks say the rule spurs lending; critics cite systemic risk.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result summary only: unanimous quarter-point increase to 4%-4.25% despite Trump's calls for cuts.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result headline only: the Fed raised rates and sees more increases in 2027.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "principal-401k-outage",
+      "headline": "Principal Financial security incident keeps 401(k) savers locked out of accounts",
+      "region": "",
+      "importance": 3,
+      "summary": "Principal Financial Group, one of the largest US retirement plan providers, has disclosed a security incident that is blocking employees at a growing number of companies from reaching their 401(k) accounts, Reuters and MarketWatch reported. MarketWatch said the company's stock fell. Principal has said it found no evidence that customer data or accounts were affected and has given no firm date for restoring access.",
+      "why_it_matters": "People with a Principal 401(k) may be unable to check balances, change investments or request withdrawals until systems return, and the company has warned that scammers may try to exploit the outage.",
+      "background": "Principal Financial Group, based in Iowa, runs retirement plans on behalf of employers; its 401(k) and similar plans covered about 11.3 million participants at the end of 2025. The company took its website, app and call centers offline on Dec. 2 after detecting what it called suspicious activity, according to trade and consumer finance outlets. It has not said what the activity was. Principal says savings remain invested while its systems are down.",
+      "facts": [
+        { "text": "An outage at Principal Financial has disrupted access to retirement plans at several companies, Reuters reported.", "refs": ["f2bdf1927a"] },
+        { "text": "MarketWatch reported that Principal disclosed a security incident, that the list of affected employers is growing, and that the company's stock fell.", "refs": ["37942ef305"] },
+        { "text": "Principal took its website, app and call centers offline on Dec. 2 after detecting what it described as suspicious activity, according to CBS News and trade publications.", "refs": ["business-w6", "business-w7"] },
+        { "text": "Principal has said its investigation found no evidence that customer data or accounts were affected, and that retirement savings remain invested.", "refs": ["business-w8", "business-w9"] },
+        { "text": "The company said it had no firm timeline for restoring service.", "refs": ["business-w8", "business-w9"] },
+        { "text": "Principal's defined contribution plans covered about 11.3 million participants at the end of 2025.", "refs": ["business-w8", "business-w7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the incident was a cyberattack",
+          "positions": [
+            { "claim": "Principal has described it as 'suspicious activity' and a security incident, without saying what occurred.", "refs": ["business-w7", "business-w9"] },
+            { "claim": "MarketWatch and some trade outlets describe it as a cyber incident or cyberattack.", "refs": ["37942ef305", "business-w10"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f2bdf1927a", "note": "Calls it an 'outage' and focuses on disrupted access." },
+        { "ref": "37942ef305", "note": "Calls it a 'cyber incident' and leads with the stock drop and employees 'locked' out." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f2bdf1927a", "takeaway": "Headline only: outage disrupts plan access at several companies.", "read_full": false },
+        { "ref": "37942ef305", "takeaway": "Headline and summary only: stock falls as the security incident affects more employers.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result summary only: systems taken offline Dec. 2.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result summary only: Principal working to restore systems after 'suspicious activity'.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result summary only: consumer guidance on the lockout and scam risk.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result summary only: the company's own service notice.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "iea-oil-supply-cut",
+      "headline": "IEA cuts oil supply forecasts as tanker attacks and strikes on Russia reduce output",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "The International Energy Agency lowered its estimates of global oil supply on Friday, citing conflicts in the Middle East and Russia. CNBC reported the agency cut its 2027 supply forecast by 1.3 million barrels a day, and Reuters reported the agency now sees a smaller surplus next year. Oil prices nonetheless fell as the wider market selloff spread, with Bloomberg reporting Brent below $85 a barrel for the first time since August.",
+      "why_it_matters": "Oil supply and prices feed directly into what drivers pay for gasoline and into overall inflation, which the Fed is trying to bring down.",
+      "background": "The International Energy Agency, a Paris-based body that advises oil-consuming countries, publishes a monthly report on oil supply and demand that traders watch closely. Oil supply has been disrupted this year by the war involving Iran, which curtailed shipments from the Persian Gulf, and by Ukrainian strikes on Russian oil facilities. Earlier IEA reports had forecast that supply would rebound strongly in 2027 and exceed demand, which would push prices down. OPEC+, the group of producers led by Saudi Arabia and Russia, normally sets output targets that shape supply.",
+      "facts": [
+        { "text": "The IEA cut its estimates of global oil supply, citing conflicts in the Middle East and Russia.", "refs": ["d4767f79fe", "f93becede6"] },
+        { "text": "The agency lowered its 2027 global supply forecast by 1.3 million barrels a day, citing rising security risks and a lack of OPEC+ production targets, CNBC reported.", "refs": ["f93becede6"] },
+        { "text": "The IEA expects a smaller oil market surplus in 2027 than it previously forecast, Reuters reported.", "refs": ["f6195a6460"] },
+        { "text": "Russia's oil output fell almost 9% in November because of Ukrainian strikes, according to the IEA as reported by Reuters.", "refs": ["e916f2b015"] },
+        { "text": "Brent crude fell below $85 a barrel for the first time since August as selling in other markets added to pressure from supply expectations, Bloomberg reported.", "refs": ["d0a5ccef42"] },
+        { "text": "Attacks on tankers in the Middle East have intensified, Bloomberg and CNBC reported.", "refs": ["d0a5ccef42", "f93becede6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "f93becede6", "note": "Stresses the risk: the IEA 'dims hopes' for a supply rebound." },
+        { "ref": "f6195a6460", "note": "Stresses that a surplus remains, only smaller." },
+        { "ref": "07143e59bd", "note": "Leads with falling prices and treats ample supply as outweighing the conflict." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f93becede6", "takeaway": "Headline and summary only: the 1.3 million barrel cut and the reasons given.", "read_full": false },
+        { "ref": "d4767f79fe", "takeaway": "Headline and summary only (paywalled): supply estimates cut on Mideast and Russia conflicts.", "read_full": false },
+        { "ref": "f6195a6460", "takeaway": "Headline only: smaller 2027 surplus.", "read_full": false },
+        { "ref": "e916f2b015", "takeaway": "Headline only: Russian output down almost 9% in November.", "read_full": false },
+        { "ref": "d0a5ccef42", "takeaway": "Headline and summary only (paywalled): Brent under $85 amid the wider selloff.", "read_full": false },
+        { "ref": "07143e59bd", "takeaway": "Headline and summary only (paywalled): oil lower in Asian trading.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "house-chinese-car-ban",
+      "headline": "House passes bill to bar sales of Chinese cars in the US; Senate outlook uncertain",
+      "region": "Trade",
+      "importance": 3,
+      "summary": "The House passed a bill on Wednesday that would ban the sale of Chinese-made cars in the United States. Trade and auto outlets reported it passed by voice vote and would keep Chinese automakers out of the US market until at least 2042. The bill now goes to the Senate, where Commerce Committee Chair Ted Cruz has said it would need substantial revisions, according to those reports.",
+      "why_it_matters": "Chinese automakers sell electric and gasoline cars abroad at prices well below most US models, so the bill would keep those lower-cost options away from American buyers while shielding US auto jobs from that competition.",
+      "background": "Chinese carmakers such as BYD have grown quickly in Europe, Latin America and Asia with low-priced vehicles, but high tariffs and federal rules on vehicle software have kept them almost entirely out of the US. Supporters of a ban in both parties argue the cars threaten US auto manufacturing and that their internet-connected systems pose a data-security risk. The bill, called the Connected Vehicle Security Act, would write a ban into law. Sens. Bernie Moreno, an Ohio Republican, and Elissa Slotkin, a Michigan Democrat, have led the Senate effort.",
+      "facts": [
+        { "text": "The House voted to ban sales of Chinese-made cars in the US, and the bill now moves to the Senate.", "refs": ["c94f4c9654", "4b1e16c431"] },
+        { "text": "The bill, the Connected Vehicle Security Act, passed by voice vote on Wednesday and would bar Chinese automakers until at least 2042, according to auto trade outlets.", "refs": ["business-w11", "business-w12"] },
+        { "text": "A lawmaker backing the measure called cheap Chinese cars 'automotive fentanyl'; search results attribute the phrase to Sen. Bernie Moreno.", "refs": ["4b1e16c431", "business-w11"] },
+        { "text": "Critics say the legislation could hurt US automakers' ability to compete internationally, the New York Times reported.", "refs": ["c94f4c9654"] },
+        { "text": "Sen. Ted Cruz, who chairs the Senate Commerce Committee, has said the bill needs substantial revisions before it can become law, according to auto trade outlets.", "refs": ["business-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c94f4c9654", "note": "Calls the bill 'protectionist' and gives the critics' warning in the summary." },
+        { "ref": "4b1e16c431", "note": "Leads with the 'automotive fentanyl' quote and describes the cars as 'cheap'." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c94f4c9654", "takeaway": "Headline and summary only (paywalled): the vote, plus critics' concerns about competitiveness.", "read_full": false },
+        { "ref": "4b1e16c431", "takeaway": "Headline and summary only: presents the ban as protection for the domestic car industry.", "read_full": false },
+        { "ref": "business-w11", "takeaway": "Search result summary only: voice vote, the 2042 date and Senate hurdles.", "read_full": false },
+        { "ref": "business-w12", "takeaway": "Search result summary only: describes the bill's reach, including a ban lasting to at least 2042.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/", "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut", "outlet": "NPR via OPB" },
+    { "id": "business-w2", "url": "https://axios.com/2026/12/09/fed-rates-warsh-trump", "title": "Fed raises rates, sees more to come in '27", "outlet": "Axios" },
+    { "id": "business-w3", "url": "https://www.opb.org/article/2026/09/16/federal-reserve-hikes-key-rate-for-1st-time-in-3-years-defying-trump-demands-for-a-cut/", "title": "Federal Reserve hikes key rate for 1st time in 3 years, defying Trump demands for a cut", "outlet": "NPR via OPB" },
+    { "id": "business-w4", "url": "https://gvwire.com/2026/12/09/instant-view-fed-unanimously-raises-rates-by-a-quarter-point/", "title": "Instant view: Fed unanimously raises rates by a quarter point", "outlet": "Reuters via GV Wire" },
+    { "id": "business-w5", "url": "https://thedailyrecord.com/2026/12/09/federal-reserve-raises-rates-quarter-point-2027-hikes/", "title": "Fed raises rates by quarter percentage point, sees multiple hikes in 2027", "outlet": "The Daily Record" },
+    { "id": "business-w6", "url": "https://cbsnews.com/news/principal-financial-outage-401k-access-systems-offline", "title": "Principal Financial outage: 401(k) access systems offline", "outlet": "CBS News" },
+    { "id": "business-w7", "url": "https://401kspecialistmag.com/principal-working-to-restore-systems-after-detecting-suspicious-activity/", "title": "Principal Working to Restore Systems After Detecting 'Suspicious Activity'", "outlet": "401(k) Specialist" },
+    { "id": "business-w8", "url": "https://kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe", "title": "Locked Out of Your Principal Financial 401(k) Account? Why Systems Are Still Down and How to Stay Safe", "outlet": "Kiplinger" },
+    { "id": "business-w9", "url": "https://www.principal.com/service-update", "title": "Service update", "outlet": "Principal Financial Group" },
+    { "id": "business-w10", "url": "https://www.napa-net.org/news/2026/12/retirement-platforms-under-cyber-attacks/", "title": "Retirement platforms under cyber attacks", "outlet": "NAPA Net" },
+    { "id": "business-w11", "url": "https://www.cbtnews.com/house-passes-chinese-vehicle-ban/", "title": "House passes Chinese vehicle ban", "outlet": "CBT News" },
+    { "id": "business-w12", "url": "https://gizmodo.com/house-passes-bill-to-stop-you-from-having-a-cheap-chinese-car-until-2042-2000851057", "title": "House Passes Bill to Stop You From Having a Cheap Chinese Car Until 2042", "outlet": "Gizmodo" }
+  ]
+}

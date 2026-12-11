@@ -1,0 +1,218 @@
+{
+  "stories": [
+    {
+      "id": "liang-subway-killing-family-court",
+      "headline": "Teen appears in Family Court in Jacky Liang subway killing as debate over juvenile law grows",
+      "region": "Brooklyn",
+      "importance": 5,
+      "summary": "A 15-year-old girl charged in connection with the fatal subway beating of chef Jie Cai \"Jacky\" Liang appeared in Brooklyn Family Court on Thursday while protesters gathered outside. The case has renewed calls in Albany to revisit how New York prosecutes young defendants, and President Trump said he discussed the killing by phone with China's Xi Jinping. A 17-year-old charged with murder in adult court is due to be arraigned on Dec. 14, according to local reports.",
+      "why_it_matters": "The case is driving a push to change state law on how children and teenagers accused of violent crimes are prosecuted, and it has put subway safety at the center of city, state and federal politics.",
+      "background": "Jie Cai \"Jacky\" Liang, a 42-year-old chef who immigrated from China, was attacked on a D train and a Brooklyn subway platform on Nov. 25, the night before Thanksgiving, while heading home from a restaurant shift; he later died of his injuries. Police charged three minors: a 17-year-old boy, a 15-year-old girl and a boy who was 12 at the time and is now 13. Under New York law the youngest cannot be tried as an adult, so his case is heard in Family Court, where proceedings are confidential and penalties are far lower than in criminal court. The state's 2017 Raise the Age law also sends most 16- and 17-year-olds through youth courts by default, and prosecutors have been asking Gov. Kathy Hochul and the Legislature to change it. Liang's family is represented by attorney Jennifer Wu.",
+      "facts": [
+        { "text": "A 15-year-old girl charged in the case appeared at a Brooklyn Family Court hearing on Thursday; only one of the three accused teens was in court that day.", "refs": ["4ee0b64e6f", "5c040da1d2", "514c69db73"] },
+        { "text": "Protesters gathered outside the courthouse chanting \"justice for Jacky,\" and the girl's mother confronted reporters covering the hearing.", "refs": ["514c69db73", "4ee0b64e6f", "5e0442a843"] },
+        { "text": "The girl is accused of taking part in an initial confrontation with Liang on the train, not the beating on the platform; an attempted murder charge against her was dropped, according to local reports.", "refs": ["5e0442a843", "nyc-w1"] },
+        { "text": "A Brooklyn grand jury indicted the 17-year-old on a second-degree murder charge on Monday, and he is due to be arraigned Dec. 14, according to local TV reports.", "refs": ["nyc-w1", "nyc-w2"] },
+        { "text": "The youngest defendant, who was 12 at the time of the attack and is now 13, faces a murder charge in Family Court, where the maximum placement is 18 months, according to those reports.", "refs": ["nyc-w1", "nyc-w2", "nyc-w3"] },
+        { "text": "The 13-year-old and the 15-year-old will be tried in Family Court under state law, the New York Times reported.", "refs": ["945435a4b3"] },
+        { "text": "Brooklyn District Attorney Eric Gonzalez said the youngest defendant's age raises questions about whether state law provides enough accountability, and the killing has prompted calls for lawmakers to revisit the rules for young offenders.", "refs": ["nyc-w3", "c631b2a166"] },
+        { "text": "President Trump said Thursday that he spoke by phone with Xi Jinping about Liang's death and that he helped more than a dozen of Liang's relatives get fast approval to travel to the United States, the South China Morning Post reported.", "refs": ["a06d4df1fe"] },
+        { "text": "Jennifer Wu, the family's attorney, said the family wants people angered by the killing to come together and not let it cause division.", "refs": ["f88dd04706"] },
+        { "text": "Three teenagers were arrested after a 23-year-old man was kicked and punched on the platform of the First Avenue station at 14th Street in Manhattan on Wednesday afternoon, the New York Post reported, citing unnamed sources.", "refs": ["4cc7c9ad3c"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The age of the youngest defendant",
+          "positions": [
+            { "claim": "Gothamist's summary describes the boys accused of the killing as ages 12 and 17.", "refs": ["c631b2a166"] },
+            { "claim": "The New York Times and the New York Post describe him as 13; local TV reports say he was 12 on the night of the attack and has since turned 13.", "refs": ["945435a4b3", "fe03c40d77", "nyc-w1"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "c631b2a166", "note": "Treats the killing as a policy story about how the state handles young offenders." },
+        { "ref": "fe03c40d77", "note": "Focuses on the 13-year-old himself, using \"brutally murdering\" and \"accused killer\" before any court finding." },
+        { "ref": "f88dd04706", "note": "Leads with the family's appeal for unity and plays down the courtroom developments." },
+        { "ref": "5e0442a843", "note": "Centers the defendant's mother and her exchange with reporters." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4ee0b64e6f", "takeaway": "Court-scene report on the hearing and the tension outside.", "read_full": false },
+        { "ref": "514c69db73", "takeaway": "Video report on the hearing and the protest outside the courthouse.", "read_full": false },
+        { "ref": "5c040da1d2", "takeaway": "Interview with the family's attorney; notes only one of three teens appeared.", "read_full": false },
+        { "ref": "5e0442a843", "takeaway": "Short item on the mother's remarks to reporters.", "read_full": false },
+        { "ref": "945435a4b3", "takeaway": "Headline and summary only (paywalled): explains why two defendants stay in Family Court.", "read_full": false },
+        { "ref": "a06d4df1fe", "takeaway": "Headline and summary only (paywalled): Trump's call with Xi and visas for relatives.", "read_full": false },
+        { "ref": "4cc7c9ad3c", "takeaway": "Reports a separate Manhattan subway assault and links it to the Liang case; sourced to unnamed sources.", "read_full": false },
+        { "ref": "fe03c40d77", "takeaway": "Relays a friend's account of speaking with the 13-year-old in detention.", "read_full": false },
+        { "ref": "f88dd04706", "takeaway": "Family's call for unity through their attorney.", "read_full": false },
+        { "ref": "c631b2a166", "takeaway": "Explainer on the renewed debate over juvenile justice law.", "read_full": false },
+        { "ref": "09325402aa", "takeaway": "Reports rallies planned in California and other cities.", "read_full": false }
+      ],
+      "social": "Rallies over the killing are planned in California, New York, Boston, Chicago and Washington, the New York Post reported, and the Guardian described grief and anger well beyond the city. Prosecutors are not pursuing hate crime charges for now, according to local reports, and some commenters online have criticized officials for that."
+    },
+    {
+      "id": "amazon-delivery-protection-act-deal",
+      "headline": "Mamdani and Council reach deal on bill regulating Amazon deliveries; vote set for next week",
+      "region": "City Hall",
+      "importance": 4,
+      "summary": "Mayor Zohran Mamdani and Council Speaker Julie Menin agreed late Wednesday on a revised Delivery Protection Act, which would regulate how Amazon hires and manages delivery drivers in the city. Menin said Thursday the Council will vote next week; Fox Business put the date at Dec. 17. Amazon has campaigned against the bill and says it would raise prices.",
+      "why_it_matters": "The bill could change who employs the drivers bringing packages to New Yorkers' doors and what protections they have; Amazon says customers would pay more as a result.",
+      "background": "Amazon delivers most packages in the city through third-party contractors, known as delivery service partners, whose drivers are not Amazon employees. The Delivery Protection Act, sponsored by Council Member Tiffany Caban and backed by the Teamsters, would require companies running last-mile delivery warehouses to get a city license and meet safety and worker-protection standards. Mamdani endorsed the bill in August and said he would sign it. Menin held off on a vote for months, saying she wanted local delivery companies to be able to keep operating, while Amazon and business groups ran a campaign against the bill.",
+      "facts": [
+        { "text": "Mamdani and Menin reached an agreement on the bill late Wednesday night after weeks of negotiations.", "refs": ["3343039084", "b978580d8f"] },
+        { "text": "Menin announced Thursday that the Council will vote on the bill next week.", "refs": ["b9d6a427ed", "f59cedb8a9"] },
+        { "text": "Fox Business reported that the vote on the revised bill is scheduled for Dec. 17.", "refs": ["d417450e1c"] },
+        { "text": "Amazon spent millions of dollars on a campaign against the legislation and has told customers the bill would force it to raise prices.", "refs": ["3343039084", "b9d6a427ed", "f59cedb8a9"] },
+        { "text": "The bill would require last-mile delivery facilities to be licensed by the Department of Consumer and Worker Protection, according to the mayor's office.", "refs": ["nyc-w4"] },
+        { "text": "Menin said in November that she wanted to make sure local delivery companies could keep operating, Transport Topics reported.", "refs": ["nyc-w5"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the bill still requires Amazon to employ its drivers directly",
+          "positions": [
+            { "claim": "CBS News says the act would require Amazon to directly employ its New York City delivery drivers instead of relying on third-party firms.", "refs": ["b081cd45a8"] },
+            { "claim": "Transport Topics reported in November that lawmakers were weighing a rewrite replacing the direct-hire mandate with several delivery options while keeping the licensing requirement; Fox Business describes the agreed bill as revised.", "refs": ["nyc-w5", "d417450e1c"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f59cedb8a9", "note": "Emphasizes Amazon's opposition campaign and that the bill advanced despite it." },
+        { "ref": "b251e2f284", "note": "Leads with a critic's warning that the bill threatens jobs." },
+        { "ref": "98bdf21d90", "note": "Plain wire framing: the bill is set to pass." },
+        { "ref": "b081cd45a8", "note": "Frames it around consumers and how their packages arrive." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3343039084", "takeaway": "First report of the Wednesday night agreement, with the negotiation history.", "read_full": false },
+        { "ref": "f59cedb8a9", "takeaway": "Focuses on the opposition campaign and Amazon's price warning.", "read_full": false },
+        { "ref": "b251e2f284", "takeaway": "Headline only: Steve Fulop warns of job losses.", "read_full": false },
+        { "ref": "d417450e1c", "takeaway": "Headline only: deal on a revised bill ahead of a Dec. 17 vote.", "read_full": false },
+        { "ref": "b978580d8f", "takeaway": "Headline only: mayor and Council reach deal.", "read_full": false },
+        { "ref": "98bdf21d90", "takeaway": "Headline only: wire report that the bill is set to pass.", "read_full": false },
+        { "ref": "b9d6a427ed", "takeaway": "Reports Menin's announcement of next week's vote.", "read_full": false },
+        { "ref": "b081cd45a8", "takeaway": "Consumer-focused explainer; says the act requires direct employment.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "blanche-federal-surge-subway",
+      "headline": "Attorney general offers federal agents for the subway and urges Mamdani to ask for them",
+      "region": "Transit",
+      "importance": 4,
+      "summary": "U.S. Attorney General Todd Blanche said he is prepared to send a surge of federal law enforcement, including FBI and DEA agents, into the city's transit system and urged Mayor Zohran Mamdani to request it. Fox News reported that Mamdani has rejected calls for the National Guard. No reply from the mayor to Blanche's offer appeared in the coverage reviewed.",
+      "why_it_matters": "Riders could see federal agents on platforms alongside police if the city accepts, and the offer puts City Hall under pressure from Washington over subway safety. Coverage in this digest came mostly from right-leaning outlets, plus Gothamist.",
+      "background": "The offer follows the fatal beating of chef Jacky Liang on a Brooklyn subway platform on Nov. 25, for which three minors have been charged. Blanche, who became attorney general under President Trump, wrote to Mamdani on Wednesday. The Trump administration has sent federal officers or National Guard troops to other cities, and Blanche cited Washington, D.C. and Memphis as models, according to the Daily Wire. National Guard members already patrol some subway stations under orders from Gov. Kathy Hochul, a state deployment that began in 2024.",
+      "facts": [
+        { "text": "Blanche said he is prepared to deploy a surge of federal law enforcement agents into the city's transit system and urged Mamdani to seek the help.", "refs": ["cd491d0922", "1d97f3323e", "56e4b9bd24"] },
+        { "text": "The offer included FBI and DEA agents, Fox News reported.", "refs": ["cd491d0922"] },
+        { "text": "In a letter to the mayor, Blanche cited the Liang killing and transit murders this year, and asked Mamdani to join him in urging Hochul to post National Guard members at all 472 stations, the Daily Wire reported.", "refs": ["nyc-w6"] },
+        { "text": "Hochul ordered Guard members to 35 more stations, for a total of more than 200, and the NYPD added 100 officers a day to subway patrols, according to the Daily Wire.", "refs": ["nyc-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "cd491d0922", "note": "Sets the offer against Mamdani rejecting the National Guard, casting the mayor as refusing help." },
+        { "ref": "1d97f3323e", "note": "Describes Blanche as urging the mayor, and illustrates the story with the existing Guard presence." },
+        { "ref": "56e4b9bd24", "note": "Puts the word surge in quotation marks and presents it as Blanche's call." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "cd491d0922", "takeaway": "Reports the offer of FBI and DEA agents and says Mamdani rejected the Guard.", "read_full": false },
+        { "ref": "1d97f3323e", "takeaway": "Local report on Blanche's readiness to deploy agents to transit.", "read_full": false },
+        { "ref": "56e4b9bd24", "takeaway": "Headline only: Blanche calls for a federal surge.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "adams-coib-fine-aide",
+      "headline": "Former Mayor Adams fined $25,000 for having a city aide manage his Brooklyn property",
+      "region": "City Hall",
+      "importance": 3,
+      "summary": "Former Mayor Eric Adams admitted violating city ethics law and paid a $25,000 fine for using a City Hall staffer for personal tasks, the Conflicts of Interest Board announced Thursday. The aide, his longtime scheduler Gladys Miranda, collected rent from his tenant, oversaw work at his Bedford-Stuyvesant brownstone and booked personal travel, according to the settlement.",
+      "why_it_matters": "City employees are paid by taxpayers to do city work; the settlement is a public finding that a mayor used one for his private affairs.",
+      "background": "Eric Adams was mayor from 2022 through 2025 and owns a brownstone in Bedford-Stuyvesant, Brooklyn, where he rents out units. The Conflicts of Interest Board is the independent city agency that enforces the ethics law for public employees, which bars using city staff, time or resources for personal purposes. Its cases usually end in settlements in which the official admits the conduct and pays a fine. The board fined Adams $4,000 in an earlier case over a City Hall press event used to criticize a campaign rival.",
+      "facts": [
+        { "text": "The Conflicts of Interest Board announced Thursday that Adams admitted violating the city's ethics law and paid a $25,000 fine.", "refs": ["c769604673", "8e42ca534f", "f6cd9a33eb"] },
+        { "text": "The staffer was Gladys Miranda, Adams' longtime scheduler.", "refs": ["633526c3a0", "ac1f62f3d9"] },
+        { "text": "Her tasks included collecting rent from his tenant, coordinating rat mitigation and overseeing work at the brownstone.", "refs": ["c769604673", "ac1f62f3d9", "8e42ca534f"] },
+        { "text": "She also booked his personal travel, picked up mail and cleaned the courtyard, according to accounts of the settlement.", "refs": ["c769604673", "8e42ca534f", "ac1f62f3d9"] },
+        { "text": "The board previously fined Adams $4,000 over a City Hall press briefing at which staff placed whistles on reporters' chairs.", "refs": ["nyc-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8e42ca534f", "note": "Plays up the rat-control detail and calls the aide a \"personal valet and building super.\"" },
+        { "ref": "ac1f62f3d9", "note": "Stresses the cost to taxpayers." },
+        { "ref": "c769604673", "note": "Plain description of the fine and the rental property." },
+        { "ref": "5b0f1509da", "note": "Summary points to the aide's city salary." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f6cd9a33eb", "takeaway": "Headline only: fine for using the city scheduler for personal tasks.", "read_full": false },
+        { "ref": "c769604673", "takeaway": "Details the admission, the fine and the tasks.", "read_full": false },
+        { "ref": "8e42ca534f", "takeaway": "Details from the settlement, including rat mitigation and mail pickup.", "read_full": false },
+        { "ref": "633526c3a0", "takeaway": "Names the aide and describes the chores.", "read_full": false },
+        { "ref": "ac1f62f3d9", "takeaway": "Lists the tasks and frames it around public money.", "read_full": false },
+        { "ref": "5b0f1509da", "takeaway": "Headline and summary only (paywalled): notes the aide's salary and duties.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "mta-service-conductors-spring",
+      "headline": "MTA plans more subway trips and more trains without conductors this spring, Times reports",
+      "region": "Transit",
+      "importance": 3,
+      "summary": "The MTA plans to add service on three subway lines this spring, phase out another line and run more trains with no conductor on board, the New York Times reported. Transit officials tied the changes to ridership growth, according to the Times. Only the Times carried the story in this digest, and it is paywalled, so the lines involved are not confirmed here.",
+      "why_it_matters": "Riders on some lines would get more frequent trains, while more trains would run with a single crew member, a change the transit workers' union has opposed.",
+      "background": "Most subway trains run with two crew members: an operator who drives and a conductor who works the doors and makes announcements. The MTA already runs some trains with one person, mainly shuttles and some lines at off-peak hours. Whether to expand that has been a long-running fight between the agency, which is run by the state, and the Transport Workers Union. In December 2025 Gov. Kathy Hochul vetoed a bill that would have required two-person crews on subway trains.",
+      "facts": [
+        { "text": "The MTA will add service to three subway lines this spring, phase out one line and run more trains without a conductor, the New York Times reported.", "refs": ["cd2622314d"] },
+        { "text": "Transit officials said the changes respond to ridership growth, according to the Times.", "refs": ["cd2622314d"] },
+        { "text": "Gov. Hochul vetoed a bill in December 2025 that would have required a conductor as well as an operator on subway trains.", "refs": ["nyc-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "cd2622314d", "note": "Headline pairs the added trips with the reduction in conductors and calls the change rare." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "cd2622314d", "takeaway": "Headline and summary only (paywalled): the sole report of the plan in this digest.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "council-self-checkout-hearing",
+      "headline": "Council holds hearing on bill requiring staff at self-checkout lanes",
+      "region": "City Council",
+      "importance": 2,
+      "summary": "The City Council is holding a hearing Friday on a bill that would set minimum staffing for self-checkout areas, THE CITY reported. The rules would cover food stores larger than 15,000 square feet and other large stores. The digest's coverage does not mention a vote date.",
+      "why_it_matters": "If it passes, large supermarkets and big-box stores would need more workers at self-checkout, which could mean faster help for shoppers and added costs for stores.",
+      "background": "Self-checkout kiosks have spread through supermarkets and pharmacies, and stores, workers' groups and shoppers disagree about their effect on jobs, theft and wait times. Council Member Amanda Farias introduced a bill in March, Intro 729, that would require one employee for every three kiosks and limit self-checkout purchases to 15 items, with fines for stores that do not comply, according to Fox 5. Grocery industry groups have opposed it. Long Beach, California, has passed a similar staffing rule.",
+      "facts": [
+        { "text": "The Council scheduled a hearing for Friday on a bill creating minimum staffing requirements for self-checkout aisles, THE CITY reported.", "refs": ["4e4dc3d293"] },
+        { "text": "The bill would apply to food stores of more than 15,000 square feet and to other stores above a larger size threshold, according to THE CITY.", "refs": ["4e4dc3d293"] },
+        { "text": "Intro 729, introduced in March, calls for one employee per three self-checkout kiosks and a 15-item limit, Fox 5 reported; the Council's bill tracker listed it in the Committee on Consumer and Worker Protection.", "refs": ["nyc-w9", "nyc-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "4e4dc3d293", "note": "Frames the bill from the shopper's side, as relief from confusing self-checkout lanes." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4e4dc3d293", "takeaway": "Preview of the hearing with the bill's store-size thresholds; the only outlet covering it.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death", "title": "What we know about the 3 teens charged in Jie Cai Liang's death on the subway in Brooklyn", "outlet": "Fox 5 New York" },
+    { "id": "nyc-w2", "url": "https://cbsaustin.com/news/nation-world/12-year-old-suspect-in-killing-of-brooklyn-chef-liang-jie-cai-jacky-due-in-court-president-trump-approves-family-visas-custody-status-thanksgiving-eve-attack-beating-new-york-homicide-blunt-force-injuries-second-degree-murder-protests-mayor-mamdani", "title": "13-year-old faces murder charge as 17-year-old is indicted in Brooklyn chef's killing", "outlet": "The National Desk (CBS Austin)" },
+    { "id": "nyc-w3", "url": "https://wjla.com/news/nation-world/why-13-year-old-accused-in-brooklyn-chefs-killing-jie-cai-jacky-liang-cant-be-tried-as-an-adult-family-court-new-york-law-second-degree-murder-manslaughter-subway-train-childrens-services", "title": "Why 13-year-old accused in Brooklyn chef's killing can't be tried as an adult", "outlet": "The National Desk (WJLA)" },
+    { "id": "nyc-w4", "url": "https://www.nyc.gov/mayors-office/news/2026/08/mayor-mamdani-backs--delivery-protection-act--to-rein-in-amazon-.html", "title": "Mayor Mamdani Backs \"Delivery Protection Act\" to Rein in Amazon's Power Over New York City Streets", "outlet": "NYC Mayor's Office" },
+    { "id": "nyc-w5", "url": "https://www.ttnews.com/articles/nyc-weigh-overhaul-amazon", "title": "NYC lawmakers weigh overhaul of Amazon delivery worker bill", "outlet": "Transport Topics" },
+    { "id": "nyc-w6", "url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings", "title": "Trump DOJ presses Mamdani to accept federal help after subway killings", "outlet": "The Daily Wire" },
+    { "id": "nyc-w7", "url": "https://www.cbsnews.com/newyork/news/eric-adams-nyc-conflicts-of-interest-board", "title": "Eric Adams agrees to pay $4,000 fine to NYC Conflicts of Interest Board", "outlet": "CBS New York" },
+    { "id": "nyc-w8", "url": "https://www.progressiverailroading.com/passenger_rail/news/Hochul-vetoes-two-person-crew-mandate-for-NYC-subway-trains--76035", "title": "Hochul vetoes two-person crew mandate for NYC subway trains", "outlet": "Progressive Railroading" },
+    { "id": "nyc-w9", "url": "https://www.fox5ny.com/news/nyc-council-stores-staff-self-service-checkout-line-area-law", "title": "Proposed law would require certain NYC stores to staff self-service checkout areas", "outlet": "Fox 5 New York" },
+    { "id": "nyc-w10", "url": "https://intro.nyc/0729-2026", "title": "NYC Council Introduction 729", "outlet": "intro.nyc" }
+  ]
+}

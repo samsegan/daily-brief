@@ -1,0 +1,32 @@
+{
+  "overview": "Gadi Eisenkot, a retired general, became Israel's prime minister after narrowly winning a confidence vote in parliament, ending Benjamin Netanyahu's government and sending him into opposition. In Washington, the Senate is due to vote Friday on a House-passed funding bill hours before a midnight deadline that would otherwise start a government shutdown. U.S. stocks fell sharply on Thursday, with the Dow and Nasdaq each losing about 3%, after a report showed inflation at 3.7% in November, a day after the Federal Reserve raised interest rates. Nvidia chief executive Jensen Huang was questioned again behind closed doors by the House Intelligence Committee, and the House passed another resolution directing President Trump to end U.S. involvement in the war with Iran.",
+  "markets": {
+    "summary": "U.S. stocks fell hard on Thursday: the Dow Jones Industrial Average lost 3.13% and the Nasdaq Composite 3.03%, and the Guardian reported the S&P 500 fell 2.9%. Outlets tied the drop to two worries. The first is interest rates: the Federal Reserve raised its benchmark rate by a quarter point this week and signaled more increases, and Thursday's consumer price report showed inflation still at 3.7% a year even though prices dipped during November as gasoline got cheaper. The second is doubt about whether the heavy spending on artificial intelligence will pay off, which weighed on technology shares. President Trump blamed the Fed's board for the losses, and European markets and U.S. stock futures were lower again early Friday.",
+    "movers": [
+      { "symbol": "DJIA", "why": "Fell 3.13% Thursday, a loss of more than 1,500 points, as the inflation report reinforced expectations that the Fed will keep raising rates." },
+      { "symbol": "NASDAQCOM", "why": "Dropped 3.03% as investors sold technology shares on fears that higher rates and overspending could end the AI boom; it is down about 7% in a month." },
+      { "symbol": "DGS10", "why": "The 10-year Treasury yield fell 9 basis points (0.09 percentage point) to 4.92% in the latest reading, more than the 2-year yield fell, a sign that investors expect higher rates to slow growth." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin was little changed on the day near $47,300 but is down about 35% in a month; today's coverage does not single out one cause." }
+    ],
+    "concept": {
+      "term": "Yield curve",
+      "explanation": "The yield curve is a line comparing the interest the U.S. government pays on short-term loans (like 2-year Treasury notes) with what it pays on long-term ones (like 10-year notes). Short-term yields mostly follow what the Fed is doing with rates now, while long-term yields reflect what investors expect for growth and inflation years ahead. When the gap between them shrinks, the curve is said to 'flatten', which usually means investors think rate increases will slow the economy. It reaches your wallet because mortgages, car loans and savings rates are priced off these yields, and a flat or upside-down curve has often come before a weaker job market."
+    },
+    "watch": [
+      "Fri Dec 11: Federal funding runs out at midnight; the Senate votes on a House-passed bill to avoid a shutdown",
+      "Sat Dec 12: Louisiana runoffs for the year's last two U.S. House races",
+      "Wed Dec 16: November retail sales report, an early read on holiday shopping",
+      "Next week: New York City Council vote expected on the Amazon delivery worker bill"
+    ]
+  },
+  "trending": [
+    { "title": "Gadi Eisenkot", "context": "The retired general became Israel's prime minister after winning a narrow confidence vote, replacing Benjamin Netanyahu; it was also the most-discussed news topic on Bluesky.", "signal": "wikipedia_news" },
+    { "title": "Punch the monkey dies", "context": "The one-year-old macaque at a zoo in Japan, known worldwide for clinging to a stuffed toy after being orphaned, died after falling ill this week, the zoo said.", "signal": "bluesky" },
+    { "title": "Don McLean", "context": "The singer-songwriter who wrote 'American Pie' died at 81, sending readers to his biography.", "signal": "wikipedia" },
+    { "title": "Killing of Jacky Jie Cai Liang", "context": "The chef was fatally beaten on a Brooklyn subway platform on Thanksgiving Eve; a 15-year-old charged in the case appeared in Family Court Thursday as protesters gathered outside.", "signal": "wikipedia" },
+    { "title": "Time Person of the Year", "context": "Time magazine named Anthropic chief executive Dario Amodei its 2026 Person of the Year.", "signal": "wikipedia" },
+    { "title": "The Game Awards announcements", "context": "'Grand Theft Auto VI' won eight awards including game of the year, and new titles were revealed during the show.", "signal": "bluesky" },
+    { "title": "World Chess Championship", "context": "Javokhir Sindarov of Uzbekistan defeated India's Gukesh Dommaraju to win the world title.", "signal": "wikipedia_news" },
+    { "title": "Winter storm", "context": "Searches for the storm and for local forecasts rose as people checked the weather ahead of the weekend.", "signal": "google" }
+  ]
+}

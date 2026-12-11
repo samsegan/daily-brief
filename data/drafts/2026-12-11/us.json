@@ -1,0 +1,280 @@
+{
+  "stories": [
+    {
+      "id": "senate-shutdown-deadline-vote",
+      "headline": "Senate to vote on House-passed funding bill hours before shutdown deadline",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "Federal funding runs out at the end of Friday unless the Senate passes a measure the House approved earlier this week. Senate Majority Leader John Thune said the chamber will take up the House bill, and several outlets report the Senate is expected to pass it. If it fails, a shutdown would begin after midnight.",
+      "why_it_matters": "A shutdown would stop paychecks for federal workers two weeks before Christmas and interrupt some government services. Passage of the stopgap would push the larger spending fight into the new Congress.",
+      "background": "Congress has to pass spending bills to keep federal agencies open; when funding lapses, many workers are furloughed or work without pay. The current funding expires at midnight Friday, Dec. 11, a date set by an earlier stopgap. Outlets report the parties have been divided over spending tied to the war with Iran. The vote comes in the lame-duck session after November's midterm elections, in which Democrats won majorities in both chambers that take office in January. The government also went through a shutdown in 2025.",
+      "facts": [
+        { "text": "Government funding expires at the end of the day Friday unless the Senate passes a funding measure the House approved earlier this week.", "refs": ["25d935acd7", "051f0f8af9"] },
+        { "text": "Senate Majority Leader John Thune said the Senate plans to move forward with the House-passed measure.", "refs": ["810d969d63"] },
+        { "text": "The Guardian reported growing expectations that a shutdown will be avoided after Republican leaders dropped plans to push through a broader spending package; The Washington Post's headline described the Senate as poised to pass the bill.", "refs": ["3fa350ced0", "f4f0f869f0"] },
+        { "text": "CBS News reported that a shutdown would leave federal workers without paychecks weeks before Christmas.", "refs": ["36f0d77ee3"] },
+        { "text": "The Hindu reported that Democrats and Republicans remain divided over spending linked to the war with Iran.", "refs": ["4354c61fc5"] },
+        { "text": "Newsweek reported that an earlier short-term bill, which the Senate passed 90-6, funded the government through Dec. 11.", "refs": ["us-w1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3fa350ced0", "note": "Stresses rising hopes of a deal and credits Republican leaders' decision to drop a broader package." },
+        { "ref": "70569da13c", "note": "Emphasizes the clock, with 'races' and 'looms', and ties the bill to other unfinished legislation." },
+        { "ref": "4354c61fc5", "note": "Frames the standoff as a dispute over Iran war spending, which U.S. headlines mostly leave out." },
+        { "ref": "488afe6737", "note": "Presents any deal as a postponement of a larger fight over the war and spending." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "25d935acd7", "takeaway": "Sets out the deadline and the Senate vote on the House-passed measure.", "read_full": false },
+        { "ref": "810d969d63", "takeaway": "Reports Thune's statement that the Senate will take up the House bill.", "read_full": false },
+        { "ref": "051f0f8af9", "takeaway": "Video report calling Friday's Senate vote critical.", "read_full": false },
+        { "ref": "36f0d77ee3", "takeaway": "Video explainer on the funding fight and the effect on federal workers' pay.", "read_full": false },
+        { "ref": "70569da13c", "takeaway": "Broadcast segment on where talks stand and what else Congress has left to do.", "read_full": false },
+        { "ref": "3fa350ced0", "takeaway": "Live blog; reports Republican leaders dropped a broader spending package.", "read_full": false },
+        { "ref": "f4f0f869f0", "takeaway": "Headline only (paywalled): says the Senate is poised to pass the bill before the deadline.", "read_full": false },
+        { "ref": "4354c61fc5", "takeaway": "Explainer tying the impasse to Iran war spending.", "read_full": false },
+        { "ref": "488afe6737", "takeaway": "Headline only: analysis that the war and funding disputes are being deferred, not settled.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "house-iran-war-powers-resolution",
+      "headline": "House passes another resolution directing Trump to end U.S. involvement in Iran war",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "The House on Thursday approved a war powers resolution directing President Trump to withdraw U.S. forces from the conflict with Iran, the fourth such measure it has passed this year. Separately, a draft of the annual defense policy bill would block the administration's renaming of the Defense Department as the 'Department of War' and require more information about the war, the Associated Press reported. The House and Senate have not yet agreed on a final version of that bill.",
+      "why_it_matters": "The vote does not by itself end the war, but it shows where Congress stands before Democrats take control of both chambers in January. Oil prices fell about 5% after the vote, Reuters reported, which can feed through to gasoline prices.",
+      "background": "The United States has been at war with Iran for most of 2026 without a formal declaration from Congress. Under the 1973 War Powers Resolution, Congress can vote to direct a president to pull forces out of hostilities it has not authorized. The House first passed such a measure in June after earlier attempts narrowly failed, and passed further ones over the summer and in September. Democrats, who won majorities in both chambers in November, have pledged to end the war. The National Defense Authorization Act is the yearly bill that sets Pentagon policy and spending levels.",
+      "facts": [
+        { "text": "The House passed a resolution directing the president to withdraw U.S. forces from the conflict with Iran.", "refs": ["09eea68bc4", "5e5b9a3460"] },
+        { "text": "The Guardian described it as the fourth war powers resolution on Iran to pass the House; The Times of Israel described the vote as symbolic.", "refs": ["09eea68bc4", "d64e920e34"] },
+        { "text": "Democrats will hold 56 Senate seats and at least a 260-173 House majority in the next Congress and have vowed to end the war, Reuters reported.", "refs": ["a3496db626"] },
+        { "text": "The defense policy bill would block the 'Department of War' rebranding and press the administration for details about the Iran war, the Associated Press reported.", "refs": ["1c9cf751f3"] },
+        { "text": "The House and Senate have yet to agree on a unified version of the defense bill.", "refs": ["9b7d3874fd"] },
+        { "text": "Oil fell about 5% after the House vote and the ouster of Israeli Prime Minister Benjamin Netanyahu, Reuters reported.", "refs": ["1942f3d3be"] },
+        { "text": "The House first approved an Iran war powers resolution in June, with four Republicans joining Democrats; a September vote passed 220-204 with seven Republicans in favor.", "refs": ["us-w2", "us-w3"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d64e920e34", "note": "Calls the vote 'symbolic' and a 'rebuke', playing down any practical effect." },
+        { "ref": "09eea68bc4", "note": "Says the measure is 'directing Trump to withdraw' forces, stressing its instruction rather than its limits." },
+        { "ref": "5e5b9a3460", "note": "Uses the neutral 'backs resolution seeking to end' and makes no claim about effect." },
+        { "ref": "a510855e91", "note": "Leads with the defense bill's block on the 'Department of War' name rather than the war powers vote." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5e5b9a3460", "takeaway": "Headline only: wire report that the House backed the resolution.", "read_full": false },
+        { "ref": "a3496db626", "takeaway": "Reuters report as carried by The Hindu, with the incoming Democratic majorities.", "read_full": false },
+        { "ref": "09eea68bc4", "takeaway": "Live blog; counts this as the fourth House war powers resolution on Iran.", "read_full": false },
+        { "ref": "d64e920e34", "takeaway": "Headline only: presents the vote as a symbolic rebuke to Trump.", "read_full": false },
+        { "ref": "1c9cf751f3", "takeaway": "Headline only: AP report on the defense bill's naming and Iran provisions.", "read_full": false },
+        { "ref": "9b7d3874fd", "takeaway": "Carries the AP defense bill story; notes the chambers have not agreed on one version.", "read_full": false },
+        { "ref": "a510855e91", "takeaway": "Headline only: reprints the AP defense bill story.", "read_full": false },
+        { "ref": "1942f3d3be", "takeaway": "Headline only: links a 5% drop in oil to the House vote and Netanyahu's ouster.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "huang-house-intelligence-hearing",
+      "headline": "Nvidia's Huang apologizes in classified House hearing; lawmakers of both parties say concerns remain",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "Nvidia chief executive Jensen Huang answered questions from the House Intelligence Committee in a classified session Thursday about his affair with a former executive of chip buyer Megaspeed whom U.S. officials suspect of spying for China. Outlets reported he took a more apologetic tone than in earlier appearances. Members of both parties said afterward that they still lack answers, and the panel's top Democrat, Jim Himes, called the matter 'a counterintelligence catastrophe.'",
+      "why_it_matters": "Nvidia makes the most advanced chips used for artificial intelligence, and U.S. law restricts their sale to China for security reasons. The company is also widely held in retirement and index funds; CNN reported its shares fell.",
+      "background": "Jensen Huang leads Nvidia, the largest maker of AI chips. He had an affair with Alice Huang, a former executive at Megaspeed, a company that bought Nvidia chips; U.S. officials suspect her of working for Chinese intelligence. Lawmakers are examining whether the relationship gave China access to restricted American technology and whether Nvidia chips were diverted to China despite export controls. Huang was questioned for about 12 hours on Dec. 1 by the House Foreign Affairs Committee and the House China committee, whose Republican leaders said he could not recall basic details. He has said he shared no sensitive information.",
+      "facts": [
+        { "text": "Huang appeared Thursday before the House Intelligence Committee in a closed, classified session.", "refs": ["9271bb9177", "a2e6112fb2", "4bf7dd3b6e"] },
+        { "text": "CBS News reported that Huang told lawmakers his affair with Alice Huang \"reflected poor judgment about security.\"", "refs": ["5b225309a4"] },
+        { "text": "The Hill reported that Huang took a more apologetic and proactive tone, and that lawmakers said the session still did not give them full clarity on the national security risks.", "refs": ["a2e6112fb2"] },
+        { "text": "Rep. Jim Himes, the committee's top Democrat, called the matter \"a counterintelligence catastrophe.\"", "refs": ["5c0d982faa", "9271bb9177", "41d212d64e"] },
+        { "text": "Rep. Pat Fallon, a Texas Republican, said he felt worse after hearing from Huang and that all Americans \"should be concerned.\"", "refs": ["9a32cadbd1"] },
+        { "text": "Committee members said the testimony left them with more questions than answers about Nvidia's security and compliance practices.", "refs": ["41d212d64e", "4bf7dd3b6e"] },
+        { "text": "CNN reported that a Republican member wants Huang removed, that President Trump hedged on his support, and that Nvidia shares fell.", "refs": ["e47f9d85eb"] },
+        { "text": "Huang was questioned for about 12 hours on Dec. 1 by the House Foreign Affairs Committee and the House China committee.", "refs": ["us-w4", "us-w5"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Nvidia chips were diverted to China",
+          "positions": [
+            { "claim": "Fox Business reported that Huang said in Thursday's briefing that chips were diverted to China.", "refs": ["b2a6660818"] },
+            { "claim": "After his Dec. 1 interview, Huang said that to his knowledge Megaspeed did not divert chips and that Nvidia complied with export controls, according to reporting on that session.", "refs": ["us-w5"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "b2a6660818", "note": "Leads with Huang's apology and his statement on chip diversion, the content of the testimony." },
+        { "ref": "4bf7dd3b6e", "note": "Leads with the 'catastrophe' quote and lawmakers' criticism." },
+        { "ref": "a2e6112fb2", "note": "Focuses on the change in Huang's tone and says members were 'left unsatisfied'." },
+        { "ref": "bd3df9f8bb", "note": "Treats the story as a split among Republicans over Nvidia and the Trump administration." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "9271bb9177", "takeaway": "Reports the classified hearing and Himes' warning.", "read_full": false },
+        { "ref": "5b225309a4", "takeaway": "Video report quoting Huang's 'poor judgment' remark.", "read_full": false },
+        { "ref": "a2e6112fb2", "takeaway": "Details Huang's shift in tone and members' remaining doubts.", "read_full": false },
+        { "ref": "9a32cadbd1", "takeaway": "Centers on Republican Rep. Pat Fallon's criticism.", "read_full": false },
+        { "ref": "41d212d64e", "takeaway": "Says members left with more questions than answers.", "read_full": false },
+        { "ref": "4bf7dd3b6e", "takeaway": "Leads with lawmakers' criticism after the session.", "read_full": false },
+        { "ref": "5c0d982faa", "takeaway": "Wire-style report built on Himes' statement.", "read_full": false },
+        { "ref": "b2a6660818", "takeaway": "Headline only: says Huang apologized and said chips were diverted.", "read_full": false },
+        { "ref": "e47f9d85eb", "takeaway": "Headline only: a Republican call for Huang's removal, Trump's position and the share price.", "read_full": false },
+        { "ref": "a407fce442", "takeaway": "Interview with a congressman critical of the administration's oversight of Nvidia.", "read_full": false },
+        { "ref": "bd3df9f8bb", "takeaway": "Headline and summary only (paywalled): Republican scrutiny as a break within the party.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "state-unemployment-cyberattacks",
+      "headline": "Cyberattacks disrupt unemployment claims and government payroll systems in multiple states",
+      "region": "",
+      "importance": 4,
+      "summary": "Cyberattacks have disrupted state unemployment insurance websites and some government payroll systems in several states, the Associated Press reported. Officials said the attacks began last Friday and affected states in different ways. The New York Times reported that some outages continued into Thursday and that the federal government has opened an investigation.",
+      "why_it_matters": "People who have lost jobs may be unable to file claims or may see payments delayed, and some public employees' paychecks are affected. In the day's digest the story was carried by center and left-leaning outlets only.",
+      "background": "Unemployment insurance is run by each state under federal rules, and most claims are filed through state websites. Many of those systems are old or depend on shared outside vendors, so one incident can reach several states at once. Officials have not publicly named who is responsible. CBS News described the attacks as suspected of involving artificial intelligence.",
+      "facts": [
+        { "text": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states, the Associated Press reported.", "refs": ["dd0064190b"] },
+        { "text": "Officials said the attacks on unemployment insurance portals began on Friday, Dec. 4, with different problems in different states.", "refs": ["9ba88fdf8e"] },
+        { "text": "Maryland officials said the incident affecting the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"", "refs": ["15ec8545d2"] },
+        { "text": "The New York Times reported that some states had outages into Thursday and that the federal government opened an investigation.", "refs": ["90beb9370a"] },
+        { "text": "CBS News described the attacks as suspected of using artificial intelligence.", "refs": ["15ec8545d2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "15ec8545d2", "note": "Puts 'suspected AI' in the headline, which the wire headline does not." },
+        { "ref": "dd0064190b", "note": "Stresses the effect on claims and paychecks without naming a cause." },
+        { "ref": "6dddcaddf2", "note": "Written as advice for jobless workers rather than as a security story." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "dd0064190b", "takeaway": "Headline only: wire report on disrupted claims and paychecks.", "read_full": false },
+        { "ref": "9ba88fdf8e", "takeaway": "Carries the AP report; gives the start date and says issues vary by state.", "read_full": false },
+        { "ref": "15ec8545d2", "takeaway": "Cites Maryland officials on the multi-state scope; describes suspected AI involvement.", "read_full": false },
+        { "ref": "90beb9370a", "takeaway": "Headline and summary only (paywalled): continuing outages and a federal investigation.", "read_full": false },
+        { "ref": "6dddcaddf2", "takeaway": "Consumer guidance on filing claims and protecting data during the outage.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "federal-hemp-thc-ban",
+      "headline": "Federal ban on most hemp-derived THC products takes effect",
+      "region": "",
+      "importance": 3,
+      "summary": "A federal ban on hemp-derived THC gummies, drinks, vapes and similar products takes effect Friday. Industry groups call it devastating, and the Associated Press reported that hopes for a last-minute deal in Congress to delay or change it have dimmed.",
+      "why_it_matters": "Products sold in gas stations, liquor stores and online in most states become illegal under federal law, and businesses that make or sell them face closing or penalties. In the day's digest the story was carried by center and left-leaning outlets only.",
+      "background": "A 2018 farm law legalized hemp, defined as cannabis with very low levels of delta-9 THC, and manufacturers used that definition to sell intoxicating gummies, drinks and vapes outside state marijuana systems. Congress rewrote the definition last year in the deal that ended a record-long government shutdown, with a delay before it took effect. The new rule caps total THC at 0.4 milligrams per container, far below what typical products contain. State-licensed marijuana programs operate under separate state laws.",
+      "facts": [
+        { "text": "A federal ban on hemp-derived THC gummies, seltzers and other products takes effect Friday.", "refs": ["56edde071e", "53a41c914d", "39b3257fa3"] },
+        { "text": "Hemp industry advocates called the ban devastating and have lost confidence in a last-minute deal to save the industry, the Associated Press reported.", "refs": ["56edde071e", "3a5f642907"] },
+        { "text": "NPR reported that the ban closes a loophole that created a large market for cannabis drinks and edibles.", "refs": ["53a41c914d"] },
+        { "text": "The rule caps total THC at 0.4 milligrams per container.", "refs": ["us-w6"] },
+        { "text": "Congress passed the change last year as part of the deal to reopen the government after a record-long shutdown.", "refs": ["us-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "224cb55780", "note": "Leads with a business owner's quote about becoming a felon, emphasizing harm to small businesses." },
+        { "ref": "53a41c914d", "note": "Uses a light tone ('buzzkill') and describes the old rule as a loophole." },
+        { "ref": "476314cd84", "note": "A consumer explainer on what changes and possible penalties." },
+        { "ref": "56edde071e", "note": "Centers the industry's reaction and the fading chance of congressional action." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "56edde071e", "takeaway": "Headline only: wire report on industry reaction and the stalled deal.", "read_full": false },
+        { "ref": "3a5f642907", "takeaway": "Carries the AP report; describes a multibillion-dollar industry.", "read_full": false },
+        { "ref": "53a41c914d", "takeaway": "Reports from North Carolina on customers and businesses.", "read_full": false },
+        { "ref": "39b3257fa3", "takeaway": "Explainer on which products come off shelves.", "read_full": false },
+        { "ref": "476314cd84", "takeaway": "Explainer on products, business effects and penalties.", "read_full": false },
+        { "ref": "224cb55780", "takeaway": "Headline only: effect on small businesses.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "aba-law-school-accreditation",
+      "headline": "Education Department strips American Bar Association of power to accredit law schools",
+      "region": "White House",
+      "importance": 3,
+      "summary": "The Education Department has withdrawn federal recognition of the American Bar Association as the accreditor of law schools, saying the organization lacked independence and did not comply with federal law. The ABA has said it meets the requirements. The decision follows a department staff recommendation in August and an advisory panel meeting that ended without a recommendation.",
+      "why_it_matters": "Federal recognition of an accreditor is what lets schools offer federal student loans, and most states require a degree from an ABA-accredited school to take the bar exam. Law students and schools now face uncertainty about who will vouch for programs.",
+      "background": "The ABA, the largest professional group for U.S. lawyers, has accredited law schools for decades through a council that the Education Department recognizes. The Trump administration and the ABA have clashed repeatedly, including over the group's diversity standards for law schools and its ratings of judicial nominees. In August, department staff recommended ending recognition, citing more than two dozen criteria. Trade publications report that the practical effect falls mainly on stand-alone law schools, because university-based schools have separate institutional accreditation.",
+      "facts": [
+        { "text": "The Education Department stripped the ABA of its authority to accredit law schools, saying the organization lacked independence and failed to comply with federal law.", "refs": ["5d34e41902", "35514bcd02"] },
+        { "text": "National Review reported that the decision came days after the ABA drew scrutiny for rating Texas Supreme Court Justice James Sullivan unqualified to serve as a U.S. district judge.", "refs": ["9cccde6eae"] },
+        { "text": "The Wall Street Journal described the revocation as an escalation of a long-running feud between the administration and the ABA.", "refs": ["35514bcd02"] },
+        { "text": "Department staff recommended in August that recognition be denied, and the advisory committee that reviews accreditors did not reach a recommendation.", "refs": ["us-w8", "us-w9"] },
+        { "text": "Losing recognition mainly affects stand-alone law schools that rely on ABA accreditation for federal student aid eligibility.", "refs": ["us-w9"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the ABA's accrediting council met federal requirements",
+          "positions": [
+            { "claim": "The Education Department said the ABA lacked independence and failed to comply with federal law.", "refs": ["5d34e41902"] },
+            { "claim": "The ABA maintains that it complies with the recognition requirements.", "refs": ["us-w9"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "9cccde6eae", "note": "Puts 'left-wing bias' in the headline as the stated reason." },
+        { "ref": "35514bcd02", "note": "Calls the ABA 'the nation's premier legal organization' and the move an escalation of a feud." },
+        { "ref": "34a878efe6", "note": "Frames the action as Trump 'targeting' the ABA." },
+        { "ref": "bfcca62845", "note": "Describes the ABA as dropped 'over alleged bias', tying the move to its diversity policies." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5d34e41902", "takeaway": "AP report giving the department's stated reasons.", "read_full": false },
+        { "ref": "35514bcd02", "takeaway": "Headline and summary only (paywalled): places the decision in a longer feud.", "read_full": false },
+        { "ref": "9cccde6eae", "takeaway": "Links the timing to the ABA's rating of a judicial nominee.", "read_full": false },
+        { "ref": "bfcca62845", "takeaway": "Headline only: emphasizes alleged bias and diversity policy.", "read_full": false },
+        { "ref": "34a878efe6", "takeaway": "Headline only: explainer on why the administration is acting against the ABA.", "read_full": false },
+        { "ref": "e3a750c52b", "takeaway": "Headline only: short report on the decision.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "trump-fbi-juvenile-crime-order",
+      "headline": "Trump calls for tougher juvenile sentences in FBI Academy speech, is named honorary special agent",
+      "region": "White House",
+      "importance": 3,
+      "summary": "President Trump used a speech at the FBI Academy in Quantico, Virginia, on Thursday to call for tougher sentences for juveniles who commit violent crimes, citing a fatal attack in the New York City subway. He issued an executive order seeking stronger action against violent offenders who are minors, The Guardian reported. At the ceremony FBI Director Kash Patel named him an honorary special agent.",
+      "why_it_matters": "Most juvenile crime is prosecuted under state law, so the effect depends on what the order directs federal agencies to do. The Washington Post reported that Trump is seeking a broader federal role in policing cities.",
+      "background": "Trump spoke at a graduation ceremony at the FBI's training academy. His remarks followed the death of Liang Jie Cai, a 42-year-old chef who was beaten at a Brooklyn subway station, a case that has drawn national attention to youth crime and transit safety. Kash Patel, whom Trump appointed, leads the FBI. Trump was convicted of 34 felony counts in New York in 2024. The honorary title carries no law enforcement powers, the BBC reported.",
+      "facts": [
+        { "text": "Trump was named an honorary special agent at a graduation ceremony at the FBI Academy in Quantico, Virginia, where Patel gave him a framed badge and plaque.", "refs": ["23090b26ad", "6ac5fefb8c", "c72de119f9"] },
+        { "text": "Trump called for tougher sentences for juveniles after the fatal New York City subway attack.", "refs": ["c72de119f9", "e55a2a2bfa"] },
+        { "text": "Trump issued an executive order seeking stronger action against minors who commit violent offenses, and asked White House lawyers to gather information on the industry that has grown up around pardons, The Guardian reported.", "refs": ["24dbb7798c"] },
+        { "text": "The New York Times reported that Trump said violent criminals are born that way and brushed off the midterm election results.", "refs": ["10b4aed7bf"] },
+        { "text": "The badge carries no actual powers, the BBC reported.", "refs": ["6ec13b2359"] },
+        { "text": "The Guardian reported that the title was given despite Trump's 34 felony convictions and the bureau's own eligibility requirements for agents.", "refs": ["6a68431ef8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "6a68431ef8", "note": "Headline sets the honor against Trump's 34 felony convictions." },
+        { "ref": "6ac5fefb8c", "note": "Describes the title as 'bestowed' and focuses on the ceremony; does not mention the convictions." },
+        { "ref": "c72de119f9", "note": "Leads with the policy call on juvenile sentencing; the title is secondary." },
+        { "ref": "10b4aed7bf", "note": "Treats the badge as one more title for a president 'eager for titles'." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "23090b26ad", "takeaway": "Short report on the ceremony.", "read_full": false },
+        { "ref": "6ac5fefb8c", "takeaway": "Details the badge and plaque presentation by Patel.", "read_full": false },
+        { "ref": "c72de119f9", "takeaway": "Headline and summary only (paywalled): the juvenile sentencing call.", "read_full": false },
+        { "ref": "6a68431ef8", "takeaway": "Stresses the felony convictions and FBI eligibility rules.", "read_full": false },
+        { "ref": "24dbb7798c", "takeaway": "Morning newsletter; reports the executive order and the pardon inquiry.", "read_full": false },
+        { "ref": "10b4aed7bf", "takeaway": "Headline and summary only (paywalled): Trump's remarks on criminals and the midterms.", "read_full": false },
+        { "ref": "6ec13b2359", "takeaway": "Video explainer on what the honorary title does and does not mean.", "read_full": false },
+        { "ref": "e55a2a2bfa", "takeaway": "Headline only: ties the speech to the subway killing.", "read_full": false },
+        { "ref": "cdb4bc426a", "takeaway": "Headline only (paywalled): says Trump seeks a broader federal role in city policing.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.newsweek.com/list-of-senators-who-voted-against-stopgap-bill-to-avert-federal-shutdown-12299883", "title": "List of senators who voted against stopgap bill to avert federal shutdown", "outlet": "Newsweek" },
+    { "id": "us-w2", "url": "https://www.opb.org/article/2026/06/03/house-approves-war-powers-resolution-to-halt-military-action-against-iran-in-a-rebuke-of-trump/", "title": "House approves war powers resolution to halt military action against Iran, in a rebuke of Trump", "outlet": "OPB" },
+    { "id": "us-w3", "url": "https://abc7.com/story/house-votes-third-time-end-iran-war-conflict-drags/19838811/", "title": "House votes for a third time to end the Iran war as conflict drags on", "outlet": "ABC7 (AP)" },
+    { "id": "us-w4", "url": "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview", "title": "Lawmakers want more from Huang after daylong interview", "outlet": "Roll Call" },
+    { "id": "us-w5", "url": "https://www.opb.org/article/2026/12/02/nvidia-ceo-tells-congress-he-didn-t-compromise-national-security/", "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security", "outlet": "OPB (NPR)" },
+    { "id": "us-w6", "url": "https://www.scrippsnews.com/us-news/federal-crackdown-on-hemp-derived-thc-products-begins-friday", "title": "Federal crackdown on hemp-derived THC products begins Friday", "outlet": "Scripps News" },
+    { "id": "us-w7", "url": "https://abc13.com/story/federal-thc-ban-takes-effect-friday-what-does-mean-texans/20133378/", "title": "Federal THC ban takes effect Friday: What does it mean for Texans?", "outlet": "ABC13 Houston" },
+    { "id": "us-w8", "url": "https://www.highereddive.com/news/education-department-takes-first-step-to-strip-aba-of-accreditation-authori/828656/", "title": "Education Department takes first step to strip ABA of accreditation authority", "outlet": "Higher Ed Dive" },
+    { "id": "us-w9", "url": "https://www.law360.com/legalindustry/articles/2518015", "title": "ABA Faces Uphill Battle To Remain As Law School Accreditor", "outlet": "Law360" }
+  ]
+}
