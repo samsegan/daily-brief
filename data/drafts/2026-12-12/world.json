@@ -1,0 +1,353 @@
+{
+  "stories": [
+    {
+      "id": "ukraine-holiday-ceasefire",
+      "headline": "Putin and Zelensky back a holiday ceasefire after calls with Trump, a day after deadly attacks in Ukraine",
+      "region": "Europe",
+      "importance": 5,
+      "summary": "President Trump said Russia's Vladimir Putin agreed to pause fighting in Ukraine over the holidays after a phone call, and Ukraine said it is ready for a truce too. The exact dates are not settled, and Trump also announced a swap of 3,404 prisoners of war. The calls came on a day when a car bomb in Kyiv killed a Ukrainian general and strikes on buses killed 25 people.",
+      "why_it_matters": "A truce, even a short one, would give civilians and soldiers on both sides a break from near-daily attacks and send thousands of prisoners home. Whether it holds will signal how realistic a wider peace deal is.",
+      "background": "Russia launched its full-scale invasion of Ukraine in February 2022, and the war is now close to the end of its fourth year. President Trump has pressed both sides to stop fighting and has held repeated calls with Putin and with Ukrainian President Volodymyr Zelensky. Earlier pauses have been brief, such as a 32-hour truce Putin declared over Orthodox Easter in April. Ukraine now marks Christmas on Dec. 25, while Russia's Orthodox Christmas falls in early January.",
+      "facts": [
+        { "text": "Trump said Putin would pause fighting after what he called a \"productive\" phone call; Putin and Zelensky each spoke separately with Trump about ceasefire proposals and a planned prisoner swap.", "refs": ["8b436d2f85", "e8b5b48c62"] },
+        { "text": "The ceasefire is set to cover the New Year and Orthodox Christmas in early January, with details still to be finalized.", "refs": ["01310320f2", "6e234ec1ea"] },
+        { "text": "Ukraine said it is ready for a ceasefire over Christmas and the New Year, but Kyiv and Moscow have not agreed on exact dates.", "refs": ["cd883a71f0"] },
+        { "text": "Trump announced on Truth Social that Russia and Ukraine agreed to swap a total of 3,404 prisoners of war.", "refs": ["2678fdfc17"] },
+        { "text": "A car explosion in central Kyiv on Friday killed four people; Ukrainian authorities called it a Russian \"terrorist attack.\"", "refs": ["86c5d87371", "73db500ea2"] },
+        { "text": "A brigadier general and two other Ukrainian officers were among the dead. A law enforcement source told the Kyiv Independent the general was Serhii Sirchenko, deputy commander of Operational Command North.", "refs": ["779696cef8", "5077e338ad"] },
+        { "text": "Russian strikes on buses killed 25 people the same day.", "refs": ["2c2ac9d8a3", "2678fdfc17"] },
+        { "text": "Zelensky said Saturday that he had again invited Trump to visit Ukraine.", "refs": ["a8ae0a2fd7"] },
+        { "text": "French President Emmanuel Macron is urging Trump to invite Zelensky to next week's G20 summit in Miami.", "refs": ["cd883a71f0"] },
+        { "text": "The Ukrainian outlet Slidstvo.Info reported that the owner of the car used in the Kyiv bombing holds Russian citizenship and had repeatedly visited Russia and occupied territories.", "refs": ["76b25a5d0e"] },
+        { "text": "Putin declared a ceasefire over Orthodox Easter in April 2026.", "refs": ["world-w1"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people died in the bus strikes",
+          "positions": [
+            { "claim": "20 killed, in an earlier report on Friday.", "refs": ["b917247c21"] },
+            { "claim": "25 killed, in later reports.", "refs": ["2c2ac9d8a3", "2678fdfc17"] }
+          ]
+        },
+        {
+          "topic": "How firm the ceasefire is",
+          "positions": [
+            { "claim": "Trump, Putin and Zelensky have agreed to a holiday ceasefire.", "refs": ["8b436d2f85"] },
+            { "claim": "Both sides have signaled support, but details and exact dates are not yet agreed.", "refs": ["e8b5b48c62", "cd883a71f0", "01310320f2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "8b436d2f85", "note": "Presents the truce as a done three-way agreement among Trump, Putin and Zelensky." },
+        { "ref": "e8b5b48c62", "note": "More cautious wording: the two sides \"signal support\" for ceasefires that Trump backs." },
+        { "ref": "2678fdfc17", "note": "Puts the bus strike and its death toll first, with the truce second." },
+        { "ref": "503c63a520", "note": "Focuses on the Kyiv car bomb and says Russians called it an overdue response." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8b436d2f85", "takeaway": "Headline and summary only (paywalled): frames it as an agreement among all three leaders.", "read_full": false },
+        { "ref": "e8b5b48c62", "takeaway": "Summary only: separate calls with Trump, a planned prisoner swap, support signaled rather than a final deal.", "read_full": false },
+        { "ref": "01310320f2", "takeaway": "Summary only: truce over New Year and Orthodox Christmas, details pending.", "read_full": false },
+        { "ref": "6e234ec1ea", "takeaway": "Headline only: wire report that Putin agreed to a holiday ceasefire.", "read_full": false },
+        { "ref": "cd883a71f0", "takeaway": "Summary only: dates not agreed; adds Macron's push to get Zelensky to the G20.", "read_full": false },
+        { "ref": "2678fdfc17", "takeaway": "Summary only: leads with the bus strike; carries the 3,404-prisoner figure.", "read_full": false },
+        { "ref": "2c2ac9d8a3", "takeaway": "Headline only: the general's death and 25 killed in bus strikes.", "read_full": false },
+        { "ref": "779696cef8", "takeaway": "Headline only: a brigadier general and two other officers killed.", "read_full": false },
+        { "ref": "5077e338ad", "takeaway": "Summary only: names the general, citing a law enforcement source.", "read_full": false },
+        { "ref": "76b25a5d0e", "takeaway": "Summary only: relays an investigative outlet's report on the car owner's Russian ties.", "read_full": false },
+        { "ref": "86c5d87371", "takeaway": "Summary only: early report of four dead and the Ukrainian accusation against Russia.", "read_full": false },
+        { "ref": "73db500ea2", "takeaway": "Summary only: Kyiv's mayor confirmed the blast; prosecutors call it a terror attack.", "read_full": false },
+        { "ref": "503c63a520", "takeaway": "Headline only: the commander's death and the Russian reaction to it.", "read_full": false },
+        { "ref": "b917247c21", "takeaway": "Headline only: earlier toll of 20 in the bus strike.", "read_full": false },
+        { "ref": "a8ae0a2fd7", "takeaway": "Summary only: Zelensky's renewed invitation to Trump.", "read_full": false },
+        { "ref": "world-w1", "takeaway": "Earlier wire report on the April Orthodox Easter truce, used for background.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "serbia-explosives-factory-blast",
+      "headline": "Blasts at a Serbian explosives factory near Belgrade kill several and injure more than 1,000",
+      "region": "Europe",
+      "importance": 5,
+      "summary": "Powerful explosions tore through an explosives factory in Barič, outside Belgrade, early Saturday. Serbia's health ministry said more than 1,000 people were injured; officials said people died but had not given a number. Residents were evacuated, homes were damaged, and authorities said they were looking at all possible causes, including sabotage.",
+      "why_it_matters": "The blast hit a residential area as well as the plant, so the injured include people who were at home. The cause is unknown, and an official mention of possible sabotage raises the stakes of the investigation.",
+      "background": "Barič is an industrial area near Serbia's capital, Belgrade, that is home to an explosives plant; Reuters describes the site as a defence facility. Serbia has a sizable arms and munitions industry, and its plants have had fatal accidents before: a 2021 explosion at a munitions site on the outskirts of Belgrade killed two workers, and a 2024 blast at a factory in Kruševac killed one. Saturday's explosions are far larger in their reported toll. Details were still changing through the morning as authorities updated casualty counts.",
+      "facts": [
+        { "text": "The explosions happened early Saturday at an explosives factory in Barič, in an industrial area near Belgrade.", "refs": ["2b6382a67b", "f491471e62", "7143ee72ea"] },
+        { "text": "Serbia's health ministry said more than 1,000 people were injured; earlier reports put the figure at about 700.", "refs": ["2b6382a67b", "c1679e20f4", "9cb9080d79"] },
+        { "text": "Officials said there were deaths but the number was undetermined.", "refs": ["2b86cba0d5", "f491471e62", "2c24a87895"] },
+        { "text": "Residents were evacuated while firefighters fought fires started by the blast.", "refs": ["c1679e20f4", "3e1f12fe6d"] },
+        { "text": "A local official said \"there is almost no house that has not been damaged.\"", "refs": ["2b6382a67b"] },
+        { "text": "Authorities said they were investigating all possible causes, including sabotage.", "refs": ["2b6382a67b"] },
+        { "text": "CBS reported that one detonation set off a chain reaction at the plant.", "refs": ["3cba401f7e"] },
+        { "text": "Israel's Yair Lapid said he spoke with Serbia's foreign minister and offered assistance.", "refs": ["c46297d59c"] },
+        { "text": "Two workers were killed in explosions at a munitions factory near Belgrade in November 2021, and a January 2024 blast at a Serbian tire and explosives factory killed one person and injured four.", "refs": ["world-w2", "world-w3"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people were injured",
+          "positions": [
+            { "claim": "At least 700, in reports through mid-morning.", "refs": ["9cb9080d79", "f491471e62", "3cba401f7e", "7143ee72ea"] },
+            { "claim": "More than 1,000, according to the health ministry.", "refs": ["2b6382a67b", "c1679e20f4"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "9cb9080d79", "note": "Calls the site a \"defence facility,\" pointing to its military role." },
+        { "ref": "f491471e62", "note": "Stresses the number of injured and the damage to homes." },
+        { "ref": "2c24a87895", "note": "Leads with a witness quote, \"It's a catastrophe,\" and footage of the blast." },
+        { "ref": "c1679e20f4", "note": "Leads with deaths and the higher injury count of over 1,000." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "2b6382a67b", "takeaway": "Live blog summary only: health ministry's 1,000-plus figure, damage to homes, sabotage among causes examined.", "read_full": false },
+        { "ref": "f491471e62", "takeaway": "Summary only: at least 700 hurt, unknown number dead, homes hit.", "read_full": false },
+        { "ref": "c1679e20f4", "takeaway": "Summary only: several killed, over 1,000 hurt, evacuations and fires.", "read_full": false },
+        { "ref": "9cb9080d79", "takeaway": "Headline only: deaths and 700 injured at a defence facility.", "read_full": false },
+        { "ref": "3e1f12fe6d", "takeaway": "Summary only: fatalities, hundreds hurt, houses damaged, evacuations.", "read_full": false },
+        { "ref": "7143ee72ea", "takeaway": "Summary only: at least 700 injured and some killed in early-morning blasts.", "read_full": false },
+        { "ref": "3cba401f7e", "takeaway": "Summary only: says a detonation set off a chain reaction.", "read_full": false },
+        { "ref": "2b86cba0d5", "takeaway": "Headline and summary only (paywalled): death count undetermined, an official said.", "read_full": false },
+        { "ref": "2c24a87895", "takeaway": "Video item, summary only: local officials report deaths and hundreds injured.", "read_full": false },
+        { "ref": "c46297d59c", "takeaway": "Headline only: Israeli offer of assistance.", "read_full": false },
+        { "ref": "world-w2", "takeaway": "2021 report on an earlier fatal munitions blast near Belgrade, used for background.", "read_full": false },
+        { "ref": "world-w3", "takeaway": "2024 wire report on an earlier fatal factory blast in Serbia, used for background.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "israel-eisenkot-first-days",
+      "headline": "Israel's new prime minister Eisenkot pledges a bigger army and revives detention without trial for violent settlers",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Gadi Eisenkot, who replaced Benjamin Netanyahu as Israel's prime minister this week, spent his first full day in office promising to enlarge the military and meeting Netanyahu, now opposition leader. His defense minister said the government is bringing back administrative detention for Jewish extremists to curb settler violence in the West Bank. The same day, Israeli strikes killed about 10 people in Gaza, according to local sources.",
+      "why_it_matters": "Israel has its first new leader in years, and his early choices on the army, the West Bank and Gaza affect the safety of Israelis and Palestinians and the direction of U.S. policy in the region. His government holds fewer than half the seats in parliament, so it could fall quickly.",
+      "background": "Benjamin Netanyahu is Israel's longest-serving prime minister. Gadi Eisenkot, a former military chief described by the New York Times as a center-right opposition leader, assembled a broad coalition after an election and won a confidence vote in the Knesset, Israel's parliament, on Thursday. He leads a minority government that depends on votes from outside the coalition, according to Israeli media. Administrative detention lets the authorities hold suspects without trial. Netanyahu has said he will fight the new government.",
+      "facts": [
+        { "text": "The Knesset approved Eisenkot's government 58-50 on Thursday and he was sworn in as Israel's 15th prime minister.", "refs": ["5668594b93", "world-w4", "world-w5"] },
+        { "text": "On his first full day in office Friday, Eisenkot vowed to increase the size of the military and expand reservist ranks, and met Netanyahu, now head of the opposition.", "refs": ["f63238c89e"] },
+        { "text": "Defense Minister Avigdor Liberman said he is reinstating administrative detention for Jewish extremists as a way to tackle settler violence in the West Bank.", "refs": ["b705255d48", "ae9af86826", "597c85c950"] },
+        { "text": "Administrative detention allows suspects to be held indefinitely without trial.", "refs": ["597c85c950"] },
+        { "text": "Israeli strikes killed 10 Palestinians in Gaza on Friday, including a former national basketball team player, according to local and medical sources.", "refs": ["7050cc2b7c", "33185a4a47"] },
+        { "text": "Eisenkot leads Israel's 38th government; Liran Avisar Ben Horin is slated to be the country's first female finance minister.", "refs": ["8e0fc95f56"] },
+        { "text": "Eisenkot promised to close a chapter \"of rupture and division,\" the New York Times reported.", "refs": ["2de859b57e"] },
+        { "text": "Palestinians in Gaza and the West Bank told the New York Times they hoped the new leader would improve their circumstances.", "refs": ["c8e84246f6"] },
+        { "text": "Netanyahu has vowed to fight the new government.", "refs": ["7e54f47f47"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people were killed in Gaza on Friday",
+          "positions": [
+            { "claim": "10, according to local and medical sources.", "refs": ["7050cc2b7c", "33185a4a47"] },
+            { "claim": "Nine, according to Gaza's civil defence agency.", "refs": ["fb05ef546c"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f63238c89e", "note": "Leads with the military build-up pledge and the meeting with Netanyahu." },
+        { "ref": "7050cc2b7c", "note": "Ties the Gaza deaths to Eisenkot's first day as prime minister." },
+        { "ref": "5668594b93", "note": "Covers the change through New York Mayor Zohran Mamdani's reaction to Netanyahu's exit." },
+        { "ref": "7e54f47f47", "note": "Centers on Netanyahu and whether this ends his career." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f63238c89e", "takeaway": "Summary only: first-day pledges on the military and the Netanyahu meeting.", "read_full": false },
+        { "ref": "597c85c950", "takeaway": "Summary only: explains the detention measure and its earlier use.", "read_full": false },
+        { "ref": "b705255d48", "takeaway": "Headline only: Liberman's announcement on administrative detention.", "read_full": false },
+        { "ref": "ae9af86826", "takeaway": "Headline and summary only (paywalled): the detention tool applies to extremist settlers in the West Bank.", "read_full": false },
+        { "ref": "7050cc2b7c", "takeaway": "Summary only: 10 killed in strikes across Gaza, with details on victims.", "read_full": false },
+        { "ref": "33185a4a47", "takeaway": "Headline only: basketball player among 10 killed.", "read_full": false },
+        { "ref": "fb05ef546c", "takeaway": "Summary only: civil defence count of nine deaths.", "read_full": false },
+        { "ref": "8e0fc95f56", "takeaway": "Summary only: who is in the new cabinet.", "read_full": false },
+        { "ref": "2de859b57e", "takeaway": "Headline and summary only (paywalled): describes an unwieldy coalition and Eisenkot's unity pledge.", "read_full": false },
+        { "ref": "c8e84246f6", "takeaway": "Headline and summary only (paywalled): Palestinian reactions.", "read_full": false },
+        { "ref": "7e54f47f47", "takeaway": "Headline and summary only (paywalled): Netanyahu's vow to fight on.", "read_full": false },
+        { "ref": "5668594b93", "takeaway": "Summary only: gives the 58-50 vote; built around a U.S. politician's reaction.", "read_full": false },
+        { "ref": "9b0326c834", "takeaway": "Summary only: Sen. John Fetterman's statement of support for Israel.", "read_full": false },
+        { "ref": "world-w4", "takeaway": "Search result: swearing-in report with the vote tally.", "read_full": false },
+        { "ref": "world-w5", "takeaway": "Search result: Israeli report on the 58-50 vote.", "read_full": false }
+      ],
+      "social": "U.S. politicians reacted online: Sen. John Fetterman wrote on X that his support for Israel is \"unbreakable,\" and Fox News reported that New York Mayor Zohran Mamdani said he was thankful Netanyahu is out."
+    },
+    {
+      "id": "houthi-saudi-escalation",
+      "headline": "Houthis threaten Riyadh and Jeddah port as fighting with Saudi Arabia escalates; prison strike in Yemen reported",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Yemen's Houthis said the Saudi port of Jeddah is now a target and threatened Riyadh's financial district, in response to Saudi strikes on the Yemeni port of Hodeidah. The Saudi-led coalition said it intercepted missiles and drones fired at Riyadh. The Houthi health ministry said a strike on a prison in Yemen killed dozens and blamed Saudi Arabia.",
+      "why_it_matters": "Jeddah and the Red Sea are major routes for oil and cargo, so attacks there can raise shipping and fuel costs well beyond the region. Civilians in both Yemen and Saudi cities are in the line of fire.",
+      "background": "The Houthis are an Iran-backed armed group that controls much of northern Yemen, including the Red Sea port of Hodeidah. A Saudi-led military coalition has fought them on and off since 2015. Fighting flared again this year, and in late November the two sides traded threats to bomb each other's ports. The New York Times reports the Houthis struck a major skyscraper in central Riyadh days ago. Coverage in today's digest comes from center and left-leaning outlets.",
+      "facts": [
+        { "text": "Houthi military spokesman Yahya Saree said Jeddah port had become a \"legitimate target\" in response to Saudi strikes on Yemen's Hodeidah port.", "refs": ["29cc9fba46"] },
+        { "text": "The Houthis also threatened attacks on Riyadh's financial district.", "refs": ["df3b6dcde5", "efdf05bf15"] },
+        { "text": "The Saudi-led coalition said it intercepted two Houthi missiles and drones fired at Riyadh.", "refs": ["3141036f96"] },
+        { "text": "Houthi leader Abdul Malik al-Houthi said 2,472 missiles and drones had been launched at Saudi Arabia and vowed to retaliate \"airport for airport, port for port.\"", "refs": ["3141036f96"] },
+        { "text": "The Houthi health ministry said a strike on a prison in Yemen killed dozens of people; the Houthis blamed Saudi Arabia.", "refs": ["6317c0b4f7"] },
+        { "text": "The Houthis told residents of Riyadh to evacuate, CBS reported.", "refs": ["c5f9ece25f"] },
+        { "text": "In late November the Saudi-led coalition and the Houthis exchanged threats to bomb key ports.", "refs": ["world-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "df3b6dcde5", "note": "Leads with the threat to Saudi economic targets." },
+        { "ref": "3141036f96", "note": "Leads with the Saudi interception of incoming missiles." },
+        { "ref": "6317c0b4f7", "note": "Leads with deaths in Yemen and attributes the toll to the Houthi health ministry." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "df3b6dcde5", "takeaway": "Headline only: threats against Riyadh's financial district and Jeddah port.", "read_full": false },
+        { "ref": "29cc9fba46", "takeaway": "Summary only: carries the Houthi spokesman's statement on Jeddah.", "read_full": false },
+        { "ref": "efdf05bf15", "takeaway": "Headline only: same threats, described as aimed at the capital's towers.", "read_full": false },
+        { "ref": "3141036f96", "takeaway": "Summary only: interception over Riyadh and the Houthi leader's launch tally.", "read_full": false },
+        { "ref": "6317c0b4f7", "takeaway": "Headline and summary only (paywalled): prison strike toll per the Houthi health ministry.", "read_full": false },
+        { "ref": "c5f9ece25f", "takeaway": "Summary only: mentions the Houthi evacuation warning alongside Iran news.", "read_full": false },
+        { "ref": "world-w6", "takeaway": "Search result: November report on the two sides' port threats.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "congo-ebola-13000",
+      "headline": "Congo's Ebola outbreak passes 13,000 confirmed cases as violence slows the response",
+      "region": "Africa",
+      "importance": 4,
+      "summary": "Confirmed Ebola cases in the Democratic Republic of Congo now exceed 13,000, government data showed Thursday. Attacks on health facilities and ongoing fighting are hampering efforts to contain what is the second-largest Ebola outbreak on record. The vaccine alliance Gavi pledged another $50 million for the response.",
+      "why_it_matters": "Ebola is often fatal and spreads through close contact, and an outbreak this size in a conflict zone is hard to contain and can cross borders. Only center and left-leaning outlets in today's digest covered it.",
+      "background": "The outbreak was announced in May in Ituri province in eastern Congo, a region with long-running armed conflict. It involves the less common Bundibugyo type of the Ebola virus. Gavi, an international alliance that funds vaccines for poorer countries, committed up to $50 million in May to speed up vaccine access and support the response. Health workers have had trouble reaching patients and tracing contacts because of insecurity.",
+      "facts": [
+        { "text": "Confirmed Ebola cases in Congo exceed 13,000, according to government data released Thursday.", "refs": ["1ba302eab2", "0fafed6ecf"] },
+        { "text": "Attacks on health facilities and ongoing fighting are hampering the response, Reuters reported.", "refs": ["1ba302eab2"] },
+        { "text": "It is the second-largest Ebola outbreak on record.", "refs": ["1ba302eab2"] },
+        { "text": "Gavi pledged $50 million more for Ebola in Congo as it reverses vaccine funding cuts.", "refs": ["ced0d7b8c4"] },
+        { "text": "In May, Gavi said it would make up to $50 million available for Bundibugyo ebolavirus vaccines and outbreak response.", "refs": ["world-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "1ba302eab2", "note": "Pairs the case count with insecurity as the reason the response is struggling." },
+        { "ref": "0fafed6ecf", "note": "Leads with the case milestone alone." },
+        { "ref": "ced0d7b8c4", "note": "Focuses on money and Gavi reversing earlier funding cuts." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "1ba302eab2", "takeaway": "Summary only (Reuters story carried by Daily Maverick): case count, attacks on health facilities, scale of the outbreak.", "read_full": false },
+        { "ref": "0fafed6ecf", "takeaway": "Headline only: wire report on the 13,000 milestone.", "read_full": false },
+        { "ref": "ced0d7b8c4", "takeaway": "Headline only: new Gavi pledge and reversal of vaccine funding cuts.", "read_full": false },
+        { "ref": "world-w7", "takeaway": "Gavi's own May announcement of its first $50 million commitment.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "modi-canada-trade-visit",
+      "headline": "Modi opens Canada visit with Toronto rally and heads to Ottawa to seek a trade deal",
+      "region": "Americas",
+      "importance": 3,
+      "summary": "Indian Prime Minister Narendra Modi began his first bilateral trip to Canada since 2015 with a rally in Toronto on Friday that drew thousands of supporters and also Sikh protesters. He meets Prime Minister Mark Carney in Ottawa on Saturday, where the two are expected to finalize a trade agreement. Carney did not attend the rally.",
+      "why_it_matters": "A trade deal would make it easier for Canadian and Indian businesses to sell to each other as both countries look for partners beyond the United States. The visit also tests whether the two governments can move past the killing of a Sikh activist that broke relations.",
+      "background": "Relations between India and Canada collapsed after Canada alleged that Indian agents were involved in the 2023 killing of Hardeep Singh Nijjar, a Sikh separatist, in British Columbia. India denied involvement, and the two countries expelled each other's diplomats two years ago. Mark Carney, who became Canada's prime minister in 2025, has worked with Modi to rebuild ties. Many Sikh groups in Canada oppose the visit while the Nijjar case remains unresolved. Modi's stop is part of a four-nation tour aimed at new trade partnerships while India's talks with the U.S. drag on.",
+      "facts": [
+        { "text": "Modi's rally in Toronto on Friday drew thousands; Sikh protesters denounced his visit.", "refs": ["af2a7dfff5", "709a8652e3"] },
+        { "text": "It is Modi's first bilateral trip to Canada since 2015, and comes two years after the countries expelled each other's diplomats.", "refs": ["709a8652e3", "a4b7cd6286"] },
+        { "text": "Modi and Carney are expected to finalize a trade deal when they meet in Ottawa on Saturday.", "refs": ["96eebe43ed", "709a8652e3"] },
+        { "text": "Carney was not at the rally; Modi credited his \"visionary leadership\" for the momentum in ties.", "refs": ["f744e617a0", "world-w8"] },
+        { "text": "Relations were damaged by the murder of a Sikh separatist in British Columbia.", "refs": ["182df25dec"] },
+        { "text": "Some Canadian media and observers questioned whether a foreign prime minister should address a public rally in Canada, The Hindu reported.", "refs": ["9c454a936e"] },
+        { "text": "The Canada stop is part of a wider trip in which Modi is seeking major trade deals while talks with the U.S. remain unresolved.", "refs": ["9251c0e166"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "958ff0e39f", "note": "Describes the trip as repairing ties and calls the Toronto event a \"mega rally.\"" },
+        { "ref": "af2a7dfff5", "note": "Gives the protesters equal billing with the crowd." },
+        { "ref": "9c454a936e", "note": "Uses Modi's own words about a shared dream; the criticism appears below the headline." },
+        { "ref": "a4b7cd6286", "note": "Frames the visit around the diplomatic expulsions two years ago." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "958ff0e39f", "takeaway": "Headline only: trip to repair ties and boost trade.", "read_full": false },
+        { "ref": "709a8652e3", "takeaway": "Headline and summary only (paywalled): rally drew thousands; trade deal sought Saturday.", "read_full": false },
+        { "ref": "182df25dec", "takeaway": "Headline and summary only (paywalled): notes the killing that scarred relations.", "read_full": false },
+        { "ref": "af2a7dfff5", "takeaway": "Summary only: Modi's praise for Carney and the Sikh protest.", "read_full": false },
+        { "ref": "a4b7cd6286", "takeaway": "Headline only: trade deal in sight two years after expulsions.", "read_full": false },
+        { "ref": "9c454a936e", "takeaway": "Summary only: Modi's speech plus Canadian criticism of the rally.", "read_full": false },
+        { "ref": "96eebe43ed", "takeaway": "Summary only: Saturday meeting expected to finalize the deal.", "read_full": false },
+        { "ref": "f744e617a0", "takeaway": "Live blog summary only: Carney absent, Modi praises him.", "read_full": false },
+        { "ref": "9251c0e166", "takeaway": "Summary only: places the visit in Modi's wider trade push.", "read_full": false },
+        { "ref": "world-w8", "takeaway": "Search result: earlier report that Carney would skip the rally.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "japan-record-defense-spending",
+      "headline": "Japan announces record defense spending, aiming for 3% of GDP by 2031",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "Japan announced a record defense spending plan to build up its military, with the prime minister saying spending will reach 3% of gross domestic product in 2031. That is below what Washington has asked for. The U.S. said it was \"encouraged\" but that more work lies ahead.",
+      "why_it_matters": "Japan is one of the world's largest economies and a key U.S. ally facing China, so how much it spends on its military shapes security across Asia. For Japanese taxpayers, the plan means a larger share of public money going to defense.",
+      "background": "Japan kept defense spending at about 1% of GDP for decades under its pacifist postwar constitution. It began a build-up in 2022 with a goal of 2% of GDP, citing China's military growth and North Korea's missiles. The Trump administration has pushed allies to spend more, and according to the Japan Times its demands of Japan include 3.5% of GDP on core defense by 2031. Prime Minister Sanae Takaichi's government had been expected to revise Japan's main security documents in December.",
+      "facts": [
+        { "text": "Japan announced record defense spending to build up its military.", "refs": ["8c34071876"] },
+        { "text": "The prime minister said spending will reach 3% of GDP in 2031, short of Washington's demands, the Wall Street Journal reported.", "refs": ["cd0a425a1f"] },
+        { "text": "The U.S. said it was \"encouraged\" by the plan but that there was more work ahead.", "refs": ["9fe7e9c860"] },
+        { "text": "The plan falls short of two key U.S. demands, including spending 3.5% of GDP on core defense by 2031, the Japan Times reported.", "refs": ["9fe7e9c860"] },
+        { "text": "A Brookings Institution analysis published before the announcement said Japan's government was finalizing revisions to its security strategy documents due in December 2026.", "refs": ["world-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8c34071876", "note": "Emphasizes that the spending is a record." },
+        { "ref": "cd0a425a1f", "note": "Casts Japan as squeezed between U.S. pressure and China." },
+        { "ref": "9fe7e9c860", "note": "Leads with the U.S. reaction and the gap that remains." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8c34071876", "takeaway": "Headline only: wire report on record spending.", "read_full": false },
+        { "ref": "cd0a425a1f", "takeaway": "Headline and summary only (paywalled): the 3%-by-2031 figure and the shortfall against U.S. demands.", "read_full": false },
+        { "ref": "9fe7e9c860", "takeaway": "Summary only: U.S. response and where the plan falls short.", "read_full": false },
+        { "ref": "world-w9", "takeaway": "Think-tank analysis of Japan's defense funding choices, used for background.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "puigdemont-returns-spain",
+      "headline": "Catalan separatist leader Puigdemont returns to Spain after nine years abroad",
+      "region": "Europe",
+      "importance": 3,
+      "summary": "Carles Puigdemont, who led Catalonia's failed 2017 independence bid, arrived in Barcelona on Saturday after nine years in Belgium and was not arrested. His return follows a Spanish Supreme Court ruling last month that applied an amnesty to him and shelved the criminal charges.",
+      "why_it_matters": "Puigdemont's return closes one of the longest legal standoffs in Spanish politics and could revive the debate over Catalan independence, which affects how Spain is governed. Only center and left-leaning outlets in today's digest covered it.",
+      "background": "Catalonia is a wealthy region in northeastern Spain with its own language and a long-running independence movement. In 2017 its regional government, led by Puigdemont, held a referendum that courts had banned and declared independence; Madrid took direct control and Puigdemont fled to Belgium to avoid arrest. Spain later passed an amnesty law covering those involved, but courts spent years arguing over whether it applied to him. In October the arrest warrant against him was lifted, and the Supreme Court has since closed the case.",
+      "facts": [
+        { "text": "Puigdemont returned to Spain on Saturday after nine years of self-imposed exile and did not face arrest.", "refs": ["8d4611246d", "9c89161ef0", "cdefaf776f"] },
+        { "text": "He fled to Belgium after the failed 2017 declaration of independence to avoid arrest.", "refs": ["8b896a0738", "e506c3a71a"] },
+        { "text": "Last month Spain's Supreme Court granted him amnesty and shelved the criminal charges against him.", "refs": ["8d4611246d", "world-w10"] },
+        { "text": "The arrest warrant against him was lifted in October.", "refs": ["world-w11"] },
+        { "text": "Puigdemont hopes to revive the independence movement, France 24 reported.", "refs": ["e506c3a71a"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8b896a0738", "note": "Links the return to a change of power in Madrid." },
+        { "ref": "9c89161ef0", "note": "Ties the return to the amnesty ruling." },
+        { "ref": "cdefaf776f", "note": "Calls the exile \"self-imposed,\" stressing that he chose to leave." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8d4611246d", "takeaway": "Summary only: return without arrest and the Supreme Court ruling behind it.", "read_full": false },
+        { "ref": "e506c3a71a", "takeaway": "Summary only: arrival in Barcelona and his political aims.", "read_full": false },
+        { "ref": "8b896a0738", "takeaway": "Summary only: return after nearly a decade, set against politics in Madrid.", "read_full": false },
+        { "ref": "9c89161ef0", "takeaway": "Headline only: return after the amnesty ruling.", "read_full": false },
+        { "ref": "cdefaf776f", "takeaway": "Headline only: wire report on the return.", "read_full": false },
+        { "ref": "world-w10", "takeaway": "Search result: report on the Supreme Court clearing Puigdemont.", "read_full": false },
+        { "ref": "world-w11", "takeaway": "Search result: October report on the warrant being lifted.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "world-w1", "url": "https://www.opb.org/article/2026/04/09/russia-s-putin-declares-a-ceasefire-in-ukraine-for-orthodox-easter", "title": "Russia's Putin declares a ceasefire in Ukraine for Orthodox Easter", "outlet": "OPB" },
+    { "id": "world-w2", "url": "https://www.euronews.com/2021/11/23/at-least-two-workers-killed-in-explosions-at-serbian-munitions-factory", "title": "At least two workers killed in explosions at Serbian munitions factory", "outlet": "Euronews" },
+    { "id": "world-w3", "url": "https://ca.news.yahoo.com/blast-tire-explosives-factory-serbia-093959641.html", "title": "A blast at a tire and explosives factory in Serbia kills 1 person and injures 4", "outlet": "Associated Press via Yahoo News" },
+    { "id": "world-w4", "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/", "title": "Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era", "outlet": "The Times of Israel" },
+    { "id": "world-w5", "url": "https://ynetnews.com/article/sy9fswug7e", "title": "Gadi Eisenkot becomes Israel's 15th prime minister in 58-50 Knesset vote", "outlet": "Ynetnews" },
+    { "id": "world-w6", "url": "https://www.aljazeera.com/news/2026/11/29/saudi-coalition-and-houthis-exchange-threats-to-bomb-key-ports", "title": "Saudi coalition and Houthis exchange threats to bomb key ports", "outlet": "Al Jazeera" },
+    { "id": "world-w7", "url": "https://www.gavi.org/news/media-room/gavi-commits-us-50-million-bundibugyo-ebolavirus-vaccines-and-outbreak-response", "title": "Gavi commits US$ 50 million for Bundibugyo ebolavirus vaccines and outbreak response", "outlet": "Gavi" },
+    { "id": "world-w8", "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto", "title": "Canada's Mark Carney to skip Indian PM Modi's rally in Toronto", "outlet": "Al Jazeera" },
+    { "id": "world-w9", "url": "https://www.brookings.edu/articles/resourcing-japans-defense-ambitions-the-choices-facing-takaichi/", "title": "Resourcing Japan's defense ambitions: The choices facing Takaichi", "outlet": "Brookings Institution" },
+    { "id": "world-w10", "url": "https://www.brusselstimes.com/2420227/spains-supreme-court-clears-catalan-separatist-carles-puigdemont", "title": "Spain's Supreme Court clears Catalan separatist Carles Puigdemont", "outlet": "The Brussels Times" },
+    { "id": "world-w11", "url": "https://www.aljazeera.com/news/2026/10/6/catalan-separatist-leader-puigdemont-to-return-home-after-warrant-lifted", "title": "Catalan separatist Puigdemont to return to Spain after warrant lifted", "outlet": "Al Jazeera" }
+  ]
+}

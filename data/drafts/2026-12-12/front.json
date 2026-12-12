@@ -1,0 +1,33 @@
+{
+  "overview": "A 19-year-old gunman killed one person and wounded another outside a Milwaukee Islamic center on Friday in what police called a targeted attack on the Muslim community; he was then shot dead. The Senate passed a stopgap bill funding most federal agencies through March 19, averting a shutdown hours before the deadline and sending the measure to President Trump. Abroad, Trump said Russia and Ukraine agreed to holiday ceasefires and a prisoner swap, though dates are not final and Russian strikes killed dozens the same day; Gadi Eisenkot began his first days as Israel's prime minister after replacing Benjamin Netanyahu; and blasts at an explosives factory near Belgrade killed several people and injured hundreds. Oil fell to its lowest level since August on hopes the Iran war could ease, helping U.S. stocks steady after Thursday's sell-off.",
+  "markets": {
+    "summary": "U.S. stocks steadied on Friday after a sharp sell-off the day before: the S&P 500 rose 0.28% and the tech-heavy Nasdaq gained 1.09%, while the Dow slipped 0.31%. Reports tied the calmer session to two things: oil prices dropped about 6% and stocks tied to artificial intelligence stopped falling. Oil fell to its lowest level since August after the House voted to curb the Iran war and Israel changed prime ministers, which traders read as raising the odds the conflict winds down; cheaper fuel lifted airlines and cruise lines and weighed on energy producers. The backdrop is still a Federal Reserve that raised its key interest rate again this week, with several Fed officials saying more increases may be needed if inflation, running at 3.7%, gets worse. Even after Friday, the S&P 500 is down about 7% over the past month.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Rose 1.09%, the best of the major U.S. indexes, as AI-related stocks stopped selling off after Thursday's drop." },
+      { "symbol": "NIKKEI225", "why": "Fell 3.76%, the largest move among the major indexes tracked here. Wire reports described a global sell-off before Wall Street steadied; a Japan-specific cause isn't clear from today's coverage." },
+      { "symbol": "DFF", "why": "The rate banks charge each other overnight rose a quarter of a percentage point to 4.14% after the Fed raised its target this week, and officials including Lisa Cook said more hikes lie ahead." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin was little changed on the day at about $47,200 but is down roughly 36% in a month; the cause of the slide isn't clear from today's coverage." }
+    ],
+    "concept": {
+      "term": "Benchmark crude (Brent and WTI)",
+      "explanation": "When headlines say \"oil fell 6%,\" they mean a benchmark: a specific grade of crude whose price everyone else uses as a reference. Brent, from the North Sea, is the yardstick for most of the world's oil; West Texas Intermediate (WTI) is the main U.S. one. Both move with supply and demand, and with anything that threatens shipments, which is why war in the Middle East pushes them up and hopes for peace pull them down. The price reaches your wallet within weeks through gasoline, heating oil, airfares and the cost of shipping almost everything, which in turn feeds the inflation numbers the Fed watches when it sets interest rates."
+    },
+    "watch": [
+      "Mon Dec 14: White House committee of inquiry into Fed Governor Lisa Cook is scheduled to meet",
+      "Tue Dec 15: Producer price index (wholesale inflation) for November",
+      "Wed Dec 16: November retail sales, a read on holiday shopping",
+      "Thu Dec 17: Housing starts and weekly jobless claims",
+      "Fri Dec 18: University of Michigan consumer sentiment (final) and \"triple witching,\" when several kinds of options and futures expire at once"
+    ]
+  },
+  "trending": [
+    { "title": "Milwaukee mosque shooting", "context": "Bluesky users are discussing Friday's deadly attack outside a Milwaukee Islamic center, including the swastika the gunman wore.", "signal": "bluesky" },
+    { "title": "Gadi Eisenkot", "context": "The former military chief became Israel's prime minister after forming a coalition that ended Benjamin Netanyahu's tenure, sending readers to his Wikipedia page.", "signal": "wikipedia" },
+    { "title": "Netflix wins World Cup rights", "context": "Netflix reportedly won U.S. rights to the 2030 and 2034 men's World Cups for at least $3.5 billion, prompting debate about putting the tournament behind a subscription.", "signal": "bluesky" },
+    { "title": "The Game Awards 2026", "context": "Grand Theft Auto VI won eight awards including Game of the Year at the annual video game ceremony.", "signal": "wikipedia_news" },
+    { "title": "Tyson Fury vs. Anthony Joshua", "context": "Joshua beat Fury in Cardiff to become a three-time heavyweight champion in a fight streamed on Netflix.", "signal": "bluesky" },
+    { "title": "Punch (monkey)", "context": "The young Japanese zoo macaque who went viral for hugging a stuffed orangutan has died, the Ichikawa zoo announced.", "signal": "wikipedia" },
+    { "title": "World Chess Championship", "context": "Javokhir Sindarov defeated Gukesh Dommaraju to win the world title.", "signal": "wikipedia_news" },
+    { "title": "Mars Odyssey", "context": "NASA's orbiter was switched off after running out of propellant, ending a 25-year mission at Mars.", "signal": "wikipedia_news" }
+  ]
+}

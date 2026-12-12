@@ -1,0 +1,181 @@
+{
+  "stories": [
+    {
+      "id": "mta-service-conductors",
+      "headline": "MTA to add subway service in spring, retire the Z and run more trains without conductors",
+      "region": "Transit",
+      "importance": 5,
+      "summary": "Gov. Kathy Hochul announced Friday that the MTA will run more trains on the C, G and J lines in spring 2027 and improve late-evening service on other lines. As part of the same plan, the Z train will be retired, the J express will end, and G trains on weeknights and J trains on weekends will run with an operator but no conductor. The transit workers' union and a rider group are objecting to the conductor change.",
+      "why_it_matters": "Riders on several lines should see shorter waits, while J and Z riders lose skip-stop and express service and some G and J trains will have one crew member on board instead of two.",
+      "background": "The MTA is the state-controlled agency that runs the city's subways and buses, and the governor has announced several rounds of added subway service in recent years, including more weekday A and L trains in November 2025. Most subway trains carry two crew members: an operator who drives and a conductor who works the doors and makes announcements. The MTA says running some trains with only an operator will save money without layoffs. The transit workers' union has long opposed removing conductors, and it is joined this time by a passenger group.",
+      "facts": [
+        { "text": "Hochul announced Friday that the MTA will increase service on the C, G and J lines in spring 2027 and improve late-evening service.", "refs": ["6774a3804f"] },
+        { "text": "Outlets describe added service touching five lines in all: the C, G, J, A and M.", "refs": ["6774a3804f", "3c6a2d5395"] },
+        { "text": "The Z train will be retired entirely and the J express will be eliminated.", "refs": ["8d4df83b22", "cd2622314d"] },
+        { "text": "G trains on weeknights and J trains on weekends will switch from an operator and a conductor to an operator only this spring.", "refs": ["597133c95f", "cd2622314d"] },
+        { "text": "The MTA projects $3 million in annual savings from the crew change and says there will be no layoffs.", "refs": ["597133c95f"] },
+        { "text": "The transit workers' union and a passenger group are pushing back on the plan to run trains without conductors.", "refs": ["597133c95f", "6774a3804f"] },
+        { "text": "Hochul previously announced more weekday service on the A and L lines starting in November 2025.", "refs": ["nyc-w1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "6774a3804f", "note": "Puts the service increase first and the union's objection to fewer conductors second." },
+        { "ref": "597133c95f", "note": "Calls it a money-saving plan to remove conductors and leads with the pushback, not the added trains." },
+        { "ref": "8d4df83b22", "note": "Treats the end of the Z train and the J express as the news, in a light tone." },
+        { "ref": "cd2622314d", "note": "Pairs more trips with fewer conductors and calls the change rare." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "cd2622314d", "takeaway": "Headline and summary only (paywalled): more service on three lines, one line phased out, more conductorless trains.", "read_full": false },
+        { "ref": "6774a3804f", "takeaway": "Summary only: Hochul's announcement of the service increases, with the union's objection.", "read_full": false },
+        { "ref": "3c6a2d5395", "takeaway": "Headline only: names the C, G, J, A and M lines and notes fewer conductors on some.", "read_full": false },
+        { "ref": "597133c95f", "takeaway": "Summary only: details of the conductor change, the $3 million savings figure and the opposition.", "read_full": false },
+        { "ref": "8d4df83b22", "takeaway": "Summary only: focuses on the Z train's retirement and the end of the J express.", "read_full": false },
+        { "ref": "nyc-w1", "takeaway": "Governor's office release on the November 2025 A and L service increase, used for background.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "mamdani-menin-nypd-headcount",
+      "headline": "Mamdani declines Council speaker's call to budget for 580 more police officers",
+      "region": "City Hall",
+      "importance": 4,
+      "summary": "Mayor Zohran Mamdani does not support Council Speaker Julie Menin's call to fund 580 additional NYPD officers in next year's budget, City & State reported. The disagreement reopens a fight from June, when a planned 580-officer increase was dropped from the final city budget.",
+      "why_it_matters": "The size of the police force affects both public safety and how much of the city budget is left for other services. In today's ingest only center and right-leaning outlets covered this; no left-leaning outlet did.",
+      "background": "The mayor and the City Council negotiate the city budget each year, and the number of officers the NYPD is funded to employ is a recurring point of dispute. Mamdani's spring budget proposal included 580 more officers, but the budget adopted in June left them out, with the mayor saying he and Police Commissioner Jessica Tisch had found ways to keep the force at its authorized level of about 35,000. Menin, who leads the Council, objected at the time and said the city needed more officers. She is now asking for the officers to be included in next year's budget.",
+      "facts": [
+        { "text": "Mamdani does not support Menin's call to budget for 580 more NYPD officers next year.", "refs": ["c69fd2e134", "614fd470e4"] },
+        { "text": "The city budget adopted in June for fiscal year 2027 did not include a previously proposed increase of 580 officers.", "refs": ["nyc-w2", "nyc-w3"] },
+        { "text": "Mamdani said in June that he and Commissioner Tisch had identified ways to keep NYPD headcount at the authorized 35,000.", "refs": ["nyc-w2", "nyc-w3"] },
+        { "text": "Menin said after the June reversal that the city needs to add police officers.", "refs": ["nyc-w2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c69fd2e134", "note": "States the mayor's position flatly, as a budget disagreement." },
+        { "ref": "614fd470e4", "note": "Says the mayor 'nixes' the request and ties it to subway violence, which it calls a scourge." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c69fd2e134", "takeaway": "Summary only: the mayor's opposition to Menin's 580-officer request.", "read_full": false },
+        { "ref": "614fd470e4", "takeaway": "Headline only: frames the refusal against subway crime.", "read_full": false },
+        { "ref": "nyc-w2", "takeaway": "July report on reactions to the mayor dropping the 580-officer increase from the budget.", "read_full": false },
+        { "ref": "nyc-w3", "takeaway": "June report that the final budget left out the proposed police increase.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "adams-coib-fine-aide",
+      "headline": "Former Mayor Adams fined $25,000 for having a city aide manage his Brooklyn brownstone",
+      "region": "City Hall",
+      "importance": 3,
+      "summary": "Former Mayor Eric Adams paid a $25,000 fine after the city's Conflicts of Interest Board found he used a city employee to collect rent, oversee work and handle other personal tasks at the Bedford-Stuyvesant building he owns. Adams admitted violating the city's ethics law, amNY reported. The aide, his longtime scheduler, paid a separate $8,500 fine.",
+      "why_it_matters": "City employees are paid by taxpayers to do city work; the ethics board's ruling says a mayor cannot use them for his private property and errands.",
+      "background": "Eric Adams was mayor from 2022 through 2025 and before that Brooklyn borough president; he owns a brownstone in Bedford-Stuyvesant that he rents out. The Conflicts of Interest Board enforces the city's ethics law, which bars officials from using city staff, time or resources for private purposes. The board found that his scheduler, Gladys Miranda, did tasks at the property over several years while on the city payroll. Adams earlier settled a separate case with the board for $4,000 over a City Hall press event.",
+      "facts": [
+        { "text": "Adams was fined $25,000 for using a city-paid aide to handle tasks at his brownstone.", "refs": ["5b0f1509da", "14f402a482", "nyc-w4"] },
+        { "text": "The aide's tasks included collecting rent, cleaning and arranging rat control at the Bedford-Stuyvesant building, according to the New York Times.", "refs": ["5b0f1509da"] },
+        { "text": "Adams admitted to violating the city's ethics law, and the aide, Gladys Miranda, paid a separate $8,500 fine, amNY reported.", "refs": ["nyc-w4"] },
+        { "text": "The board found Miranda also booked Adams's personal travel and monitored the building's outdoor security cameras from her phone, amNY reported.", "refs": ["nyc-w4"] },
+        { "text": "Adams previously agreed to a $4,000 fine from the same board over staffers handing out whistles at a City Hall press conference.", "refs": ["nyc-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "5b0f1509da", "note": "Says the aide was used to 'manage his brownstone' and stresses her city salary." },
+        { "ref": "14f402a482", "note": "Reduces the tasks to 'housework' and identifies Adams only as a former mayor." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5b0f1509da", "takeaway": "Headline and summary only (paywalled): the fine and the kinds of tasks the aide did.", "read_full": false },
+        { "ref": "14f402a482", "takeaway": "Headline only: the $25,000 fine.", "read_full": false },
+        { "ref": "nyc-w4", "takeaway": "Search summary of amNY's report: Adams's admission, the aide's name and fine, and details from the board's findings.", "read_full": false },
+        { "ref": "nyc-w5", "takeaway": "Earlier report on Adams's separate $4,000 ethics fine.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "flatbush-collapse-memorial",
+      "headline": "Lawmakers propose a memorial plaza at the site of the deadly Flatbush building collapse",
+      "region": "Brooklyn",
+      "importance": 3,
+      "summary": "One month after a building collapse in Flatbush killed eight people and injured 18, local lawmakers including Assembly Member Rodneyse Bichotte Hermelyn proposed turning the site into a permanent memorial plaza for the victims. The cause of the collapse was still under investigation as of earlier reports.",
+      "why_it_matters": "The proposal would decide what happens to a site where neighbors died and families were displaced, while the questions about why the building fell remain open. Only one outlet in today's ingest covered it.",
+      "background": "In November a three-story building at 1321 Flatbush Avenue collapsed into a construction site next door, at 2625 Bedford Avenue. Eight people died, two of them children, and 18 were hurt. The city's Department of Buildings later said the neighboring building at 1323 Flatbush Avenue, left exposed by the collapse, would have to be demolished. Residents held a vigil at the site, where organizers criticized the building's landlord and the developer of the adjacent property.",
+      "facts": [
+        { "text": "Local lawmakers proposed a permanent memorial plaza at the collapse site one month after the collapse.", "refs": ["dd03a88618"] },
+        { "text": "The collapse killed eight people and injured 18 others.", "refs": ["dd03a88618", "nyc-w6"] },
+        { "text": "The building at 1321 Flatbush Avenue fell into an adjacent construction site at 2625 Bedford Avenue; two of the dead were children.", "refs": ["nyc-w6", "nyc-w7"] },
+        { "text": "The Department of Buildings said the damaged building next door, 1323 Flatbush Avenue, would be demolished, and the cause of the collapse was under investigation.", "refs": ["nyc-w6"] }
+      ],
+      "disputed": [],
+      "framing": [],
+      "left_out": [],
+      "coverage": [
+        { "ref": "dd03a88618", "takeaway": "Summary only: the memorial plaza proposal and the collapse's toll.", "read_full": false },
+        { "ref": "nyc-w6", "takeaway": "Earlier amNY report on the demolition of the neighboring building and the open investigation.", "read_full": false },
+        { "ref": "nyc-w7", "takeaway": "Earlier ABC7 report on the vigil for the victims.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "vladeck-labor-negotiator",
+      "headline": "Mamdani's new labor commissioner takes over city union talks",
+      "region": "City Hall",
+      "importance": 3,
+      "summary": "Liz Vladeck started last week as commissioner of the Office of Labor Relations, the mayor's chief negotiator with city unions, THE CITY reported. The outlet said her appointment in October drew a wary reaction from some public sector unions and that she intends to change how the city bargains.",
+      "why_it_matters": "The labor commissioner negotiates pay and health benefits for about 360,000 city workers, and those contracts are one of the largest costs in the city budget. Only one outlet in today's ingest covered this.",
+      "background": "The Office of Labor Relations negotiates and enforces contracts with the city's roughly 150 bargaining units and runs city employees' health insurance programs. Renee Campion, who led the office from 2019, retired this year. Mayor Zohran Mamdani named Vladeck, a labor lawyer who worked in the de Blasio administration, to replace her in October. The mayor's office said she spent more than 15 years representing workers and unions before joining city government.",
+      "facts": [
+        { "text": "Vladeck began her role as the city's top labor negotiator last week.", "refs": ["506da2de0f"] },
+        { "text": "Mamdani announced her appointment in October; THE CITY reported the choice raised eyebrows among public sector unions.", "refs": ["506da2de0f", "nyc-w8"] },
+        { "text": "The mayor's office said the commissioner oversees bargaining with 150 units covering 360,000 employees, and its announcement included statements of support from union leaders.", "refs": ["nyc-w8"] },
+        { "text": "Her predecessor, Renee Campion, had led the office since 2019 and retired.", "refs": ["nyc-w9"] }
+      ],
+      "disputed": [],
+      "framing": [],
+      "left_out": [],
+      "coverage": [
+        { "ref": "506da2de0f", "takeaway": "Summary only: profile of the new commissioner and unions' reaction to her appointment.", "read_full": false },
+        { "ref": "nyc-w8", "takeaway": "Mayor's office announcement of the appointment, with her background and supportive union statements.", "read_full": false },
+        { "ref": "nyc-w9", "takeaway": "amNY report on Campion's retirement.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bed-stuy-fire-truck-collision",
+      "headline": "Eleven firefighters hurt when fire trucks collide in Bed-Stuy",
+      "region": "Brooklyn",
+      "importance": 2,
+      "summary": "Fire trucks collided at Tompkins Avenue and Myrtle Avenue in Bedford-Stuyvesant early Friday, injuring 11 firefighters, four of them seriously, according to Fire Department officials cited by Brooklyn Paper. All 11 were taken to hospitals.",
+      "why_it_matters": "Crashes between emergency vehicles put first responders and bystanders at risk and take crews out of service. Only one outlet in today's ingest covered it.",
+      "background": "The FDNY often sends several trucks to the same call, and they can meet at intersections while responding. Brooklyn has seen similar crashes before: in 2019 two FDNY trucks collided in Crown Heights, injuring 11 firefighters. In 2020 a ladder truck hit an FDNY ambulance at Myrtle and Throop avenues in Bed-Stuy, and a patient in the ambulance died. Friday's report did not say what caused the latest collision.",
+      "facts": [
+        { "text": "Eleven firefighters were injured, four seriously, when fire trucks collided at Tompkins and Myrtle avenues early Friday, according to FDNY officials.", "refs": ["34861808f6"] },
+        { "text": "All 11 were taken to area hospitals.", "refs": ["34861808f6"] },
+        { "text": "A 2019 collision between two FDNY trucks in Crown Heights also injured 11 firefighters.", "refs": ["nyc-w10"] },
+        { "text": "A 2020 crash between a ladder truck and an FDNY ambulance in Bed-Stuy killed a patient.", "refs": ["nyc-w11"] }
+      ],
+      "disputed": [],
+      "framing": [],
+      "left_out": [],
+      "coverage": [
+        { "ref": "34861808f6", "takeaway": "Summary only: the injury count, location and time, attributed to the FDNY.", "read_full": false },
+        { "ref": "nyc-w10", "takeaway": "ABC7 report on the 2019 Crown Heights fire truck collision, used for background.", "read_full": false },
+        { "ref": "nyc-w11", "takeaway": "ABC7 report on the 2020 Bed-Stuy crash between a fire truck and an ambulance, used for background.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://www.governor.ny.gov/news/governor-hochul-announces-mta-increase-weekday-service-and-l-subway-lines-beginning-today", "title": "Governor Hochul announces MTA to increase weekday service on A and L subway lines", "outlet": "Governor of New York" },
+    { "id": "nyc-w2", "url": "https://ny1.com/nyc/all-boroughs/politics/2026/07/01/mayor-s-reversal-on-nypd-headcount-sparks-strong-responses", "title": "Mayor's reversal on NYPD headcount sparks strong responses", "outlet": "NY1" },
+    { "id": "nyc-w3", "url": "https://www.jns.org/news/u-s-news/nyc-budget-will-not-include-proposed-increase-in-police-officers", "title": "NYC budget will not include proposed increase in police officers", "outlet": "JNS" },
+    { "id": "nyc-w4", "url": "https://www.amny.com/politics/eric-adams-fined-aide-brooklyn-property/", "title": "Eric Adams fined over aide's work at Brooklyn property", "outlet": "amNY" },
+    { "id": "nyc-w5", "url": "https://www.cbsnews.com/newyork/news/eric-adams-nyc-conflicts-of-interest-board", "title": "Eric Adams agrees to pay $4,000 fine to NYC Conflicts of Interest Board", "outlet": "CBS New York" },
+    { "id": "nyc-w6", "url": "https://www.amny.com/news/only-available-option-flatbush-building-damaged-by-collapse-will-be-demolished/", "title": "'Only available option': Flatbush building damaged by collapse will be demolished", "outlet": "amNY" },
+    { "id": "nyc-w7", "url": "https://abc7ny.com/post/brooklyn-building-collapse-vigil-mourns-victims-calls-accountability/20053754/", "title": "Brooklyn vigil mourns victims of building collapse, demands safer housing", "outlet": "ABC7 New York" },
+    { "id": "nyc-w8", "url": "https://www.nyc.gov/mayors-office/news/2026/10/mayor-mamdani-appoints-liz-vladeck-as-commissioner-of-the-office", "title": "Mayor Mamdani appoints Liz Vladeck as commissioner of the Office of Labor Relations", "outlet": "NYC Mayor's Office" },
+    { "id": "nyc-w9", "url": "https://www.amny.com/politics/nyc-labor-commissioner-renee-campion-retire/", "title": "NYC labor commissioner Renee Campion to retire", "outlet": "amNY" },
+    { "id": "nyc-w10", "url": "https://abc7ny.com/crown-heights-firefighters-hurt-firetrucks-collide-fdny/5622576", "title": "2 fire trucks crash, injuring 11 firefighters, 1 pedestrian in Brooklyn", "outlet": "ABC7 New York" },
+    { "id": "nyc-w11", "url": "https://abc7ny.com/post/jamil-almansouri-crash-accident-fatal/6427983/", "title": "Patient dies in crash between ambulance and fire truck in Brooklyn", "outlet": "ABC7 New York" }
+  ]
+}

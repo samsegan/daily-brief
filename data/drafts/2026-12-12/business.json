@@ -1,0 +1,221 @@
+{
+  "stories": [
+    {
+      "id": "stocks-steady-oil-drop",
+      "headline": "US stocks steady after Thursday's sell-off as oil falls to its lowest since August",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "Wall Street mostly rose on Friday, a day after a global sell-off, as oil prices fell about 6% and AI-related stocks stopped falling. Traders tied the oil drop to hopes that the Iran war could wind down after Benjamin Netanyahu was ousted as Israel's prime minister and the US House passed a resolution to limit US military involvement. The S&P 500 gained 0.28% and the Nasdaq 1.09% while the Dow slipped 0.31%; the S&P 500 still ended the week lower.",
+      "why_it_matters": "Cheaper oil usually reaches drivers and airline passengers within weeks, and it eases one of the pressures that has kept inflation and borrowing costs high. Retirement accounts remain well below where they were a month ago: the S&P 500 is down about 7% over that stretch.",
+      "background": "Stocks have been falling for about a month on two worries: that heavy spending on artificial intelligence will not pay off, and that the Federal Reserve will keep raising interest rates to fight inflation. The Fed raised rates again on Wednesday, and markets around the world sold off on Thursday. Oil has been expensive since the war with Iran began, which pushed up fuel costs and inflation. On Friday, political changes in Israel and a vote in the US House raised hopes among traders that the fighting could ease, sending oil down sharply and helping stocks find their footing.",
+      "facts": [
+        { "text": "US stocks ended mostly higher on Friday and bonds gained as oil prices dropped, a day after a sell-off.", "refs": ["47692a3ced", "dbadc6f903", "8af967f48c"] },
+        { "text": "Oil fell about 6% on Friday to its lowest level since August; Brent crude was down as much as 7.1% during the day.", "refs": ["936afef992", "7cc5de3c53", "51211daafa"] },
+        { "text": "Outlets attributed the drop to hopes of de-escalation in the Iran war after the ousting of Benjamin Netanyahu as Israeli prime minister and a US House resolution to restrict US military involvement.", "refs": ["9edda6fc5f", "7cc5de3c53", "936afef992"] },
+        { "text": "Oil prices are down about 25% since the end of October, according to the New York Times.", "refs": ["bb0f86a2f5"] },
+        { "text": "Airline and cruise line stocks rallied on hopes of lower fuel bills, while energy producers fell, Bloomberg reported.", "refs": ["418e63ddde", "379da5b6bd"] },
+        { "text": "AI-related stocks stopped selling off on Friday, the Associated Press reported, adding the qualifier \"at least for now.\"", "refs": ["dbadc6f903", "8223b82c04"] },
+        { "text": "Dell shares slid after Nscale, an Nvidia-backed data center company, paused construction at its West Virginia AI campus while it seeks financing.", "refs": ["9d31b8674f", "05e33a8118"] },
+        { "text": "The 10-year Treasury yield has fallen in December to below its level in September, when the Fed began raising rates, MarketWatch reported; the Wall Street Journal said long-dated yields swung in both directions on Friday.", "refs": ["16aab0f403", "46f23ee18e"] },
+        { "text": "The S&P 500 fell for the week; MarketWatch counted 19 stocks in the index that still gained at least 5%, including Meta Platforms, Broadcom and Coinbase.", "refs": ["386a1593ca"] },
+        { "text": "London's FTSE 100 ended a two-week rally as energy and bank stocks fell, and gold rebounded on Friday but was on track for a weekly loss.", "refs": ["429ed77742", "c5aaf6ed66"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "dbadc6f903", "note": "Says Wall Street \"halts a global sell-off\" and hedges with \"at least for now,\" stressing how fragile the rebound may be." },
+        { "ref": "8af967f48c", "note": "Calls it a recovery, a stronger word than the wire's, and credits oil for stopping a tech-led decline." },
+        { "ref": "9edda6fc5f", "note": "Written before the US open: leads with the oil drop and peace hopes, and notes stocks were falling on rate fears." },
+        { "ref": "80b01c1eb9", "note": "Puts the Fed's rate increase, not oil or AI, at the center and asks whether the bull market can continue." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "dbadc6f903", "takeaway": "Headline only: AP wire wrap, carried by several outlets, on stocks halting the sell-off as oil fell and AI stocks steadied.", "read_full": false },
+        { "ref": "8223b82c04", "takeaway": "Headline and summary only: midday version of the AP wire story.", "read_full": false },
+        { "ref": "47692a3ced", "takeaway": "Headline only: stocks ended mostly higher and bonds gained as oil dropped.", "read_full": false },
+        { "ref": "8af967f48c", "takeaway": "Headline and summary only (paywalled): oil's fall helped halt a tech-led decline.", "read_full": false },
+        { "ref": "379da5b6bd", "takeaway": "Headline and summary only (paywalled): stocks stabilized, airline shares rose.", "read_full": false },
+        { "ref": "418e63ddde", "takeaway": "Headline and summary only (paywalled): airlines and cruise lines up, energy stocks down.", "read_full": false },
+        { "ref": "936afef992", "takeaway": "Headline and summary only: oil fell 6% on political shifts in the US and Israel.", "read_full": false },
+        { "ref": "9edda6fc5f", "takeaway": "Headline and summary only: oil at its lowest since August; links the move to Netanyahu's ousting and a House vote.", "read_full": false },
+        { "ref": "51211daafa", "takeaway": "Headline and summary only: oil at its lowest since August on peace hopes.", "read_full": false },
+        { "ref": "7cc5de3c53", "takeaway": "Headline and summary only (paywalled): Brent fell as much as 7.1% to a four-month low.", "read_full": false },
+        { "ref": "bb0f86a2f5", "takeaway": "Headline and summary only (paywalled): oil down about 25% since the end of October.", "read_full": false },
+        { "ref": "16aab0f403", "takeaway": "Headline and summary only: the 10-year yield is now below its September level.", "read_full": false },
+        { "ref": "46f23ee18e", "takeaway": "Headline and summary only (paywalled): long-dated Treasury yields whipsawed.", "read_full": false },
+        { "ref": "386a1593ca", "takeaway": "Headline and summary only: lists stocks that rose in a down week for the S&P 500.", "read_full": false },
+        { "ref": "9d31b8674f", "takeaway": "Headline only: Dell fell as Nscale's financing trouble put a data center project on hold.", "read_full": false },
+        { "ref": "05e33a8118", "takeaway": "Headline and summary only: Nscale paused its West Virginia campus while seeking financing.", "read_full": false },
+        { "ref": "429ed77742", "takeaway": "Headline only: FTSE 100 ended a two-week rally.", "read_full": false },
+        { "ref": "c5aaf6ed66", "takeaway": "Headline only: gold rebounded as the dollar and yields retreated.", "read_full": false },
+        { "ref": "80b01c1eb9", "takeaway": "Headline only: frames the week around the Fed's rate increase.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-officials-more-hikes",
+      "headline": "Fed officials say more rate increases may be needed, two days after raising rates",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "Several Federal Reserve officials said on Friday that interest rates may have to go higher. Chicago Fed President Austan Goolsbee said he worries inflation is \"getting worse,\" Governor Lisa Cook said the central bank has more increases ahead of it, and Governor Christopher Waller pressed the case for further hikes. The Fed raised its benchmark rate by a quarter point on Wednesday, to a range of 4% to 4.25%.",
+      "why_it_matters": "Higher Fed rates feed into what people pay on mortgages, car loans and credit cards; the average 30-year mortgage rate is about 7.2%. Officials are signaling that relief is not coming soon.",
+      "background": "The Federal Reserve sets a short-term interest rate that influences borrowing costs across the economy. It cut rates through 2025, then reversed course in September 2026 with its first increase in three years as inflation picked up; consumer prices were up about 3.7% from a year earlier in the latest reading, against the Fed's 2% goal. On Wednesday the Fed, now led by Chair Kevin Warsh, raised rates for the second time this year in a unanimous vote, despite President Trump's calls for cuts.",
+      "facts": [
+        { "text": "The Fed raised its target range for the federal funds rate by a quarter point to 4.00%-4.25% at its Dec. 8-9 meeting, in a unanimous vote, and signaled more increases to come.", "refs": ["biz-w1", "biz-w2"] },
+        { "text": "It was the Fed's second increase of 2026, following one in September, and came despite pressure from President Trump to cut rates.", "refs": ["biz-w1", "biz-w2"] },
+        { "text": "Chicago Fed President Austan Goolsbee said the Fed may need to get more aggressive if inflation worsens.", "refs": ["c92f4fdb6a", "e7d303bdad"] },
+        { "text": "Goolsbee pointed to services inflation and to items tied to the artificial intelligence buildout as areas of concern, CNBC reported.", "refs": ["e7d303bdad"] },
+        { "text": "Fed Governor Christopher Waller pressed the case for more rate increases, CNBC reported.", "refs": ["e7d303bdad"] },
+        { "text": "Fed Governor Lisa Cook said the central bank has more rate increases ahead of it, Reuters reported.", "refs": ["df5d400d49"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c92f4fdb6a", "note": "Conditional wording: the Fed \"may need\" to do more \"if\" inflation worsens." },
+        { "ref": "e7d303bdad", "note": "Leads with Goolsbee's worry that inflation is already \"getting worse\" and pairs it with Waller's push for hikes." },
+        { "ref": "509d0f7031", "note": "Casts the rate increase as a \"December chill\" for Wall Street, emphasizing the cost to investors." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c92f4fdb6a", "takeaway": "Headline only: Goolsbee says the Fed may need to be more aggressive if inflation worsens.", "read_full": false },
+        { "ref": "e7d303bdad", "takeaway": "Headline and summary only: Goolsbee's concerns about services and AI-related prices; Waller's case for hikes.", "read_full": false },
+        { "ref": "df5d400d49", "takeaway": "Headline only: Cook says more rate increases lie ahead.", "read_full": false },
+        { "ref": "509d0f7031", "takeaway": "Headline only: video segment on the Fed's effect on stocks.", "read_full": false },
+        { "ref": "80b01c1eb9", "takeaway": "Headline only: asks what the latest hike means for the bull market.", "read_full": false },
+        { "ref": "biz-w1", "takeaway": "Search result only: AP report on Wednesday's rate increase and the signal of more to come.", "read_full": false },
+        { "ref": "biz-w2", "takeaway": "Search result only: KPMG summary of the December meeting and the vote.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "principal-401k-outage",
+      "headline": "Principal customers locked out of 401(k) accounts for a ninth day after cyber incident",
+      "region": "",
+      "importance": 4,
+      "summary": "Customers of Principal Financial Group, one of the largest US retirement-plan providers, were still unable to access their 401(k) accounts on Friday, nine days after the company took systems offline over what it called suspicious activity. Principal has not said what happened or when access will return, and its stock fell on Friday. The company has said its investigation found no impact on customer data or accounts.",
+      "why_it_matters": "People whose workplace plan runs through Principal cannot check balances, move money or take withdrawals in a month when markets have been falling. In today's ingest only left-leaning and center outlets covered the story.",
+      "background": "Principal Financial Group, based in Iowa, administers workplace retirement plans for employers, including American Express. The outage began on Dec. 2, and Principal first acknowledged it publicly two days later, saying it had detected suspicious activity and taken systems offline as a precaution. The company has given few details since. Retirement industry groups have reported that other plan providers were also disrupted by cyber incidents this month.",
+      "facts": [
+        { "text": "Principal customers had been locked out of their retirement accounts for nine days as of Friday.", "refs": ["281a22f411", "37942ef305", "fd84be0e4d"] },
+        { "text": "The outage has disrupted 401(k) access for employees at American Express and other companies, MarketWatch reported.", "refs": ["37942ef305"] },
+        { "text": "Principal's stock fell on Friday, according to MarketWatch.", "refs": ["37942ef305"] },
+        { "text": "Principal said it detected suspicious activity and took its systems offline to protect customer data; it has not disclosed further details of the incident.", "refs": ["biz-w3", "biz-w4", "bdee5ac867"] },
+        { "text": "Principal has been criticized for a lack of transparency about the outage, NPR reported.", "refs": ["281a22f411", "bdee5ac867"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people are affected",
+          "positions": [
+            { "claim": "Millions of Americans are locked out, per NPR.", "refs": ["281a22f411", "bdee5ac867"] },
+            { "claim": "MarketWatch's headline describes thousands of employees locked out of their plans.", "refs": ["37942ef305"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "281a22f411", "note": "Stresses scale (\"millions of Americans\") and the criticism of the company's silence." },
+        { "ref": "37942ef305", "note": "Comes at it from the investor side: the stock drop as Wall Street \"wakes up\" to the outage." },
+        { "ref": "fd84be0e4d", "note": "Centers the customers and the length of the lockout, without naming the company in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "fd84be0e4d", "takeaway": "Headline only: customers locked out for more than a week at a major 401(k) provider.", "read_full": false },
+        { "ref": "281a22f411", "takeaway": "Headline and summary only: millions locked out for nine days; company criticized over transparency.", "read_full": false },
+        { "ref": "bdee5ac867", "takeaway": "Headline and summary only: Principal has not revealed details behind the outage.", "read_full": false },
+        { "ref": "37942ef305", "takeaway": "Headline and summary only: stock fell; American Express among affected employers.", "read_full": false },
+        { "ref": "biz-w3", "takeaway": "Search result only: CBS report on Principal taking systems offline.", "read_full": false },
+        { "ref": "biz-w4", "takeaway": "Search result only: Kiplinger explainer on why systems are down and what savers can do.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nvidia-chip-sales-overhaul",
+      "headline": "Nvidia to lease rather than sell AI systems abroad after chips were diverted to China",
+      "region": "Trade",
+      "importance": 3,
+      "summary": "Nvidia chief executive Jensen Huang told US lawmakers the company will change how it supplies AI chips overseas, keeping ownership of systems and leasing them to cloud providers, with physical inspections and location monitoring. Lawmakers who questioned him behind closed doors were not satisfied, according to the BBC and Fox Business. One analyst cited by MarketWatch expects a modest hit to revenue in fiscal 2028.",
+      "why_it_matters": "Nvidia is one of the most valuable US companies and a large holding in most index funds, so a change to how it earns money abroad touches many retirement accounts. The dispute is also about whether US export limits on advanced AI chips to China can be enforced.",
+      "background": "The US restricts sales of the most advanced AI chips to China on national security grounds, and Nvidia makes most of those chips. Days before this week's appearance, Huang acknowledged to senators that Nvidia chips had been smuggled into China. Lawmakers from both parties have since pressed the company on what it knew about buyers suspected of passing chips along. Congress is weighing further limits on chip exports, and the Justice Department has separately accused a chief executive of smuggling Nvidia chips to China, according to Fox Business.",
+      "facts": [
+        { "text": "Huang said Nvidia would introduce physical inspections and monitoring of equipment locations, and would require cloud providers to identify end users and obtain US export licenses.", "refs": ["e7798cd11e", "biz-w5"] },
+        { "text": "Under the plan Nvidia would lease systems to overseas cloud providers instead of selling them chips outright, taking on the risk of owning aging hardware.", "refs": ["c177569cdb", "biz-w5", "biz-w6"] },
+        { "text": "Huang's remarks came days after he acknowledged that Nvidia's AI chips had been smuggled into China.", "refs": ["e0d9ddcbfd"] },
+        { "text": "Lawmakers were angered by Huang's testimony despite the pledge, the BBC reported; Fox Business said the closed-door session left lawmakers with further questions.", "refs": ["e0d9ddcbfd", "8317f01ac8"] },
+        { "text": "One analyst expects a \"modest\" hit to Nvidia's revenue in fiscal 2028 from the change, MarketWatch reported.", "refs": ["eec0422cbb"] },
+        { "text": "The Justice Department accused a chief executive of smuggling Nvidia chips to China, Fox Business reported.", "refs": ["1129661bbd"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e7798cd11e", "note": "Leads with Huang's pledge and the details of the new controls." },
+        { "ref": "e0d9ddcbfd", "note": "Leads with lawmakers' anger, treating the pledge as not enough." },
+        { "ref": "8317f01ac8", "note": "Focuses on what remains unanswered after the closed-door questioning." },
+        { "ref": "c177569cdb", "note": "Treats it as a business story: the financial risk of renting out hardware that ages." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e7798cd11e", "takeaway": "Headline and summary only: details of the inspection, monitoring and licensing regime.", "read_full": false },
+        { "ref": "e0d9ddcbfd", "takeaway": "Headline and summary only: testimony angered lawmakers; follows Huang's smuggling admission.", "read_full": false },
+        { "ref": "8317f01ac8", "takeaway": "Headline only: lawmakers left with a bigger question after the closed-door session.", "read_full": false },
+        { "ref": "c177569cdb", "takeaway": "Headline only: Nvidia swaps sales for rentals and takes on hardware risk.", "read_full": false },
+        { "ref": "eec0422cbb", "takeaway": "Headline and summary only: analyst sees a modest revenue hit in fiscal 2028.", "read_full": false },
+        { "ref": "1129661bbd", "takeaway": "Headline only: Justice Department smuggling accusation against a chief executive.", "read_full": false },
+        { "ref": "biz-w5", "takeaway": "Search result only: NPR report on Huang telling lawmakers Nvidia will overhaul sales outside the US.", "read_full": false },
+        { "ref": "biz-w6", "takeaway": "Search result only: Axios report on Huang's plan to combat chip diversion.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "netflix-world-cup-rights",
+      "headline": "Netflix wins US rights to the 2030 and 2034 World Cups, outbidding Fox, reports say",
+      "region": "Media",
+      "importance": 3,
+      "summary": "Netflix has won the US broadcast rights to the 2030 and 2034 men's World Cups, according to the Associated Press and other outlets citing people familiar with the deal. Reported prices range from at least $3.5 billion to about $4 billion, and Netflix beat bids from Fox and Amazon. Netflix shares rose on the news, while some elected officials and broadcasters criticized the sale.",
+      "why_it_matters": "World Cup matches have aired on free broadcast television in the US; under this deal, watching the 2030 and 2034 tournaments would require a Netflix subscription unless other arrangements are made.",
+      "background": "FIFA, soccer's world governing body, sells television rights to the World Cup country by country. In the US, Fox has held the English-language rights, including for the 2026 tournament played in North America this past summer. Netflix has been moving into live sports and already holds the US rights to the Women's World Cup in 2027 and 2031. The price reported for this deal is far more than broadcasters paid for earlier tournaments, and some analysts question whether Netflix can earn it back.",
+      "facts": [
+        { "text": "Netflix won the US broadcast rights to the 2030 and 2034 men's World Cups, the Associated Press reported, citing sources; Reuters attributed the news to media reports.", "refs": ["b75406e97f", "71efeb6a28"] },
+        { "text": "Netflix outbid Fox, the Financial Times and New York Times reported; CNBC said it also beat Amazon and a joint Fox-Univision bid.", "refs": ["d3f09ca93c", "2da031316c", "051586ca73"] },
+        { "text": "Netflix shares rallied on Friday after the reports, according to Bloomberg.", "refs": ["9f7e498288"] },
+        { "text": "Elected officials and broadcasters criticized the sale, with critics calling it a \"sucker punch to American sports fans,\" the New York Post reported.", "refs": ["02da5768fb"] },
+        { "text": "Some analysts questioned whether the deal will pay off for Netflix, MarketWatch reported.", "refs": ["379364a6ca"] },
+        { "text": "Netflix already holds the US rights to the Women's World Cup in 2027 and 2031.", "refs": ["biz-w7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How much Netflix is paying",
+          "positions": [
+            { "claim": "At least $3.5 billion, per the Financial Times; the New York Times also reported $3.5 billion.", "refs": ["d3f09ca93c", "2da031316c", "379364a6ca"] },
+            { "claim": "About $3.8 billion for both tournaments, per CNBC.", "refs": ["051586ca73"] },
+            { "claim": "A reported $4 billion, per Bloomberg.", "refs": ["9f7e498288"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "392c5312cb", "note": "Celebratory wording (\"Goal!\") that presents the deal as a win for Netflix." },
+        { "ref": "02da5768fb", "note": "Leads with the backlash from politicians and rival broadcasters rather than the deal itself." },
+        { "ref": "379364a6ca", "note": "Frames it as a financial question: a sign of Netflix's sports ambitions that analysts doubt will pay off." },
+        { "ref": "2da031316c", "note": "Places the deal in Netflix's wider expansion into live sports and notes it bested Fox Sports." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b75406e97f", "takeaway": "Headline only: AP sources say Netflix won the rights.", "read_full": false },
+        { "ref": "71efeb6a28", "takeaway": "Headline only: attributes the deal to media reports.", "read_full": false },
+        { "ref": "d3f09ca93c", "takeaway": "Headline and summary only (paywalled): deal worth at least $3.5bn; Netflix outbid Fox.", "read_full": false },
+        { "ref": "2da031316c", "takeaway": "Headline and summary only (paywalled): $3.5 billion deal as Netflix expands live sports.", "read_full": false },
+        { "ref": "051586ca73", "takeaway": "Headline and summary only: bid of about $3.8 billion; beat Amazon and Fox-Univision.", "read_full": false },
+        { "ref": "9f7e498288", "takeaway": "Headline only (paywalled video): Netflix shares rallied on a reported $4 billion deal.", "read_full": false },
+        { "ref": "02da5768fb", "takeaway": "Headline and summary only: officials and broadcasters criticize the sale.", "read_full": false },
+        { "ref": "379364a6ca", "takeaway": "Headline and summary only: analysts question the price.", "read_full": false },
+        { "ref": "392c5312cb", "takeaway": "Headline only: Netflix wins the rights.", "read_full": false },
+        { "ref": "biz-w7", "takeaway": "Search result only: earlier report on Netflix's Women's World Cup deal.", "read_full": false }
+      ],
+      "social": "Reaction reported so far comes from politicians and rival broadcasters, some of whom called the sale a \"sucker punch\" to fans, according to the New York Post."
+    }
+  ],
+  "web_refs": [
+    { "id": "biz-w1", "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/", "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut", "outlet": "OPB (Associated Press)" },
+    { "id": "biz-w2", "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html", "title": "December 2026 FOMC meeting", "outlet": "KPMG" },
+    { "id": "biz-w3", "url": "https://cbsnews.com/news/principal-financial-outage-401k-access-systems-offline", "title": "Principal Financial outage: 401(k) access and systems offline", "outlet": "CBS News" },
+    { "id": "biz-w4", "url": "https://kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe", "title": "Locked Out of Your Principal Financial 401(k) Account? Why Systems Are Still Down and How to Stay Safe", "outlet": "Kiplinger" },
+    { "id": "biz-w5", "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/", "title": "Nvidia says it will overhaul chip sales outside the U.S.", "outlet": "OPB (NPR)" },
+    { "id": "biz-w6", "url": "https://axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion", "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion", "outlet": "Axios" },
+    { "id": "biz-w7", "url": "https://www.foxsports.com/articles/nfl/netflix-signs-us-broadcast-deal-with-fifa-for-the-womens-world-cup-in-2027-and-2031", "title": "Netflix signs US broadcast deal with FIFA for the Women's World Cup in 2027 and 2031", "outlet": "Fox Sports" }
+  ]
+}
