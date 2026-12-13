@@ -1,0 +1,501 @@
+{
+  "stories": [
+    {
+      "id": "stocks-weekly-loss-fed-hike-ai",
+      "headline": "Stocks end a losing week after a Fed rate increase and a slide in AI shares",
+      "region": "Fed",
+      "importance": 5,
+      "summary": "U.S. stock indexes finished last week lower after the Federal Reserve raised interest rates by a quarter point on Wednesday and stocks dropped about 3% on Thursday. A partial recovery on Friday did not erase the losses. Weekend coverage focuses on investors moving out of artificial intelligence stocks and on Fed Chair Kevin Warsh's stance toward falling markets.",
+      "why_it_matters": "Higher Fed rates feed into what people pay on credit cards, car loans and mortgages, and a drop in large technology stocks lowers the value of many retirement accounts. The weekend analysis in the digest comes only from paywalled center and lean-left outlets; no right-leaning outlet in the bundle covered it.",
+      "background": "The Federal Reserve sets the short-term interest rate that influences borrowing costs across the economy; it raises the rate to slow inflation. Kevin Warsh became Fed chair in 2026, and the central bank held rates steady at his first meeting in June before raising them in December. For much of the past two years, stock gains were concentrated in companies tied to artificial intelligence, such as chipmakers and firms building data centers. Investors have recently questioned whether spending on AI will pay off, and those shares have fallen sharply in several episodes this year. Value stocks are shares of established companies that trade at low prices relative to their profits, as opposed to fast-growing technology firms.",
+      "facts": [
+        {
+          "text": "The Federal Reserve raised its benchmark rate by a quarter point on Dec. 9, to a range of 4.00% to 4.25%, in a unanimous vote, and its projections pointed to further increases in 2027.",
+          "refs": [
+            "business-w5",
+            "business-w6",
+            "business-w7"
+          ]
+        },
+        {
+          "text": "On Thursday, Dec. 10, the S&P 500 fell 2.9%, the Dow Jones Industrial Average fell 3.1% and the Nasdaq composite fell 3%, according to the Associated Press's daily market summary.",
+          "refs": [
+            "business-w2"
+          ]
+        },
+        {
+          "text": "On Friday, Dec. 11, the S&P 500 rose 0.3% to 7,066.17 and the Nasdaq rose 1.1% to 23,587.96, while the Dow fell 0.3% to 48,993.88, the AP reported.",
+          "refs": [
+            "business-w1"
+          ]
+        },
+        {
+          "text": "For the week, the Dow lost about 3.5%, the S&P 500 about 3.2% and the Nasdaq about 2.5%, according to closing reports.",
+          "refs": [
+            "business-w1",
+            "business-w4"
+          ]
+        },
+        {
+          "text": "One market report attributed the week's losses to a paused AI data center project, persistent inflation and the Fed's plans for more rate increases in 2027.",
+          "refs": [
+            "business-w3"
+          ]
+        },
+        {
+          "text": "The Wall Street Journal reported that value stocks are outperforming high-growth companies by the widest margin since 2000.",
+          "refs": [
+            "76a8b65b76"
+          ]
+        },
+        {
+          "text": "Bloomberg reported that a leveraged fund betting on South Korean chipmaker SK Hynix rose and then collapsed this year, and that the episode is now changing rules for such products.",
+          "refs": [
+            "96e7e10a42"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "400757c57c",
+          "note": "Presents the selloff as something the Fed chair is comfortable with, and argues the Fed has good reasons to stay calm."
+        },
+        {
+          "ref": "76a8b65b76",
+          "note": "Emphasizes the winners: older, cheaper companies gaining as the AI trade 'unravels'."
+        },
+        {
+          "ref": "96e7e10a42",
+          "note": "Focuses on the losses, using words like 'crash' and 'reckoning' for one leveraged AI bet."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "400757c57c",
+          "takeaway": "Headline and summary only (paywalled): a markets column saying the Fed can stay calm while tech stocks fall.",
+          "read_full": false
+        },
+        {
+          "ref": "76a8b65b76",
+          "takeaway": "Headline and summary only (paywalled): investors are shifting from AI-linked growth stocks to value stocks.",
+          "read_full": false
+        },
+        {
+          "ref": "96e7e10a42",
+          "takeaway": "Headline and summary only (paywalled): the rise and collapse of a leveraged SK Hynix product as a cautionary tale.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w1",
+          "takeaway": "AP's index-by-index closing figures for Friday, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w2",
+          "takeaway": "AP's closing figures for Thursday's drop, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w3",
+          "takeaway": "Market wrap listing the reasons given for the weekly loss, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w4",
+          "takeaway": "Closing report with weekly percentage changes for each index, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w5",
+          "takeaway": "Trade publication's report of the quarter-point increase, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w6",
+          "takeaway": "Investment firm's note on the unanimous vote and the increases signaled for 2027, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w7",
+          "takeaway": "Headline says the Fed raised rates and predicted more increases despite pressure from President Trump to lower them.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pjm-grid-prices-data-centers",
+      "headline": "Largest U.S. power grid faces rising prices as data center demand outpaces new supply",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "The New York Times reported that PJM Interconnection, the country's largest power network, is strained by demand from data centers and is not adding new power sources fast enough, pushing prices up. The grid's independent market monitor has warned that an auction scheduled for December could add billions of dollars more in costs for customers.",
+      "why_it_matters": "PJM supplies electricity to tens of millions of people in the Mid-Atlantic and Midwest, and the prices set in its auctions are passed on in household electric bills. Only one outlet in the digest, a lean-left one, covered this today.",
+      "background": "PJM Interconnection runs the power grid and wholesale electricity market for all or part of 13 states and Washington, D.C. Each year it holds a capacity auction, in which power plant owners are paid to promise they will be available to supply electricity several years ahead; the cost is passed on to customers. Prices in those auctions have risen to record levels as large data centers, many built for artificial intelligence, add demand faster than new plants connect to the grid. An independent market monitor reviews the auctions and reports on what is driving costs.",
+      "facts": [
+        {
+          "text": "The New York Times reported that PJM is stressed by data center demand and is failing to add new power sources, and that prices are surging as a result.",
+          "refs": [
+            "4de51fe175"
+          ]
+        },
+        {
+          "text": "PJM's capacity auction in July cleared at the maximum allowed price, and the region fell short of its reliability target.",
+          "refs": [
+            "business-w10",
+            "business-w11"
+          ]
+        },
+        {
+          "text": "PJM's market monitor said customer costs could rise by up to $10 billion after the capacity auction scheduled for December, S&P Global reported.",
+          "refs": [
+            "business-w8"
+          ]
+        },
+        {
+          "text": "The market monitor warned of higher prices after reforms to PJM's market were delayed, the Pennsylvania Capital-Star reported.",
+          "refs": [
+            "business-w9"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "4de51fe175",
+          "note": "Casts the grid operator as an institution that fell behind, with the headline's wordplay on 'current' putting responsibility on PJM as well as on data centers."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "4de51fe175",
+          "takeaway": "Headline and summary only (paywalled): a feature on how PJM went from a leading grid to one with surging prices.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w8",
+          "takeaway": "Energy trade report on the market monitor's cost estimate for the December auction, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w9",
+          "takeaway": "State news site's report on the watchdog's warning about delayed reforms, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w10",
+          "takeaway": "Trade report on July's auction hitting the price cap, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w11",
+          "takeaway": "PJM's own announcement of the July auction results, seen through search results.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "biscuit-recall-listeria",
+      "headline": "About 1.87 million cases of restaurant biscuits recalled over possible listeria",
+      "region": "Recall",
+      "importance": 3,
+      "summary": "Frozen biscuits supplied to Waffle House, Wendy's and other restaurant chains have been recalled because they may be contaminated with listeria, Fox Business and local stations reported. The Food and Drug Administration has given the recall its most serious classification. Local reports said no illnesses had been linked to it.",
+      "why_it_matters": "Listeria infection can be serious or fatal, particularly for pregnant women, newborns, older adults and people with weak immune systems. The digest's only coverage is from one lean-right outlet; local TV stations found through search reported the same recall.",
+      "background": "Listeria monocytogenes is a bacterium that can contaminate food and cause an illness called listeriosis. Food makers usually recall products themselves, and the FDA then assigns a class to the recall; Class I is used when there is a reasonable chance the product could cause serious health problems or death. The biscuits in this recall are tied to Pioneer Frozen Foods and were made at a C.H. Guenther & Son plant in Dallas, according to local reports. They were sold to restaurants and food distributors, not directly in grocery stores.",
+      "facts": [
+        {
+          "text": "More than 1.8 million cases of biscuits supplied to Waffle House and Wendy's were recalled over listeria contamination concerns, Fox Business reported.",
+          "refs": [
+            "5e1f64ea72",
+            "03e94b2ae5"
+          ]
+        },
+        {
+          "text": "The FDA notice lists 1,865,127 cases and gives the reason as possible contamination with Listeria monocytogenes, according to local TV reports.",
+          "refs": [
+            "business-w12",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "The FDA classified the recall as Class I, its highest risk category.",
+          "refs": [
+            "business-w12",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "The biscuits were distributed in Florida, Georgia and Tennessee, and the recall also covers biscuits made for Dairy Queen and Tim Hortons and for distributors including Sysco and US Foods, local stations reported.",
+          "refs": [
+            "business-w12",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "The recall began Nov. 3 and was updated Dec. 3, and no illness had been reported in connection with it, according to local reports.",
+          "refs": [
+            "business-w12"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "5e1f64ea72",
+          "note": "Leads with the specific size of the recall and says 'listeria contamination' without qualification."
+        },
+        {
+          "ref": "03e94b2ae5",
+          "note": "The same outlet's second headline rounds to 'millions' and describes a listeria 'risk'."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "5e1f64ea72",
+          "takeaway": "Headline only in the digest: gives the size of the recall and the two best-known chains.",
+          "read_full": false
+        },
+        {
+          "ref": "03e94b2ae5",
+          "takeaway": "Headline only in the digest: a second item on the same recall.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w12",
+          "takeaway": "Local TV report with the case count, FDA classification, dates and affected brands, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w13",
+          "takeaway": "Nashville station's report focused on Tennessee locations, seen through search results.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "holiday-fraud-ai-visa",
+      "headline": "Visa reports more blocked fraud over Black Friday as scammers use AI tools",
+      "region": "Consumer",
+      "importance": 2,
+      "summary": "The New York Times reported that Visa blocked 15 percent more fraud attempts on Black Friday than a year earlier, as criminals use artificial intelligence tools in holiday shopping scams. Visa's own Dec. 2 release said the dollar value of suspected fraud it blocked in the U.S. over the Black Friday and Cyber Monday period was 60% higher than in 2025.",
+      "why_it_matters": "Holiday shoppers are more likely to meet fake stores, messages and offers that are harder to tell from real ones. Only one outlet in the digest, a lean-left one, covered this today, and the figures come from Visa itself.",
+      "background": "Visa runs one of the world's largest card payment networks and screens transactions for signs of fraud. Each year it publishes figures on suspected fraud blocked during the Thanksgiving shopping weekend, when online purchases peak. Security companies and payment networks have said for the past two years that generative AI lets scammers produce convincing fake websites, emails and voices quickly and in large numbers. The figures are company-reported and have not been independently checked.",
+      "facts": [
+        {
+          "text": "Visa blocked 15 percent more fraud attempts on Black Friday, the New York Times reported.",
+          "refs": [
+            "342bedf269"
+          ]
+        },
+        {
+          "text": "Visa said it blocked 60% more suspected fraud, measured in dollars, in the U.S. during the Black Friday and Cyber Monday period than in 2025.",
+          "refs": [
+            "business-w14"
+          ]
+        },
+        {
+          "text": "Digiday reported that the dollar value of scams Visa blocked on Black Friday rose 75% from a year earlier, while the number of scams blocked rose 15%.",
+          "refs": [
+            "business-w15"
+          ]
+        },
+        {
+          "text": "Visa said AI is not necessarily creating new kinds of fraud but is making familiar scams faster, larger in scale and harder to spot.",
+          "refs": [
+            "business-w14"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "342bedf269",
+          "note": "Leads with the scammers and their 'big paydays'; Visa's own release leads with its defenses protecting shoppers."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "342bedf269",
+          "takeaway": "Headline and summary only (paywalled): AI tools are making holiday shopping fraud more effective.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w14",
+          "takeaway": "Visa's release with its blocked-fraud figures and its account of how AI is used, seen through search results.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w15",
+          "takeaway": "Trade publication's piece on AI-driven scam marketing, with the 75% and 15% figures, seen through search results.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pepsico-ceo-succession",
+      "headline": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+      "region": "Companies",
+      "importance": 2,
+      "summary": "PepsiCo's board will consider candidates to succeed Chief Executive Ramon Laguarta, Reuters reported, citing the Wall Street Journal. The digest carries only the Reuters headline, and searches found no company statement or further detail on timing or candidates.",
+      "why_it_matters": "PepsiCo is one of the largest food and drink companies and is widely held in index funds and retirement accounts, so a change at the top can affect its strategy, prices and jobs. The report rests on a single outlet's account of another outlet's reporting.",
+      "background": "PepsiCo makes Pepsi, Gatorade, Lay's, Doritos and Quaker products. Ramon Laguarta has been chief executive since October 2018, when he succeeded Indra Nooyi, and he also chairs the board. In September 2025 the activist investor Elliott Management disclosed a stake of about $4 billion and said the company was underperforming, particularly against Coca-Cola. PepsiCo reached an agreement with Elliott in December 2025 that included cost cuts and adding new directors, without giving Elliott a board seat.",
+      "facts": [
+        {
+          "text": "PepsiCo's board is to consider candidates to replace CEO Ramon Laguarta, Reuters reported, citing the Wall Street Journal.",
+          "refs": [
+            "f2a02c8909"
+          ]
+        },
+        {
+          "text": "Laguarta became chief executive on Oct. 3, 2018, according to PepsiCo's announcement at the time.",
+          "refs": [
+            "business-w16"
+          ]
+        },
+        {
+          "text": "Elliott Management took a stake of about $4 billion in PepsiCo in 2025, and the company later agreed to a new financial plan and to add directors.",
+          "refs": [
+            "business-w17"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "f2a02c8909",
+          "note": "Attributes the news to the Wall Street Journal in the headline and uses the word 'replace', without saying whether Laguarta is leaving by choice."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "f2a02c8909",
+          "takeaway": "Headline only in the digest: a short wire item relaying the Wall Street Journal's report.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w16",
+          "takeaway": "PepsiCo's 2018 release on Laguarta's election as CEO, used for background.",
+          "read_full": false
+        },
+        {
+          "ref": "business-w17",
+          "takeaway": "Trade report on PepsiCo's 2025 agreement with Elliott, used for background.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "business-w1",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+      "title": "How major US stock indexes fared Friday 12/11/2026",
+      "outlet": "Associated Press (via La Nacion)"
+    },
+    {
+      "id": "business-w2",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/",
+      "title": "How major US stock indexes fared Thursday 12/10/2026",
+      "outlet": "Associated Press (via La Nacion)"
+    },
+    {
+      "id": "business-w3",
+      "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong",
+      "title": "Tech helps S&P 500, Nasdaq finish the week strong",
+      "outlet": "Finviz"
+    },
+    {
+      "id": "business-w4",
+      "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/",
+      "title": "Stock market closing report, December 11, 2026",
+      "outlet": "STL.News"
+    },
+    {
+      "id": "business-w5",
+      "url": "https://www.centralbanking.com/node/7978186",
+      "title": "Fed delivers 25bp hike at final meeting of 2026",
+      "outlet": "Central Banking"
+    },
+    {
+      "id": "business-w6",
+      "url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/",
+      "title": "FOMC update: unanimous raise, two hikes signaled for 2027",
+      "outlet": "Greenleaf Trust"
+    },
+    {
+      "id": "business-w7",
+      "url": "https://fox11online.com/news/nation-world/gallery/fed-raises-rates-predicts-additional-increases-despite-pressure-to-lower-rates-by-trump-intrerest-kevin-warsh-federal-reserve-economy-borrowing-tariffs-central-bank",
+      "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump",
+      "outlet": "WLUK Fox 11"
+    },
+    {
+      "id": "business-w8",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/111226-pjm-customer-costs-could-increase-by-10-billion-after-dec-capacity-auction",
+      "title": "PJM customer costs could increase by $10 billion after Dec capacity auction",
+      "outlet": "S&P Global"
+    },
+    {
+      "id": "business-w9",
+      "url": "https://penncapital-star.com/energy-environment/electricity-grid-watchdog-warns-of-higher-prices-after-delayed-pjm-market-reforms/",
+      "title": "Electricity grid watchdog warns of higher prices after delayed PJM market reforms",
+      "outlet": "Pennsylvania Capital-Star"
+    },
+    {
+      "id": "business-w10",
+      "url": "https://www.power-eng.com/business/pjm-capacity-auction-hits-price-cap-again-as-region-falls-short-of-reliability-target/",
+      "title": "PJM capacity auction hits price cap again as region falls short of reliability target",
+      "outlet": "Power Engineering"
+    },
+    {
+      "id": "business-w11",
+      "url": "https://insidelines.pjm.com/pjm-auction-procures-134479-mw-of-generation-resources/",
+      "title": "PJM Auction Procures 134,479 MW of Generation Resources",
+      "outlet": "PJM Inside Lines"
+    },
+    {
+      "id": "business-w12",
+      "url": "https://www.atlantanewsfirst.com/2026/12/11/millions-biscuits-sold-waffle-house-wendys-recalled-over-potentially-deadly-contamination/",
+      "title": "Millions of biscuits sold at Waffle House, Wendy's recalled over a potentially deadly contamination",
+      "outlet": "Atlanta News First"
+    },
+    {
+      "id": "business-w13",
+      "url": "https://www.wsmv.com/2026/12/11/biscuits-sold-wendys-waffle-house-locations-tennessee-see-highest-fda-recall-could-cause-listeria/",
+      "title": "Biscuits sold at Wendy's, Waffle House locations in Tennessee see highest FDA recall, could cause listeria",
+      "outlet": "WSMV"
+    },
+    {
+      "id": "business-w14",
+      "url": "https://investor.visa.com/news/news-details/2026/Visas-AI-Powered-Fraud-Defenses-Help-Protect-Holiday-Shoppers-as-Fraud-Attempts-Surge-During-Black-Friday-and-Cyber-Monday/default.aspx",
+      "title": "Visa's AI-Powered Fraud Defenses Help Protect Holiday Shoppers as Fraud Attempts Surge During Black Friday and Cyber Monday",
+      "outlet": "Visa"
+    },
+    {
+      "id": "business-w15",
+      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
+      "title": "The rise of AI scam marketing",
+      "outlet": "Digiday"
+    },
+    {
+      "id": "business-w16",
+      "url": "https://www.pepsico.com/en/newsroom/press-releases/2018/ramon-laguarta-elected-chief-executive-officer-of-pepsico",
+      "title": "Ramon Laguarta Elected Chief Executive Officer of PepsiCo",
+      "outlet": "PepsiCo"
+    },
+    {
+      "id": "business-w17",
+      "url": "https://www.foodprocessing.com/business-of-food-beverage/news/55337086/pepsico-gives-in-to-elliott-management-with-a-new-financial-plan",
+      "title": "PepsiCo Gives in to Elliott Management With a New Financial Plan",
+      "outlet": "Food Processing"
+    }
+  ]
+}

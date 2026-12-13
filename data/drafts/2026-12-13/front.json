@@ -1,0 +1,32 @@
+{
+  "overview": "President Trump signed a short-term spending bill Saturday that avoids a government shutdown and funds most agencies through March 19, when Democrats will control both chambers of Congress. Republicans won both Louisiana runoffs, the last House races of the midterms. Thousands of people rallied in dozens of U.S. cities for Jie Cai \"Jacky\" Liang, the chef killed in a Brooklyn subway station, and a Milwaukee mosque reopened a day after a deadly shooting there. Abroad, Serbia began three days of mourning after an explosives factory blast near Belgrade that the Associated Press says killed at least 13, Belgium's prime minister resigned over a budget deadlock, and leaders are arriving in Miami for a G20 summit that starts Monday.",
+  "markets": {
+    "summary": "U.S. markets were closed for the weekend. On Friday the S&P 500 rose 0.3% and the tech-heavy Nasdaq gained 1.1%, while the Dow slipped 0.3%, a partial rebound from Thursday's sell-off. All three still lost ground on the week, with the S&P 500 down about 3.2%, according to the Associated Press's closing tally. The backdrop is the Federal Reserve's quarter-point rate increase last Wednesday and a pullback in companies tied to artificial intelligence; the Wall Street Journal reports that cheaper, slower-growing \"value\" stocks are beating high-growth ones by the widest margin since 2000. Japan's Nikkei fell 3.8% on Friday, and bitcoin is down about a third in a month.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Rose 1.1% Friday as technology shares bounced after Thursday's drop, but it is still down more than 7% over the past month as investors pull back from AI-related stocks." },
+      { "symbol": "NIKKEI225", "why": "Fell 3.8% on Friday, the largest one-day move in the table; it came after Thursday's sell-off on Wall Street, though the digest does not give a specific cause." },
+      { "symbol": "DFF", "why": "The rate banks charge each other overnight stepped up a quarter point to 4.14% after the Fed's increase last week, which feeds into what people pay on credit cards and other loans." },
+      { "symbol": "CBBTCUSD", "why": "Little changed on the day near $47,700 but down about 33% in a month; the Wall Street Journal ties recent pressure on bitcoin to fears about artificial intelligence." }
+    ],
+    "concept": {
+      "term": "Triple witching",
+      "explanation": "Four times a year, on the third Friday of March, June, September and December, three kinds of contracts expire on the same day: stock options, stock index options and stock index futures. These are bets or hedges tied to share prices, and when they run out traders must close them or roll them into new ones, so trading volume jumps and prices can swing more than usual, especially near the close. It rarely changes a stock's long-term direction. For someone with a retirement account, the practical point is that a jumpy Friday this week (Dec. 18) may say more about the calendar than about the economy."
+    },
+    "watch": [
+      "Mon Dec 14 - Tue Dec 15: G20 leaders' summit in Miami, hosted by President Trump",
+      "Tue Dec 15: Trump and China's Xi Jinping are set to meet over dinner after the summit",
+      "Tue Dec 15: November producer price index, a measure of wholesale inflation (date tentative)",
+      "Wed Dec 16: November retail sales, a read on holiday-season spending",
+      "Fri Dec 18: University of Michigan consumer sentiment (final) and triple witching"
+    ]
+  },
+  "trending": [
+    { "title": "Explosion at Serbian explosives factory", "context": "A blast at an explosives plant near Belgrade killed at least 13 people and injured more than 1,700, and Serbia began three days of mourning.", "signal": "wikipedia_news" },
+    { "title": "Killing of Jacky Jie Cai Liang", "context": "People are reading about the chef beaten to death at a Brooklyn subway station as rallies in his name were held across the U.S. on Saturday.", "signal": "wikipedia" },
+    { "title": "Mosque shooting", "context": "Posts followed Friday's deadly shooting outside a Milwaukee mosque, where a volunteer security guard was killed.", "signal": "bluesky" },
+    { "title": "World Chess Championship", "context": "Javokhir Sindarov defeated Gukesh Dommaraju to win the world title.", "signal": "wikipedia_news" },
+    { "title": "TIME names Dario Amodei Person of the Year", "context": "Bluesky users were discussing the magazine's annual pick, the chief executive of AI company Anthropic.", "signal": "bluesky" },
+    { "title": "Gadi Eisenkot", "context": "Israel's new prime minister, who replaced Benjamin Netanyahu last week, drew more than 110,000 page views as rival rallies for and against his government were held in Tel Aviv.", "signal": "wikipedia" },
+    { "title": "Grand Theft Auto VI at the Game Awards", "context": "The game won eight awards, including Game of the Year.", "signal": "wikipedia_news" }
+  ]
+}

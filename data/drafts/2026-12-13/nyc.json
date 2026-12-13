@@ -1,0 +1,187 @@
+{
+  "stories": [
+    {
+      "id": "mamdani-menin-nypd-headcount-liang",
+      "headline": "Mamdani turns down Council speaker's call for 580 more police officers as vigils mark subway killing",
+      "region": "City Hall",
+      "importance": 5,
+      "summary": "Mayor Zohran Mamdani said Friday that he does not think the 580 additional police officers sought by City Council Speaker Julie Menin are needed, according to City & State and the New York Post. Menin renewed the request after the death of Jie Cai \"Jacky\" Liang, a Brooklyn chef who was beaten on a subway platform in November. On Saturday, New Yorkers held a candlelight vigil for Liang, one of several around the country, and a court hearing in the case is reported to be scheduled for Dec. 14.",
+      "why_it_matters": "The disagreement decides how many officers the city pays for in next year's budget and how many patrol the subway, which millions of New Yorkers ride every day. In today's ingested coverage, the police staffing dispute itself is reported only by the right-leaning New York Post; City & State, found through web search, also reported it.",
+      "background": "Jie Cai \"Jacky\" Liang, 42, a chef at a Cantonese restaurant in Brooklyn, was attacked in the subway on Nov. 25 and died of head injuries on Dec. 4; the medical examiner ruled the death a homicide. Police charged two minors, aged 17 and 12, and the Brooklyn district attorney has said there is not yet enough evidence to say whether bias played a role. A march across the Brooklyn Bridge on Dec. 5 drew thousands of people, some of whom chanted about the mayor's absence; Mamdani had met the family privately the evening before. Separately, Mamdani proposed in May to add 580 officers to the NYPD, but the budget adopted in June left the increase out, a decision Menin said she disagreed with. The department's authorized size is 35,000 officers.",
+      "facts": [
+        { "text": "Mamdani said Friday that he does not consider Menin's call for 580 more NYPD officers necessary, and that a department at its authorized headcount of 35,000 can meet the city's needs, City & State reported.", "refs": ["nyc-w1", "0b1c5ab9d9"] },
+        { "text": "Menin wants the 580 additional officers funded in next year's budget.", "refs": ["nyc-w1", "0b1c5ab9d9"] },
+        { "text": "After Liang's death, the NYPD assigned 100 additional officers to daily transit deployments, according to City & State.", "refs": ["nyc-w1"] },
+        { "text": "The New York Post reported that the city expects $7.5 billion more in future tax revenue than it had forecast.", "refs": ["0b1c5ab9d9"] },
+        { "text": "New Yorkers gathered Saturday with candles and song for a vigil for Liang, one of several held across the country to remember him and to oppose anti-Asian hate, The New York Times reported.", "refs": ["05c99a1d47"] },
+        { "text": "Liang, 42, was attacked on Nov. 25 and died on Dec. 4; the medical examiner ruled his death a homicide caused by complications of blunt force injuries to the head.", "refs": ["nyc-w2", "nyc-w3"] },
+        { "text": "Police said they charged a 17-year-old and a 12-year-old with attempted murder and assault; the next court hearing is reported to be set for Dec. 14 in Brooklyn Supreme Court.", "refs": ["nyc-w4"] },
+        { "text": "The city budget adopted in June did not include a 580-officer increase that Mamdani had proposed in May.", "refs": ["nyc-w5", "nyc-w1"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the NYPD needs more officers",
+          "positions": [
+            { "claim": "Speaker Julie Menin says the city should fund 580 more officers in next year's budget.", "refs": ["0b1c5ab9d9", "nyc-w1"] },
+            { "claim": "Mayor Mamdani says the currently authorized 35,000 officers are enough to meet New Yorkers' needs.", "refs": ["nyc-w1"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "0b1c5ab9d9", "note": "Words the mayor's position as a rejection of a 'plea' and ties it directly to Liang's killing; the summary adds that subway crime is 'surging' and stresses the revenue the city expects." },
+        { "ref": "05c99a1d47", "note": "Centers on mourners and the campaign against anti-Asian hate, using Liang's full Chinese name; the summary leaves out the police staffing dispute." },
+        { "ref": "e66e69492f", "note": "An opinion piece written from the MTA's side, presenting the agency as already acting on rider safety after the killing." },
+        { "ref": "7b938dd5a2", "note": "An opinion headline that casts anti-Asian hate as a political problem for the mayor personally." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0b1c5ab9d9", "takeaway": "Headline and summary only: reports the mayor declining Menin's request and highlights expected tax revenue.", "read_full": false },
+        { "ref": "05c99a1d47", "takeaway": "Headline and summary only (paywalled): covers Saturday's vigil and similar gatherings nationwide.", "read_full": false },
+        { "ref": "e66e69492f", "takeaway": "Opinion piece from the MTA on transit safety measures; used for framing only, not for facts.", "read_full": false },
+        { "ref": "7b938dd5a2", "takeaway": "Opinion headline only; used for framing only, not for facts.", "read_full": false },
+        { "ref": "nyc-w1", "takeaway": "Search summary only: policy-focused account of the mayor's remarks and the history of the 580-officer proposal.", "read_full": false },
+        { "ref": "nyc-w2", "takeaway": "Search summary only: wire-style account of the Dec. 5 march and the facts of the case.", "read_full": false },
+        { "ref": "nyc-w3", "takeaway": "Search summary only: carries the same wire account of the march and the medical examiner's ruling.", "read_full": false },
+        { "ref": "nyc-w4", "takeaway": "Search summary only: reports the charges, the crowd estimate, the chants about the mayor and the next court date.", "read_full": false },
+        { "ref": "nyc-w5", "takeaway": "Search summary only: July report on reactions to the budget leaving out the officer increase.", "read_full": false }
+      ],
+      "social": "At the Dec. 5 march some participants chanted \"Where is Mamdani?\", according to reports of the event; the mayor later defended his response at a closed-door meeting, saying he had condemned the attack and wanted to meet the family first."
+    },
+    {
+      "id": "twu-local-100-president-ouster",
+      "headline": "Head of city transit workers' union pushed out after internal dispute",
+      "region": "Transit",
+      "importance": 3,
+      "summary": "The head of TWU Local 100, the union that represents New York City subway and bus workers, has been pushed out of his post after what the New York Daily News describes as bitter accusations and angry exchanges. A separate report by the World Socialist Web Site said the union's executive board suspended Local 100 President John Chiarello on Wednesday, citing a union statement that alleged \"gross misconduct.\" The accounts available do not make clear whether the action is a suspension or a permanent removal, or who now leads the local.",
+      "why_it_matters": "Local 100 negotiates pay and working conditions for the people who run the subways and buses, so a leadership fight can affect contract talks with the MTA and, in turn, service and fares. Only the left-leaning Daily News covered this in today's ingested articles.",
+      "background": "TWU Local 100 is the largest local of the Transport Workers Union and represents most of the MTA's subway and bus workforce. John Chiarello took over the local in early 2025, first as acting president, after his predecessor Richard Davis resigned amid sexual misconduct allegations. John Samuelsen, a former Local 100 president, leads the parent international union. The World Socialist Web Site, a socialist outlet that is critical of the union's leadership, reported that Samuelsen accused Chiarello of negotiating a contract without telling his own committees.",
+      "facts": [
+        { "text": "The New York Daily News reported that the chief of the city's transit workers' union was ousted following bitter accusations and angry exchanges.", "refs": ["e571a828e9"] },
+        { "text": "The World Socialist Web Site reported that the union's executive board suspended Local 100 President John Chiarello on Wednesday for \"gross misconduct,\" citing a union statement.", "refs": ["nyc-w6"] },
+        { "text": "According to the same report, TWU International President John Samuelsen accused Chiarello of negotiating a contract without informing his executive committee or negotiating committee.", "refs": ["nyc-w6"] },
+        { "text": "Chiarello became acting president in January 2025 after Richard Davis resigned amid sexual misconduct allegations.", "refs": ["nyc-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e571a828e9", "note": "Calls the action an 'ouster' and leads with the personal conflict that preceded it, not the formal charge." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e571a828e9", "takeaway": "Headline only: reports the ouster and the infighting that led to it.", "read_full": false },
+        { "ref": "nyc-w6", "takeaway": "Search summary only: a socialist outlet critical of the union describes a suspension and the stated reason.", "read_full": false },
+        { "ref": "nyc-w7", "takeaway": "Search summary only: 2025 report on Davis's resignation, used for background.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pied-a-terre-tax-billionaires-row",
+      "headline": "Post analysis puts pied-a-terre tax bill for Billionaires' Row condos at $58 million",
+      "region": "Manhattan",
+      "importance": 3,
+      "summary": "The New York Post reported that condo owners along Manhattan's \"Billionaires' Row\" face about $58 million in charges under the new pied-a-terre tax, with more than half of the owners in many towers subject to it because the units are not their primary homes. The surcharge was enacted in this year's state budget and took effect July 1.",
+      "why_it_matters": "The tax is meant to raise roughly $500 million a year for the city from high-value second homes, money that helps pay for city services. Only the right-leaning New York Post covered this in today's ingested articles, and its figures are its own analysis.",
+      "background": "A pied-a-terre tax is a yearly surcharge on expensive homes whose owners live mainly somewhere else. Mayor Zohran Mamdani pushed for one, and Gov. Kathy Hochul and the state Legislature enacted it in the state budget in late May 2026. It applies to co-ops, condos and one-to-three family homes above a value threshold, took effect July 1, 2026, and expires June 30, 2031, unless renewed. Gov. Hochul's office projected about $500 million a year; City Comptroller Mark Levine's office first warned the tax could fall short and later said it expected the target to be met. Some wealthy owners, including hedge fund founder Ken Griffin, have publicly criticized the tax.",
+      "facts": [
+        { "text": "The New York Post reported that condo owners along Billionaires' Row will owe about $58 million under the pied-a-terre tax.", "refs": ["8fbcdb7fdc"] },
+        { "text": "According to the Post, more than half the owners in many of the towers will pay the surcharge because they are not full-time New York residents.", "refs": ["8fbcdb7fdc"] },
+        { "text": "The tax applies to co-ops, condos and one-to-three family homes above a value threshold that are not the primary residence of the owner or certain family members; it took effect July 1, 2026, and expires June 30, 2031, unless renewed.", "refs": ["nyc-w8", "nyc-w9"] },
+        { "text": "Gov. Hochul's office projected about $500 million a year from the tax; the city comptroller's office published its own estimates and noted uncertainty about how many properties are covered.", "refs": ["nyc-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8fbcdb7fdc", "note": "The headline says owners were 'slammed' and calls the measure 'Mamdani's' tax, while the summary describes it as the state's; the wording emphasizes the cost to owners over the revenue to the city." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8fbcdb7fdc", "takeaway": "Headline and summary only: its own tally of the tax's cost to Billionaires' Row owners.", "read_full": false },
+        { "ref": "nyc-w8", "takeaway": "Search summary only: law firm explainer on who the tax covers and when it applies.", "read_full": false },
+        { "ref": "nyc-w9", "takeaway": "Search summary only: law firm summary of the enacted tax.", "read_full": false },
+        { "ref": "nyc-w10", "takeaway": "Search summary only: the comptroller's revenue estimates and their uncertainties.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "loaded-gun-queens-e-train",
+      "headline": "MTA cleaner finds loaded handgun left on a Queens E train",
+      "region": "Queens",
+      "importance": 3,
+      "summary": "An MTA cleaner found a loaded 9mm handgun inside a gun maker's box left on an E train in Queens on Saturday morning, the New York Post reported. Police cleared the subway car and are looking for whoever left the weapon, according to the Post; the New York Daily News also reported that an MTA worker found a gun and ammunition in a Queens subway car.",
+      "why_it_matters": "No one was reported hurt, but a loaded gun left in a subway car could have been picked up by any rider. It comes as subway safety is already a leading issue at City Hall.",
+      "background": "The E line runs between Jamaica in Queens and the World Trade Center in Manhattan. MTA cleaners go through subway cars at terminals and in yards, and the NYPD's Transit Bureau polices the system. Subway safety has drawn heavy attention in recent weeks after the death of Jie Cai \"Jacky\" Liang, who was beaten in the subway in Brooklyn in November. The NYPD added officers to transit patrols after that attack.",
+      "facts": [
+        { "text": "An MTA worker found a gun and ammunition inside a subway car in Queens.", "refs": ["1a02a56c44", "971526f780"] },
+        { "text": "The New York Post reported the weapon was a loaded 9mm handgun inside a Smith & Wesson box, found by a cleaner on an E train Saturday morning.", "refs": ["1a02a56c44"] },
+        { "text": "Police evacuated the subway car and began searching for the person who left the gun, according to the Post.", "refs": ["1a02a56c44"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "1a02a56c44", "note": "Stresses that the gun was loaded and abandoned and that police are hunting for its owner." },
+        { "ref": "971526f780", "note": "A plainer headline that centers on the MTA worker's discovery of a gun and ammunition." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "1a02a56c44", "takeaway": "Headline and summary only: details of the weapon, the train line and the police response.", "read_full": false },
+        { "ref": "971526f780", "takeaway": "Headline only: confirms an MTA worker found a gun and ammunition in a Queens subway car.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "brooklyn-tech-intruder",
+      "headline": "Police say a man entered Brooklyn Tech and forcibly touched two students",
+      "region": "Brooklyn",
+      "importance": 2,
+      "summary": "A man got into Brooklyn Technical High School on Friday morning and forcibly touched two students, according to police and officials cited by Gothamist. The summary available does not say whether anyone has been arrested.",
+      "why_it_matters": "Parents count on school buildings being closed to outsiders, and the report raises questions about how someone got into one of the city's largest high schools. Only Gothamist covered this in today's ingested articles.",
+      "background": "Brooklyn Technical High School, in Fort Greene, is one of New York City's specialized public high schools, which admit students by exam. It is among the largest high schools in the country, with several thousand students. City school buildings are staffed by school safety agents, who work for the NYPD, and visitors are supposed to sign in at the entrance.",
+      "facts": [
+        { "text": "Police said a man entered Brooklyn Technical High School and forcibly touched two students.", "refs": ["4ab99e26d0"] },
+        { "text": "The incident happened Friday morning, according to police and officials.", "refs": ["4ab99e26d0"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "4ab99e26d0", "note": "A plain headline that attributes the account to police and names the school." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4ab99e26d0", "takeaway": "Headline and summary only: short police-sourced report on the incident.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "schumer-gillibrand-family-tech-ties",
+      "headline": "New York's two senators face questions over children's jobs in tech and AI",
+      "region": "",
+      "importance": 2,
+      "summary": "The New York Times reported that Sens. Chuck Schumer and Kirsten Gillibrand, both Democrats, have been criticized by some members of their own party after their children took jobs in industries that have business before the government, including technology and artificial intelligence.",
+      "why_it_matters": "Both senators vote on rules for technology and AI companies, so family ties to those industries raise conflict-of-interest questions for the people who represent New Yorkers in Washington. Only The New York Times covered this in today's ingested articles.",
+      "background": "Schumer leads the Democrats in the Senate and has been closely involved in the chamber's work on artificial intelligence policy, including a series of forums with industry leaders that began in 2023. Gillibrand is the state's junior senator. Questions about family ties are not new: in 2023, Fox News reported that Republican groups said Schumer should step back from AI talks because two of his daughters had worked at Meta and Amazon.",
+      "facts": [
+        { "text": "The New York Times reported that Schumer and Gillibrand have faced criticism from some in their own party after their children took jobs in industries with business before the government.", "refs": ["cadac80dbc"] },
+        { "text": "In 2023, Fox News reported that Republican groups called on Schumer to step back from AI regulation talks, pointing to daughters who had worked at Meta and Amazon.", "refs": ["nyc-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "cadac80dbc", "note": "Uses the word 'scrutiny' and stresses that the criticism comes from within the senators' own party." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "cadac80dbc", "takeaway": "Headline and summary only (paywalled): the paper's own reporting on the senators' family ties.", "read_full": false },
+        { "ref": "nyc-w11", "takeaway": "Search summary only: 2023 report on Republican criticism of Schumer's family ties to large tech firms.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://www.cityandstateny.com/policy/2026/12/mamdani-doesnt-want-raise-nypd-headcount/417746/", "title": "Mamdani doesn't want to raise NYPD headcount", "outlet": "City & State New York" },
+    { "id": "nyc-w2", "url": "https://aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack", "title": "New Yorkers march to honour Chinese chef killed in subway attack", "outlet": "Al Jazeera" },
+    { "id": "nyc-w3", "url": "https://www.wbtv.com/2026/12/07/new-yorkers-march-across-brooklyn-bridge-honor-chinese-chef-killed-subway/", "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway", "outlet": "WBTV" },
+    { "id": "nyc-w4", "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp", "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death", "outlet": "Fox News" },
+    { "id": "nyc-w5", "url": "https://ny1.com/nyc/all-boroughs/politics/2026/07/01/mayor-s-reversal-on-nypd-headcount-sparks-strong-responses", "title": "Mayor's reversal on NYPD headcount sparks strong responses", "outlet": "NY1" },
+    { "id": "nyc-w6", "url": "https://www.wsws.org/en/articles/2026/12/10/fprl-d10.html", "title": "Report on the suspension of TWU Local 100 President John Chiarello", "outlet": "World Socialist Web Site" },
+    { "id": "nyc-w7", "url": "https://www.cbsnews.com/newyork/news/twu-local-100-president-richard-davis-resigns", "title": "TWU Local 100 president steps down amid sexual misconduct claims, union says", "outlet": "CBS New York" },
+    { "id": "nyc-w8", "url": "https://www.steptoe.com/en/news-publications/new-york-citys-new-pied-a-terre-tax-effective-july-1-2026.html", "title": "New York City's New Pied-a-Terre Tax Effective July 1, 2026", "outlet": "Steptoe" },
+    { "id": "nyc-w9", "url": "https://www.clearygottlieb.com/news-and-insights/publication-listing/new-york-city-enacts-pied-a-terre-tax-on-high-value-secondary-residences", "title": "New York City Enacts \"Pied-a-Terre\" Tax on High-Value Secondary Residences", "outlet": "Cleary Gottlieb" },
+    { "id": "nyc-w10", "url": "https://comptroller.nyc.gov/reports/the-pied-a-terre-tax-and-its-potential-revenues/", "title": "The Pied-a-Terre Tax and Its Potential Revenues", "outlet": "NYC Comptroller" },
+    { "id": "nyc-w11", "url": "https://noticias.foxnews.com/politics/schumer-butt-out-ai-reg-talks-familial-ties-big-tech.print", "title": "2023 report on calls for Schumer to step back from AI regulation talks over family ties to Big Tech", "outlet": "Fox News" }
+  ]
+}
