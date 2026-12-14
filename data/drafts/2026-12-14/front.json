@@ -1,0 +1,34 @@
+{
+  "overview": "Leaders of the world's largest economies gather Monday at President Trump's golf resort near Miami for a two-day G20 summit, with Russia's Vladimir Putin expected to join by video and a Trump meeting with China's Xi Jinping to follow. An earthquake in a rural part of Gansu province in northwest China killed at least 62 people, according to state media cited by the Associated Press, and rescuers are searching for people trapped in freezing weather. Britain's prime minister, Andy Burnham, said the U.K. is \"almost certain\" Russia's FSB security service was behind a June cyberattack on its energy sector, which Moscow denies, and Iran said tankers struck mines in the Strait of Hormuz, a claim the United States disputes. At home, Democrats picked Philadelphia for their 2028 convention, a federal judge ordered a public golf course in Washington kept open while a lawsuit over Trump's redevelopment plan proceeds, and officials said Trump will host Israel's new prime minister, Gadi Eisenkot, in Florida next week.",
+  "markets": {
+    "summary": "U.S. stock futures, which are bets on where shares will open, were little changed to slightly higher early Monday, with Reuters reporting that artificial-intelligence stocks had steadied after last week's sell-off. On Friday the S&P 500 rose 0.3% and the tech-heavy Nasdaq gained 1.1% while the Dow slipped 0.3%; all three are still down about 7% over the past month. The backdrop is the Federal Reserve's quarter-point interest rate increase last week, and the Wall Street Journal reports that investors expect more increases, which pushed the dollar to a 21-month high. Reuters reports that gold fell Monday as rising oil prices added to worries about further rate increases. This week brings the G20 summit, a Trump-Xi meeting and new figures on wholesale prices and holiday shopping.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Rose 1.1% on Friday as technology shares recovered part of last week's losses, though the index is still down about 7% in a month after a pullback in AI-related companies." },
+      { "symbol": "NIKKEI225", "why": "Japan's main index fell 3.8% in its latest session in this table, Friday's, as the sell-off in technology shares reached Asia." },
+      { "symbol": "DCOILBRENTEU", "why": "The latest reading here, from Dec. 8, shows the international oil benchmark above $100 a barrel after a 6.5% one-day jump; shipping through the Strait of Hormuz remains under threat, with Iran saying on Sunday that tankers there struck mines, which the U.S. disputes." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin was nearly flat on Sunday but has lost about 30% in a month, falling alongside other riskier investments as interest rates rise." }
+    ],
+    "concept": {
+      "term": "Yield curve",
+      "explanation": "The yield curve compares the interest rates the U.S. government pays to borrow for short periods, such as two years, with the rates it pays for long periods, such as ten years. Normally long-term rates are noticeably higher, because lenders want extra pay for tying up money longer. When the Federal Reserve raises rates, short-term yields climb fastest and the gap shrinks; the Wall Street Journal reports the two- to 10-year gap narrowed Monday to its smallest in two years as investors expect more increases. It reaches your wallet because short-term rates drive credit card and car loan costs while the 10-year rate steers mortgages, and a very flat or upside-down curve has often come before an economic slowdown."
+    },
+    "watch": [
+      "Mon Dec 14: Oracle reports earnings after the market closes, a test for beaten-down technology shares",
+      "Mon Dec 14 - Tue Dec 15: G20 leaders' summit near Miami, hosted by President Trump",
+      "Tue Dec 15: Trump and China's Xi Jinping are set to meet after the summit",
+      "Tue Dec 15: November producer price index, a measure of wholesale inflation (date tentative)",
+      "Wed Dec 16: November retail sales, a read on holiday-season spending",
+      "Fri Dec 18: Triple witching, when three kinds of stock contracts expire on the same day and trading volume jumps"
+    ]
+  },
+  "trending": [
+    { "title": "Tornado watch", "context": "The top U.S. Google search, with more than 100,000 queries alongside searches for storm warnings and the National Weather Service, as a strong storm system moves through the Southeast; the New York Times reports a high flooding risk in Florida on Monday.", "signal": "google" },
+    { "title": "Lee Majors", "context": "The star of the 1970s series \"The Six Million Dollar Man\" and \"The Fall Guy\" died at 87, and his Wikipedia page drew more than 735,000 views.", "signal": "wikipedia" },
+    { "title": "Tiger escaped", "context": "A tiger that escaped Dec. 5 from a zoo near Chennai, India, was captured after an eight-day search, the Associated Press and CBS News report.", "signal": "google" },
+    { "title": "Meta apps hit by outage", "context": "Instagram, Facebook and WhatsApp went down for tens of thousands of users on Sunday before recovering within hours, according to reports citing the tracking site Downdetector.", "signal": "bluesky" },
+    { "title": "Paul Martin dies at 88", "context": "The former Canadian prime minister, who erased the federal deficit as finance minister and helped create the G20, died on the eve of this year's summit.", "signal": "bluesky" },
+    { "title": "World Chess Championship", "context": "Javokhir Sindarov defeated Gukesh Dommaraju to win the world title, according to Wikipedia's In the News section.", "signal": "wikipedia_news" },
+    { "title": "Killing of Jacky Jie Cai Liang", "context": "People are still reading about the chef killed in a Brooklyn subway station, after weekend vigils and rallies in his memory.", "signal": "wikipedia" },
+    { "title": "Philadelphia hosts 2028 Democratic convention", "context": "The Democratic National Committee announced Sunday that Philadelphia beat out Boston and Denver to host the party's next presidential nominating convention.", "signal": "bluesky" }
+  ]
+}

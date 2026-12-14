@@ -1,0 +1,197 @@
+{
+  "stories": [
+    {
+      "id": "rikers-12th-death-2026",
+      "headline": "Man, 41, dies in Rikers cell, the 12th death in city jail custody this year",
+      "region": "Rikers Island",
+      "importance": 4,
+      "summary": "Carmelo Murray, 41, died early Sunday after a correction officer found him in medical distress in his cell on Rikers Island, according to the Department of Correction. He is the 12th person to die in the department's custody in 2026. The digest summaries give no cause of death.",
+      "why_it_matters": "The city runs the jails and is legally bound to close Rikers, so each death in custody adds to the pressure on City Hall and on the people now in charge of the jails to show conditions are changing.",
+      "background": "Rikers Island is New York City's main jail complex, holding mostly people who are awaiting trial rather than serving sentences. A 2019 city law requires it to close and be replaced by smaller jails in the boroughs, a plan that is behind schedule. The jails have been under federal court oversight for years in a long-running case over violence and conditions. The first death of 2026 came in late March, the first since Mayor Zohran Mamdani took office, and four people had died by mid-May.",
+      "facts": [
+        { "text": "Carmelo Murray, 41, died on Rikers Island on Sunday, Dec. 13.", "refs": ["b8374d5b39", "f4d6d57610", "742665add6"] },
+        { "text": "The Department of Correction said an officer found Murray in medical distress in his cell at about midnight, and he was pronounced dead soon after.", "refs": ["742665add6", "b8374d5b39"] },
+        { "text": "His is the 12th death in Department of Correction custody in 2026.", "refs": ["b8374d5b39", "f4d6d57610", "742665add6", "026f1ac036"] },
+        { "text": "The year's first death in the jails came on March 26, and the count stood at four after two people died within 24 hours in mid-May.", "refs": ["nyc-w1", "nyc-w2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "b8374d5b39", "note": "Calls him a \"man\" and speaks of a rising \"death toll\" for the Correction Department as a whole." },
+        { "ref": "f4d6d57610", "note": "Calls him an \"inmate\" and labels Rikers a \"troubled jail complex\"." },
+        { "ref": "742665add6", "note": "Plain wording that counts the death against the department (\"DOC death\") rather than the island." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b8374d5b39", "takeaway": "Headline and feed summary only: names Murray, the midnight discovery and the count of 12.", "read_full": false },
+        { "ref": "f4d6d57610", "takeaway": "Headline and feed summary only: a medical emergency, 12th death in jail custody this year.", "read_full": false },
+        { "ref": "742665add6", "takeaway": "Headline and feed summary only: attributes the account of the discovery to the Department of Correction.", "read_full": false },
+        { "ref": "026f1ac036", "takeaway": "Headline only: same name, age and count.", "read_full": false },
+        { "ref": "nyc-w1", "takeaway": "Search result only: reported the first jail death of 2026 in March as new jail leadership took over.", "read_full": false },
+        { "ref": "nyc-w2", "takeaway": "Search result only: reported the fourth death of the year in May, the second in 24 hours.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "path-weekend-shutdown",
+      "headline": "PATH warns of a shaky Monday commute after signal failures shut the system over the weekend",
+      "region": "Transit",
+      "importance": 4,
+      "summary": "PATH trains between New Jersey and Manhattan stopped running entirely on Saturday evening and ran on a modified schedule afterward, which the Port Authority attributed to signal problems across the system. NJ Transit and other railroads also had delays and cancellations over the same weekend. PATH told riders it was \"doing our best\" to run on time on Monday.",
+      "why_it_matters": "PATH is the main rail link for commuters from Jersey City, Hoboken and Newark into Manhattan, and a repeat on a workday would push riders onto already crowded NJ Transit trains, buses and ferries.",
+      "background": "PATH is the subway-like rail line under the Hudson River run by the Port Authority of New York and New Jersey, connecting Newark, Jersey City and Hoboken with Lower Manhattan and Midtown. The system had a run of breakdowns in the summer of 2025 that led riders and Hoboken's mayor to call for changes. The Port Authority has been carrying out a $430 million modernization program that has included planned weekend service cuts. This weekend's trouble coincided with SantaCon, the annual costumed bar crawl that draws heavy crowds onto regional trains.",
+      "facts": [
+        { "text": "The PATH system shut down entirely on Saturday evening, and travelers between New Jersey and New York faced delays and suspensions through the weekend.", "refs": ["e892c93799"] },
+        { "text": "The Port Authority said it was dealing with signal problems throughout the PATH system; service later resumed on a modified schedule.", "refs": ["c54977958c"] },
+        { "text": "PATH said its problems were not connected to the cancellations and delays on other rail services over the weekend.", "refs": ["bf4c2b40f4"] },
+        { "text": "NJ Transit service was also slowed over the weekend.", "refs": ["e892c93799", "bf4c2b40f4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e892c93799", "note": "Stacks the failures in short sentences and plays up the timing with SantaCon crowds." },
+        { "ref": "bf4c2b40f4", "note": "Leads with the agency's own hedged promise for Monday and calls the weekend \"meltdowns\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e892c93799", "takeaway": "Headline and summary only (paywalled): the full Saturday evening shutdown and wider New Jersey-New York delays.", "read_full": false },
+        { "ref": "c54977958c", "takeaway": "Headline and feed summary only: Port Authority blames system-wide signal problems; service back on a modified schedule.", "read_full": false },
+        { "ref": "bf4c2b40f4", "takeaway": "Headline and feed summary only: what riders of PATH, NJ Transit, LIRR and Amtrak should expect Monday.", "read_full": false },
+        { "ref": "nyc-w3", "takeaway": "Search result only: 2025 report on an earlier weekend PATH breakdown and calls for reform.", "read_full": false },
+        { "ref": "nyc-w4", "takeaway": "Search result only: background on the $430 million PATH modernization program.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "liang-jiecai-vigil",
+      "headline": "New Yorkers hold vigil for Liang Jiecai, the chef killed in a subway attack",
+      "region": "Brooklyn",
+      "importance": 3,
+      "summary": "New Yorkers gathered with candles and songs to remember Liang Jiecai, a Chinese chef also known as Jacky Liang who died after being beaten in the subway. The vigil was one of several around the country. Separately, a New York show by the rapper Azealia Banks set for Monday was canceled after she posted about the killing in terms both the Times and the Daily News describe as racist.",
+      "why_it_matters": "The killing has become a focus for worries about subway safety and anti-Asian hate, and it has drawn thousands of people into the streets in the past two weeks.",
+      "background": "Liang Jiecai, known as Jacky Liang, was a chef and Chinese immigrant who died after an attack in the New York subway; international outlets report that teenagers have been charged. On Dec. 5, a large crowd marched across the Brooklyn Bridge in his memory and to call for safer public transit. The case has been followed closely in Chinese-language media and by Asian American groups across the United States, with vigils held in other cities, including Las Vegas.",
+      "facts": [
+        { "text": "A vigil with candles and singing was held in New York for Liang Jiecai, one of several gatherings nationwide organized to memorialize him and oppose anti-Asian hate.", "refs": ["05c99a1d47"] },
+        { "text": "A New York performance by Azealia Banks scheduled for Monday was canceled after her online posts about Liang's killing.", "refs": ["afd0fdfd00", "ab47c57d15"] },
+        { "text": "Marchers crossed the Brooklyn Bridge on Dec. 5 to honor Liang, a Chinese chef killed in a subway attack.", "refs": ["nyc-w5", "nyc-w6"] },
+        { "text": "The South China Morning Post reported that Liang died after being beaten by teenagers in the subway.", "refs": ["nyc-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "05c99a1d47", "note": "Centers on mourners and the vigil's tone, with no mention of the suspects or the Banks dispute." },
+        { "ref": "afd0fdfd00", "note": "States the cancellation in the passive voice and labels the posts racist." },
+        { "ref": "ab47c57d15", "note": "Stronger wording: says Banks \"keeps smearing\" the dead man, and uses his English name, Jacky." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "05c99a1d47", "takeaway": "Headline and summary only (paywalled): the vigil as one of several nationwide.", "read_full": false },
+        { "ref": "afd0fdfd00", "takeaway": "Headline and summary only (paywalled): the canceled show and Banks's history of similar comments.", "read_full": false },
+        { "ref": "ab47c57d15", "takeaway": "Headline only: the cancellation, and that Banks continued posting.", "read_full": false },
+        { "ref": "nyc-w5", "takeaway": "Search result only: the Dec. 5 Brooklyn Bridge march.", "read_full": false },
+        { "ref": "nyc-w6", "takeaway": "Search result only: the same march, reported for a Korean audience.", "read_full": false },
+        { "ref": "nyc-w7", "takeaway": "Search result only: describes the attack as a beating by teenagers.", "read_full": false }
+      ],
+      "social": "The South China Morning Post has reported grief and anger over the killing on Chinese social media and among Asian American communities."
+    },
+    {
+      "id": "street-medicine-vans",
+      "headline": "City adds three medical vans to bring care to people living on the street",
+      "region": "City Hall",
+      "importance": 3,
+      "summary": "Mayor Zohran Mamdani's administration is adding three vans to the city's street medicine program, Gothamist reports. The vans bring doctors and mental health services to people living outdoors and help connect them with shelter and housing. The move follows a $162 million street homelessness plan the mayor released last week.",
+      "why_it_matters": "It is an early, concrete piece of the mayor's approach to street homelessness, which leans on medical care and outreach; only one outlet in today's digest, a left-leaning one, covers it.",
+      "background": "Street medicine programs send clinicians to treat homeless people where they are instead of waiting for them to come to a clinic or emergency room. The city already runs vans of this kind, including one in the South Bronx that offers medical care, snacks and other help. Mamdani said before taking office that he would end the clearing of homeless encampments known as sweeps. On Dec. 9 he released a $162 million plan on street homelessness that puts more medical and mental health care into outreach work.",
+      "facts": [
+        { "text": "The city is adding three vans to its street medicine program.", "refs": ["32989fca46"] },
+        { "text": "The vans carry doctors and mental health services to people living on the streets and help connect them with shelter and housing.", "refs": ["32989fca46"] },
+        { "text": "Mamdani released a $162 million plan to address street homelessness earlier in December.", "refs": ["nyc-w8", "nyc-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "32989fca46", "note": "Credits the mayor by name and presents the vans as a route to both care and housing." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "32989fca46", "takeaway": "Headline and feed summary only: three new vans, what they offer, and a visit to the South Bronx van.", "read_full": false },
+        { "ref": "nyc-w8", "takeaway": "Search result only: the $162 million street homelessness plan.", "read_full": false },
+        { "ref": "nyc-w9", "takeaway": "Search result only: the Dec. 9 unveiling of the plan.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scaffold-law-adviser",
+      "headline": "Mamdani judicial adviser opposes Scaffold Law overhaul as Hochul weighs changes, Post reports",
+      "region": "Albany",
+      "importance": 3,
+      "summary": "The New York Post reports that Mayor Zohran Mamdani's top adviser on judicial appointments is working against an effort to rewrite the state's Scaffold Law, which governs liability for construction site injuries. Gov. Kathy Hochul has said she is open to changing the law, and her office has said any proposal would come with her January policy agenda.",
+      "why_it_matters": "Builders and insurers say the law raises the cost of construction, including housing; unions and trial lawyers say it protects workers in a dangerous trade. Only the Post, a right-leaning outlet, covers the adviser's role in today's digest.",
+      "background": "The Scaffold Law, a section of New York's labor law dating to the 19th century, holds property owners and contractors fully liable when workers are hurt in falls and other height-related accidents. New York is the only state with such a rule. Business and real estate groups have pushed for years to let courts weigh a worker's own fault, while construction unions and the trial lawyers' association have defended the law as a safety measure. Hochul has tied a possible change to her housing affordability agenda, and business groups have asked Mamdani to support one.",
+      "facts": [
+        { "text": "The Post reports that Mamdani's top adviser on judicial appointments is trying to block an overhaul of the Scaffold Law.", "refs": ["829239cef2"] },
+        { "text": "Hochul has said she is open to changing the law; City & State reported in November that her office had no proposal to announce before her January agenda.", "refs": ["nyc-w10", "829239cef2"] },
+        { "text": "A coalition of business groups has urged Mamdani to back changes to the law.", "refs": ["nyc-w11"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the Scaffold Law drives up building costs",
+          "positions": [
+            { "claim": "The law is costly and changing it would bring costs down, the position the Post's report attributes to the reform effort.", "refs": ["829239cef2", "nyc-w11"] },
+            { "claim": "Supporters of the law, including labor unions, defend it as a worker safety protection.", "refs": ["nyc-w12"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "829239cef2", "note": "Describes the law in its own voice as \"costly and much-maligned\" and casts the adviser as an obstacle to lower costs." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "829239cef2", "takeaway": "Headline and feed summary only: the adviser's opposition, framed against Hochul's cost-cutting aims.", "read_full": false },
+        { "ref": "nyc-w10", "takeaway": "Search result only: November report that Hochul is open to changing the law.", "read_full": false },
+        { "ref": "nyc-w11", "takeaway": "Search result only: business groups' letter asking Mamdani to support changes.", "read_full": false },
+        { "ref": "nyc-w12", "takeaway": "Search result only: September report on the law's place in the affordable housing debate.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "public-restrooms-usage",
+      "headline": "City Hall says new free public restrooms have been used more than 60,000 times",
+      "region": "City Hall",
+      "importance": 2,
+      "summary": "Three months after the city installed 17 free modular restrooms in parks and plazas, City Hall says about 28,000 people have used them more than 60,000 times, THE CITY reports. The restrooms are part of a pilot the city will evaluate before deciding how to expand public toilet access.",
+      "why_it_matters": "New York has few public toilets for its size, which affects delivery workers, drivers, parents, older people and homeless New Yorkers most; the usage figures will shape whether the pilot grows.",
+      "background": "In September, Mayor Zohran Mamdani announced 17 new public bathrooms across the city, installed through a partnership involving the city's Economic Development Corporation and a private company, Throne Labs. The units are free and self-contained, and the program was reported to cost $4 million. Doors open automatically after 10 minutes of use. The usage numbers come from City Hall and have not been independently checked in the reporting available here.",
+      "facts": [
+        { "text": "City Hall says the 17 restrooms have been used more than 60,000 times by 28,000 people.", "refs": ["3d0c112a8d"] },
+        { "text": "The mayor announced the 17 bathrooms in September.", "refs": ["3d0c112a8d", "nyc-w13"] },
+        { "text": "The program was reported to cost $4 million, and the units' doors open automatically after 10 minutes.", "refs": ["nyc-w14", "nyc-w15"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3d0c112a8d", "note": "Attributes the usage claim to City Hall in the headline rather than stating it as established." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3d0c112a8d", "takeaway": "Headline and feed summary only: City Hall's usage figures three months in.", "read_full": false },
+        { "ref": "nyc-w13", "takeaway": "Search result only: the mayor's office announcement of the 17 bathrooms.", "read_full": false },
+        { "ref": "nyc-w14", "takeaway": "Search result only: the $4 million funding figure.", "read_full": false },
+        { "ref": "nyc-w15", "takeaway": "Search result only: emphasizes the cost and the 10-minute automatic door.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://queenseagle.com/all/2026/3/26/detainee-dies-on-rikers-island-as-new-leadership-takes-over-troubled-jails", "title": "Detainee dies on Rikers Island as new leadership takes over troubled jails", "outlet": "Queens Daily Eagle" },
+    { "id": "nyc-w2", "url": "https://www.amny.com/news/second-rikers-island-inmate-dies-24-hours-05192026/", "title": "Second Rikers Island inmate dies in 24 hours", "outlet": "amNY" },
+    { "id": "nyc-w3", "url": "https://api-prod.gothamist.com/news/weekend-path-meltdown-leaves-riders-hoboken-mayor-calling-for-reform", "title": "Weekend PATH meltdown leaves riders, Hoboken mayor calling for reform", "outlet": "Gothamist" },
+    { "id": "nyc-w4", "url": "https://newjersey.news12.com/path-to-partially-suspend-service-this-weekend-for-430-million-modernization-project", "title": "PATH to partially suspend service this weekend for $430 million modernization project", "outlet": "News 12 New Jersey" },
+    { "id": "nyc-w5", "url": "https://www.aljazeera.com/amp/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack", "title": "New Yorkers march to honour Chinese chef killed in subway attack", "outlet": "Al Jazeera" },
+    { "id": "nyc-w6", "url": "https://www.koreatimes.co.kr/world/20261206/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway", "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway", "outlet": "The Korea Times" },
+    { "id": "nyc-w7", "url": "https://scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway", "title": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway", "outlet": "South China Morning Post" },
+    { "id": "nyc-w8", "url": "https://www.6sqft.com/mamdani-releases-162m-plan-to-address-street-homelessness-in-nyc/", "title": "Mamdani releases $162M plan to address street homelessness in NYC", "outlet": "6sqft" },
+    { "id": "nyc-w9", "url": "https://ny1.com/nyc/all-boroughs/politics/2026/12/09/mamdani-unveils-plan-to-address-street-homelessness", "title": "Mamdani unveils plan to address street homelessness", "outlet": "NY1" },
+    { "id": "nyc-w10", "url": "https://www.cityandstateny.com/policy/2026/11/hochul-open-reforming-scaffold-law/417289/", "title": "Hochul open to reforming Scaffold Law", "outlet": "City & State NY" },
+    { "id": "nyc-w11", "url": "https://justthenews.com/nation/states/center-square/mamdani-urged-push-reforms-scaffold-law", "title": "Mamdani urged to push for reforms to 'scaffold' law", "outlet": "The Center Square" },
+    { "id": "nyc-w12", "url": "https://spectrumlocalnews.com/nys/capital-region/news/2026/09/16/scaffold-law-is-reform-on-the-affordable-housing-agenda-as-well-as-on-hochul-s-radar", "title": "Scaffold Law reform is on the affordable housing agenda as well as on Hochul's radar", "outlet": "Spectrum News" },
+    { "id": "nyc-w13", "url": "https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-brings-17-new-public-bathrooms-to-neighborhoods-ac", "title": "Mayor Mamdani brings 17 new public bathrooms to neighborhoods across the city", "outlet": "NYC Mayor's Office" },
+    { "id": "nyc-w14", "url": "https://www.cbsnews.com/amp/newyork/news/nyc-public-bathroom-funding-zohran-mamdani", "title": "NYC Mayor Zohran Mamdani announces $4 million to expand public bathroom access", "outlet": "CBS New York" },
+    { "id": "nyc-w15", "url": "https://www.foxnews.com/media/mamdanis-new-4m-nyc-public-bathrooms-auto-open-doors-after-10-minutes.amp", "title": "Mamdani's new $4M NYC public bathrooms auto-open doors after 10 minutes", "outlet": "Fox News" }
+  ]
+}

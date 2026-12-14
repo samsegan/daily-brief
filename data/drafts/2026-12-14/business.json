@@ -1,0 +1,178 @@
+{
+  "stories": [
+    {
+      "id": "markets-steady-after-fed-hike-selloff",
+      "headline": "Stock futures steady after last week's selloff as dollar and short-term yields climb on Fed hike bets",
+      "region": "Fed",
+      "importance": 5,
+      "summary": "US stock futures were flat to slightly higher before Monday's open, with AI-linked shares steadying after a sharp drop that followed the Federal Reserve's Dec. 9 rate increase. The dollar rose to a 21-month high and the gap between 2-year and 10-year Treasury yields shrank to its smallest in two years as traders priced in more hikes. Oracle reports earnings after the close, an early test of whether technology shares can recover before year-end.",
+      "why_it_matters": "Higher Fed rates feed into mortgage, car-loan and credit-card costs, and the stock decline that followed the hike has cut into retirement and brokerage accounts. Whether the selling resumes this week depends largely on how investors read the Fed's plans and AI companies' results.",
+      "background": "The Federal Reserve, led since this year by Chair Kevin Warsh, raised its benchmark interest rate by a quarter point on Dec. 9 to a range of 4% to 4.25%, its second increase of 2026, and its projections pointed to more increases in 2027. The Fed is raising rates because inflation is running well above its 2% goal while unemployment is low; President Trump has pushed for lower rates instead. The day after the decision, US stocks fell broadly, led by technology companies whose heavy spending on artificial intelligence depends on borrowing that becomes more expensive as rates rise. Markets recovered part of that loss on Friday. Investors are now watching earnings from AI-related companies and any further signals from Fed officials.",
+      "facts": [
+        { "text": "US stock futures were little changed to slightly higher early Monday; Reuters described them as muted with AI stocks steadying, and the Wall Street Journal said they ticked up in a quiet start to the week.", "refs": ["de206763d0", "7a75d7aec1", "2915980a27"] },
+        { "text": "The Fed raised its benchmark rate by a quarter point on Dec. 9 to a range of 4% to 4.25%, and its projections signaled further increases in 2027.", "refs": ["business-w1", "business-w2"] },
+        { "text": "US stocks fell sharply on Dec. 10, the day after the decision; Reuters attributed the drop to worries about AI companies and expectations of more rate increases, and Fox Business reported the Dow lost more than 1,400 points.", "refs": ["business-w3", "business-w4"] },
+        { "text": "The dollar rose to a 21-month high against a basket of currencies, which the brokerage FxPro attributed to the Fed's stance, according to the Wall Street Journal; Bloomberg said the currency is on its longest winning streak in two years.", "refs": ["f1ba953712", "a342edc9b9"] },
+        { "text": "The gap between 2-year and 10-year Treasury yields narrowed to 11.7 basis points on Monday, a two-year low, as markets expected further Fed increases, the Wall Street Journal reported.", "refs": ["26e0ecb67c", "727b3c8ca0"] },
+        { "text": "Warsh said the rate increase is meant to protect Americans' buying power, Fox Business reported.", "refs": ["f4fb1df42e"] },
+        { "text": "Oracle reports quarterly results Monday afternoon; Bloomberg said its stock is on pace for its worst year since 2001.", "refs": ["887c8fb0c8"] },
+        { "text": "Oil prices rebounded from four-month lows on Monday after continued attacks in the Middle East, Reuters reported.", "refs": ["dfdad7a681"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the selloff has run its course",
+          "positions": [
+            { "claim": "Morgan Stanley strategist Mike Wilson says expectations for Fed tightening have likely peaked, which he sees as a buying opportunity for stocks.", "refs": ["6c699dbbc3"] },
+            { "claim": "MarketWatch reports large funds are pulling back from US stocks ahead of a record $7.7 trillion options expiration, with a strategist pointing to weakening market breadth.", "refs": ["d9de363dd2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "2915980a27", "note": "Calls the recovery 'fragile' and casts the week as a test for beaten-down technology shares." },
+        { "ref": "de206763d0", "note": "Flat wording: futures 'muted', AI stocks 'steady'; emphasizes calm rather than a rebound." },
+        { "ref": "d9de363dd2", "note": "Emphasizes risk ahead: big investors retreating before a large options expiration." },
+        { "ref": "f4fb1df42e", "note": "Centers the Fed chair's own justification for the hike, protecting buying power, rather than the market reaction." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "de206763d0", "takeaway": "Headline only: futures muted as AI stocks steady after the selloff.", "read_full": false },
+        { "ref": "7a75d7aec1", "takeaway": "Headline and summary only (paywalled): futures tick up in a quiet start, rebound called fragile.", "read_full": false },
+        { "ref": "2915980a27", "takeaway": "Headline and summary only (paywalled): futures rise in cautious trading before an event-heavy week.", "read_full": false },
+        { "ref": "f1ba953712", "takeaway": "Headline and summary only (paywalled): dollar at a 21-month high on the Fed's stance.", "read_full": false },
+        { "ref": "a342edc9b9", "takeaway": "Headline and summary only (paywalled): dollar on its longest winning streak in two years.", "read_full": false },
+        { "ref": "26e0ecb67c", "takeaway": "Headline and summary only (paywalled): 2-to-10-year yield gap at a two-year low on hike expectations.", "read_full": false },
+        { "ref": "727b3c8ca0", "takeaway": "Headline and summary only (paywalled): gives the spread figures, 11.7 basis points at the low.", "read_full": false },
+        { "ref": "f4fb1df42e", "takeaway": "Headline only: Warsh's stated reason for the rate increase.", "read_full": false },
+        { "ref": "887c8fb0c8", "takeaway": "Headline and summary only (paywalled): Oracle earnings due, stock headed for worst year since 2001.", "read_full": false },
+        { "ref": "dfdad7a681", "takeaway": "Headline only: oil rebounds from four-month lows.", "read_full": false },
+        { "ref": "6c699dbbc3", "takeaway": "Headline and summary only: a Morgan Stanley strategist's case that rate fears have peaked.", "read_full": false },
+        { "ref": "d9de363dd2", "takeaway": "Headline and summary only: big funds retreating ahead of a record options expiration.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: trade-press report of the Dec. 9 quarter-point increase.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result only: the hike and the signal of more to come.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: Reuters account of the Dec. 10 selloff.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Search result only: Dow's point loss on Dec. 10.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lisa-cook-white-house-hearing",
+      "headline": "White House panel says Fed's Lisa Cook is not under active criminal investigation as removal hearing is set to begin",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "A White House panel reviewing President Trump's bid to remove Federal Reserve Governor Lisa Cook said she is not under active criminal investigation, the Washington Post and CNBC reported hours before a hearing scheduled for Monday. The Justice Department was due to take part in the hearing but is not pursuing a case against her, CNBC reported. Cook has declined to attend and denies wrongdoing; her lawyers call the proceeding biased.",
+      "why_it_matters": "The case tests whether a president can remove a Fed governor over unproven allegations, which bears on how independently the central bank can set the interest rates that drive mortgage and loan costs. Only left-leaning outlets in today's feed covered the new disclosure.",
+      "background": "Lisa Cook is one of seven governors of the Federal Reserve, the body that sets US interest rates. In August 2025 President Trump moved to fire her over allegations that she misstated facts on mortgage applications before joining the Fed; she denies wrongdoing, has not been charged, and sued to keep her seat. No president had previously tried to remove a Fed governor in the institution's 113-year history, and a federal court case over the firing continues. The White House set up a three-member panel, including economic adviser Kevin Hassett, to hold a hearing on the allegations. The Justice Department opened a criminal inquiry into Cook's mortgages in September 2025, according to reports at the time.",
+      "facts": [
+        { "text": "The White House panel said Cook is not under active criminal investigation, and the Justice Department is not pursuing a case against her, according to the Washington Post and CNBC.", "refs": ["d5bd7a0e7a", "ce9a9e6697"] },
+        { "text": "The Justice Department was scheduled to take part in Monday's hearing, CNBC reported; Hassett had said last week that the department would present information.", "refs": ["ce9a9e6697", "business-w6"] },
+        { "text": "Cook declined to participate; her lawyers described the hearing as an 'ambush' and said the panel is biased against her.", "refs": ["business-w5", "business-w6"] },
+        { "text": "The White House said the hearing would go ahead without her.", "refs": ["business-w6"] },
+        { "text": "The Justice Department opened a criminal investigation into Cook's mortgage applications in September 2025, Bloomberg Law reported at the time. She has not been charged.", "refs": ["business-w7", "business-w5"] },
+        { "text": "The panel's members are Hassett, Equal Employment Opportunity Commission chair Andrea Lucas and Keith Sonderling, according to the Associated Press.", "refs": ["business-w5"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the hearing is fair",
+          "positions": [
+            { "claim": "Hassett said the hearing would be completely fair.", "refs": ["business-w6"] },
+            { "claim": "Cook's lawyers say Hassett has prejudged the matter and that the proceeding could be used to build a criminal case.", "refs": ["business-w5", "business-w6"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "ce9a9e6697", "note": "Presents the absence of a Justice Department case as a 'last-minute revelation' that undercuts the hearing." },
+        { "ref": "d5bd7a0e7a", "note": "Attributes the statement to a 'Trump panel', stressing who convened the proceeding." },
+        { "ref": "44f9771d88", "note": "Looks at the pressure on Fed Chair Warsh to take a position, comparing it with his predecessor's handling." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ce9a9e6697", "takeaway": "Headline and summary only: Justice Department due at the hearing but has no case against Cook.", "read_full": false },
+        { "ref": "d5bd7a0e7a", "takeaway": "Headline only (paywalled): the panel says there is no active criminal investigation.", "read_full": false },
+        { "ref": "44f9771d88", "takeaway": "Headline and summary only: what the case means for Warsh.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search result only: AP account of Cook's lawyers' objections and the panel's makeup.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result only: White House keeps the hearing date after Cook's refusal; Hassett's comments.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result only: 2025 report that a criminal inquiry was opened.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bp-north-sea-exit-serica",
+      "headline": "BP to leave the North Sea after six decades, selling its remaining fields to Serica Energy for up to $3.6 billion",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "BP agreed to sell its remaining North Sea oil and gas business to UK-based Serica Energy in a deal valued at up to $3.6 billion (£2.7 billion), ending more than 60 years of production there. BP expects the sale to close by the end of next year. The announcement comes ahead of a strategy presentation from chief executive Meg O'Neill.",
+      "why_it_matters": "The North Sea has supplied much of Britain's oil and gas and supports thousands of jobs, so its largest historic operator leaving raises questions about future investment and energy supply there. For BP shareholders, including pension funds, it is part of a wider slimming-down of the company.",
+      "background": "BP was among the first companies to drill in the North Sea in the 1960s, and the basin was for decades central to both the company and Britain's energy supply. Output from the region has been falling for years as fields age, and large oil companies have been selling assets there to smaller specialists. Serica Energy, a London-listed producer, has bought BP assets before, including stakes in the Bruce, Keith and Rhum fields in 2017 and a share of the Culzean gas field in 2025. BP has been selling businesses to simplify its operations under O'Neill.",
+      "facts": [
+        { "text": "BP agreed to sell its remaining North Sea business to Serica Energy in a deal valued at up to $3.6 billion.", "refs": ["b04081646f", "dfc3c1e1bf", "ee5b53aa92", "34746ed621"] },
+        { "text": "The sale ends more than 60 years of BP oil and gas production in the North Sea.", "refs": ["b04081646f", "ee5b53aa92", "34746ed621"] },
+        { "text": "BP said it expects the transaction to close by the end of next year, the Guardian reported.", "refs": ["b04081646f"] },
+        { "text": "The deal will make Serica the largest publicly owned company operating in UK waters, according to the Financial Times.", "refs": ["3742f5f449"] },
+        { "text": "The announcement precedes a BP strategy day at which investors expect chief executive Meg O'Neill to set out how the company will use profits earned from higher oil prices during the Iran war, CNBC reported.", "refs": ["34746ed621"] },
+        { "text": "Serica agreed in October 2025 to buy BP's 32% stake in the Culzean gas field for $232 million upfront.", "refs": ["business-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3742f5f449", "note": "'Brings down curtain' treats the sale as the end of an era for BP." },
+        { "ref": "dfc3c1e1bf", "note": "Summary points to the domestic debate over Britain's energy strategy and the industry's future." },
+        { "ref": "34746ed621", "note": "Ties the sale to investor questions about how BP will spend its war-related windfall." },
+        { "ref": "7ce75313a8", "note": "Presents the sale as corporate streamlining by a company that pioneered drilling in the region." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b04081646f", "takeaway": "Headline and summary only: deal value in dollars and pounds, and the expected closing date.", "read_full": false },
+        { "ref": "dfc3c1e1bf", "takeaway": "Headline and summary only: expects renewed debate over UK energy policy.", "read_full": false },
+        { "ref": "ee5b53aa92", "takeaway": "Headline and summary only: AP wire account of the sale.", "read_full": false },
+        { "ref": "34746ed621", "takeaway": "Headline and summary only: places the deal before BP's strategy day.", "read_full": false },
+        { "ref": "3742f5f449", "takeaway": "Headline and summary only (paywalled): what the deal makes of Serica.", "read_full": false },
+        { "ref": "7ce75313a8", "takeaway": "Headline and summary only (paywalled): BP's effort to streamline.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result only: trade-press report of Serica's 2025 Culzean purchase from BP.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "boeing-vietnam-777-order-trade-pact",
+      "headline": "Vietnamese airline orders up to 20 Boeing 777-9 jets a day before expected US-Vietnam trade pact signing",
+      "region": "Trade",
+      "importance": 3,
+      "summary": "Boeing said Vietnam's Sun PhuQuoc Airways ordered up to 20 of its 777-9 widebody jets, a deal Nikkei Asia valued at $19.5 billion. The order came on the eve of the expected signing of a US-Vietnam trade agreement. Vietnam also announced approval of a Trump Tower project, Reuters reported.",
+      "why_it_matters": "Vietnam is a major source of clothing, furniture and electronics sold in the US, so the tariff terms in a trade pact affect prices American shoppers pay. Large aircraft orders also support Boeing's US factory jobs.",
+      "background": "The Trump administration imposed tariffs on imports from most trading partners in 2025 and has since negotiated country-by-country deals; Vietnam's goods have faced a 20% US tariff. The two governments announced a framework agreement in 2025 that included Vietnamese purchases of Boeing aircraft, and have been negotiating a full agreement since. In February 2026 Vietnamese carriers announced orders for about 90 Boeing jets worth roughly $30 billion during a Washington visit by Vietnam's leader, To Lam. Sun PhuQuoc Airways is a new, privately owned airline belonging to the Vietnamese conglomerate Sun Group. The Trump family business has pursued property projects in Vietnam while the trade talks were under way.",
+      "facts": [
+        { "text": "Boeing said Sun PhuQuoc Airways ordered up to 20 777-9 jets.", "refs": ["b11c7b2e6a", "28290c0384"] },
+        { "text": "Nikkei Asia put the value of the deal at $19.5 billion.", "refs": ["06dbce963c"] },
+        { "text": "The order was announced ahead of the expected signing of a US-Vietnam trade agreement.", "refs": ["28290c0384", "ef835de11f"] },
+        { "text": "Vietnam announced Boeing deals and the approval of a Trump Tower ahead of the pact, Reuters reported.", "refs": ["ef835de11f"] },
+        { "text": "In February 2026, Vietnamese airlines signed deals for about 90 Boeing aircraft worth about $30 billion, including up to 40 787-9 jets for Sun PhuQuoc Airways.", "refs": ["business-w9", "business-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "b11c7b2e6a", "note": "A plain company announcement: who ordered what, with no mention of the trade deal." },
+        { "ref": "28290c0384", "note": "Links the order's timing directly to the trade pact." },
+        { "ref": "ef835de11f", "note": "Puts the Trump Tower approval alongside the aircraft deals as things Vietnam announced before the signing." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b11c7b2e6a", "takeaway": "Headline only: Boeing's announcement of the order.", "read_full": false },
+        { "ref": "28290c0384", "takeaway": "Headline and summary only: order timed to the expected trade pact signing.", "read_full": false },
+        { "ref": "ef835de11f", "takeaway": "Headline only: Boeing deals and Trump Tower approval announced together.", "read_full": false },
+        { "ref": "06dbce963c", "takeaway": "Headline only (paywalled): gives the $19.5 billion value.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result only: February orders by Vietnamese airlines during trade talks.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result only: Vietnamese state news agency report of Sun PhuQuoc's earlier 787 order.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.centralbanking.com/node/7978186", "title": "Fed delivers 25bp hike at final meeting of 2026", "outlet": "Central Banking" },
+    { "id": "business-w2", "url": "https://gfmag.com/economics-policy-regulation/fed-hikes-rates-signals-for-more/", "title": "Fed hikes interest rates and signals more", "outlet": "Global Finance" },
+    { "id": "business-w3", "url": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/", "title": "Wall St tumbles as AI fears jolt tech, more rate hikes seen", "outlet": "Reuters via Virginia Business" },
+    { "id": "business-w4", "url": "https://foxbusiness.com/markets/stocks-12-10-2026", "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook", "outlet": "Fox Business" },
+    { "id": "business-w5", "url": "https://www.pbs.org/newshour/amp/politics/lawyers-for-federal-reserves-lisa-cook-say-white-house-hearing-set-up-by-trump-is-biased", "title": "Lawyers for Federal Reserve's Lisa Cook say White House hearing set up by Trump is biased", "outlet": "Associated Press via PBS News" },
+    { "id": "business-w6", "url": "https://news.bgov.com/banking-law/white-house-keeps-monday-hearing-on-feds-cook-despite-rebuff", "title": "White House Keeps Hearing on Fed's Cook Despite Her Rebuff", "outlet": "Bloomberg Government" },
+    { "id": "business-w7", "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/justice-department-opens-criminal-probe-of-lisa-cook-mortgages", "title": "Justice Department Probing Lisa Cook for Mortgage Fraud", "outlet": "Bloomberg Law" },
+    { "id": "business-w8", "url": "https://www.rigzone.com/news/serica_to_acquire_bp_stake_in_culzean_field_offshore_uk-13-oct-2025-182065-article/?rss=true", "title": "Serica to Acquire BP Stake in Culzean Field offshore UK", "outlet": "Rigzone" },
+    { "id": "business-w9", "url": "https://www.aol.com/articles/vietnamese-airlines-sign-30-billion-022938490.html", "title": "Vietnamese airlines sign $30-billion deals for 90 Boeing jets", "outlet": "AOL" },
+    { "id": "business-w10", "url": "https://en.vietnamplus.vn/sun-phuquoc-airways-boeing-sign-agreement-for-40-boeing-787-9-dreamliners-post338006.vnp", "title": "Sun PhuQuoc Airways, Boeing sign agreement for 40 Boeing 787-9 Dreamliners", "outlet": "VietnamPlus" }
+  ]
+}
