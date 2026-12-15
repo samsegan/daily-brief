@@ -1,0 +1,272 @@
+{
+  "stories": [
+    {
+      "id": "scotus-ten-commandments-schools",
+      "headline": "Supreme Court leaves Ten Commandments classroom laws in Texas and Louisiana in place",
+      "region": "Courts",
+      "importance": 5,
+      "summary": "The Supreme Court on Monday turned away challenges to Texas and Louisiana laws that require public schools to display the Ten Commandments in classrooms, so both laws stay in effect. Families who sued had argued the laws violate the First Amendment. The court did not rule on the merits; it declined to take the cases.",
+      "why_it_matters": "Public school classrooms in two states will keep carrying a religious text by law, and other states weighing similar requirements now know the justices let the lower-court rulings stand.",
+      "background": "Louisiana and Texas passed laws requiring a poster of the Ten Commandments in every public school classroom. Groups of families sued, saying that a government-mandated religious display breaches the First Amendment's bar on establishing religion, and pointing to a 1980 Supreme Court decision, Stone v. Graham, that struck down a similar Kentucky law. The federal appeals court covering both states sided with the states in 2026, including a 9-8 ruling in April upholding the Texas law, and challengers asked the Supreme Court to step in over the summer. Monday's action ends that request without the justices saying whether the laws are constitutional.",
+      "facts": [
+        { "text": "The Supreme Court on Monday left in place laws in Texas and Louisiana requiring the Ten Commandments to be displayed in public school classrooms.", "refs": ["bd5f4ed37a", "5d57ca6c7b", "e7d29e4763"] },
+        { "text": "The court turned the cases away rather than ruling on them, leaving intact lower-court rulings that allowed the displays.", "refs": ["e7d29e4763", "4ea4f8b3b6"] },
+        { "text": "Groups of families had challenged the laws, arguing they violate the First Amendment.", "refs": ["c002cb875f"] },
+        { "text": "The Texas law specifies that the classroom text must be the King James version of the Commandments.", "refs": ["5d57ca6c7b"] },
+        { "text": "A federal appeals court ruled 9-8 in April 2026 that Texas could enforce its law, and challengers asked the Supreme Court in August to review it.", "refs": ["us-w1", "us-w2"] },
+        { "text": "Texas plaintiffs said after the decision, \"We are devastated,\" according to the Guardian's live coverage.", "refs": ["3d50ffe289"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c002cb875f", "note": "\"Rejects challenge\" puts the losing families at the center of the headline." },
+        { "ref": "4b9333be57", "note": "\"Allows... to remain\" centers the laws surviving rather than the challenge failing." },
+        { "ref": "3d50ffe289", "note": "Leads with the plaintiffs' reaction, quoting them as \"devastated\"." },
+        { "ref": "4ea4f8b3b6", "note": "Stresses the procedural point: the court left lower-court rulings intact rather than endorsing the laws itself." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bd5f4ed37a", "takeaway": "Headline only: wire report that the laws in two states stay in place.", "read_full": false },
+        { "ref": "5d57ca6c7b", "takeaway": "Summary only: says the court defied expectations and notes the Texas law requires the King James text.", "read_full": false },
+        { "ref": "e7d29e4763", "takeaway": "Summary only: the court turned away cases arguing the laws violate the Constitution.", "read_full": false },
+        { "ref": "c002cb875f", "takeaway": "Video summary: frames it as families losing a First Amendment challenge.", "read_full": false },
+        { "ref": "4ea4f8b3b6", "takeaway": "Headline only: emphasizes that lower-court rulings were left intact.", "read_full": false },
+        { "ref": "4b9333be57", "takeaway": "Headline only: the laws are allowed to remain.", "read_full": false },
+        { "ref": "3d50ffe289", "takeaway": "Live blog summary: carries the Texas plaintiffs' reaction.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Background from April: the appeals court's ruling upholding the Texas law.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Background from August: the request for Supreme Court review.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "comey-leak-case-dismissed",
+      "headline": "Judge dismisses classified-leak case against James Comey",
+      "region": "Courts",
+      "importance": 5,
+      "summary": "A federal judge on Monday threw out the Justice Department's case accusing former FBI Director James Comey of leaking classified information, ruling that prosecutors missed a 10-year legal deadline. It is the second time a court has tossed charges against Comey. President Trump said the case will be refiled, according to the BBC.",
+      "why_it_matters": "The case tests whether the Justice Department can keep prosecuting a critic of the president after courts have twice rejected its charges, a question that bears on how evenly federal criminal law is applied.",
+      "background": "James Comey is a former FBI director and a prominent critic of President Trump. The Justice Department first indicted him in September 2025 on charges of lying to Congress; a judge dismissed that case in November 2025 after finding the prosecutor who brought it had been unlawfully appointed. In October 2026 the department filed a new two-count charging document, without a grand jury's approval, accusing him of passing national defense information to someone not entitled to it, over events in October 2016. Comey has denied the allegations, and his lawyers argued the time limit for charging had long passed.",
+      "facts": [
+        { "text": "A federal judge on Monday dismissed the criminal case accusing Comey of leaking classified information.", "refs": ["06d18567b1", "a166aad621", "b49d85d758"] },
+        { "text": "The judge ruled that prosecutors had missed a 10-year legal deadline; Comey's lawyers had argued the statute of limitations had long since passed.", "refs": ["78e1951da4", "72bbfc5df7"] },
+        { "text": "It is the second time charges brought against Comey have been tossed by a court, and the case was the third the Justice Department has filed against him.", "refs": ["b49d85d758", "5d4cf79b8c"] },
+        { "text": "Trump said the case will be refiled, the BBC reported.", "refs": ["5d4cf79b8c"] },
+        { "text": "The case was filed in October 2026 as a two-count criminal information that had not been approved by a grand jury, alleging Comey communicated national defense information to someone not entitled to receive it.", "refs": ["us-w3", "us-w4"] },
+        { "text": "The first case against Comey was dismissed in November 2025 after a judge found the interim U.S. attorney who brought it had been unlawfully appointed.", "refs": ["us-w5"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the October filing stopped the legal clock",
+          "positions": [
+            { "claim": "The Justice Department said when it filed the charging document that the filing was meant to pause the statute of limitations.", "refs": ["us-w4"] },
+            { "claim": "The judge ruled prosecutors missed the 10-year deadline, as Comey's lawyers had argued.", "refs": ["78e1951da4", "72bbfc5df7"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "2add30864a", "note": "Calls the ruling a \"blow\" to the department and describes the charging document as unorthodox." },
+        { "ref": "06d18567b1", "note": "Labels it the \"Trump DOJ's latest prosecution\", tying the case to the president." },
+        { "ref": "5d4cf79b8c", "note": "Plain \"throws out\" headline; the summary adds Trump's statement that it will be refiled." },
+        { "ref": "b49d85d758", "note": "Neutral headline; the summary stresses this is the second dismissal." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "06d18567b1", "takeaway": "Headline only: wire report of the dismissal.", "read_full": false },
+        { "ref": "a166aad621", "takeaway": "Headline only: wire report of the dismissal.", "read_full": false },
+        { "ref": "b49d85d758", "takeaway": "Headline and summary only (paywalled): notes it is the second time charges were tossed.", "read_full": false },
+        { "ref": "78e1951da4", "takeaway": "Summary only: gives the judge's reason, a missed 10-year deadline.", "read_full": false },
+        { "ref": "72bbfc5df7", "takeaway": "Summary only: focuses on the defense's statute-of-limitations argument.", "read_full": false },
+        { "ref": "5d4cf79b8c", "takeaway": "Summary only: counts three cases against Comey and reports Trump's refiling comment.", "read_full": false },
+        { "ref": "2add30864a", "takeaway": "Headline and summary only (paywalled): focuses on the unusual charging document.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Background from October on the new charges.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Background from October: the charging document and the department's stated reason for it.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Background from November 2025 on the first dismissal.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ndaa-iran-veto-threat",
+      "headline": "Trump threatens to veto defense bill if it limits military action against Iran",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "President Trump said he may veto the annual defense policy bill if it restricts military operations against Iran. Congressional leaders said Monday they were cautiously optimistic about reaching a deal on the $1.15 trillion measure in the last working days of the year, the Washington Examiner reported.",
+      "why_it_matters": "The bill sets military pay and Pentagon policy for the year, and the dispute is over who decides on further military action against Iran, the president or Congress. In this digest the story was carried only by center and right-leaning outlets.",
+      "background": "The National Defense Authorization Act is the yearly law that sets Pentagon policy and authorizes military spending. Congress has passed one every year for more than six decades. This year's bill is caught up in a dispute over the U.S. conflict with Iran: the president objects to any language in it that would limit offensive operations. Democrats, the president and congressional leaders are negotiating with only days left on the calendar.",
+      "facts": [
+        { "text": "Trump said he may veto the defense bill if it restricts military action against Iran.", "refs": ["0d4068eff9", "2f542b1b4d"] },
+        { "text": "Congressional leaders said Monday they were cautiously optimistic that Democrats and Trump would reach a deal on the $1.15 trillion bill before the end of the year.", "refs": ["34c4d27186"] },
+        { "text": "Failure to pass it would be the first lapse of the National Defense Authorization Act in 66 years, the Washington Examiner reported.", "refs": ["34c4d27186"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0d4068eff9", "note": "\"May veto\" presents it as a possibility tied to restrictions on military action in general." },
+        { "ref": "2f542b1b4d", "note": "\"Threatens to veto\" is firmer, and specifies offensive operations." },
+        { "ref": "34c4d27186", "note": "Leads with Congress moving toward a deal, with the veto threat as the obstacle." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0d4068eff9", "takeaway": "Headline only: wire report of the veto warning.", "read_full": false },
+        { "ref": "2f542b1b4d", "takeaway": "Headline only: says the threat concerns offensive operations against Iran.", "read_full": false },
+        { "ref": "34c4d27186", "takeaway": "Summary only: the view from Capitol Hill, with the bill's size and the deadline.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ohio-measles-death",
+      "headline": "Ohio reports its first measles death in decades as national toll reaches 18",
+      "region": "Health",
+      "importance": 4,
+      "summary": "Ohio health officials said an unvaccinated 17-year-old from Wayne County died of complications from measles, the state's first measles death in decades. NBC News reported the death brings the U.S. toll this year to 18, with Ohio approaching 500 cases, its highest count since 1990.",
+      "why_it_matters": "Measles spreads easily among people who are not vaccinated, and 2026 has brought a record number of U.S. cases, so vaccination status matters for families well beyond Ohio.",
+      "background": "Measles is a highly contagious virus that a routine childhood vaccine prevents. The United States has had a record number of cases and outbreaks in 2026, most of them among unvaccinated people, according to CBS News' tracking. Ohio's outbreak grew through the year: the state had reported 231 confirmed cases by October, with Wayne County among the hardest hit. The teenager's death is the first in the state linked to the disease in decades.",
+      "facts": [
+        { "text": "Ohio reported its first measles-associated death in decades, an unvaccinated 17-year-old from Wayne County.", "refs": ["4e24a1cd21", "7de2bc4302"] },
+        { "text": "The teenager died from complications of measles, the state's health director said Monday.", "refs": ["9dfc430ce8"] },
+        { "text": "The death brings the U.S. measles death toll this year to 18, across six states.", "refs": ["916b1796c2", "e38d671a31"] },
+        { "text": "Ohio is approaching 500 cases, its highest count since 1990, NBC News reported.", "refs": ["916b1796c2"] },
+        { "text": "The U.S. has recorded a record number of measles cases in 2026, most among people who have not been vaccinated, according to CBS News.", "refs": ["17bfee0802"] },
+        { "text": "In October, Ohio had reported 231 confirmed cases, 45 of them in Wayne County.", "refs": ["us-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "916b1796c2", "note": "Puts the national death toll in the headline." },
+        { "ref": "e38d671a31", "note": "Headline says \"contagious virus\" without naming measles, and stresses the teen was unvaccinated." },
+        { "ref": "9dfc430ce8", "note": "Headline centers on the victim being a teenager." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4e24a1cd21", "takeaway": "Headline only: wire report of the death in Wayne County.", "read_full": false },
+        { "ref": "7de2bc4302", "takeaway": "Summary only: notes the 17-year-old was unvaccinated.", "read_full": false },
+        { "ref": "9dfc430ce8", "takeaway": "Summary only: attributes the confirmation to the state health director.", "read_full": false },
+        { "ref": "916b1796c2", "takeaway": "Summary only: adds the national toll and Ohio's case count.", "read_full": false },
+        { "ref": "e38d671a31", "takeaway": "Summary only: 18 deaths across six states.", "read_full": false },
+        { "ref": "17bfee0802", "takeaway": "Summary only: national tracker of this year's record case numbers.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Background from October on Ohio's case counts by county.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "states-sue-cftc-prediction-markets",
+      "headline": "About two dozen states sue federal regulator over prediction-market sports betting rule",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "Attorneys general from about two dozen states, led by both Republicans and Democrats, sued the Commodity Futures Trading Commission on Monday over a new rule on prediction markets. The states say the rule opens the door for those platforms to offer sports betting without following state gambling laws.",
+      "why_it_matters": "The outcome decides whether betting on sports through prediction apps is governed by your state's gambling rules, including its age limits and consumer protections, or by a single federal regulator.",
+      "background": "Prediction markets let users trade contracts on the outcome of events, including sports games. The Commodity Futures Trading Commission, the federal agency that oversees them, says federal law puts these markets under its authority; many states say sports contracts are gambling that they license and tax. The agency sued Arizona, Connecticut and Illinois in April to stop them from regulating the platforms, and on Dec. 4 it approved a final rule on how it reviews event contracts, including sports. Monday's lawsuit is the states' challenge to that rule.",
+      "facts": [
+        { "text": "Two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting, the New York Times reported.", "refs": ["9e912668e9"] },
+        { "text": "The states are seeking to block a new federal rule governing prediction markets.", "refs": ["83f1101a5e"] },
+        { "text": "Twelve Republican-led states are among those suing, according to CNN.", "refs": ["2e38586b84"] },
+        { "text": "The suit says the rules open the door for prediction markets to offer sports betting without adhering to state gambling laws; Ohio Attorney General Andy Wilson is among those leading it, the Washington Examiner reported.", "refs": ["be130fc394"] },
+        { "text": "The commission approved the final rule on Dec. 4.", "refs": ["us-w7"] },
+        { "text": "In April the federal government sued Arizona, Connecticut and Illinois to stop them from regulating prediction markets.", "refs": ["us-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "2e38586b84", "note": "Stresses that Republican states are joining \"Trump critics\" against the administration." },
+        { "ref": "be130fc394", "note": "Stresses bipartisanship: \"red and blue states unite\"." },
+        { "ref": "9e912668e9", "note": "Names the regulator rather than the administration as the target." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "9e912668e9", "takeaway": "Headline and summary only (paywalled): two dozen attorneys general, framed as an escalating legal fight.", "read_full": false },
+        { "ref": "83f1101a5e", "takeaway": "Headline only: wire report that states sued to block the rule.", "read_full": false },
+        { "ref": "2e38586b84", "takeaway": "Headline only: counts 12 Republican states among the plaintiffs.", "read_full": false },
+        { "ref": "be130fc394", "takeaway": "Summary only: explains the states' objection and names a lead attorney general.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Background on the Dec. 4 rule.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Background on the federal suits against three states in April.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "california-death-row-commutations",
+      "headline": "California Supreme Court signals Newsom is one vote short on mass death-row commutations",
+      "region": "California",
+      "importance": 3,
+      "summary": "California's Supreme Court indicated Monday that Gov. Gavin Newsom is one vote short of the approval he needs to commute many of the state's death sentences. Chief Justice Patricia Guerrero told the governor so in a letter after the court heard arguments. Newsom is seeking to change the sentences of all 548 people on the state's death row.",
+      "why_it_matters": "The decision determines whether hundreds of people remain under a death sentence in California, and how far one governor's clemency power reaches.",
+      "background": "Gov. Gavin Newsom, a Democrat near the end of his term, moved in November to commute the sentences of all 548 people on California's death row to life in prison without parole. California's constitution does not let a governor grant clemency to someone convicted of two or more felonies unless at least four of the seven Supreme Court justices agree, and that covers a large share of the condemned prisoners. The court heard arguments on the request Monday.",
+      "facts": [
+        { "text": "California's Supreme Court indicated that Newsom is one vote short in his bid to commute death sentences.", "refs": ["1901e6ff53", "adca75f7dc"] },
+        { "text": "Chief Justice Patricia Guerrero sent Newsom a letter on Monday about the justices' positions, the Washington Examiner reported.", "refs": ["aea55354bf"] },
+        { "text": "The justices questioned lawyers Monday about the governor's move to commute hundreds of death sentences.", "refs": ["74eac5eaff", "3d55666faf"] },
+        { "text": "Newsom wants to prevent the state from executing 548 prisoners, the New York Times reported.", "refs": ["4e93bc332d"] },
+        { "text": "Newsom announced in November that he would commute all of the state's death sentences to life without parole; commutations for people with more than one felony conviction need the sign-off of four of the seven justices.", "refs": ["us-w9", "us-w10"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the court has decided, and for how many prisoners",
+          "positions": [
+            { "claim": "The court has indicated or signaled the governor is one vote short, and is prepared to reject commutations for more than half of the 548.", "refs": ["1901e6ff53", "4e93bc332d", "aea55354bf"] },
+            { "claim": "The court \"rejected\" more than two-thirds of the death sentences Newsom sought to commute, the New York Post reported.", "refs": ["60d1ab393e"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "60d1ab393e", "note": "Presents it as a defeat for Newsom: his plan is \"set to be blown out of the water\"." },
+        { "ref": "4e93bc332d", "note": "The summary speaks of Newsom wanting to stop the state from \"killing\" prisoners." },
+        { "ref": "1901e6ff53", "note": "Procedural wording: the court \"indicates\" he is one vote short." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "1901e6ff53", "takeaway": "Headline only: wire report that the governor is a vote short.", "read_full": false },
+        { "ref": "adca75f7dc", "takeaway": "Headline only: carries the wire account.", "read_full": false },
+        { "ref": "aea55354bf", "takeaway": "Summary only: reports the chief justice's letter to the governor.", "read_full": false },
+        { "ref": "74eac5eaff", "takeaway": "Headline only: focuses on the justices pressing the lawyers.", "read_full": false },
+        { "ref": "3d55666faf", "takeaway": "Headline only: describes the hearing as a debate over the commutations.", "read_full": false },
+        { "ref": "4e93bc332d", "takeaway": "Headline and summary only (paywalled): gives the 548 figure and says more than half would be blocked.", "read_full": false },
+        { "ref": "60d1ab393e", "takeaway": "Summary only: says the court rejected more than two-thirds.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Background from November on Newsom's announcement.", "read_full": false },
+        { "ref": "us-w10", "takeaway": "Background from November on the clemency request.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "microsoft-flaw-government-hacks",
+      "headline": "Hackers used a Microsoft flaw to target more than 80 government agencies, security firms say",
+      "region": "Cybersecurity",
+      "importance": 3,
+      "summary": "Hackers exploited a flaw in Microsoft software to target more than 80 federal, state and local government agencies, according to findings from two cyber intelligence firms. The Hill, citing Politico, identified the firms as SOCRadar and Infrawatch, which published separate reports.",
+      "why_it_matters": "Government agencies hold tax, benefit and personal records, so a break-in through widely used software can expose ordinary people's data and disrupt public services.",
+      "background": "Government offices at every level run Microsoft software, so a single weakness in it can be used against many of them at once. Two private firms that track online threats, SOCRadar and Infrawatch, each reported that attackers used one such weakness against U.S. agencies. The reports summarized in this digest do not say who the hackers are or what, if anything, was taken.",
+      "facts": [
+        { "text": "Hackers exploited a Microsoft flaw to target federal, state and local agencies, security firms said.", "refs": ["540c229eec", "704efdd9d9"] },
+        { "text": "More than 80 government agencies were targeted, according to the reports.", "refs": ["704efdd9d9", "f4b34a83eb"] },
+        { "text": "Two cyber intelligence firms, SOCRadar and Infrawatch, published separate findings, Politico reported, according to The Hill.", "refs": ["704efdd9d9"] },
+        { "text": "The New York Post reported that the hackers used AI in the attacks.", "refs": ["f4b34a83eb"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether agencies were targeted or breached",
+          "positions": [
+            { "claim": "More than 80 agencies were \"targeted\" by hackers using the flaw.", "refs": ["704efdd9d9", "540c229eec"] },
+            { "claim": "Hackers used the flaw \"to breach 80 government agencies\", the New York Post's headline says.", "refs": ["f4b34a83eb"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f4b34a83eb", "note": "Says agencies were breached, highlights AI and calls the data \"alarming\"." },
+        { "ref": "704efdd9d9", "note": "Says agencies were \"targeted\" and flags that it is relaying another outlet's report." },
+        { "ref": "540c229eec", "note": "Attributes the claim to security firms in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "540c229eec", "takeaway": "Headline only: wire report attributing the findings to security firms.", "read_full": false },
+        { "ref": "704efdd9d9", "takeaway": "Summary only: names the two firms and credits Politico's reporting.", "read_full": false },
+        { "ref": "f4b34a83eb", "takeaway": "Summary only: emphasizes AI use and how quickly one flaw spread.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.edweek.org/policy-politics/federal-appeals-court-upholds-texas-ten-commandments-law/2026/04", "title": "Federal appeals court upholds Texas Ten Commandments law", "outlet": "Education Week" },
+    { "id": "us-w2", "url": "https://www.edweek.org/policy-politics/supreme-court-asked-to-review-law-requiring-ten-commandments-in-public-schools/2026/08", "title": "Supreme Court asked to review law requiring Ten Commandments in public schools", "outlet": "Education Week" },
+    { "id": "us-w3", "url": "https://www.jurist.org/news/2026/10/former-fbi-director-james-comey-faces-new-charges-over-alleged-leak-of-classified-national-security-information/", "title": "Former FBI director James Comey faces new charges over alleged leak of classified national security information", "outlet": "JURIST" },
+    { "id": "us-w4", "url": "https://www.nbcwashington.com/news/national-international/james-comey-charged-third-time-trump-administration/4172204/", "title": "James Comey charged for a third time by the Trump administration", "outlet": "NBC Washington" },
+    { "id": "us-w5", "url": "https://www.yahoo.com/news/articles/comey-james-cases-dismissed-judge-174905408.html", "title": "Comey, James cases dismissed as judge disqualifies interim US attorney Lindsey Halligan", "outlet": "Yahoo News" },
+    { "id": "us-w6", "url": "https://www.cleveland19.com/2026/10/11/measles-cases-ohio-top-230-medina-county-reports-first-case-year/", "title": "Measles cases in Ohio top 230 as Medina County reports first case of the year", "outlet": "Cleveland 19 News" },
+    { "id": "us-w7", "url": "https://theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651", "title": "CFTC moves to cement sports betting oversight with public interest rule", "outlet": "The Block" },
+    { "id": "us-w8", "url": "https://finance.yahoo.com/markets/options/articles/us-sues-arizona-connecticut-illinois-183605991.html", "title": "US sues Arizona, Connecticut, Illinois to stop regulation of prediction markets", "outlet": "Yahoo Finance" },
+    { "id": "us-w9", "url": "https://abc7.com/post/california-gov-gavin-newsom-says-he-will-commute-death-sentences-state-life-parole/20018235/", "title": "California Gov. Newsom says he will commute all death sentences in state to life without parole", "outlet": "ABC7 Los Angeles" },
+    { "id": "us-w10", "url": "https://www.law360.com/access-to-justice/articles/2546991", "title": "Calif. Gov. Newsom Seeks To Empty Death Row At Term's End", "outlet": "Law360" }
+  ]
+}

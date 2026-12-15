@@ -1,0 +1,600 @@
+{
+  "stories": [
+    {
+      "id": "stocks-slide-fed-hike-fears",
+      "headline": "Stocks fall more than 1% as rate-hike worries and doubts about AI spending erase an early gain",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "The S&P 500 fell about 1.2% on Monday and the Dow lost nearly 500 points after an early rise faded. Asian markets followed lower on Tuesday. Traders are now waiting for Tuesday's report on November wholesale prices and Wednesday's retail sales figures.",
+      "why_it_matters": "Most retirement accounts hold these stocks, and the main indexes are down roughly 7% in a month. The worry behind the drop, that the Federal Reserve will keep raising interest rates, also means mortgages, car loans and credit cards are likely to stay expensive.",
+      "background": "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Dec. 9, to a range of 4% to 4.25%, saying inflation remains elevated; consumer prices were up about 3.7% from a year earlier in November. Higher rates make borrowing costlier and tend to weigh on share prices. At the same time, investors have been questioning whether the very large sums technology companies are borrowing and spending on artificial-intelligence data centers will pay off, which has hit chip makers such as Nvidia. The two worries together have pushed the major U.S. indexes down about 7% over the past month.",
+      "facts": [
+        {
+          "text": "The S&P 500 fell about 1.2% on Monday after an early gain disappeared, the Associated Press reported.",
+          "refs": [
+            "3c23143276"
+          ]
+        },
+        {
+          "text": "The Dow Jones Industrial Average fell nearly 500 points, about 1%.",
+          "refs": [
+            "7a75d7aec1"
+          ]
+        },
+        {
+          "text": "The Fed raised its benchmark rate by a quarter point on Dec. 9, to a range of 4% to 4.25%.",
+          "refs": [
+            "business-w3",
+            "business-w4"
+          ]
+        },
+        {
+          "text": "The Wall Street Journal reported that comments from Fed officials since that meeting have reinforced expectations of further rate increases, and that Asian stocks fell Tuesday on those concerns and on unease about AI.",
+          "refs": [
+            "72488357e3"
+          ]
+        },
+        {
+          "text": "South Korean stocks fell sharply Tuesday as foreign investors sold chip makers and banks, Bloomberg reported.",
+          "refs": [
+            "dca409998c"
+          ]
+        },
+        {
+          "text": "One analyst said Nvidia could help chip stocks stabilize by lowering its 2027 revenue growth forecast from 75% to between 55% and 60%, as analysts cut earnings estimates for other chip companies, CNBC reported.",
+          "refs": [
+            "7a0b490271"
+          ]
+        },
+        {
+          "text": "Another analyst cut his revenue estimates for Nvidia, citing financing difficulties at the smaller cloud companies that buy its chips, MarketWatch reported.",
+          "refs": [
+            "863bb3f47a"
+          ]
+        },
+        {
+          "text": "Treasury yields were steady early Tuesday ahead of the November producer price report, and U.S. stock futures were higher.",
+          "refs": [
+            "b40846b337",
+            "business-w5"
+          ]
+        },
+        {
+          "text": "Copper briefly touched a one-year low on Tuesday as a strong dollar weighed on metals, while gold rose, the Wall Street Journal reported.",
+          "refs": [
+            "78be3bb680"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "3c23143276",
+          "note": "Stresses the reversal: a morning gain that 'quickly evaporates'."
+        },
+        {
+          "ref": "7a75d7aec1",
+          "note": "Leads with the Dow's point loss and pairs it with Oracle's after-hours rise."
+        },
+        {
+          "ref": "72488357e3",
+          "note": "Names two causes in the headline: Fed rate-hike concerns and AI jitters."
+        },
+        {
+          "ref": "674fd53c7c",
+          "note": "Looks ahead to a rebound driven by Oracle's results, and says European stocks will miss it."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "3c23143276",
+          "takeaway": "Headline only (wire): the S&P 500's 1.2% drop after an early gain.",
+          "read_full": false
+        },
+        {
+          "ref": "7a75d7aec1",
+          "takeaway": "Headline and summary only (paywalled live blog): Dow down nearly 500 points, Oracle up after hours.",
+          "read_full": false
+        },
+        {
+          "ref": "72488357e3",
+          "takeaway": "Summary only (paywalled): ties Asia's fall to Fed officials' comments and AI worries.",
+          "read_full": false
+        },
+        {
+          "ref": "dca409998c",
+          "takeaway": "Summary only (paywalled): Korean sell-off in chip makers and banks on fears of global rate increases.",
+          "read_full": false
+        },
+        {
+          "ref": "7a0b490271",
+          "takeaway": "Summary only: an analyst's case for Nvidia lowering its growth forecast.",
+          "read_full": false
+        },
+        {
+          "ref": "863bb3f47a",
+          "takeaway": "Summary only: an analyst's estimate cut tied to financing trouble at Nvidia's cloud customers.",
+          "read_full": false
+        },
+        {
+          "ref": "b40846b337",
+          "takeaway": "Summary only: bond yields steady before the wholesale inflation report.",
+          "read_full": false
+        },
+        {
+          "ref": "78be3bb680",
+          "takeaway": "Summary only (paywalled): copper at a one-year low on dollar strength, gold higher.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oracle-earnings-cloud",
+      "headline": "Oracle beats forecasts as cloud revenue rises 80%, lifting its shares after hours",
+      "region": "Earnings",
+      "importance": 4,
+      "summary": "Oracle reported quarterly profit and revenue above analysts' estimates after Monday's close, with cloud revenue up 80% and new contracts with Google and Meta. The shares rose in after-hours trading. Investors treated the report as a test of whether heavy spending on AI data centers is producing sales.",
+      "why_it_matters": "Oracle has become a gauge of the AI building boom that has driven much of the stock market, so its results affect many index funds. A strong report eased, for a day, the worry that AI spending is running ahead of demand.",
+      "background": "Oracle is a software company best known for databases that has remade itself into a builder and renter of data centers for artificial-intelligence companies. That requires very large upfront spending, and CNBC noted the company went into this report with capital costs rising. Investors have swung between enthusiasm about its backlog of signed contracts and concern about how it will pay for the build-out. A year ago, its results for the same quarter fell short on revenue and the stock dropped sharply.",
+      "facts": [
+        {
+          "text": "Oracle's cloud revenue rose 80% in the quarter, to $14.3 billion, the company said.",
+          "refs": [
+            "e8af214b65",
+            "057ac6e0e1",
+            "business-w6"
+          ]
+        },
+        {
+          "text": "Earnings and the company's forecast for the current quarter were both above analysts' expectations, CNBC reported.",
+          "refs": [
+            "e8af214b65",
+            "9b5e180696"
+          ]
+        },
+        {
+          "text": "Oracle said it signed $42 billion in new cloud infrastructure contracts during the quarter with Google, Meta and other customers.",
+          "refs": [
+            "business-w6",
+            "9b5e180696"
+          ]
+        },
+        {
+          "text": "Total revenue rose 38%, Nikkei Asia reported.",
+          "refs": [
+            "5a1e62a051"
+          ]
+        },
+        {
+          "text": "Oracle forecast a return to positive cash flow, the New York Post reported.",
+          "refs": [
+            "057ac6e0e1"
+          ]
+        },
+        {
+          "text": "The shares rose about 1.5% in Monday's regular session, before the results, and rose further after hours.",
+          "refs": [
+            "057ac6e0e1",
+            "7a75d7aec1",
+            "9b5e180696"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "9b5e180696",
+          "note": "Credits the new Google and Meta contracts for investor confidence."
+        },
+        {
+          "ref": "e8af214b65",
+          "note": "Leads with the beat but sets it against rising capital costs."
+        },
+        {
+          "ref": "057ac6e0e1",
+          "note": "Highlights the cash-flow forecast alongside the cloud growth figure."
+        },
+        {
+          "ref": "5a1e62a051",
+          "note": "Focuses on Oracle replacing cloud deals linked to China."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "e8af214b65",
+          "takeaway": "Summary only: earnings and guidance beat, cloud up 80%, against rising capital costs.",
+          "read_full": false
+        },
+        {
+          "ref": "9b5e180696",
+          "takeaway": "Summary only: shares jump on the beat and new cloud deals with Google and Meta.",
+          "read_full": false
+        },
+        {
+          "ref": "b5b72b6bc9",
+          "takeaway": "Summary only: reads the results as a sign Oracle is bringing data centers online quickly, with implications for other AI stocks.",
+          "read_full": false
+        },
+        {
+          "ref": "057ac6e0e1",
+          "takeaway": "Summary only: 1.5% gain Monday, 80% cloud growth and a forecast of positive cash flow.",
+          "read_full": false
+        },
+        {
+          "ref": "5a1e62a051",
+          "takeaway": "Headline only (paywalled): revenue up 38% and a shift away from China-linked contracts.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "principal-outage-401k-blackouts",
+      "headline": "More employers report 401(k) freezes as Principal Financial's outage nears two weeks",
+      "region": "Retirement",
+      "importance": 4,
+      "summary": "Darden Restaurants, Stanley Black & Decker and Papa John's are among the companies that have told regulators their employees' retirement plans are in a blackout because of an outage at Principal Financial Group, which keeps the plans' records. Principal took its customer systems offline after detecting suspicious activity on Dec. 2. The company said Monday that access was largely restored, though other reports that day said many customers were still locked out.",
+      "why_it_matters": "During a blackout, workers cannot move money, change investments or take loans or withdrawals from their 401(k), and this one arrived during a falling market. Only two outlets in the digest, one left-leaning and one center, covered Monday's filings.",
+      "background": "Principal Financial Group administers retirement plans for many U.S. employers: it tracks each worker's balance and processes trades and withdrawals. On Dec. 2 it said it had found suspicious activity in its technology systems and shut down customer-facing services as a precaution. Employers whose plans are frozen must tell workers and file a blackout notice. Federal law normally requires 30 days' warning before a blackout; Principal said unforeseen circumstances made that impossible, and retirement savers have filed a proposed class-action lawsuit in federal court in Iowa.",
+      "facts": [
+        {
+          "text": "Darden Restaurants and Stanley Black & Decker filed blackout notices tied to the Principal outage, CNBC reported.",
+          "refs": [
+            "333520ffb8"
+          ]
+        },
+        {
+          "text": "Reuters reported that Stanley Black & Decker and Papa John's flagged retirement plan blackouts after the outage.",
+          "refs": [
+            "1f3f8042ae"
+          ]
+        },
+        {
+          "text": "Forbes counted nine companies that named Principal as their plan recordkeeper in such notices.",
+          "refs": [
+            "business-w7"
+          ]
+        },
+        {
+          "text": "Principal said it found suspicious activity in its technology environment on Dec. 2 and took customer-facing systems offline as a precaution.",
+          "refs": [
+            "business-w8"
+          ]
+        },
+        {
+          "text": "Retirement investors filed a proposed class-action lawsuit against Principal in federal court in Iowa, alleging violations of the federal law governing retirement plans.",
+          "refs": [
+            "business-w9"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether customers can use their accounts again",
+          "positions": [
+            {
+              "claim": "Principal's service update on Dec. 14 said the ability to log in, view balances and make transactions was largely restored.",
+              "refs": [
+                "business-w10"
+              ]
+            },
+            {
+              "claim": "A report the same day said customers remained locked out for a 12th day with no date for full restoration.",
+              "refs": [
+                "business-w11"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "333520ffb8",
+          "note": "Leads with the well-known employers affected and offers a what-to-know guide for savers."
+        },
+        {
+          "ref": "1f3f8042ae",
+          "note": "Frames it as corporate disclosures, naming the companies that flagged blackouts."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "333520ffb8",
+          "takeaway": "Summary only: names Darden and Stanley Black & Decker and explains the blackout for savers.",
+          "read_full": false
+        },
+        {
+          "ref": "1f3f8042ae",
+          "takeaway": "Headline only (wire): Stanley Black & Decker and Papa John's flag blackouts.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bp-north-sea-exit",
+      "headline": "BP agrees to sell its North Sea business to Serica for up to $3.6 billion",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "BP agreed to sell its remaining North Sea oil and gas operations to the British company Serica Energy for up to $3.6 billion, ending more than 60 years of production in U.K. waters. The deal is expected to close by the end of 2027.",
+      "why_it_matters": "For Americans the direct effect is small, but BP is one of the world's largest oil companies and a common holding in funds, and the sale shows big producers leaving older, costlier fields to smaller operators. No right-leaning outlet in the digest covered it.",
+      "background": "BP helped open the North Sea to offshore drilling in the 1960s, and the region made Britain a major oil and gas producer for decades. BP has been selling assets to simplify its business and improve returns, and put its British North Sea fields up for sale earlier this year. Serica Energy is a London-listed company that has bought North Sea assets from BP before.",
+      "facts": [
+        {
+          "text": "BP agreed to sell its North Sea operations to Serica Energy for up to $3.6 billion.",
+          "refs": [
+            "1f375cc430",
+            "dfc3c1e1bf",
+            "a494e2af8e"
+          ]
+        },
+        {
+          "text": "The sale ends more than six decades of BP oil and gas production in the North Sea.",
+          "refs": [
+            "ee5b53aa92",
+            "dfc3c1e1bf"
+          ]
+        },
+        {
+          "text": "The price consists of about $2.45 billion upfront and up to $1.15 billion more tied to future production and project milestones, and the companies expect to close by the end of 2027.",
+          "refs": [
+            "business-w12",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "BP chief executive Meg O'Neill said the business \"doesn't compete for capital\" within the company's global portfolio.",
+          "refs": [
+            "business-w12",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "A U.K. government spokesperson called the sale \"a commercial matter for the company.\"",
+          "refs": [
+            "business-w12",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "The BBC reported that the move is likely to prompt new debate over Britain's energy strategy and the future of its oil and gas industry.",
+          "refs": [
+            "dfc3c1e1bf"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "dfc3c1e1bf",
+          "note": "Frames it as a historic exit and a question for British energy policy."
+        },
+        {
+          "ref": "7ce75313a8",
+          "note": "Frames it as a company streamlining, selling its 'last' North Sea business."
+        },
+        {
+          "ref": "1f375cc430",
+          "note": "Plain deal headline: seller, asset and price."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "1f375cc430",
+          "takeaway": "Headline only (wire): the sale and its price.",
+          "read_full": false
+        },
+        {
+          "ref": "ee5b53aa92",
+          "takeaway": "Wire reprint; summary notes the end of more than six decades in the North Sea.",
+          "read_full": false
+        },
+        {
+          "ref": "dfc3c1e1bf",
+          "takeaway": "Summary only: the exit after 60 years and the policy debate it may start.",
+          "read_full": false
+        },
+        {
+          "ref": "7ce75313a8",
+          "takeaway": "Summary only (paywalled): BP pioneered the region and is now streamlining.",
+          "read_full": false
+        },
+        {
+          "ref": "a494e2af8e",
+          "takeaway": "Summary only: names Serica as buyer and calls the exit historic.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "trump-media-tae-merger-vote",
+      "headline": "Trump Media shareholders approve merger with fusion company TAE as the stock hits a low",
+      "region": "Deals",
+      "importance": 3,
+      "summary": "Shareholders of Trump Media & Technology Group, the parent of Truth Social, voted Monday to approve an all-stock merger with TAE Technologies, a nuclear fusion developer. The company said about 98.8% of votes cast were in favor and that it expects to close by Dec. 18. TAE has not yet built a commercially viable reactor.",
+      "why_it_matters": "The company carries the president's name and initials as its ticker, and its stock has lost roughly 70% of its value since the merger was announced a year ago. Coverage in the digest came almost entirely from left-leaning outlets; no right-leaning outlet covered the vote.",
+      "background": "Trump Media is President Trump's media company and the parent of Truth Social, the social network he uses. The Associated Press describes the merger as the latest of several changes of focus for the company, which also holds bitcoin. In December 2025 it announced a deal, then valued at more than $6 billion, to combine with TAE Technologies, a company trying to generate electricity from nuclear fusion. Fusion, the reaction that powers the sun, has never been used to supply power commercially.",
+      "facts": [
+        {
+          "text": "Trump Media shareholders approved the merger with TAE Technologies on Monday.",
+          "refs": [
+            "ff18b0c036",
+            "f3c5c291c9",
+            "72d0ad162c"
+          ]
+        },
+        {
+          "text": "The company said about 98.8% of votes cast favored the proposals, that TAE's stockholders have also approved the deal, and that it expects to close no later than Dec. 18.",
+          "refs": [
+            "business-w14"
+          ]
+        },
+        {
+          "text": "Trump Media said its shareholders and TAE's are each expected to own about half of the combined company.",
+          "refs": [
+            "business-w14"
+          ]
+        },
+        {
+          "text": "TAE has yet to develop a commercially viable reactor, CNBC reported.",
+          "refs": [
+            "f3c5c291c9"
+          ]
+        },
+        {
+          "text": "Experts say it could take years for fusion to supply the electric grid, if it ever does, the Associated Press reported.",
+          "refs": [
+            "7db34fb4b2"
+          ]
+        },
+        {
+          "text": "Trump Media shares fell 4% on Monday to $3.05, a record low, the Associated Press reported.",
+          "refs": [
+            "business-w15",
+            "72d0ad162c"
+          ]
+        },
+        {
+          "text": "The New York Times reported that the merger comes at a time of financial strain for Trump Media.",
+          "refs": [
+            "ff18b0c036"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "72d0ad162c",
+          "note": "Casts the merger as another change of direction after a large stock decline."
+        },
+        {
+          "ref": "f3c5c291c9",
+          "note": "Describes TAE as 'cash-strapped' in the headline."
+        },
+        {
+          "ref": "357b80736a",
+          "note": "Emphasizes that few on Wall Street or in fusion say they understand the deal."
+        },
+        {
+          "ref": "ff18b0c036",
+          "note": "Neutral headline on the vote; the summary stresses Trump Media's financial strain."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "ff18b0c036",
+          "takeaway": "Summary only (paywalled): the vote, set against financial strain at Trump Media.",
+          "read_full": false
+        },
+        {
+          "ref": "357b80736a",
+          "takeaway": "Summary only: presents the deal as puzzling to both investors and fusion specialists.",
+          "read_full": false
+        },
+        {
+          "ref": "72d0ad162c",
+          "takeaway": "Headline only (wire): a shift to fusion after a large drop in the stock.",
+          "read_full": false
+        },
+        {
+          "ref": "f3c5c291c9",
+          "takeaway": "Summary only: the approval, and that TAE has no commercially viable reactor yet.",
+          "read_full": false
+        },
+        {
+          "ref": "7db34fb4b2",
+          "takeaway": "Wire reprint; summary carries experts' caution on fusion's timeline.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "business-w3",
+      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+      "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points",
+      "outlet": "Yahoo Finance"
+    },
+    {
+      "id": "business-w4",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+      "title": "Fed's Interest Rate Decision: December 9, 2026",
+      "outlet": "Advisor Perspectives"
+    },
+    {
+      "id": "business-w5",
+      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
+      "outlet": "CNBC"
+    },
+    {
+      "id": "business-w6",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion",
+      "outlet": "Oracle"
+    },
+    {
+      "id": "business-w7",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/14/more-major-companies-report-retirement-plan-blackouts-after-principal-financial-hack/",
+      "title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack",
+      "outlet": "Forbes"
+    },
+    {
+      "id": "business-w8",
+      "url": "https://www.wafb.com/2026/12/11/what-know-about-principal-financial-group-outage-barring-customers-their-401k-accounts/",
+      "title": "What to know about the Principal Financial Group outage barring customers from their 401(k) accounts",
+      "outlet": "WAFB (Associated Press)"
+    },
+    {
+      "id": "business-w9",
+      "url": "https://401kspecialistmag.com/principals-prolonged-system-outage-triggers-erisa-lawsuit/",
+      "title": "Principal's Prolonged System Outage Triggers ERISA Lawsuit",
+      "outlet": "401(k) Specialist"
+    },
+    {
+      "id": "business-w10",
+      "url": "https://www.principal.com/service-update",
+      "title": "Principal system interruption: Customer updates and support",
+      "outlet": "Principal Financial Group"
+    },
+    {
+      "id": "business-w11",
+      "url": "https://stockanalysis.com/news/principal-outage-401k-blackouts-darden-stanley-black-decker/",
+      "title": "Principal outage keeps customers locked out for 12th day with no date for full restoration",
+      "outlet": "Stock Analysis"
+    },
+    {
+      "id": "business-w12",
+      "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+      "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+      "outlet": "CNBC"
+    },
+    {
+      "id": "business-w13",
+      "url": "https://qz.com/bp-serica-north-sea-sale-oil-assets-121426",
+      "title": "BP agrees to sell its U.K. North Sea business to Serica Energy for up to $3.6B",
+      "outlet": "Quartz"
+    },
+    {
+      "id": "business-w14",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001849635/000143774926039730/ex_1057909.htm",
+      "title": "Trump Media & Technology Group Corp. Form 8-K press release on shareholder approval of TAE merger",
+      "outlet": "SEC"
+    },
+    {
+      "id": "business-w15",
+      "url": "https://finance.yahoo.com/markets/stocks/article/trump-media-shareholders-greenlight-proposed-merger-with-nuclear-fusion-firm-tae-212020355.html",
+      "title": "Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE",
+      "outlet": "Yahoo Finance"
+    }
+  ]
+}

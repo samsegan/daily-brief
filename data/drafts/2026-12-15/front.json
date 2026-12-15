@@ -1,0 +1,32 @@
+{
+  "overview": "The first day of the G20 summit at President Trump's resorts in Florida was dominated by Ukraine: Russia's Vladimir Putin defended the invasion in a video address, European leaders rebuked him, and Trump said \"it takes two to tango\" to end the war, the BBC reports. Russia and Ukraine also confirmed short ceasefires over the Christmas and New Year holidays, and the summit ends Tuesday with a session on artificial intelligence and a Trump dinner with China's Xi Jinping. At home, the Supreme Court turned away challenges to Texas and Louisiana laws requiring the Ten Commandments in public school classrooms, and a federal judge dismissed the Justice Department's classified-leak case against former FBI Director James Comey, ruling that prosecutors missed a legal deadline. Abroad, an earthquake in northwest China killed at least 62 people and left survivors in freezing weather, and Israel's new government approved a state inquiry into the failures around the Oct. 7, 2023, attack.",
+  "markets": {
+    "summary": "U.S. stocks fell on Monday after an early gain faded: the S&P 500 lost 1.2%, the Associated Press reports, the Dow dropped about 1% (nearly 500 points) and the tech-heavy Nasdaq fell 1.2%. The backdrop is the Federal Reserve's interest rate increase last week; the Wall Street Journal reports that Fed officials' comments since then have reinforced expectations of more increases, which make borrowing costlier and tend to weigh on share prices. After the close, Oracle reported earnings above forecasts, with cloud revenue up 80% according to CNBC, and its shares rose in after-hours trading. Asian markets fell on Tuesday on the same rate worries and doubts about AI spending, the Journal reports, and Bloomberg says South Korean stocks dropped sharply. Treasury yields, the interest the government pays to borrow, were steady early Tuesday ahead of a report on wholesale prices, per CNBC.",
+    "movers": [
+      { "symbol": "DJIA", "why": "Fell 1.0% on Monday, a drop of nearly 500 points, as an early gain evaporated and worries about further Federal Reserve rate increases returned." },
+      { "symbol": "NASDAQCOM", "why": "Lost 1.2% on Monday and is down about 7% in a month; technology shares have been hit by rate worries and doubts about AI spending, including analyst warnings about financing at Nvidia's data-center customers." },
+      { "symbol": "NIKKEI225", "why": "Japan's main index rose 1.9% on Monday, recovering part of last week's losses; the cause is not clear from today's coverage, and the Wall Street Journal reports Asian stocks fell again on Tuesday." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin slipped 0.4% on Monday and has lost about 28% in a month, falling alongside other riskier investments as interest rates rise." }
+    ],
+    "concept": {
+      "term": "Producer price index (PPI)",
+      "explanation": "The producer price index tracks the prices businesses receive for what they sell to other businesses and to stores, which is why it is often called wholesale inflation. It moves with the cost of energy, raw materials, shipping and labor. When those costs rise, companies often pass them along, so PPI can hint at where the prices you pay at the store are heading in the coming months. It also reaches your wallet through interest rates: a high reading gives the Federal Reserve more reason to keep raising rates, which lifts the cost of mortgages, car loans and credit cards. The November figure is due Tuesday, and CNBC reports bond traders are waiting on it."
+    },
+    "watch": [
+      "Tue Dec 15: November producer price index, a measure of wholesale inflation",
+      "Tue Dec 15: G20 summit ends near Miami; Trump and China's Xi Jinping are set to dine afterward",
+      "Wed Dec 16: November retail sales, a read on holiday-season spending",
+      "Thu Dec 17: European Central Bank interest rate decision; Micron and Nike report earnings after the U.S. market closes",
+      "Fri Dec 18: Triple witching, when three kinds of stock contracts expire on the same day and trading volume jumps"
+    ]
+  },
+  "trending": [
+    { "title": "Trump urges respect for Putin", "context": "The most-posted news topic on Bluesky, with about 5,900 posts, after Putin addressed the G20 by video and Trump did not join European leaders in criticizing him, saying it \"takes two to tango\" to end the war.", "signal": "bluesky" },
+    { "title": "Raoni Metuktire", "context": "The Kayapó chief who campaigned for decades to protect the Amazon and Indigenous lands, touring with the musician Sting in the 1980s, died in Brazil on Monday; he was believed to be 94.", "signal": "wikipedia_news" },
+    { "title": "Barič explosions in Serbia", "context": "Blasts at an explosives factory outside Belgrade over the weekend killed at least 14 people and injured more than 1,700, and continuing small detonations have slowed access to the site.", "signal": "wikipedia_news" },
+    { "title": "FEMA halts disaster aid to Minnesota", "context": "CNN reports the Trump administration cut off federal disaster aid to Minnesota, and the state's attorney general has responded publicly; the topic drew about 600 posts.", "signal": "bluesky" },
+    { "title": "Killing of JonBenét Ramsey", "context": "The Wikipedia page on the unsolved 1996 killing of the 6-year-old in Boulder, Colorado, drew about 275,000 views as the 30th anniversary approaches later this month; what set off the spike is not clear from the signals.", "signal": "wikipedia" },
+    { "title": "South Korea impeaches its chief justice", "context": "The National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over his conduct during the 2024 martial law crisis, according to Wikipedia's In the News section.", "signal": "wikipedia_news" },
+    { "title": "Lee Majors", "context": "The star of \"The Six Million Dollar Man\" remains the most-viewed person on Wikipedia for a second day after his death, with about 385,000 views.", "signal": "wikipedia" }
+  ]
+}
