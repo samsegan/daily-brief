@@ -1,0 +1,187 @@
+{
+  "stories": [
+    {
+      "id": "dow-nasdaq-erase-2026-gains",
+      "headline": "Dow falls 786 points and joins the Nasdaq in the red for 2026; futures point to a rebound",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "U.S. stocks fell for another day on Tuesday, with the Dow losing 1.6% and the S&P 500 1.3%, leaving the Dow and the Nasdaq lower than where they started the year. Reports tied the drop to worries about inflation, further Federal Reserve rate increases and the cost of the artificial-intelligence build-out, along with a slide in energy shares. Stock futures rose early Wednesday as AI-related shares recovered, ahead of new economic data.",
+      "why_it_matters": "Most retirement accounts hold funds that track these indexes, so a year's worth of gains in the Dow and Nasdaq has now been given back. The same rate worries pushing shares down also keep mortgage and loan costs high.",
+      "background": "The Federal Reserve raised its benchmark interest rate by a quarter point last week, to a range of 4% to 4.25%, because inflation is running well above its 2% goal. Higher rates make borrowing more expensive and tend to pull share prices down. Separately, investors have been questioning whether the very large sums technology companies are borrowing and spending on AI data centers will produce enough revenue. Together the two concerns have taken the major U.S. indexes down by more than 8% over the past month. Oil prices near a four-month low added pressure on energy companies on Tuesday.",
+      "facts": [
+        { "text": "The Dow Jones Industrial Average fell 786.04 points, or 1.6%, to 47,713.51 on Tuesday; the S&P 500 fell 1.3% to 6,893.46 and the Nasdaq composite fell 0.9% to 23,106.43.", "refs": ["business-w1", "business-w2"] },
+        { "text": "The Dow and the Nasdaq are now lower for 2026, the Wall Street Journal, CNBC and the New York Post reported.", "refs": ["8f94d3c5af", "ae606a3d2d", "fc9e45f3cb"] },
+        { "text": "It was the Dow's fifth straight daily decline, the New York Post reported.", "refs": ["fc9e45f3cb"] },
+        { "text": "The S&P 500 is up less than 1% for the year, Bloomberg reported.", "refs": ["bde0721a07"] },
+        { "text": "All 11 S&P 500 sectors closed lower; energy was the weakest, down 2.4%, as oil settled near a four-month low, Reuters reported.", "refs": ["business-w2", "bf7d5db599"] },
+        { "text": "Oracle rose about 9.9% after its earnings report, the largest gain in the S&P 500, while the index's technology and communication services sectors each fell about 1%, Reuters reported.", "refs": ["business-w2", "bf7d5db599"] },
+        { "text": "Producer price inflation eased in November but remained elevated, Reuters reported.", "refs": ["business-w3"] },
+        { "text": "U.S. stock index futures rose early Wednesday as AI-related shares recovered, Reuters and the Wall Street Journal reported.", "refs": ["437c2c3e51", "business-w3", "e4004fc515"] },
+        { "text": "Overseas, the euro fell to a 21-month low against the dollar and gold fell more than 1% on expectations of further U.S. rate increases, the Wall Street Journal reported.", "refs": ["091ba67e3c", "9e1b434010"] },
+        { "text": "Oil prices rose slightly on Wednesday but stayed near four-month lows, Reuters reported.", "refs": ["cd85ec244a"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8ebca4c537", "note": "Puts fears about the Fed first as the reason the Dow turned negative for the year." },
+        { "ref": "fc9e45f3cb", "note": "Blames AI worries, and uses the word \"hammer\" for the decline." },
+        { "ref": "bf7d5db599", "note": "Leads with Oracle's gain and names energy shares, not the Fed or AI, as the drag." },
+        { "ref": "c738c07192", "note": "Looks past the drop to argue a year-end rally is still possible, citing one strategist." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "business-w1", "takeaway": "AP's closing table: point and percentage moves for each index.", "read_full": false },
+        { "ref": "bf7d5db599", "takeaway": "Reuters closing report: Oracle up, every sector down, energy the weakest.", "read_full": false },
+        { "ref": "8f94d3c5af", "takeaway": "Headline and summary only (paywalled): Dow and Nasdaq lose their 2026 gains on tech and inflation fears.", "read_full": false },
+        { "ref": "fc9e45f3cb", "takeaway": "Summary only: fifth straight Dow decline, attributed to worries about debt taken on for AI infrastructure.", "read_full": false },
+        { "ref": "ae606a3d2d", "takeaway": "Summary only: notes the two indexes have erased the year's gains and looks at markets abroad that are still ahead.", "read_full": false },
+        { "ref": "bde0721a07", "takeaway": "Headline and summary only (paywalled): S&P 500 up less than 1% in 2026; adds concern about economic growth.", "read_full": false },
+        { "ref": "437c2c3e51", "takeaway": "Reuters morning report: futures up as AI shares recover, with economic data due.", "read_full": false },
+        { "ref": "e4004fc515", "takeaway": "Headline and summary only (paywalled): futures partly reverse two days of losses.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "williams-more-hikes-goldman-january",
+      "headline": "New York Fed chief signals more rate increases; Goldman Sachs now expects one in January",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "John Williams, president of the Federal Reserve Bank of New York, said Tuesday that inflation remains too high and that the Fed will need to keep raising interest rates. Goldman Sachs responded by moving its forecast for the next increase from March to January. Williams did not say how many increases he expects or how large they would be.",
+      "why_it_matters": "A sooner or longer run of rate increases means higher costs for mortgages, car loans and credit cards, and it is one of the main reasons stocks have been falling.",
+      "background": "The Federal Reserve sets a benchmark interest rate that influences what banks charge for loans across the economy. It raises the rate to slow inflation, which is running near 3.7% a year against the Fed's 2% target. The Fed raised the rate by a quarter point last week, to a range of 4% to 4.25%. The New York Fed president is often described as the central bank's third-ranking official, so investors read his remarks closely for hints of what comes next.",
+      "facts": [
+        { "text": "Williams said he expects inflation to keep drifting lower but that the Fed will need to continue raising rates, CNBC reported.", "refs": ["5451871e3d"] },
+        { "text": "Williams said pricing pressures from the AI boom have become a persistent driver of inflation, CNBC reported.", "refs": ["5451871e3d", "business-w4"] },
+        { "text": "Williams said inflation was \"persistently too high,\" that it would likely fall to about 2.5% next year, and that it would probably take until 2029 to return to 2%; in November he had expected that in 2028, Reuters reported.", "refs": ["business-w4", "78f92ff3e8"] },
+        { "text": "Goldman Sachs moved its forecast for the final rate increase of this cycle to January from March after the remarks, Reuters reported.", "refs": ["78f92ff3e8", "business-w4", "6f96af28ea"] },
+        { "text": "Goldman read the remarks as making it less likely that the Fed will keep to a gradual pace of increases, Reuters reported.", "refs": ["business-w4", "business-w3"] },
+        { "text": "The Fed raised its benchmark rate by a quarter point last week, to a range of 4% to 4.25%.", "refs": ["business-w4"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many more rate increases are coming",
+          "positions": [
+            { "claim": "One more, in January, according to Goldman Sachs.", "refs": ["78f92ff3e8", "6f96af28ea"] },
+            { "claim": "Two or possibly three next year, according to Fed officials' own projections as described by MarketWatch.", "refs": ["6f96af28ea"] },
+            { "claim": "Most other Wall Street banks expect increases to continue through March, and Morgan Stanley through April, Reuters reported.", "refs": ["business-w4"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "5451871e3d", "note": "Centers on Williams's own words and the link he draws between AI and inflation." },
+        { "ref": "78f92ff3e8", "note": "Centers on the Wall Street reaction: one bank changing its forecast." },
+        { "ref": "6f96af28ea", "note": "Poses it as a question of whether Williams revealed the Fed's plans." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5451871e3d", "takeaway": "Summary only: Williams sees inflation easing but more increases needed, and cites AI.", "read_full": false },
+        { "ref": "78f92ff3e8", "takeaway": "Reuters report on Goldman's forecast change, with Williams's inflation outlook and other banks' views.", "read_full": false },
+        { "ref": "6f96af28ea", "takeaway": "Summary only: Goldman had stood nearly alone in expecting a single further increase.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "principal-401k-access-restored",
+      "headline": "Principal says 401(k) access is back after an outage of about 12 days",
+      "region": "Retirement",
+      "importance": 3,
+      "summary": "Principal Financial Group said customers can reach their retirement accounts again after an outage of roughly 12 days that began when it detected suspicious activity in its systems. The company said some service delays may continue as it works through a backlog of requests. Advisers quoted by CNBC suggest checking that paycheck contributions, loan payments and any pending requests went through.",
+      "why_it_matters": "Anyone whose workplace plan is run by Principal should log in and confirm that contributions and transactions from the past two weeks were recorded correctly.",
+      "background": "Principal Financial Group keeps the records for many employers' retirement plans: it tracks each worker's balance and processes trades, loans and withdrawals. On Dec. 2 it said it had found suspicious activity in its technology systems and took its website, app and call centers offline. Employers including Darden Restaurants and Stanley Black & Decker told workers their plans were temporarily frozen, and retirement savers filed a lawsuit alleging violations of the federal law that governs retirement plans.",
+      "facts": [
+        { "text": "Principal said 401(k) account access has been restored after an outage of roughly 12 days, CNBC reported.", "refs": ["06fed401bd", "business-w5"] },
+        { "text": "The Washington Post reported that Principal restored some account access.", "refs": ["e1899e40a9"] },
+        { "text": "Principal said some service delays may continue as it works through outstanding requests.", "refs": ["business-w5", "business-w6"] },
+        { "text": "Principal has said its investigation found no impact on customer data or customer accounts.", "refs": ["business-w5", "business-w6"] },
+        { "text": "Experts advised account holders to check payroll contributions, withdrawals, transfers and pending requests after logging in, CNBC reported.", "refs": ["06fed401bd"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "06fed401bd", "note": "Says accounts are \"back online\" and turns to what customers should do." },
+        { "ref": "e1899e40a9", "note": "Says \"some\" access is restored, stressing that the recovery is partial." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "06fed401bd", "takeaway": "Summary only: access restored, with a checklist for account holders.", "read_full": false },
+        { "ref": "e1899e40a9", "takeaway": "Headline only (paywalled): describes the restoration as partial.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Yahoo Finance: customers can reach accounts again after 12 days; company statements on data and delays.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Kiplinger: steps for savers and the employer plan freezes.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "gm-anderson-president",
+      "headline": "GM names product chief Sterling Anderson president, raising questions about who follows Mary Barra",
+      "region": "Autos",
+      "importance": 3,
+      "summary": "General Motors said Tuesday that Sterling Anderson, its chief product officer and a former Tesla executive, will become president on Jan. 11, replacing Mark Reuss, who becomes vice chair. Several outlets described the move as positioning Anderson to succeed chief executive Mary Barra. GM did not announce any timetable for a change of CEO.",
+      "why_it_matters": "Whoever leads GM next will shape what one of the big U.S. automakers builds, including its mix of gas and electric vehicles, and the jobs that depend on it.",
+      "background": "Mary Barra is the chief executive of General Motors. Mark Reuss, who joined GM in 1990, has been its president since 2019. Sterling Anderson led Tesla's Autopilot program and co-founded the autonomous-driving company Aurora before GM hired him in 2025 as chief product officer, overseeing both gas and electric vehicles. He has reported to Reuss until now.",
+      "facts": [
+        { "text": "GM named Sterling Anderson to succeed Mark Reuss as president and made Reuss vice chair, both effective Jan. 11.", "refs": ["3295b38658", "a42d9186ac"] },
+        { "text": "Anderson is a former Tesla executive, and the presidency is a position from which he could become chief executive when Barra retires, the New York Times reported.", "refs": ["a42d9186ac"] },
+        { "text": "Anderson will report to Barra, and Reuss has been president since 2019, according to reports on GM's statement.", "refs": ["business-w7", "business-w8"] },
+        { "text": "GM gave no timetable for a CEO succession on Tuesday.", "refs": ["business-w7", "business-w8"] },
+        { "text": "Barra told Axios she was \"not going anywhere,\" according to reports on the announcement.", "refs": ["business-w7", "business-w8"] },
+        { "text": "GM hired Anderson, a co-founder of Aurora, as chief product officer in May 2025.", "refs": ["business-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3295b38658", "note": "Presents it as two promotions, with succession as speculation in the background." },
+        { "ref": "a42d9186ac", "note": "Puts the possibility of Anderson replacing Barra in the headline and stresses his Tesla past." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3295b38658", "takeaway": "Summary only: the two appointments and their effective date.", "read_full": false },
+        { "ref": "a42d9186ac", "takeaway": "Headline and summary only (paywalled): Anderson as a possible future CEO.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Yahoo Finance: reporting lines and the absence of a succession timetable.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Bloomberg via Transport Topics: calls the promotion a possible prelude to the CEO job.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "imperial-rejects-altria-jt",
+      "headline": "Imperial Brands is reported to have rejected a first takeover approach from Altria and Japan Tobacco",
+      "region": "Deals",
+      "importance": 3,
+      "summary": "The board of Imperial Brands, the British maker of Davidoff cigarettes, turned down an initial joint takeover approach from Marlboro maker Altria and Japan Tobacco, Reuters reported, citing a source. The two bidders are reported to be preparing a higher offer, and Imperial's shares rose Wednesday to their highest level in years. Under U.K. takeover rules the bidders have until Dec. 24 to make a firm offer or walk away.",
+      "why_it_matters": "A deal would fold one large cigarette maker into two others, leaving fewer companies competing in tobacco; shareholders, including pension funds that hold the stock, would be paid out in cash if Altria's stated plan holds.",
+      "background": "Imperial Brands is a British tobacco company listed in London whose brands include Davidoff and Winston. Altria, the U.S. company that sells Marlboro in America, said in late November that it was considering an all-cash offer for Imperial and was in talks with another party about part of the business. Japan Tobacco was later reported to be that partner, with the two companies discussing how to split Imperial's operations between them. British rules give a potential bidder a fixed period to make a formal offer or step back.",
+      "facts": [
+        { "text": "Imperial Brands rejected an initial takeover bid from Altria and Japan Tobacco, Reuters reported, citing a source.", "refs": ["fb82a718a6", "business-w10"] },
+        { "text": "The board judged that the approach, made over the weekend, undervalued the company, according to a Financial Times report relayed by Reuters.", "refs": ["business-w10", "business-w11"] },
+        { "text": "Altria and Japan Tobacco are working on a higher offer, according to a report cited by Bloomberg.", "refs": ["2d573b340d", "business-w10"] },
+        { "text": "Imperial shares rose Wednesday and traded near ten-year highs, Bloomberg and the Wall Street Journal reported.", "refs": ["2d573b340d", "0549afe9a6"] },
+        { "text": "The bidders have until Dec. 24 to announce a firm offer or walk away under U.K. takeover rules.", "refs": ["business-w10", "business-w11"] },
+        { "text": "Altria said in late November that it was considering a possible all-cash offer for Imperial.", "refs": ["business-w12"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "fb82a718a6", "note": "States the rejection plainly and flags that it rests on a single source." },
+        { "ref": "2d573b340d", "note": "Casts Imperial as holding out for more money, and leads with the share gain." },
+        { "ref": "0549afe9a6", "note": "Leads with the share price reaching multiyear highs." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "fb82a718a6", "takeaway": "Reuters, citing a source: the initial bid was rejected.", "read_full": false },
+        { "ref": "2d573b340d", "takeaway": "Headline and summary only (paywalled): shares up on a report of a sweetened offer in the works.", "read_full": false },
+        { "ref": "0549afe9a6", "takeaway": "Headline and summary only (paywalled): shares near ten-year highs after the rejection report.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "RTE's copy of the Reuters report, with the deadline and the board's reasoning.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-15-2026/", "title": "How major US stock indexes fared Tuesday 12/15/2026", "outlet": "Associated Press" },
+    { "id": "business-w2", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html", "title": "Oracle jumps but US stocks close down as energy shares weigh", "outlet": "Reuters" },
+    { "id": "business-w3", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html", "title": "US stock futures rise as AI trade recovers; data on tap", "outlet": "Reuters" },
+    { "id": "business-w4", "url": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892", "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks", "outlet": "Reuters" },
+    { "id": "business-w5", "url": "https://finance.yahoo.com/personal-finance/investing/article/principal-financial-group-outage-is-your-retirement-money-safe-135815904.html", "title": "Principal Financial customers can access their 401(k)s again after 12-day outage", "outlet": "Yahoo Finance" },
+    { "id": "business-w6", "url": "https://www.kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe", "title": "Principal Financial Systems Are Back Online After Nearly 2 Weeks: What 401(k) Savers Should Do Now", "outlet": "Kiplinger" },
+    { "id": "business-w7", "url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-promotes-anderson-reuss-145652541.html", "title": "General Motors promotes Anderson, Reuss amid Barra succession talk", "outlet": "Yahoo Finance" },
+    { "id": "business-w8", "url": "https://www.ttnews.com/articles/gm-elevate-sterling-anderson", "title": "GM elevates Sterling Anderson in possible prelude to CEO job", "outlet": "Transport Topics" },
+    { "id": "business-w9", "url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/may/0512-GM-names-Sterling-Anderson-chief-product-officer.html", "title": "GM names Aurora co-founder Sterling Anderson as chief product officer", "outlet": "General Motors" },
+    { "id": "business-w10", "url": "https://www.rte.ie/news/business/2026/1216/1603067-imperial-brands-rejects-initial-altria-japan-tobacco-bid/", "title": "Imperial Brands rejects initial Altria, Japan Tobacco bid", "outlet": "RTE" },
+    { "id": "business-w11", "url": "https://live.euronext.com/en/financial-news/imperial-brands-rejects-initial-altria-japan-tobacco-takeover-bid-source-says", "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says", "outlet": "Reuters" },
+    { "id": "business-w12", "url": "https://www.timeslive.co.za/news/business/2026-11-26-us-tobacco-group-altria-mulls-offer-for-uks-imperial-brands/", "title": "US tobacco group Altria mulls offer for UK's Imperial Brands", "outlet": "TimesLIVE" }
+  ]
+}
