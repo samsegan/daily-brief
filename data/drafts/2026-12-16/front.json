@@ -1,0 +1,32 @@
+{
+  "overview": "Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the January shooting of Alex Pretti, a nurse and U.S. citizen killed during the Trump administration's immigration crackdown in Minneapolis, setting up what the New York Times calls a fight over state versus federal authority. The G20 summit in Florida ended with a \"Doral Declaration\" that does not mention the war in Ukraine; President Trump said he believes Vladimir Putin wants a deal and Volodymyr Zelensky does not, then held a private dinner with China's Xi Jinping. Russia and Ukraine each released 500 prisoners of war in the first stage of what both sides describe as the largest exchange of the war. On Wall Street, the Dow fell for a fifth straight day and is now down for 2026, as worries about inflation, further Federal Reserve rate increases and spending on artificial intelligence weighed on stocks.",
+  "markets": {
+    "summary": "U.S. stocks fell again on Tuesday: the S&P 500 lost 1.3%, the Dow Jones Industrial Average 1.6% and the Nasdaq 0.9%. It was the Dow's fifth straight decline, the New York Post reports, and the Wall Street Journal and CNBC say both the Dow and the Nasdaq have now given up all of their gains for 2026. Outlets point to the same three worries: inflation, more interest rate increases from the Federal Reserve, and whether heavy borrowing to build AI data centers will pay off. Tuesday's wholesale price report was mixed, with overall prices down 0.1% in November on cheaper energy but prices excluding food and energy up 0.4%, and New York Fed President John Williams said the central bank will need to keep raising rates, according to CNBC. Stocks elsewhere in the world fell overnight, the Associated Press reports, while futures, which are bets on where U.S. indexes will open, pointed higher early Wednesday ahead of a retail sales report, per Reuters.",
+    "movers": [
+      { "symbol": "DJIA", "why": "Fell 1.6% on Tuesday, its fifth straight losing day, which left the 30-stock index lower for 2026; outlets cite inflation, Federal Reserve rate increases and doubts about AI spending." },
+      { "symbol": "SP500", "why": "Dropped 1.3% on Tuesday and is down about 9% in a month; Bloomberg reports the index is now up less than 1% for the year after three strong years." },
+      { "symbol": "NASDAQCOM", "why": "Lost 0.9% and, like the Dow, has erased its 2026 gains, according to CNBC and the Wall Street Journal; technology shares fell even after Oracle's strong earnings report, the Journal says." },
+      { "symbol": "NIKKEI225", "why": "Japan's main index slipped 0.8% on Tuesday and is down about 5% in a month; the cause is not clear from today's coverage, and the Journal describes Asian markets as mixed on Wednesday while investors weigh the Fed's next move." }
+    ],
+    "concept": {
+      "term": "Market correction",
+      "explanation": "A correction is Wall Street's name for a drop of 10% or more in a stock index from its most recent high; a fall of 20% or more is called a bear market. MarketWatch describes the S&P 500 as being in an 11% pullback, which puts it in correction territory. Corrections are set off by whatever makes investors less willing to pay up for shares: this time, outlets point to rising interest rates, stubborn inflation and doubts about AI spending. They reach your wallet mainly through retirement accounts such as a 401(k), whose stock funds fall along with the indexes. A correction describes how far prices have dropped, not what happens next; some reverse within weeks and others deepen."
+    },
+    "watch": [
+      "Wed Dec 16: November retail sales, a read on holiday-season spending",
+      "Thu Dec 17: Bank of England and European Central Bank interest rate decisions",
+      "Thu Dec 17: Micron and Nike report earnings after the U.S. market closes",
+      "Fri Dec 18: Bank of Japan interest rate decision",
+      "Fri Dec 18: Triple witching, when three kinds of stock contracts expire on the same day and trading volume jumps"
+    ]
+  },
+  "trending": [
+    { "title": "Arrest warrant for Border Patrol agent", "context": "About 3,100 Bluesky posts followed Minnesota prosecutors' decision to charge a Border Patrol agent with second-degree murder in the January shooting of Alex Pretti in Minneapolis.", "signal": "bluesky" },
+    { "title": "Jensen Huang discloses more affairs", "context": "News outlets, citing a New York Times report and unnamed sources, say the Nvidia chief executive told a closed-door House Intelligence Committee hearing about relationships with more foreign nationals than he had previously acknowledged; Trump said he raised the allegations with China's Xi Jinping.", "signal": "bluesky" },
+    { "title": "Rubio and Vance with Lavrov", "context": "A photo of Secretary of State Marco Rubio and Vice President JD Vance with Russian Foreign Minister Sergei Lavrov at the G20 drew criticism, the Guardian reports, before the summit's final declaration left out the war in Ukraine.", "signal": "bluesky" },
+    { "title": "MacKenzie Scott gives Feeding America $1 billion", "context": "The philanthropist's gift is the largest in the food bank network's history and her largest publicly disclosed donation, the Associated Press and CNN report, as food banks see rising demand.", "signal": "bluesky" },
+    { "title": "Killing of JonBenét Ramsey", "context": "The Wikipedia page on the unsolved 1996 killing of the 6-year-old in Boulder, Colorado, topped the day's most-viewed list with about 239,000 views, ahead of the 30th anniversary later this month; what set off the spike is not clear from the signals.", "signal": "wikipedia" },
+    { "title": "World Chess Championship", "context": "Javokhir Sindarov of Uzbekistan defeated the reigning champion, India's Gukesh Dommaraju, to win the title, according to Wikipedia's In the News section.", "signal": "wikipedia_news" },
+    { "title": "Gadi Eisenkot becomes Israel's prime minister", "context": "The former military chief took office after a general election and the formation of a coalition government, according to Wikipedia's In the News section.", "signal": "wikipedia_news" }
+  ]
+}

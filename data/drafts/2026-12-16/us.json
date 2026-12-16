@@ -1,0 +1,303 @@
+{
+  "stories": [
+    {
+      "id": "pretti-agent-murder-charge",
+      "headline": "Minnesota prosecutors charge Border Patrol agent with murder in Alex Pretti's killing",
+      "region": "Courts",
+      "importance": 5,
+      "summary": "Minnesota prosecutors on Tuesday charged a Border Patrol agent with second-degree murder for fatally shooting Alex Pretti, a nurse and U.S. citizen, in Minneapolis in January during the federal immigration crackdown there. Legal analysts quoted in the coverage expect a long fight over whether a state can prosecute a federal agent for actions on duty.",
+      "why_it_matters": "The case will test whether state prosecutors can hold federal officers criminally responsible for using deadly force, a question that affects anyone who encounters federal agents during enforcement operations.",
+      "background": "Alex Pretti, a 37-year-old intensive care nurse, was shot and killed by federal agents in Minneapolis on Jan. 24 during an immigration enforcement surge the administration called Operation Metro Surge. The Department of Homeland Security said at the time that he approached officers carrying a handgun and resisted when they tried to disarm him; his family and their lawyer reject that the shooting was justified. He was one of two U.S. citizens killed during the Minnesota operation. Local prosecutors investigated for months and went to court in March to get evidence from the federal government. Federal officers charged under state law can ask a court to throw the case out on the ground that they were carrying out federal duties.",
+      "facts": [
+        { "text": "A Border Patrol agent was charged Tuesday with murder in the killing of Alex Pretti.", "refs": ["9274b8b459", "14e3921878", "483269710a"] },
+        { "text": "The charge is second-degree murder, brought by Minnesota prosecutors over the January shooting, the New York Times reported.", "refs": ["bfb8ab688f"] },
+        { "text": "The agent is from Texas, NBC News reported.", "refs": ["ea512f5418"] },
+        { "text": "Pretti was a nurse and a U.S. citizen, one of two citizens killed during the immigration crackdown in Minnesota earlier this year.", "refs": ["bfb8ab688f", "ea512f5418"] },
+        { "text": "The charged agent had referred to protests as \"a well-funded criminal conspiracy,\" according to NBC News.", "refs": ["ea512f5418"] },
+        { "text": "A lawyer for Pretti's family said \"this was a murder,\" CNN reported.", "refs": ["c1b8a1b6cf"] },
+        { "text": "A legal expert told NewsNation the case could reach the Supreme Court and that jurors would weigh what the agent believed in the moment before the shooting.", "refs": ["84d2844a02"] },
+        { "text": "Pretti was 37 and worked as an intensive care nurse; he was shot in Minneapolis on Jan. 24.", "refs": ["us-w2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the shooting was justified",
+          "positions": [
+            { "claim": "The Department of Homeland Security said in January that Pretti approached Border Patrol officers with a handgun and resisted being disarmed.", "refs": ["us-w2"] },
+            { "claim": "Minnesota prosecutors have charged the agent with second-degree murder, and the family's lawyer calls the killing a murder.", "refs": ["bfb8ab688f", "c1b8a1b6cf"] }
+          ]
+        },
+        {
+          "topic": "Which agency the charged agent belongs to",
+          "positions": [
+            { "claim": "He is a Border Patrol agent.", "refs": ["9274b8b459", "483269710a", "bfb8ab688f"] },
+            { "claim": "Deutsche Welle's headline calls him an ICE agent.", "refs": ["88a824811d"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "ea512f5418", "note": "Leads with the agent's own words about protesters rather than the charge itself." },
+        { "ref": "7017298a5f", "note": "Frames the case as a contest between state and federal authority, stressing how hard it is to prosecute." },
+        { "ref": "84d2844a02", "note": "Looks ahead to the agent's possible defense and a Supreme Court fight." },
+        { "ref": "88a824811d", "note": "Calls the agent an ICE agent and stresses the national outcry over the killing." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "9274b8b459", "takeaway": "Headline only: wire report of the murder charge.", "read_full": false },
+        { "ref": "14e3921878", "takeaway": "Headline only: wire report, describing the defendant as an immigration officer.", "read_full": false },
+        { "ref": "483269710a", "takeaway": "Summary only: the charge, set against the January crackdown in Minnesota.", "read_full": false },
+        { "ref": "bfb8ab688f", "takeaway": "Headline and summary only (paywalled): gives the second-degree murder charge and describes Pretti.", "read_full": false },
+        { "ref": "7017298a5f", "takeaway": "Headline and summary only (paywalled): the legal hurdles for prosecutors.", "read_full": false },
+        { "ref": "ea512f5418", "takeaway": "Summary only: the agent is from Texas; highlights his remarks about protests.", "read_full": false },
+        { "ref": "c1b8a1b6cf", "takeaway": "Headline only: the family lawyer's reaction.", "read_full": false },
+        { "ref": "84d2844a02", "takeaway": "Summary only: a legal expert on what jurors would weigh and where the case may go.", "read_full": false },
+        { "ref": "88a824811d", "takeaway": "Summary only: places the killing within Operation Metro Surge.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Background from January: who Pretti was and the government's first account of the shooting.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Background: earlier county charges against another officer and the county's suit for evidence.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ndaa-house-rule-fails-again",
+      "headline": "House Republicans again fail to bring the defense bill to the floor",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "A procedural vote to advance the annual defense policy bill failed in the House on Tuesday after a group of Republicans voted against it, the second such failure in as many weeks. Republican leaders plan to try again Wednesday using a fast-track process for both the defense bill and a renewal of foreign surveillance powers, The Hill reported, calling it a long shot.",
+      "why_it_matters": "The bill sets military pay and Pentagon policy for the coming year, and Congress has only days left before it adjourns and control changes hands. If it fails, it would be the first time in more than six decades that the bill did not pass.",
+      "background": "The National Defense Authorization Act is the yearly law that sets Pentagon policy and authorizes military spending; Congress has passed one for 65 years in a row. This year's bill, worth about $1.15 trillion, is caught up in a dispute over the war with Iran, and President Trump has threatened a veto if it limits military action. A first attempt to bring it up failed on Dec. 10, when 14 Republicans joined Democrats to defeat the procedural rule. The bill is paired on the floor with a renewal of Section 702 of the Foreign Intelligence Surveillance Act, which governs spying on foreigners abroad. Speaker Mike Johnson is in his final days leading the House, and Democrats take control of Congress early next year.",
+      "facts": [
+        { "text": "The House on Tuesday failed to advance the annual defense policy bill when a procedural vote was defeated.", "refs": ["156c90d618", "410f3f68da", "09f35dea63"] },
+        { "text": "Republican defectors sank the vote, the second failure in as many weeks.", "refs": ["410f3f68da", "4cc6ac6742"] },
+        { "text": "Congress has passed the defense authorization bill for 65 consecutive years.", "refs": ["410f3f68da", "87d755f40f"] },
+        { "text": "House Republican leaders will try Wednesday to pass the defense bill and the surveillance reauthorization through a fast-track process, The Hill reported.", "refs": ["fb21a736e2"] },
+        { "text": "On Dec. 10 the House rejected the rule for the two bills 197-224, with 14 Republicans voting no.", "refs": ["us-w4"] },
+        { "text": "The Senate is in its final scheduled week before the holidays, with the defense bill among several unfinished items, The Hill reported.", "refs": ["dda64bb79d"] },
+        { "text": "Johnson gave his final floor speech as speaker on Tuesday and said he leaves with \"no regrets.\"", "refs": ["d6db4e0fe7", "cc4d184ece"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The size of the bill",
+          "positions": [
+            { "claim": "$1.15 trillion, according to The Hill.", "refs": ["fb21a736e2"] },
+            { "claim": "$1.14 trillion, according to the Guardian.", "refs": ["4cc6ac6742"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "410f3f68da", "note": "\"GOP revolt tanks\" puts the blame on Republican defectors." },
+        { "ref": "4cc6ac6742", "note": "Says the bill \"fails to pass\", though the vote was procedural, and leads with the dollar figure." },
+        { "ref": "87d755f40f", "note": "Calls the bill \"critical\" and stresses the 65-year streak at risk." },
+        { "ref": "156c90d618", "note": "Neutral wording: the bill's prospects are \"in doubt\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "156c90d618", "takeaway": "Headline only: wire report that the bill failed to advance.", "read_full": false },
+        { "ref": "410f3f68da", "takeaway": "Summary only: Republican defectors, second failure in two weeks, 65-year streak.", "read_full": false },
+        { "ref": "09f35dea63", "takeaway": "Headline only: second failed attempt.", "read_full": false },
+        { "ref": "4cc6ac6742", "takeaway": "Summary only: attributes the failure to Republican infighting.", "read_full": false },
+        { "ref": "87d755f40f", "takeaway": "Headline only: emphasizes the streak.", "read_full": false },
+        { "ref": "fb21a736e2", "takeaway": "Summary only: the plan for fast-track votes on Wednesday.", "read_full": false },
+        { "ref": "dda64bb79d", "takeaway": "Summary only: the Senate's crowded year-end calendar.", "read_full": false },
+        { "ref": "d6db4e0fe7", "takeaway": "Summary only: Johnson's farewell speech as speaker.", "read_full": false },
+        { "ref": "cc4d184ece", "takeaway": "Headline only: wire report on the farewell speech.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Background: the Dec. 10 vote tally.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Background: the Iran dispute behind the first failed vote.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "comey-grand-jury-declined",
+      "headline": "Grand jury refused to indict Comey days before judge threw out leak case, prosecutor says",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "A federal grand jury declined last week to indict former FBI Director James Comey in the classified-leak case, a prosecutor told a judge on Tuesday. The disclosure came a day after the judge dismissed the same case because prosecutors had missed a legal deadline.",
+      "why_it_matters": "Grand juries almost always approve the charges prosecutors ask for, so a refusal bears on how strong the case was and on whether the Justice Department can bring it again, as the president has said it will.",
+      "background": "James Comey is a former FBI director and a longtime critic of President Trump. The Justice Department has brought three cases against him since 2025. The latest, filed in October, accused him of sharing classified information a decade ago; it was filed in a charging document that did not need a grand jury's approval, on the last day before the 10-year time limit ran out. Prosecutors then sought an indictment from a grand jury. On Monday a judge dismissed the case as filed too late, and Trump said it would be refiled.",
+      "facts": [
+        { "text": "A federal grand jury declined last week to return an indictment against Comey, a prosecutor told a judge on Tuesday.", "refs": ["04617b86d7", "aec1b53ea1", "a4e86ce2ad"] },
+        { "text": "The grand jury's decision came on Friday, days before a federal judge dismissed the charge, the Guardian reported.", "refs": ["aec1b53ea1"] },
+        { "text": "The case alleges Comey shared classified information a decade ago; it was dismissed on procedural grounds on Monday.", "refs": ["96f025ed31", "us-w3"] },
+        { "text": "The New York Times reported the refusal is part of a broader pattern in which the department has struggled to win indictments in cases tied to the president's priorities.", "refs": ["bbc0583faa"] },
+        { "text": "The case was filed in October without grand jury approval, on the final day before the 10-year statute of limitations expired.", "refs": ["us-w3"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "04617b86d7", "note": "Summary casts it as a setback in Trump's \"relentless pursuit of his longtime foe\"." },
+        { "ref": "df38b1bd62", "note": "Plain headline that attributes the news to the prosecutor." },
+        { "ref": "ad58e09fd9", "note": "Labels it a \"Trump DOJ move\" and attributes the news to an unnamed source." },
+        { "ref": "bbc0583faa", "note": "Presents the refusal as one instance of repeated failures by the department." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "04617b86d7", "takeaway": "Summary only: the prosecutor's disclosure in court.", "read_full": false },
+        { "ref": "aec1b53ea1", "takeaway": "Summary only: dates the grand jury's decision to Friday.", "read_full": false },
+        { "ref": "a4e86ce2ad", "takeaway": "Summary only: calls it the department's latest attempt to charge Comey.", "read_full": false },
+        { "ref": "96f025ed31", "takeaway": "Headline and summary only (paywalled): ties the refusal to Monday's dismissal.", "read_full": false },
+        { "ref": "bbc0583faa", "takeaway": "Headline and summary only (paywalled): places it in a pattern of failed indictments.", "read_full": false },
+        { "ref": "df38b1bd62", "takeaway": "Headline only: wire report.", "read_full": false },
+        { "ref": "ad58e09fd9", "takeaway": "Headline only: wire report citing a source.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Background from Monday: the dismissal and how the case was filed.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "trump-bbc-deposition-date",
+      "headline": "Trump to answer questions under oath in January in his lawsuit against the BBC",
+      "region": "White House",
+      "importance": 3,
+      "summary": "President Trump will sit for a deposition on Jan. 19 and 20 in his $10 billion defamation lawsuit against the BBC, under a court scheduling order released Tuesday. The agreement ends a months-long dispute between the two sides over when he would testify.",
+      "why_it_matters": "A sitting president will be questioned under oath by a news organization's lawyers, and the case is one of several he has brought against media outlets over their coverage.",
+      "background": "Trump sued the BBC in federal court in Florida over an edition of its Panorama program that edited together parts of his Jan. 6, 2021 speech near the White House. The BBC's chairman apologized for the edit, but the broadcaster denies it defamed him. The BBC's lawyers pressed for months to question Trump, and a magistrate judge ordered him to sit for a deposition. Judge Jeffrey Kuntz, a Trump appointee, is overseeing the case.",
+      "facts": [
+        { "text": "Trump is scheduled to be deposed on Jan. 19 and 20, according to a court scheduling order released Tuesday.", "refs": ["6aad278e15", "d85c45e8de", "6b3f8160f4"] },
+        { "text": "The questioning will last seven hours over the two days, the Guardian reported.", "refs": ["d85c45e8de"] },
+        { "text": "It will be the first time Trump has been deposed in any litigation while serving as president, according to NPR.", "refs": ["2b4d2ee5e2"] },
+        { "text": "The dates resolve a months-long fight over scheduling.", "refs": ["4a2655a94e", "d85c45e8de"] },
+        { "text": "The lawsuit concerns the BBC's editing of Trump's Jan. 6, 2021 speech in a Panorama documentary.", "refs": ["us-w6", "dc2bc0a852"] },
+        { "text": "A judge had earlier ordered Trump to sit for the deposition.", "refs": ["us-w7"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "6b3f8160f4", "note": "The defendant's own news service says Trump \"agrees to answer questions under oath\"." },
+        { "ref": "2b4d2ee5e2", "note": "Puts the BBC's lawyers in the active role: they will \"question Trump under oath\"." },
+        { "ref": "f757de7559", "note": "Neutral scheduling language: a deposition is \"set\"." },
+        { "ref": "dc2bc0a852", "note": "Names the 2021 Ellipse speech rather than the dollar amount." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "6aad278e15", "takeaway": "Summary only: the scheduling order, the dates and the judge.", "read_full": false },
+        { "ref": "d85c45e8de", "takeaway": "Summary only: seven hours over two days after months of wrangling.", "read_full": false },
+        { "ref": "6b3f8160f4", "takeaway": "Summary only: lawyers reached an agreement on Tuesday.", "read_full": false },
+        { "ref": "2b4d2ee5e2", "takeaway": "Summary only: a first for Trump while in office.", "read_full": false },
+        { "ref": "4a2655a94e", "takeaway": "Headline and summary only (paywalled): the plan resolves a scheduling fight.", "read_full": false },
+        { "ref": "f757de7559", "takeaway": "Headline only.", "read_full": false },
+        { "ref": "dc2bc0a852", "takeaway": "Headline only: ties the case to the 2021 speech.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Background from October on the lawsuit and the deposition order.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Background: the earlier court order that Trump be deposed.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-washington-trans-athletes",
+      "headline": "Supreme Court declines to block Washington state's rules on transgender athletes",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "The Supreme Court on Tuesday denied an emergency request from a Washington state high school wrestler who asked not to have to compete against transgender athletes. Justices Samuel Alito and Clarence Thomas dissented. The state's rules stay in effect while her lawsuit continues in lower courts.",
+      "why_it_matters": "School sports rules in Washington stay as they are for now, and the order shows the court is not stepping into every dispute on the issue. In this digest the decision was covered only by left-leaning and center outlets.",
+      "background": "Washington state has for almost 20 years let transgender students compete in public school sports according to their gender identity. A girl who wrestles for her high school, identified in court papers as K.M.K., sued the state's school sports association and asked for an order letting her compete without facing transgender opponents. A federal trial court and the appeals court for the West both said no, and in October she asked the Supreme Court to step in on an emergency basis. Tuesday's order turns down that emergency request; it does not decide her underlying lawsuit.",
+      "facts": [
+        { "text": "The Supreme Court declined to intervene in a Washington state girl's lawsuit over rules allowing transgender athletes on girls' teams.", "refs": ["994f32d0fe", "35dfa957e9", "e76a4fb63c"] },
+        { "text": "The justices denied an emergency appeal from a high school wrestler; Justices Alito and Thomas dissented.", "refs": ["35dfa957e9", "e76a4fb63c"] },
+        { "text": "Washington law has allowed transgender athletes to compete in public school sports based on gender identity for almost 20 years, NPR reported.", "refs": ["87523e24da"] },
+        { "text": "The emergency application was filed Oct. 2, and the federal district court and the Ninth Circuit had each denied the injunction she sought.", "refs": ["us-w8", "us-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e0e5bfa680", "note": "Says the court \"rules against\" the wrestler, which reads as a decision on the merits." },
+        { "ref": "35dfa957e9", "note": "\"Won't intervene\" stresses that the order is procedural." },
+        { "ref": "87523e24da", "note": "Describes her request as one \"to ban trans athletes in school sports\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "994f32d0fe", "takeaway": "Headline only: wire report that the court declined to intervene.", "read_full": false },
+        { "ref": "35dfa957e9", "takeaway": "Summary only: an emergency appeal denied over two dissents.", "read_full": false },
+        { "ref": "e76a4fb63c", "takeaway": "Summary only: notes the Alito and Thomas dissent.", "read_full": false },
+        { "ref": "87523e24da", "takeaway": "Summary only: adds how long Washington's policy has been in place.", "read_full": false },
+        { "ref": "e0e5bfa680", "takeaway": "Headline only: frames it as a ruling against the wrestler.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Court docket: filing dates and the parties' letters.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Background from October on the emergency request.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "shapiro-federal-scholarship-credit",
+      "headline": "Pennsylvania's Democratic governor opts into Trump-backed school scholarship tax credit",
+      "region": "States",
+      "importance": 3,
+      "summary": "Pennsylvania Gov. Josh Shapiro said Tuesday that his state will join the federal scholarship tax credit program, breaking with several other Democratic governors who have refused. The New York Post reported Pennsylvania is the 34th state to join.",
+      "why_it_matters": "Pennsylvania taxpayers will be able to direct donations to in-state scholarship groups, and the decision shows a split among Democrats over school choice.",
+      "background": "The federal program, backed by President Trump, gives taxpayers a credit for donations to organizations that award scholarships to students. Each state's governor decides whether the state takes part. Teachers unions have urged Democratic governors to stay out, describing the program as a voucher plan, and Illinois Gov. JB Pritzker is among those who declined. Shapiro had said in the fall that he was open to joining.",
+      "facts": [
+        { "text": "Shapiro said Tuesday he would direct Pennsylvania to opt into the federal scholarship tax credit program.", "refs": ["842aae1432", "c5ac940836", "eae0f015ed"] },
+        { "text": "The decision breaks with several of his fellow Democratic governors.", "refs": ["842aae1432", "c5ac940836", "4e96e5ecaa"] },
+        { "text": "Pennsylvania becomes the 34th state to join, the New York Post reported.", "refs": ["d803a08002"] },
+        { "text": "Illinois Gov. JB Pritzker rejected the same program, according to The Center Square.", "refs": ["4cc6786624"] },
+        { "text": "A national teachers union warned Democratic governors, Shapiro among them, against the program earlier this month, calling it a \"Trojan horse\" for vouchers.", "refs": ["us-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3880f4c9c8", "note": "Calls it a \"national voucher program\" that is \"dividing Democrats\"." },
+        { "ref": "eae0f015ed", "note": "Calls it a \"school choice\" program and leaves party politics out of the headline." },
+        { "ref": "d803a08002", "note": "Says Shapiro \"breaks from Democratic Party\", a broader claim than breaking with some governors." },
+        { "ref": "842aae1432", "note": "Describes the program as \"Trump-backed\" and, in the summary, \"controversial\"." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "842aae1432", "takeaway": "Summary only: Shapiro's announcement and the break with other Democratic governors.", "read_full": false },
+        { "ref": "c5ac940836", "takeaway": "Summary only: quotes Shapiro presenting it as a question of taxpayer choice.", "read_full": false },
+        { "ref": "eae0f015ed", "takeaway": "Headline only: Pennsylvania joins.", "read_full": false },
+        { "ref": "4e96e5ecaa", "takeaway": "Headline only: says he is bucking fellow Democrats.", "read_full": false },
+        { "ref": "3880f4c9c8", "takeaway": "Headline and summary only (paywalled): opposition from some on the left.", "read_full": false },
+        { "ref": "4cc6786624", "takeaway": "Headline only: contrasts Shapiro with Pritzker.", "read_full": false },
+        { "ref": "d803a08002", "takeaway": "Summary only: counts 34 states in the program.", "read_full": false },
+        { "ref": "us-w10", "takeaway": "Background from Dec. 8: union pressure on Democratic governors.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fda-galleri-cancer-blood-test",
+      "headline": "FDA approves first blood test that screens for many cancers at once",
+      "region": "Health",
+      "importance": 3,
+      "summary": "The Food and Drug Administration approved Galleri, a blood test made by Grail that looks for signs of dozens of cancers in people with no symptoms. It is the first test of its kind to win approval, for adults 50 and older. Cancer specialists quoted in the coverage say it misses many cancers and has not been shown to improve patients' outcomes.",
+      "why_it_matters": "Approval could lead to wider use and insurance coverage of a test that until now people paid for themselves, but doctors caution it does not replace mammograms, colonoscopies and other standard screening.",
+      "background": "Galleri searches a sample of blood for signals of cancer. Grail was already selling it in the United States before the approval, at a price reported at $700 or more. An FDA advisory panel voted in September that its benefits outweigh its risks. The test is a screening tool, so a positive result has to be followed by other tests to find out whether cancer is present.",
+      "facts": [
+        { "text": "The FDA approved Grail's Galleri, the first blood test cleared to screen for multiple types of cancer from a single blood draw.", "refs": ["905218d53a", "53bd64df2f", "0adf2a781f"] },
+        { "text": "The approval covers patients ages 50 and up.", "refs": ["dcdcbbc782", "us-w11"] },
+        { "text": "The test was already sold in the United States; approval could open the door to wider use, the New York Times reported.", "refs": ["519f5c9a03"] },
+        { "text": "Many cancer specialists say the test has not been proven to benefit patients, according to the New York Times.", "refs": ["519f5c9a03"] },
+        { "text": "Experts told the Guardian the test missed 60% of cancers, produced false positives and should not replace other screenings.", "refs": ["0adf2a781f"] },
+        { "text": "An FDA advisory panel voted 7-2, with one abstention, in September that the test's potential benefits outweigh its risks.", "refs": ["us-w11"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the test helps patients",
+          "positions": [
+            { "claim": "The FDA approved it, and its advisers voted that the benefits outweigh the risks.", "refs": ["905218d53a", "us-w11"] },
+            { "claim": "Many cancer specialists say it has not been proven to benefit patients, and experts note it missed most cancers in testing.", "refs": ["519f5c9a03", "0adf2a781f"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "4166ea382b", "note": "Addresses the reader directly with \"Should you get one?\", signaling the answer is not obvious." },
+        { "ref": "dcdcbbc782", "note": "Straight approval headline with the age range and no caveats." },
+        { "ref": "0adf2a781f", "note": "Pairs the approval with experts' cautions about missed cancers and false positives." },
+        { "ref": "905218d53a", "note": "Treats it as a company milestone for Grail." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "905218d53a", "takeaway": "Headline only: wire report from the company angle.", "read_full": false },
+        { "ref": "53bd64df2f", "takeaway": "Summary only: first test cleared to screen for dozens of cancers.", "read_full": false },
+        { "ref": "0adf2a781f", "takeaway": "Summary only: approval alongside experts' warnings.", "read_full": false },
+        { "ref": "dcdcbbc782", "takeaway": "Headline only: gives the age range.", "read_full": false },
+        { "ref": "519f5c9a03", "takeaway": "Headline and summary only (paywalled): already on sale; specialists doubt the benefit.", "read_full": false },
+        { "ref": "4166ea382b", "takeaway": "Headline only: consumer explainer.", "read_full": false },
+        { "ref": "us-w11", "takeaway": "Background from September on the advisory panel vote, intended use and price.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.pbs.org/newshour/nation/minnesota-county-charges-ice-officer-in-shooting-during-immigration-crackdown", "title": "Minnesota county charges ICE officer in shooting during immigration crackdown", "outlet": "PBS NewsHour" },
+    { "id": "us-w2", "url": "https://www.npr.org/2026/01/24/nx-s1-5687276/man-shot-dead-minneapolis", "title": "Man shot dead in Minneapolis", "outlet": "NPR" },
+    { "id": "us-w3", "url": "https://axios.com/2026/12/14/james-comey-charges-tossed-judge", "title": "Judge tosses charges against James Comey", "outlet": "Axios" },
+    { "id": "us-w4", "url": "https://political.org/2026/12/10/house-rule-vote-fails-197-224-stalling-defense-bill-and-fisa-section-702-renewal-as-gop-control-winds-down/", "title": "House rule vote fails 197-224, stalling defense bill and FISA Section 702 renewal as GOP control winds down", "outlet": "Political.org" },
+    { "id": "us-w5", "url": "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606", "title": "US House blocks $1.15 trillion defence bill amid dispute over Trump's Iran war", "outlet": "Gulf News" },
+    { "id": "us-w6", "url": "https://www.aljazeera.com/news/2026/10/23/trump-ordered-to-testify-in-10bn-bbc-lawsuit-discovery-what-happens-now", "title": "Trump ordered to testify in $10bn BBC lawsuit discovery: What happens now?", "outlet": "Al Jazeera" },
+    { "id": "us-w7", "url": "https://www.pbs.org/newshour/politics/judge-orders-trump-to-sit-for-a-deposition-in-his-defamation-lawsuit-against-the-bbc-by-dec-11", "title": "Judge orders Trump to sit for a deposition in his defamation lawsuit against the BBC by Dec. 11", "outlet": "PBS NewsHour" },
+    { "id": "us-w8", "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26A458.html", "title": "Docket for No. 26A458, K.M.K. v. Washington Interscholastic Activities Association", "outlet": "Supreme Court of the United States" },
+    { "id": "us-w9", "url": "https://www.courthousenews.com/supreme-court-asked-to-wrestle-with-washington-state-policies-for-transgender-athletes/", "title": "Supreme Court asked to wrestle with Washington state policies for transgender athletes", "outlet": "Courthouse News Service" },
+    { "id": "us-w10", "url": "https://penncapital-star.com/2026/12/08/repub/teachers-union-warns-dem-governors-like-pa-s-shapiro-of-trojan-horse-voucher-program/", "title": "Teachers union warns Dem governors — like Pa.'s Shapiro — of 'Trojan horse' voucher program", "outlet": "Pennsylvania Capital-Star" },
+    { "id": "us-w11", "url": "https://www.fox5ny.com/news/fda-endorsed-blood-test-can-spot-early-signs-more-than-50-types-cancer-drugmaker-says", "title": "FDA-endorsed blood test can spot early signs of more than 50 types of cancer, drugmaker says", "outlet": "FOX 5 New York" }
+  ]
+}
