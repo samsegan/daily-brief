@@ -1,0 +1,199 @@
+{
+  "stories": [
+    {
+      "id": "subway-safety-nypd-feds",
+      "headline": "NYPD adds 200 subway officers as federal prosecutors charge two in transit attacks",
+      "region": "Transit",
+      "importance": 5,
+      "summary": "The NYPD said Wednesday it will put 200 more officers in the subway, and federal law enforcement officials appearing with Police Commissioner Jessica Tisch said they would \"step in\" on transit crime, announcing federal charges against two men in separate attacks. The moves follow the killing of Jacky Liang, who died after being attacked in the subway. A detectives' union separately backed a proposal to hire 580 more officers.",
+      "why_it_matters": "Subway riders will see more police on trains and platforms, and some people arrested for violence in the system may now be prosecuted in federal court rather than under state law.",
+      "background": "Jacky Liang, 42, died on Dec. 4, more than a week after he was attacked on a Brooklyn subway platform; three minors were arrested in connection with the attack, according to earlier reports. His death, along with other attacks in the system, prompted renewed public concern about subway safety. Jessica Tisch is the police commissioner under Mayor Zohran Mamdani. Subway policing is done by the NYPD, and most subway crimes are prosecuted by the city's district attorneys under state law; federal prosecutors bringing such cases is a change in approach.",
+      "facts": [
+        { "text": "The NYPD announced it will deploy 200 additional officers in the subway.", "refs": ["23e4da927b"] },
+        { "text": "Federal law enforcement officials, appearing with Commissioner Jessica Tisch at One Police Plaza on Wednesday, said they would \"step in\" to address subway crime and announced federal charges against two people accused of attacks.", "refs": ["014977efcf", "95b18a3121", "0662651c3e"] },
+        { "text": "Fox News identified the two defendants as Daniel Evans and Alvin Suber, charged in connection with a hammer attack at Rockefeller Center and a shooting in the Bronx subway, and said the effort is called \"Operation Safe Passage.\"", "refs": ["95b18a3121"] },
+        { "text": "Tisch said \"the status quo is intolerable,\" according to Fox News.", "refs": ["95b18a3121"] },
+        { "text": "The Daily News reported that federal officials criticized New York's state laws while announcing the charges.", "refs": ["0662651c3e"] },
+        { "text": "The head of the FBI's New York office said federal authorities are looking into the Liang killing, the Daily News reported.", "refs": ["3e2f7ed9a0"] },
+        { "text": "The Detectives' Endowment Association endorsed a proposal to add 580 officers to the NYPD; Fox News described this as setting up a conflict with Mayor Mamdani.", "refs": ["0849e5d203"] },
+        { "text": "Liang, 42, died Dec. 4 after an attack on a Brooklyn subway platform, and three minors were arrested, according to earlier coverage.", "refs": ["nyc-w1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "23e4da927b", "note": "Presents the deployment as a response to riders' fears after several fatal attacks." },
+        { "ref": "0662651c3e", "note": "Puts the federal officials' criticism of New York's laws first, ahead of the charges." },
+        { "ref": "0849e5d203", "note": "Focuses on the police union's call for 580 more officers and a possible clash with the mayor." },
+        { "ref": "cc12e1c90c", "note": "Casts the NYPD as the one bringing in the FBI and prosecutors, with the aim of keeping suspects in jail." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "23e4da927b", "takeaway": "Headline and summary only (paywalled): the 200-officer deployment and rider fears.", "read_full": false },
+        { "ref": "014977efcf", "takeaway": "Headline and summary only: the joint announcement with Tisch and the two federal cases.", "read_full": false },
+        { "ref": "95b18a3121", "takeaway": "Headline and summary only: names the defendants and the operation, quotes Tisch.", "read_full": false },
+        { "ref": "0662651c3e", "takeaway": "Headline only: emphasizes federal criticism of state law.", "read_full": false },
+        { "ref": "3e2f7ed9a0", "takeaway": "Headline only: FBI's New York chief says the bureau is looking into the Liang killing.", "read_full": false },
+        { "ref": "0849e5d203", "takeaway": "Headline and summary only: detectives' union supports hiring 580 officers.", "read_full": false },
+        { "ref": "cc12e1c90c", "takeaway": "Headline only: NYPD partnership with the FBI and federal prosecutors.", "read_full": false },
+        { "ref": "a1f9ff7cb9", "takeaway": "Headline and summary only (paywalled podcast): an Asian American listener's reflection on subway harassment after the killing.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "mamdani-schools-blueprint",
+      "headline": "Mamdani and schools chancellor release education plan; critics say it falls short on integration",
+      "region": "Schools",
+      "importance": 4,
+      "summary": "Mayor Zohran Mamdani and Schools Chancellor Kamar Samuels released their plan for the city's public schools on Wednesday. The New York Post reported it is a $60 million plan that adds 256 programs and merges under-enrolled schools. Gothamist reported that critics called the three-page release short on details, and that journalist Nikole Hannah-Jones called it a \"separate but equal plan.\"",
+      "why_it_matters": "Families could see new programs at their schools, and some schools with few students could be merged with others. The plan also shapes whether the city acts on school segregation.",
+      "background": "Mamdani took office in January 2026 and named Kamar Samuels schools chancellor. Enrollment in city public schools has fallen for years, leaving many schools with few students, and Samuels has previously supported merging schools. In September, an essay by journalist Nikole Hannah-Jones about her daughter's school set off a debate about segregation in city schools; Chalkbeat reported that Mamdani said change was urgent but gave few specifics at the time. Wednesday's release was the administration's awaited statement of its schools agenda.",
+      "facts": [
+        { "text": "Mamdani and Samuels released their plan for city schools on Wednesday; Gothamist reported it came as a three-page release that critics said was short on details.", "refs": ["3f8b14c69e"] },
+        { "text": "The New York Post reported the plan costs $60 million, adds 256 programs and merges under-enrolled schools.", "refs": ["a3300a2701"] },
+        { "text": "The Department of Education cited falling enrollment: nearly 180,000 fewer public school students over 10 years, including 23,000 fewer in the past school year, according to the Post.", "refs": ["a3300a2701"] },
+        { "text": "Nikole Hannah-Jones called the blueprint a \"separate but equal plan,\" Gothamist reported.", "refs": ["dd2c3010e8"] },
+        { "text": "The Daily News reported that advocates praised the agenda but called for more on school integration.", "refs": ["8540976638"] },
+        { "text": "In September, after Hannah-Jones's essay on school segregation, Mamdani said the schools needed urgent change but offered few specifics, Chalkbeat reported.", "refs": ["nyc-w3"] },
+        { "text": "Chalkbeat reported in October that Mamdani and Samuels were weighing school mergers and closures in response to the growing number of small schools.", "refs": ["nyc-w2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "a3300a2701", "note": "Leads with the price tag, the program count and school mergers." },
+        { "ref": "dd2c3010e8", "note": "Centers one prominent critic's charge that the plan accepts segregation." },
+        { "ref": "8540976638", "note": "Pairs advocates' praise with their demand for more integration." },
+        { "ref": "3f8b14c69e", "note": "Calls it a \"vision\" and notes criticism that it lacks detail." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3f8b14c69e", "takeaway": "Headline and summary only: the announcement and critics' complaint about detail.", "read_full": false },
+        { "ref": "dd2c3010e8", "takeaway": "Headline and summary only: Hannah-Jones's criticism.", "read_full": false },
+        { "ref": "a3300a2701", "takeaway": "Headline and summary only: cost, program count, mergers and enrollment figures.", "read_full": false },
+        { "ref": "8540976638", "takeaway": "Headline only: advocates' mixed response.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "mta-2027-budget-signals",
+      "headline": "MTA board passes $22.9 billion budget that counts on a fare increase next year",
+      "region": "Transit",
+      "importance": 4,
+      "summary": "The MTA board approved a roughly $23 billion operating budget for 2027 on Wednesday, amNY reported. The plan assumes the board will approve fare increases on subways, buses and commuter railroads early next year, which drew concerns. At the same meeting the board approved a $1.75 billion contract for modern signals on nearly 44 miles of subway track.",
+      "why_it_matters": "The budget is built on riders paying more in 2027, though the fare increase itself still needs a separate board vote. The signal work is meant to make service more reliable on the lines it covers. Only one outlet in today's ingest, the centrist amNY, covered the vote.",
+      "background": "The Metropolitan Transportation Authority is the state-run agency that operates the city's subways and buses, the Long Island Rail Road and Metro-North. Its board adopts an operating budget each December. The agency's financial plans have assumed fare and toll increases of about 4 percent every two years, and its preliminary 2027 plan proposed a 4 percent increase. Fares and tolls last went up in January 2026. The signal contract pays for replacing older signal equipment with a modern system.",
+      "facts": [
+        { "text": "The MTA board approved a $22.9 billion operating budget for 2027 at its Dec. 16 meeting.", "refs": ["e734bd226c"] },
+        { "text": "The budget assumes the board will approve fare increases across subways, buses and commuter railroads early next year, and concerns were raised that the plan is balanced on that expected increase, amNY reported.", "refs": ["e734bd226c"] },
+        { "text": "The board awarded a $1.75 billion contract to IHR Partners to install modern signals on nearly 44 miles of subway in Manhattan, Brooklyn and Queens.", "refs": ["bb5a8a18f6"] },
+        { "text": "The MTA's preliminary 2027 budget plan, released earlier this year, proposed a 4 percent increase in fares and tolls, ABC7 reported.", "refs": ["nyc-w4"] },
+        { "text": "The MTA's most recent fare and toll increases took effect in January 2026.", "refs": ["nyc-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e734bd226c", "note": "Stresses the worry that the budget depends on a fare increase not yet approved." },
+        { "ref": "bb5a8a18f6", "note": "Presents the signal contract as an upgrade coming to riders in three boroughs." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e734bd226c", "takeaway": "Headline and summary only: the budget vote and concerns about the assumed fare increase.", "read_full": false },
+        { "ref": "bb5a8a18f6", "takeaway": "Headline and summary only: the signal contract, its cost and scope.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "rent-freeze-appeal",
+      "headline": "Landlords appeal ruling that upheld the rent freeze on stabilized apartments",
+      "region": "Housing",
+      "importance": 3,
+      "summary": "Landlords challenging this year's rent freeze on about one million rent-stabilized apartments filed an appeal on Wednesday. They are asking a higher court to revive a lawsuit that a Manhattan Supreme Court judge dismissed in November. The freeze stays in place while the appeal proceeds.",
+      "why_it_matters": "Tenants in roughly one million rent-stabilized apartments keep a zero percent increase on lease renewals unless a court rules otherwise. Today's ingested coverage came from a lean-left and a centrist outlet; no right-leaning outlet in the digest covered the appeal.",
+      "background": "The Rent Guidelines Board sets yearly rent changes for the city's rent-stabilized apartments, and its members are appointed by the mayor. Mayor Zohran Mamdani campaigned on freezing those rents, and in June the board voted for a freeze. A group of landlords sued in July, arguing the mayor improperly influenced the vote and that the board ignored owners' rising costs. On Nov. 25, state Supreme Court Justice Brendan Lantry dismissed the suit, finding the board had a rational basis for its decision.",
+      "facts": [
+        { "text": "Landlords filed an appeal on Wednesday of the ruling that dismissed their lawsuit and upheld the rent freeze.", "refs": ["c782587197", "64b17ae8d2"] },
+        { "text": "The freeze, adopted by the Rent Guidelines Board in June, covers about one million rent-stabilized apartments.", "refs": ["64b17ae8d2", "c782587197"] },
+        { "text": "A Manhattan Supreme Court judge dismissed the landlords' lawsuit in November.", "refs": ["64b17ae8d2", "c782587197", "nyc-w6"] },
+        { "text": "The freeze applies to both one-year and two-year lease renewals.", "refs": ["nyc-w7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the Rent Guidelines Board's vote was lawful",
+          "positions": [
+            { "claim": "The landlords say the freeze should be struck down and are asking an appeals court to revive their case.", "refs": ["64b17ae8d2", "c782587197"] },
+            { "claim": "The trial judge upheld the freeze and dismissed the lawsuit.", "refs": ["nyc-w6", "64b17ae8d2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "c782587197", "note": "Calls it \"Mamdani's rent freeze,\" tying the board's decision to the mayor." },
+        { "ref": "64b17ae8d2", "note": "Describes the freeze as the Rent Guidelines Board's decision and focuses on the court procedure." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c782587197", "takeaway": "Headline and summary only (paywalled): the appeal and the November ruling.", "read_full": false },
+        { "ref": "64b17ae8d2", "takeaway": "Headline and summary only: the appeal, the June vote and the dismissal.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "packer-collegiate-lawsuit",
+      "headline": "Parents sue Brooklyn's Packer Collegiate, alleging it ignored signs a teacher abused their son",
+      "region": "Brooklyn",
+      "importance": 3,
+      "summary": "The parents of a former Packer Collegiate Institute student filed a lawsuit on Wednesday alleging that a former teacher sexually assaulted their son when he was 13 and that the school ignored signs of his trauma. Their son died of a drug overdose in 2021 at age 27. The claims are allegations in a civil suit and have not been tested in court.",
+      "why_it_matters": "The case raises the question of what schools owe students when there are warning signs of abuse, and how long after the fact families can seek accountability.",
+      "background": "Packer Collegiate Institute is a private school in Brooklyn. The lawsuit concerns events the family says took place about two decades ago, when their son, Jack Ryan, was in eighth grade. The family says he told friends about the assault and that the school missed or disregarded warning signs. He died of a fentanyl overdose in 2021, and his parents say the abuse and the school's response contributed to his death.",
+      "facts": [
+        { "text": "The parents filed the lawsuit on Wednesday, accusing a former teacher of sexually assaulting their son when he was 13, about two decades ago, and alleging the school ignored signs of his trauma.", "refs": ["bbcfe49cb8", "ece5b048ff", "64fb1c052b"] },
+        { "text": "The school named in the suit is Packer Collegiate Institute.", "refs": ["ece5b048ff", "64fb1c052b"] },
+        { "text": "The son died of a drug overdose at 27; the New York Post reported it was a fentanyl overdose in 2021.", "refs": ["ece5b048ff", "64fb1c052b"] },
+        { "text": "The parents say their son had told friends he was sexually assaulted in eighth grade, The New York Times reported.", "refs": ["ece5b048ff"] },
+        { "text": "The suit says warning signs included a poem the student wrote about the abuse, according to the Post.", "refs": ["64fb1c052b"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "bbcfe49cb8", "note": "Leads with the parents and the link they draw between the alleged abuse and the overdose." },
+        { "ref": "64fb1c052b", "note": "Uses the word \"raped\" and \"red flags,\" and highlights the poem; the attribution to the suit comes at the end." },
+        { "ref": "ece5b048ff", "note": "Stresses the school's status and attributes the claim to the lawsuit." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bbcfe49cb8", "takeaway": "Headline and summary only: the filing and the parents' allegations.", "read_full": false },
+        { "ref": "64fb1c052b", "takeaway": "Headline and summary only: names the student and the 2021 fentanyl overdose.", "read_full": false },
+        { "ref": "ece5b048ff", "takeaway": "Headline and summary only (paywalled): names the school and says he told friends.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "jewel-streets-buyouts",
+      "headline": "City offers buyouts to residents of the flood-prone Jewel Streets",
+      "region": "Brooklyn",
+      "importance": 2,
+      "summary": "After years of repeated flooding, the city is offering residents of the Jewel Streets neighborhood the option to sell their homes and move, Gothamist reported. Property owners are weighing whether to leave or stay and face more floods.",
+      "why_it_matters": "The program is a test of whether the city will pay people to move out of places that flood again and again, an option other low-lying neighborhoods may face. Only one outlet in today's ingest, the lean-left Gothamist, covered it.",
+      "background": "The Jewel Streets, also known as \"The Hole,\" is a low-lying area by East New York, Brooklyn, where streets flood regularly. The city released a neighborhood plan for the area in October 2025 that included drainage work. It also set up a program called Resilient Acquisitions, under which the city buys a limited number of flood-vulnerable homes from owners who volunteer to sell. Inside Climate News reported at the time that some residents wanted to stay in the neighborhood.",
+      "facts": [
+        { "text": "The city is offering Jewel Streets residents a chance to relocate after years of flooding, and property owners are deciding whether to leave or remain, Gothamist reported.", "refs": ["1ffbb6ded7"] },
+        { "text": "The city's Resilient Acquisitions program is voluntary and allows the city to acquire a limited number of flood-vulnerable properties from interested residents, according to the city.", "refs": ["nyc-w8"] },
+        { "text": "The city unveiled a plan for the neighborhood in October 2025, Inside Climate News reported.", "refs": ["nyc-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "1ffbb6ded7", "note": "Presents the offer as \"a chance to start over\" while noting owners are torn about leaving." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "1ffbb6ded7", "takeaway": "Headline and summary only: the offer and residents' choice between leaving and staying.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://news.cgtn.com/news/2026-12-10/Jacky-Liang-s-killing-puts-New-York-subway-safety-under-scrutiny-1SKVSYUia9W/p.html", "title": "Jacky Liang's killing puts New York subway safety under scrutiny", "outlet": "CGTN" },
+    { "id": "nyc-w2", "url": "https://www.chalkbeat.org/newyork/2026/10/30/nyc-mamdani-samuels-plan-for-small-schools-crisis-mergers-closures/", "title": "NYC's Mamdani and Samuels plan for small schools crisis: mergers, closures", "outlet": "Chalkbeat" },
+    { "id": "nyc-w3", "url": "https://www.chalkbeat.org/newyork/2026/09/29/mamdani-nyc-school-segregation-nikole-hannah-jones/", "title": "After Nikole Hannah-Jones' essay, Mamdani says NYC schools need 'urgent' change but offers few specifics", "outlet": "Chalkbeat" },
+    { "id": "nyc-w4", "url": "https://abc7ny.com/post/subway-bus-bridge-tunnel-tolls-may-receive-4-bump-mtas-preliminary-budget-plan-2027/19603513/", "title": "MTA may bump fare prices up 4% in preliminary budget plan for 2027", "outlet": "ABC7 New York" },
+    { "id": "nyc-w5", "url": "https://www.mta.info/press-release/mta-board-adopts-fare-and-toll-increases-take-effect-january-2026", "title": "MTA Board adopts fare and toll increases to take effect January 2026", "outlet": "MTA" },
+    { "id": "nyc-w6", "url": "https://www.cbsnews.com/newyork/news/judge-tosses-rent-freeze-lawsuit", "title": "Judge Tosses Landlord Group's Lawsuit, Upholds Rent Freeze", "outlet": "CBS New York" },
+    { "id": "nyc-w7", "url": "https://www.6sqft.com/judge-upholds-mamdani-two-year-rent-freeze-for-nyc-stabilized-apartments/", "title": "Judge upholds two-year rent freeze for NYC stabilized apartments", "outlet": "6sqft" },
+    { "id": "nyc-w8", "url": "https://www.nyc.gov/site/housingrecovery/preparedness/resilient-acquisitions.page", "title": "Resilient Acquisitions", "outlet": "NYC Mayor's Office of Housing Recovery Operations" },
+    { "id": "nyc-w9", "url": "https://insideclimatenews.org/news/21102025/new-york-city-flood-prone-jewel-streets/", "title": "New York City Unveils Plan for Flood-Prone Neighborhood Nicknamed 'The Hole'", "outlet": "Inside Climate News" }
+  ]
+}

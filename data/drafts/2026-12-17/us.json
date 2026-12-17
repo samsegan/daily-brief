@@ -1,0 +1,328 @@
+{
+  "stories": [
+    {
+      "id": "epstein-files-veto-override",
+      "headline": "Trump vetoes second Epstein files bill minutes before deadline; House plans override vote",
+      "region": "White House",
+      "importance": 5,
+      "summary": "President Trump vetoed the Epstein Files Transparency Act II late Wednesday, about 20 minutes before it would have become law without his signature. The bill, which passed the House 419-4 and the Senate by unanimous consent, would compel the Justice Department to release more files on Jeffrey Epstein. The House was set to debate and vote on overriding the veto Thursday morning.",
+      "why_it_matters": "The outcome decides whether more government records about Epstein and the people around him become public, and whether victims and states get a way to go to court over withheld files. It is also a rare test of whether Congress, including the president's own party, will overrule him.",
+      "background": "Jeffrey Epstein was a financier and convicted sex offender who died in 2019. Congress passed a first Epstein Files Transparency Act in November 2025 requiring the Justice Department to release its files. Sponsors of the follow-up bill, led by Rep. Thomas Massie, a Republican, and Rep. Ro Khanna, a Democrat, say the department is still withholding and redacting material, and their new bill adds a way to enforce release in court. A veto can be overridden by a two-thirds vote in both the House and the Senate. The bill cleared both chambers earlier this month by margins above that threshold, but an override requires new votes.",
+      "facts": [
+        { "text": "Trump vetoed the Epstein Files Transparency Act II late Wednesday, roughly 20 minutes before a midnight deadline after which it would have become law automatically.", "refs": ["8788b27259", "3ccfedef27", "6b523d90eb"] },
+        { "text": "The bill passed the House 419-4 and the Senate by unanimous consent earlier this month, The Hill reported.", "refs": ["4e7d2e7715"] },
+        { "text": "Trump's veto message was read aloud on the House floor. In it he called the bill unconstitutional and said he had been \"fully exonerated.\"", "refs": ["f5ba25df2b", "983ea36ca0", "6b523d90eb"] },
+        { "text": "Trump said the Justice Department had already released every permissible Epstein document without violating victims' privacy, and that the bill would take resources away from fighting crime.", "refs": ["c507bb967c"] },
+        { "text": "In a statement Axios counted at 1,553 words, Trump called the matter \"old, yesterday's news\" and said he did not want the country to fall into an \"Epstein Trap.\"", "refs": ["9cac66fb9f", "0b353ba652", "52ad4a643f"] },
+        { "text": "The House was scheduled to debate and vote Thursday morning on overriding the veto.", "refs": ["1d3d40811d", "8c62c72fa5", "cf8ebc7ab4"] },
+        { "text": "The bill would let Epstein's victims, state officials and members of Congress sue the Justice Department over records it withholds, according to its sponsors and news reports.", "refs": ["us-w1", "cf8ebc7ab4", "ecb91769ac"] },
+        { "text": "The New York Times reported that prominent Democratic and Republican lawmakers criticized the veto and that many pledged to override it.", "refs": ["b5d5f7cf33"] },
+        { "text": "NPR reported the veto is the third of Trump's second term.", "refs": ["e395c1bc78"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the Justice Department is still holding back Epstein files",
+          "positions": [
+            { "claim": "Trump said the department has already released every document it is permitted to release, and that the bill would not add to public transparency.", "refs": ["c507bb967c", "0b353ba652"] },
+            { "claim": "The bill's sponsors say the department is still withholding more than 3 million files and keeping heavy redactions on those it has released.", "refs": ["us-w1"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "dd455330b0", "note": "Describes the veto as rejecting calls for transparency and daring Congress to act." },
+        { "ref": "983ea36ca0", "note": "Leads with Trump's stated reason, that the bill is unconstitutional." },
+        { "ref": "ecb91769ac", "note": "Describes the bill by its new power to sue for records rather than as a 'files' bill." },
+        { "ref": "10ec5b1036", "note": "Stresses the last-minute timing and that an override can still make it law." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "4e7d2e7715", "takeaway": "Summary only: gives the House and Senate margins and frames a clash with Congress.", "read_full": false },
+        { "ref": "9cac66fb9f", "takeaway": "Summary only: walks through Trump's stated reasons and the length of his statement.", "read_full": false },
+        { "ref": "8788b27259", "takeaway": "Summary only: focuses on the 11th-hour timing and the reading on the House floor.", "read_full": false },
+        { "ref": "3ccfedef27", "takeaway": "Summary only: notes the timing and Trump's past friendship with Epstein.", "read_full": false },
+        { "ref": "f5ba25df2b", "takeaway": "Summary only: reports the veto message's claims that the bill is unconstitutional and that Trump was exonerated.", "read_full": false },
+        { "ref": "983ea36ca0", "takeaway": "Summary only: centers Trump's constitutional objection.", "read_full": false },
+        { "ref": "c507bb967c", "takeaway": "Summary only (carries the AP account): quotes Trump's defense of the Justice Department's releases.", "read_full": false },
+        { "ref": "0b353ba652", "takeaway": "Summary only: quotes Trump calling the bill unconstitutional and the issue old news.", "read_full": false },
+        { "ref": "1d3d40811d", "takeaway": "Summary only: says the House will debate and vote on an override Thursday morning.", "read_full": false },
+        { "ref": "cf8ebc7ab4", "takeaway": "Summary only: describes the bill as letting survivors sue over withheld records.", "read_full": false },
+        { "ref": "8c62c72fa5", "takeaway": "Headline and summary only (paywalled): explainer on the veto and the override vote.", "read_full": false },
+        { "ref": "b5d5f7cf33", "takeaway": "Headline and summary only (paywalled): reports criticism from lawmakers in both parties.", "read_full": false },
+        { "ref": "e395c1bc78", "takeaway": "Summary only: counts this as Trump's third veto of the term and notes his party broke with him.", "read_full": false },
+        { "ref": "6b523d90eb", "takeaway": "Summary only: video of the veto letter being read to the House.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "pretti-agent-murder-charge",
+      "headline": "Border Patrol agent charged with murder in Alex Pretti killing is not in custody as state-federal fight builds",
+      "region": "Immigration",
+      "importance": 4,
+      "summary": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa on Tuesday with two counts of second-degree murder in the January shooting of Alex Pretti in Minneapolis, and a judge issued a nationwide warrant for his arrest. As of Wednesday Ochoa was not in custody and was believed to be in Texas; PBS reported that the Justice Department opposes his arrest. The Department of Homeland Security called the charges retaliation.",
+      "why_it_matters": "The case tests whether a state can prosecute a federal agent for a killing during immigration enforcement, a question that affects how such shootings are investigated anywhere in the country.",
+      "background": "Alex Pretti, a 37-year-old intensive care nurse and U.S. citizen, was shot and killed on Jan. 24 during a federal immigration enforcement operation in Minneapolis. Federal officials initially described him as an armed threat; Al Jazeera reported that bystander video and witness statements contradicted that account. State prosecutors in Hennepin County, led by County Attorney Mary Moriarty, brought the charges this week. Federal agents can ask to move state prosecutions to federal court and claim immunity for acts done as part of their duties, which is expected to be the central legal fight.",
+      "facts": [
+        { "text": "Minnesota state prosecutors on Tuesday charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the death of Alex Pretti.", "refs": ["b4363ceb4b", "483269710a", "us-w2"] },
+        { "text": "A Minnesota judge issued a nationwide arrest warrant for Ochoa, 44, who lives in Texas. Court filings said his whereabouts were unknown and that there was \"a substantial likelihood\" he would ignore a summons.", "refs": ["5c9aad2d5a", "0aa878acc2", "570e49bd13"] },
+        { "text": "PBS NewsHour reported Wednesday that Ochoa was not in custody, was believed to be in Texas, and that the Justice Department opposes his arrest.", "refs": ["fba8df5f08"] },
+        { "text": "Prosecutors say Pretti, 37, was on his knees and had been disarmed when he was shot.", "refs": ["4f22eae5d3", "us-w2"] },
+        { "text": "The complaint alleges Ochoa fired eight of the 10 shots; a second agent alleged to have fired two shots has not been charged, and prosecutors say that investigation continues, Al Jazeera reported.", "refs": ["us-w2"] },
+        { "text": "The Department of Homeland Security called the charges \"retaliation,\" The Center Square reported.", "refs": ["8f7343fd6b"] },
+        { "text": "To convict, state officials will need to establish that Ochoa was acting beyond the scope of his federal duties, The Wall Street Journal reported.", "refs": ["5675c5fc4d"] },
+        { "text": "A former ICE director told NewsNation that Ochoa will seek immunity.", "refs": ["6d9d8bfc79"] },
+        { "text": "The Hill reported that Senate Republicans raised concerns about an administration decision to halt federal disaster relief and grants to Minnesota amid the dispute over the prosecution.", "refs": ["ab9c3b8e5e"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Pretti posed a threat when he was shot",
+          "positions": [
+            { "claim": "Prosecutors say he had been disarmed and was on his knees.", "refs": ["4f22eae5d3", "us-w2"] },
+            { "claim": "Federal officials initially described him as an armed threat, and the Department of Homeland Security now calls the charges retaliation.", "refs": ["us-w2", "8f7343fd6b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "fba8df5f08", "note": "Presents the case as a legal contest between a state and the federal government." },
+        { "ref": "fe0cee0be6", "note": "Turns attention to the prosecutor's record in unrelated plea deals rather than the shooting." },
+        { "ref": "dbeef01c7d", "note": "Emphasizes federal steps that it says obstruct local investigations of agent shootings, making this charge an exception." },
+        { "ref": "8f7343fd6b", "note": "Leads with the Homeland Security Department's description of the charges as retaliation." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b4363ceb4b", "takeaway": "Headline and summary only (paywalled): states the charges and ties them to administration efforts to limit probes of agents.", "read_full": false },
+        { "ref": "483269710a", "takeaway": "Summary only: straight report of the charge and the January crackdown.", "read_full": false },
+        { "ref": "5c9aad2d5a", "takeaway": "Summary only: details the warrant and the court filing on Ochoa's whereabouts.", "read_full": false },
+        { "ref": "0aa878acc2", "takeaway": "Summary only: says officials sought a nationwide warrant after being unable to find him.", "read_full": false },
+        { "ref": "570e49bd13", "takeaway": "Summary only: notes Ochoa remains at large and that Pretti was a U.S. citizen.", "read_full": false },
+        { "ref": "fba8df5f08", "takeaway": "Summary only: reports Justice Department opposition to the arrest.", "read_full": false },
+        { "ref": "4f22eae5d3", "takeaway": "Headline and summary only (paywalled): gives prosecutors' account of the shooting.", "read_full": false },
+        { "ref": "5675c5fc4d", "takeaway": "Headline and summary only (paywalled): explains the legal bar for convicting a federal agent.", "read_full": false },
+        { "ref": "dbeef01c7d", "takeaway": "Headline and summary only (paywalled): its own reporting on federal handling of agent shootings.", "read_full": false },
+        { "ref": "8f7343fd6b", "takeaway": "Headline only: carries the Homeland Security response.", "read_full": false },
+        { "ref": "6d9d8bfc79", "takeaway": "Summary only: interview predicting an immunity claim.", "read_full": false },
+        { "ref": "fe0cee0be6", "takeaway": "Summary only: profiles past criticism of the county prosecutor.", "read_full": false },
+        { "ref": "ab9c3b8e5e", "takeaway": "Summary only: reports Republican senators' concerns about frozen aid to Minnesota.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lutnick-senate-nvidia-hearing",
+      "headline": "Commerce Secretary Lutnick faces Senate questions over Nvidia chips that reached China",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "Commerce Secretary Howard Lutnick was due to testify Thursday before the Senate Banking Committee about how advanced Nvidia AI chips reached a China-linked firm and how his department enforced export controls. Senators from both parties were expected to question him, after the committee's Republican chairman threatened a subpoena. In prepared testimony obtained by Politico, Lutnick says his department strengthened the controls.",
+      "why_it_matters": "Export controls on advanced chips are meant to keep the most capable AI hardware from China's government and military; the hearing is about whether those rules were enforced and whether a Cabinet official's family business interests played a role.",
+      "background": "The Commerce Department decides which advanced computer chips U.S. companies may sell abroad. Lawmakers have spent weeks examining how Nvidia chips reached Megaspeed, a firm Fox News describes as having Chinese Communist Party ties, and Nvidia chief executive Jensen Huang has already testified. New York's attorney general is separately investigating Nvidia. Lutnick, a close ally of President Trump, formerly ran the financial firm Cantor Fitzgerald, which is now run by his sons.",
+      "facts": [
+        { "text": "Lutnick was scheduled to testify Thursday before the Senate Banking Committee on Nvidia chip exports to China.", "refs": ["77c83d2d1b", "7fc65bea48", "8db5385871"] },
+        { "text": "The hearing follows a subpoena threat by the committee's Republican chairman, Sen. Tim Scott, after Lutnick backed out of an earlier appearance.", "refs": ["bb837746d6", "us-w7"] },
+        { "text": "Both Democrats and Republicans on the committee were expected to press Lutnick.", "refs": ["77c83d2d1b", "53cec5d1a5", "ccb5754768"] },
+        { "text": "Lutnick's written testimony, obtained by Politico, says the Commerce Department \"augmented and enhanced\" chip export controls.", "refs": ["be3f9c899e"] },
+        { "text": "Scott planned to ask whether the U.S. acted fast enough to stop advanced Nvidia chips from reaching China, according to CNBC.", "refs": ["cceb57bee2"] },
+        { "text": "CBS News reported that a State Department cable warned of \"systemic\" diversion and cited evidence that at least $1.2 billion of chips and hardware had been diverted to China.", "refs": ["5034262829"] },
+        { "text": "The New York Times and The Wall Street Journal reported that Lutnick stalled or shelved chip-smuggling crackdowns and China chip curbs before the scandal broke.", "refs": ["9e3306c6f6", "31757e79b3"] },
+        { "text": "Senators were also expected to ask about ties between Cantor Fitzgerald, now run by Lutnick's sons, and clients with financial ties to Nvidia; The Guardian said the hearing follows a report alleging he used his position to benefit the firm.", "refs": ["dc4d4192a8", "179a2e4806"] },
+        { "text": "New York's attorney general subpoenaed Nvidia in November in a separate state investigation, CBS News reported.", "refs": ["fe6eb786e2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How the Commerce Department handled chip export enforcement",
+          "positions": [
+            { "claim": "Lutnick's prepared testimony says the department \"augmented and enhanced\" export controls.", "refs": ["be3f9c899e"] },
+            { "claim": "The New York Times and The Wall Street Journal report he stalled smuggling crackdowns and shelved China chip curbs as warnings accumulated.", "refs": ["9e3306c6f6", "31757e79b3", "436d18c129"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "8db5385871", "note": "Centers the China security angle and quotes the phrase 'a full basket of excuses.'" },
+        { "ref": "dc4d4192a8", "note": "Leads with Lutnick's family ties to his former firm and its Nvidia holdings." },
+        { "ref": "ccb5754768", "note": "Plays up Republican hostility toward a Trump Cabinet member." },
+        { "ref": "a97070b671", "note": "Highlights the chairman's measured tone, playing down the confrontation." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "77c83d2d1b", "takeaway": "Summary only: live coverage expecting bipartisan questioning.", "read_full": false },
+        { "ref": "7fc65bea48", "takeaway": "Summary only: places the hearing after weeks of scrutiny of Nvidia's chief executive.", "read_full": false },
+        { "ref": "8db5385871", "takeaway": "Summary only: focuses on how chips reached Megaspeed.", "read_full": false },
+        { "ref": "bb837746d6", "takeaway": "Summary only: notes the chairman's subpoena threat.", "read_full": false },
+        { "ref": "be3f9c899e", "takeaway": "Summary only: its own reporting on Lutnick's written testimony.", "read_full": false },
+        { "ref": "cceb57bee2", "takeaway": "Summary only: previews the chairman's main question.", "read_full": false },
+        { "ref": "5034262829", "takeaway": "Summary only: its own reporting on a State Department cable about diverted chips.", "read_full": false },
+        { "ref": "9e3306c6f6", "takeaway": "Headline and summary only (paywalled): says Lutnick takes credit for cases he earlier seemed inclined to ignore.", "read_full": false },
+        { "ref": "31757e79b3", "takeaway": "Headline and summary only (paywalled): reports shelved China chip curbs.", "read_full": false },
+        { "ref": "436d18c129", "takeaway": "Headline and summary only (paywalled): describes missed warnings and lax oversight.", "read_full": false },
+        { "ref": "dc4d4192a8", "takeaway": "Summary only: focuses on Cantor Fitzgerald and conflict-of-interest allegations.", "read_full": false },
+        { "ref": "179a2e4806", "takeaway": "Summary only: expects questions on Cantor's ties to an AI firm in Asia.", "read_full": false },
+        { "ref": "ccb5754768", "takeaway": "Summary only: reports lobbying by allies and opponents before the hearing.", "read_full": false },
+        { "ref": "53cec5d1a5", "takeaway": "Summary only: calls it a rare case of Republicans confronting a member of Trump's inner circle.", "read_full": false },
+        { "ref": "a97070b671", "takeaway": "Summary only: reports the chairman's opening remarks are more measured than at the Huang hearing.", "read_full": false },
+        { "ref": "fe6eb786e2", "takeaway": "Summary only: reports the New York attorney general's subpoena to Nvidia.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-carroll-appeal",
+      "headline": "Supreme Court agrees to hear appeal of $83 million E. Jean Carroll verdict against Trump",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "The Supreme Court said Wednesday it will hear an appeal that could void the $83.3 million defamation judgment the writer E. Jean Carroll won against President Trump. The appeal was brought by the Justice Department, which argues the federal government should have been substituted for Trump as the defendant.",
+      "why_it_matters": "The ruling could decide when a president can be personally sued over things said while in office, and whether Carroll ever collects the award.",
+      "background": "E. Jean Carroll, a writer, said Trump sexually assaulted her in the 1990s. Trump denied it in 2019, during his first term, and she sued him for defamation. A federal jury in 2024 found him liable and awarded $83.3 million. A separate jury verdict of $5 million in a related case was left standing when the Supreme Court declined to hear Trump's appeal in June, according to an Associated Press report from July. The Justice Department argues that a law protecting federal employees from lawsuits over their official duties applies to Trump's statements; lower courts rejected that.",
+      "facts": [
+        { "text": "The Supreme Court on Wednesday agreed to hear an appeal seeking to throw out the $83.3 million defamation verdict against Trump.", "refs": ["f4aae4636d", "01eb3af4e9", "0a733a7f01"] },
+        { "text": "A federal jury in 2024 found Trump liable for defaming Carroll by denying that he sexually assaulted her in the 1990s.", "refs": ["abf4921956", "f1f82a8a2f", "e2a9a2d83c"] },
+        { "text": "The appeal the court accepted is the Justice Department's.", "refs": ["01eb3af4e9", "6a6fa29bb9", "4c5277c50a"] },
+        { "text": "The department argues the United States should have been substituted for Trump as defendant under a law protecting federal employees from suits over their job duties; a federal appeals court rejected that, the Associated Press reported in July.", "refs": ["us-w4"] },
+        { "text": "The New York Times said the case could be a major test of whether a president is shielded from liability for actions taken in office.", "refs": ["1bf91f9727"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "5ea4aff95d", "note": "Calls the grant a breakthrough for Trump and a path to reversing the verdict." },
+        { "ref": "abf4921956", "note": "States the grant plainly and restates the jury's finding." },
+        { "ref": "faaddeeb8c", "note": "Frames the question narrowly as whether the Justice Department can appeal." },
+        { "ref": "7eabf85858", "note": "Says the court 'revived' Trump's challenge." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f4aae4636d", "takeaway": "Summary only: says the appeal could void the verdict.", "read_full": false },
+        { "ref": "01eb3af4e9", "takeaway": "Summary only: specifies that it is the Justice Department's appeal and the $83.3 million figure.", "read_full": false },
+        { "ref": "0a733a7f01", "takeaway": "Headline only: wire report of the court's decision to hear the case.", "read_full": false },
+        { "ref": "abf4921956", "takeaway": "Headline and summary only (paywalled): recounts the 2024 jury finding.", "read_full": false },
+        { "ref": "f1f82a8a2f", "takeaway": "Summary only: brief on the review and the 2024 award.", "read_full": false },
+        { "ref": "e2a9a2d83c", "takeaway": "Summary only: brief on the award and what it was for.", "read_full": false },
+        { "ref": "6a6fa29bb9", "takeaway": "Summary only: stresses the money at stake for Trump.", "read_full": false },
+        { "ref": "4c5277c50a", "takeaway": "Headline only: describes it as the administration's appeal of his loss.", "read_full": false },
+        { "ref": "1bf91f9727", "takeaway": "Headline and summary only (paywalled): frames the case as a test of presidential liability.", "read_full": false },
+        { "ref": "5ea4aff95d", "takeaway": "Headline only: presents the grant as a win for Trump.", "read_full": false },
+        { "ref": "faaddeeb8c", "takeaway": "Headline only: focuses on the procedural question.", "read_full": false },
+        { "ref": "7eabf85858", "takeaway": "Summary only: short report on the court taking the case.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "house-ndaa-fails-fisa-extended",
+      "headline": "House rejects defense policy bill a third time, extends surveillance law for six months",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "The House on Wednesday voted down the $1.15 trillion National Defense Authorization Act for the third time, 205-216, with days left in the session. The same night it passed a six-month extension of the Section 702 surveillance program, 333-88, and sent an aviation safety bill to the president.",
+      "why_it_matters": "The defense bill sets military policy, including troop pay, and has passed every year since 1961. The surveillance law lets intelligence agencies collect communications of foreign targets overseas without a warrant.",
+      "background": "The National Defense Authorization Act is the annual bill that sets Pentagon policy. This year it has stalled in the House over opposition from Democrats, who want limits on the war with Iran, and from some conservative Republicans. Section 702 of the Foreign Intelligence Surveillance Act, which lapsed this summer, permits warrantless collection of foreign targets' communications. Congress is in a lame-duck session after the November elections, and Speaker Mike Johnson is trying to clear several bills before the session ends.",
+      "facts": [
+        { "text": "The House rejected the $1.15 trillion defense policy bill 205-216 on Wednesday; four Democrats voted yes and 15 Republicans voted no.", "refs": ["6cf44667e3", "us-w3"] },
+        { "text": "It was the third failed attempt to move the bill; earlier procedural votes failed 197-224 and 212-216, Stars and Stripes reported.", "refs": ["us-w3", "6cf44667e3"] },
+        { "text": "Opposition came from Democrats over the Iran war and Pete Hegseth's leadership of the Pentagon, and from some conservative Republicans.", "refs": ["de56f7b7fe", "6387a03f2d"] },
+        { "text": "The defense bill has passed every year since 1961, The Guardian reported.", "refs": ["6387a03f2d"] },
+        { "text": "The House voted 333-88 to extend Section 702 for six months after Democrats reached a deal for the White House to disclose how it has used Justice Department settlement funds for payments to allies.", "refs": ["cb972546e2", "6f433ad273", "ec97a3dab9"] },
+        { "text": "The House also passed the ROTOR Act, an aviation safety bill prompted by the 2025 midair collision near Washington, sending it to the president.", "refs": ["6711d6325a", "929cda1078", "1d3b218900"] },
+        { "text": "Fox News reported that Johnson has until Jan. 3 to revive the defense bill and that military pay raises are in limbo.", "refs": ["5c1cb74818"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "6cf44667e3", "note": "Says the vote marks the bill's near-certain death in the House." },
+        { "ref": "de56f7b7fe", "note": "Attributes the failure to Democratic objections." },
+        { "ref": "6387a03f2d", "note": "Stresses the historic streak at risk and blames both Democrats and conservative Republicans." },
+        { "ref": "5c1cb74818", "note": "Points to Republican holdouts and the effect on military pay." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "6cf44667e3", "takeaway": "Summary only: gives the tally and party breakdown.", "read_full": false },
+        { "ref": "de56f7b7fe", "takeaway": "Headline only: cites Democratic objections over Iran and Hegseth.", "read_full": false },
+        { "ref": "6387a03f2d", "takeaway": "Summary only: notes the bill's unbroken record since 1961.", "read_full": false },
+        { "ref": "cb972546e2", "takeaway": "Summary only: gives the surveillance vote tally and the deal behind it.", "read_full": false },
+        { "ref": "6f433ad273", "takeaway": "Summary only: notes the authority lapsed this summer and the six-month term.", "read_full": false },
+        { "ref": "ec97a3dab9", "takeaway": "Headline and summary only (paywalled): pairs the defense setback with the surveillance compromise.", "read_full": false },
+        { "ref": "6711d6325a", "takeaway": "Summary only: reports the aviation bill's passage.", "read_full": false },
+        { "ref": "929cda1078", "takeaway": "Summary only: explains what the aviation bill addresses.", "read_full": false },
+        { "ref": "1d3b218900", "takeaway": "Headline only: says the aviation bill passed overwhelmingly.", "read_full": false },
+        { "ref": "5c1cb74818", "takeaway": "Summary only: previews the Republican holdouts and the Jan. 3 deadline.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "cuellar-ethics-censure",
+      "headline": "House ethics panel finds Rep. Cuellar took $600,000 in improper gifts, recommends censure",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "A House Ethics investigative subcommittee said Wednesday it found substantial reason to believe Rep. Henry Cuellar, a Texas Democrat, broke House rules by accepting more than $600,000 in impermissible gifts from foreign entities. It recommended that he be censured and fined. President Trump had pardoned Cuellar of bribery charges in the same matter.",
+      "why_it_matters": "A pardon ends a criminal case but does not stop Congress from disciplining its own members; the House now has to decide whether to act.",
+      "background": "Henry Cuellar is a Democratic congressman from Texas. He and his wife were indicted in 2024 on charges that they accepted nearly $600,000 from an Azerbaijan-controlled energy company and a Mexican bank; they pleaded not guilty. Trump later pardoned him. The House Ethics Committee opened its own inquiry after the indictment, and an investigative subcommittee has now issued findings. A censure is a formal reprimand that requires a vote of the full House.",
+      "facts": [
+        { "text": "An investigative subcommittee of the House Ethics Committee found \"substantial reason to believe\" Cuellar violated House rules by accepting more than $600,000 in impermissible gifts.", "refs": ["ac72fb0ab0", "e9baa45f9a"] },
+        { "text": "The subcommittee recommended that Cuellar be censured and fined more than $600,000.", "refs": ["4b93cb61a8", "dcbb3a812b", "5fdbea439d"] },
+        { "text": "The gifts came from foreign entities in the form of payments to his wife, Axios reported.", "refs": ["e9baa45f9a", "c1e5ef9fe4"] },
+        { "text": "Trump had pardoned Cuellar of bribery charges in the matter.", "refs": ["f9048ec07f", "c1e5ef9fe4"] },
+        { "text": "Cuellar and his wife were indicted in 2024, accused of accepting nearly $600,000 from an Azerbaijan-controlled energy company and a bank in Mexico; they pleaded not guilty.", "refs": ["us-w5"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What penalty the panel recommended",
+          "positions": [
+            { "claim": "Censure and a fine of about $600,000, per the Associated Press, CBS News and The Washington Post.", "refs": ["dcbb3a812b", "4b93cb61a8", "5fdbea439d"] },
+            { "claim": "Censure or a $600,000 fine, per NBC News's headline.", "refs": ["f9514bdc86"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "c1e5ef9fe4", "note": "Puts Trump's pardon of Cuellar up front." },
+        { "ref": "dcbb3a812b", "note": "Identifies him by party and leads with the penalty." },
+        { "ref": "a4e951076c", "note": "Describes the conduct as taking foreign payments." },
+        { "ref": "cb3df1b15b", "note": "States the rules violation and dollar figure, attributed to the panel." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ac72fb0ab0", "takeaway": "Summary only (AP wire): gives the panel's finding and the dollar amount.", "read_full": false },
+        { "ref": "dcbb3a812b", "takeaway": "Headline only: wire report of the recommended censure and fine.", "read_full": false },
+        { "ref": "e9baa45f9a", "takeaway": "Summary only: says the payments went to Cuellar's wife and notes the pardon.", "read_full": false },
+        { "ref": "4b93cb61a8", "takeaway": "Summary only: reports the recommended censure and fine.", "read_full": false },
+        { "ref": "c1e5ef9fe4", "takeaway": "Summary only: ties the findings to the earlier pardon.", "read_full": false },
+        { "ref": "f9048ec07f", "takeaway": "Headline and summary only (paywalled): says the money came from foreign interests.", "read_full": false },
+        { "ref": "f9514bdc86", "takeaway": "Headline only: words the recommendation as censure or a fine.", "read_full": false },
+        { "ref": "5fdbea439d", "takeaway": "Headline only (paywalled): censure and $600,000 fine.", "read_full": false },
+        { "ref": "a4e951076c", "takeaway": "Headline only: censure recommendation over foreign payments.", "read_full": false },
+        { "ref": "cb3df1b15b", "takeaway": "Headline only: reports the panel's finding of a rules violation.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "scotus-gun-magazine-limits",
+      "headline": "Supreme Court will decide whether states can ban large-capacity gun magazines",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "The Supreme Court agreed Wednesday to hear a case over New Jersey's law limiting gun magazines to 10 rounds. The justices will weigh whether the Second Amendment bars states from restricting larger magazines.",
+      "why_it_matters": "A ruling would apply nationwide, either securing or striking down magazine limits in every state that has them.",
+      "background": "New Jersey is among the states that limit how many rounds a firearm magazine can hold. The Supreme Court has expanded gun rights in several recent rulings, and lower courts have disagreed about how those rulings apply to magazine and rifle bans. A federal appeals court struck down New Jersey's restrictions in July, according to the New Jersey Monitor. The justices are separately considering whether bans on AR-15-style rifles are constitutional.",
+      "facts": [
+        { "text": "The Supreme Court agreed Wednesday to weigh the legality of a New Jersey law limiting how much ammunition a gun magazine can hold.", "refs": ["41fe7e8d50", "a1819dbad0", "0aba59d55d"] },
+        { "text": "The question is whether the Second Amendment prohibits states from restricting magazines that hold more than 10 rounds.", "refs": ["3d80745b9c", "20228b779f"] },
+        { "text": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment, The New York Times reported.", "refs": ["6a48a12367"] },
+        { "text": "A federal appeals court struck down New Jersey's magazine limit and its ban on certain semiautomatic firearms in July, the New Jersey Monitor reported.", "refs": ["us-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "20228b779f", "note": "Frames the question as whether the Second Amendment covers the magazines." },
+        { "ref": "41fe7e8d50", "note": "Describes a law limiting ammunition and notes the court has broadened gun rights." },
+        { "ref": "77c1a7a752", "note": "Calls it another major gun-rights case." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "41fe7e8d50", "takeaway": "Summary only: notes the court's record of broadening gun rights.", "read_full": false },
+        { "ref": "a1819dbad0", "takeaway": "Headline only: wire report naming New Jersey's restrictions.", "read_full": false },
+        { "ref": "0aba59d55d", "takeaway": "Headline only: wire report calling it the latest major gun case.", "read_full": false },
+        { "ref": "3d80745b9c", "takeaway": "Summary only: states the legal question and the 10-round threshold.", "read_full": false },
+        { "ref": "20228b779f", "takeaway": "Headline only: puts the Second Amendment question first.", "read_full": false },
+        { "ref": "6a48a12367", "takeaway": "Headline and summary only (paywalled): links the case to pending rifle-ban cases.", "read_full": false },
+        { "ref": "77c1a7a752", "takeaway": "Headline and summary only (paywalled): short report on the grant.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.merkley.senate.gov/?p=25055", "title": "Massie, Khanna, Leger Fernández, Merkley, Luján Introduce the \"Epstein Files Transparency Act II\"", "outlet": "Office of Sen. Jeff Merkley" },
+    { "id": "us-w2", "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder", "title": "US immigration agent who shot Alex Pretti charged with second-degree murder", "outlet": "Al Jazeera" },
+    { "id": "us-w3", "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html", "title": "House sinks defense spending bill for the 3rd time", "outlet": "Stars and Stripes" },
+    { "id": "us-w4", "url": "https://abcnews.com/US/wireStory/trump-doj-supreme-court-toss-83-million-defamation-135193149", "title": "Trump and DOJ ask Supreme Court to toss $83 million defamation verdict in E. Jean Carroll case", "outlet": "Associated Press via ABC News" },
+    { "id": "us-w5", "url": "https://www.cbsnews.com/news/henry-cuellar-house-ethics-committee-investigation-bribery-azerbaijan/", "title": "House Ethics Committee investigating indicted Rep. Henry Cuellar", "outlet": "CBS News" },
+    { "id": "us-w6", "url": "https://newjerseymonitor.com/2026/07/17/court-strikes-down-nj-assault-weapons-ban/", "title": "Court strikes down NJ's 'assault weapons' ban and magazine capacity restrictions", "outlet": "New Jersey Monitor" },
+    { "id": "us-w7", "url": "https://foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat", "title": "Kennedy says Lutnick backed out of public Nvidia testimony, raising prospect of subpoena", "outlet": "Fox News" }
+  ]
+}

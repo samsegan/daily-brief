@@ -1,0 +1,32 @@
+{
+  "overview": "President Trump vetoed a bill that would force the release of more Jeffrey Epstein investigation files minutes before it would have become law, and the House planned an override vote for Thursday morning. Commerce Secretary Howard Lutnick faces a Senate Banking Committee hearing today on how advanced Nvidia chips reached China, while Minnesota issued a nationwide arrest warrant for the Border Patrol agent charged with murder in the killing of Alex Pretti. Abroad, the Philippine Senate convicted Vice President Sara Duterte in her impeachment trial and barred her from future office, Russia and Ukraine carried out the largest prisoner exchange of the war, and Israeli artillery fire killed four Nepalese U.N. peacekeepers in southern Syria. The Supreme Court also agreed to hear the appeal of the $83 million defamation verdict E. Jean Carroll won against Trump.",
+  "markets": {
+    "summary": "U.S. stocks rose Wednesday, with the S&P 500 up 1.17% and the tech-heavy Nasdaq up 1.48%; the Dow gained 0.43% and ended a five-day losing streak. Reuters said technology shares powered the rally, and The Wall Street Journal attributed the rebound to deals in the tech sector that eased worries about artificial intelligence spending; chipmaker Micron, which reports results after today's close, was among the gainers. The rally recovers only part of a rough stretch: all three indexes are still down between 4% and 7% over the past month. Oil turned higher, with Reuters reporting crude settled about 3% up on Wednesday after a surprise drop in U.S. stockpiles and Iranian attacks on tankers near the Strait of Hormuz. In housing, U.S. homebuilder confidence fell to a 15-year low in December, which the builders' trade group tied to high mortgage rates and economic uncertainty.",
+    "movers": [
+      { "symbol": "NASDAQCOM", "why": "Rose 1.48% Wednesday as technology and chip stocks bounced back after several days of losses tied to worries about artificial intelligence spending." },
+      { "symbol": "DJIA", "why": "Gained 0.43%, ending a five-day losing streak, though it is still down about 7% over the past month." },
+      { "symbol": "DCOILWTICO", "why": "U.S. crude is down about 15% over the past month in the latest data here, which runs through Tuesday; Reuters reported prices rebounded about 3% on Wednesday after a surprise drop in U.S. stockpiles and tanker attacks in the Middle East." },
+      { "symbol": "CBBTCUSD", "why": "Bitcoin rose 1.39% alongside stocks but is down about 31% over the past month; today's coverage does not point to a single cause for the slide." }
+    ],
+    "concept": {
+      "term": "IPO lock-up period",
+      "explanation": "When a company first sells shares to the public, its founders, employees and early investors usually agree not to sell or transfer their own shares for a set time, often about six months. The banks running the sale ask for this so a flood of insider selling doesn't sink the price right after the debut, and they can grant exceptions, called waivers. It is in the news because SpaceX said Elon Musk received a waiver to give shares to children's investment accounts. For ordinary investors, the end of a lock-up matters because a wave of newly sellable shares can push a stock's price down."
+    },
+    "watch": [
+      "Thu Dec 17: Bank of England and European Central Bank interest rate decisions",
+      "Thu Dec 17: Micron and Nike report earnings after the U.S. market closes",
+      "Fri Dec 18: Bank of Japan interest rate decision",
+      "Fri Dec 18: Carnival reports earnings before the U.S. market opens",
+      "Wed Dec 23: Third estimate of third-quarter U.S. GDP"
+    ]
+  },
+  "trending": [
+    { "title": "Trump and the second Epstein files bill", "context": "The most-discussed news topic on Bluesky as Trump held off signing, then vetoed, a bill requiring the release of more Epstein investigation files.", "signal": "bluesky" },
+    { "title": "Nature's Own bread recall", "context": "Flowers Foods recalled loaves from several brands, including Nature's Own, sold in New York and other Eastern states after finding pieces of aluminum in some loaves, according to local news reports.", "signal": "google" },
+    { "title": "Sara Duterte impeachment trial verdict", "context": "The Philippine Senate convicted the vice president on a charge of unexplained wealth, removing her from office and barring her from a 2028 presidential run.", "signal": "bluesky" },
+    { "title": "Supreme Court weighs Carroll defamation appeal", "context": "The justices agreed to hear the appeal of the $83 million defamation verdict that writer E. Jean Carroll won against President Trump.", "signal": "bluesky" },
+    { "title": "Raoni Metuktire", "context": "The Kayapo chief, who campaigned for decades to protect the Amazon rainforest and Indigenous rights, died and was buried Wednesday in his village in Brazil.", "signal": "wikipedia_news" },
+    { "title": "Gansu earthquake", "context": "A magnitude 5.4 earthquake in China's Gansu province killed at least 64 people, according to Wikipedia's news summary.", "signal": "wikipedia_news" },
+    { "title": "Anna's Archive", "context": "The page for the shadow library of pirated books and papers drew about 175,000 views as a Bluesky trending topic said the site had announced it would likely shut down.", "signal": "wikipedia" }
+  ]
+}

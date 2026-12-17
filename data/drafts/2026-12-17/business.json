@@ -1,0 +1,154 @@
+{
+  "stories": [
+    {
+      "id": "stocks-tech-rebound",
+      "headline": "Stocks post a broad gain as tech shares bounce back",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "All three major U.S. stock indexes rose on Wednesday, Dec. 16, led by the Nasdaq, as technology shares recovered some of their recent losses. The S&P 500 gained 1.17%, the Nasdaq 1.48% and the Dow 0.43%. The Wall Street Journal tied the move to a run of deals in the chip and tech industry that eased worries about artificial intelligence; futures pointed higher again on Thursday morning.",
+      "why_it_matters": "Most retirement accounts hold a large share of big technology companies, so swings in AI-related stocks move ordinary savers' balances. Even after Wednesday's gain, the S&P 500 is about 6% lower than a month ago.",
+      "background": "Stocks have fallen over the past month, with the S&P 500 down about 6% and the Dow about 7%. A Reuters report on Monday described a recent selloff driven by worries about how the rapid build-out of AI data centers is being financed. The Wall Street Journal has also pointed to the prospect of more interest-rate increases by the Federal Reserve, which makes borrowing costlier and tends to weigh on share prices. Technology companies make up a large part of the major indexes, so their direction often sets the market's direction.",
+      "facts": [
+        { "text": "All three major U.S. stock indexes rose on Wednesday, led by the Nasdaq Composite, as technology stocks rebounded.", "refs": ["a54c064c3a", "437c2c3e51"] },
+        { "text": "The Wall Street Journal reported that stocks regained some of their losses from earlier in the week after deals in the technology industry eased broader concerns about artificial intelligence.", "refs": ["0ee974312b"] },
+        { "text": "The Dow Jones Industrial Average ended a five-day losing streak, Fox Business reported.", "refs": ["83fef133d2"] },
+        { "text": "The Associated Press, carried by The Washington Post, described the rise as heading for the biggest gain since the day after Thanksgiving.", "refs": ["96096a9f40"] },
+        { "text": "Treasury yields and the dollar also rose on Wednesday, according to Reuters.", "refs": ["58fd0b3304"] },
+        { "text": "Shares of memory-chip maker Micron jumped, the Wall Street Journal reported.", "refs": ["d4f19d81bc"] },
+        { "text": "Stock futures rose again on Thursday morning; the Wall Street Journal attributed that to a series of chip deals restoring some optimism about the tech sector.", "refs": ["21b3cbf38b"] },
+        { "text": "Asian markets were mixed on Thursday as investors weighed the tech deals against the prospect of further Federal Reserve rate increases, the Wall Street Journal reported.", "refs": ["a01ef2a5b3"] },
+        { "text": "Earlier in the week, Reuters described a selloff driven by worries about how the AI build-out is being funded.", "refs": ["business-w1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "0ee974312b", "note": "Names a cause: tech deals that eased fears about AI." },
+        { "ref": "83fef133d2", "note": "Leads with the Dow ending a five-day losing streak, which stresses how weak the preceding days were." },
+        { "ref": "96096a9f40", "note": "Measures the day against recent history: the biggest gain since late November." },
+        { "ref": "58fd0b3304", "note": "Pairs the stock gain with rising yields and a stronger dollar, a reminder that borrowing costs went up too." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a54c064c3a", "takeaway": "Headline and summary only (paywalled): all three indexes up, Nasdaq leading.", "read_full": false },
+        { "ref": "0ee974312b", "takeaway": "Headline and summary only (paywalled): credits tech deals for easing AI worries.", "read_full": false },
+        { "ref": "d4f19d81bc", "takeaway": "Headline and summary only (paywalled): notes Micron's jump and a continuing dollar rally.", "read_full": false },
+        { "ref": "58fd0b3304", "takeaway": "Headline only: stocks up with tech, yields and dollar up as well.", "read_full": false },
+        { "ref": "437c2c3e51", "takeaway": "Headline only: calls it a rally powered by tech shares.", "read_full": false },
+        { "ref": "96096a9f40", "takeaway": "Headline only (AP wire, paywalled site): biggest gain since the day after Thanksgiving.", "read_full": false },
+        { "ref": "83fef133d2", "takeaway": "Headline only: Dow ends a five-day slide as AI stocks rebound.", "read_full": false },
+        { "ref": "21b3cbf38b", "takeaway": "Headline and summary only (paywalled): futures up Thursday on chip deals.", "read_full": false },
+        { "ref": "a01ef2a5b3", "takeaway": "Headline and summary only (paywalled): Asia mixed, with Fed rate increases still a concern.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "google-ftc-schools-ai-settlement",
+      "headline": "Google to pay $1 billion and let schools switch off AI in search",
+      "region": "Tech",
+      "importance": 4,
+      "summary": "Google agreed to pay $1 billion to settle Federal Trade Commission allegations that it violated children's privacy when it rolled out AI features in its search engine. As part of the deal, Google said schools and parents will be able to use a version of Google Search without AI overviews or AI mode.",
+      "why_it_matters": "Families and schools that rely on Google's tools get a choice they did not have: whether children see AI-generated answers when they search. The $1 billion payment is described by the BBC as a record.",
+      "background": "Google has built AI-generated summaries (\"AI overviews\") and a chat-style \"AI mode\" into its search engine. In November, Google told schools that keeping Google Search meant accepting those AI features, according to public radio reporting at the time. That drew objections from school districts, and parents filed a lawsuit over AI in Google's school products in early December. The Federal Trade Commission, the U.S. consumer protection agency, said Google had not given parents and schools adequate notice before rolling the tools out.",
+      "facts": [
+        { "text": "Google agreed to pay $1 billion and to allow schools to disable AI features in its search engine to settle FTC allegations of children's privacy violations, the agency said on Wednesday.", "refs": ["3fa9c8893d", "c2f2e4a360", "a77a94f26f"] },
+        { "text": "Google said schools and parents would be able to use a version of Google Search without AI overviews or AI mode.", "refs": ["18a1ba84b3", "3fa9c8893d"] },
+        { "text": "The FTC said Google had failed to give parents and schools adequate notice before rolling out its AI tools last year, the Japan Times reported.", "refs": ["64ae427f1c"] },
+        { "text": "The BBC described the payment as a record and the decision to let schools that ban AI keep using search as a reversal of what Google announced in November.", "refs": ["4494dbe069"] },
+        { "text": "In November, Google told schools that if they did not want AI overviews in search, they would lose access to Google Search, public radio outlets reported.", "refs": ["business-w2"] },
+        { "text": "Parents filed a lawsuit against Google over AI in its school products, a Vermont TV station reported on Dec. 2.", "refs": ["business-w3"] },
+        { "text": "New York City Schools Chancellor Kamar Samuels welcomed Google's decision, which followed a standoff between the company and Mayor Zohran Mamdani's administration over AI in classrooms, Gothamist reported.", "refs": ["efd586fa81"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "4494dbe069", "note": "Puts 'pushing' in quotation marks and calls the sum a record, stressing the accusation against Google." },
+        { "ref": "9e4e38526d", "note": "Words it as Google agreeing to allow an off switch, with the payment second." },
+        { "ref": "18a1ba84b3", "note": "Says Google will 'restrict AI for children', framing it as a child-protection limit rather than a school choice." },
+        { "ref": "3fa9c8893d", "note": "Calls it a children's privacy settlement, foregrounding the legal basis." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "18a1ba84b3", "takeaway": "Headline and summary only (paywalled): schools and parents get search without AI overviews or AI mode.", "read_full": false },
+        { "ref": "75c5a1ef40", "takeaway": "Headline and summary only (paywalled): students can search without AI features.", "read_full": false },
+        { "ref": "4494dbe069", "takeaway": "Headline and summary only: a record sum and a reversal of Google's November position.", "read_full": false },
+        { "ref": "a77a94f26f", "takeaway": "Headline only: schools can turn off AI features after a $1 billion settlement.", "read_full": false },
+        { "ref": "c2f2e4a360", "takeaway": "Headline only: reported as an exclusive, with schools able to opt out of AI mode.", "read_full": false },
+        { "ref": "3fa9c8893d", "takeaway": "Headline and summary only: attributes the terms to the FTC and says the choice applies worldwide.", "read_full": false },
+        { "ref": "efd586fa81", "takeaway": "Headline and summary only: the New York City schools angle and the chancellor's reaction.", "read_full": false },
+        { "ref": "9e4e38526d", "takeaway": "Headline only: Google agrees to let schools turn off AI features.", "read_full": false },
+        { "ref": "64ae427f1c", "takeaway": "Headline and summary only: gives the FTC's inadequate-notice allegation.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "homebuilder-sentiment-15-year-low",
+      "headline": "Homebuilder confidence falls to a 15-year low",
+      "region": "Housing",
+      "importance": 3,
+      "summary": "U.S. homebuilder sentiment dropped in December to its lowest level since December 2011, according to the National Association of Home Builders' monthly survey. The reading missed analysts' expectations, and builders pointed to high mortgage rates, higher costs and economic uncertainty.",
+      "why_it_matters": "When builders are pessimistic they start fewer homes, which keeps supply tight for buyers and renters and can cost construction jobs. The average 30-year mortgage rate was 7.23% as of Dec. 10.",
+      "background": "The National Association of Home Builders and Wells Fargo survey builders each month about sales, expected sales and buyer traffic; a reading below 50 means more builders call conditions poor than good. The index was already falling: November's reading of 25 was the lowest since April 2012, and nearly half of builders reported cutting prices that month. Builders have blamed higher mortgage rates, construction costs and weaker consumer confidence. Housing is closely watched because home construction and sales feed into jobs and spending across the wider economy.",
+      "facts": [
+        { "text": "U.S. homebuilder sentiment fell to a 15-year low in December.", "refs": ["ad2aba7b77", "0b23b8f4ae", "603bc64add"] },
+        { "text": "The National Association of Home Builders said confidence was at its lowest since December 2011, citing high mortgage rates and economic uncertainty, the Guardian reported.", "refs": ["603bc64add"] },
+        { "text": "The reading missed analysts' expectations even though mortgage rates had dipped, according to the Guardian.", "refs": ["603bc64add"] },
+        { "text": "Builders are struggling with higher interest rates, economic uncertainty and higher costs, and warned that a frozen housing market could affect the 2027 economy, CNBC reported.", "refs": ["0b23b8f4ae"] },
+        { "text": "In November the index fell four points to 25, its lowest since April 2012, when economists polled by Reuters had expected 29.", "refs": ["business-w4", "business-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "ad2aba7b77", "note": "States the data point and nothing else." },
+        { "ref": "0b23b8f4ae", "note": "Leads with builders' warning about the wider 2027 economy, and calls the market 'frozen'." },
+        { "ref": "603bc64add", "note": "Presents the number as a warning sign for next year's economy." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ad2aba7b77", "takeaway": "Headline only: sentiment at a 15-year low in December.", "read_full": false },
+        { "ref": "0b23b8f4ae", "takeaway": "Headline and summary only: ties the drop to rates, uncertainty and costs, and to risks for 2027.", "read_full": false },
+        { "ref": "603bc64add", "takeaway": "Headline and summary only: lowest since December 2011 and below forecasts despite a dip in mortgage rates.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oil-hormuz-tanker-attacks",
+      "headline": "Oil jumps 3% as Iran steps up attacks on tankers near Hormuz",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "Oil prices settled about 3% higher on Wednesday after an unexpected drop in U.S. crude stockpiles and a wave of attacks on tankers in the Middle East, Reuters reported, and prices rose further on Thursday. Iran's Revolutionary Guard said four oil tankers were on fire in the Strait of Hormuz. Bloomberg reported that oil shipments from the region are holding up despite the attacks.",
+      "why_it_matters": "Crude oil prices feed into what drivers pay for gasoline and what airlines and shippers pay for fuel. Even with Wednesday's rise, U.S. crude had fallen about 15% over the previous month.",
+      "background": "The Strait of Hormuz is the narrow waterway between Iran and Oman through which much of the Persian Gulf's oil is shipped. Tankers there have come under repeated attack during the current war between Iran and the United States and Israel; in early December, Iran's Revolutionary Guard navy said five tankers had been set alight in the strait. Oil traders also watch weekly U.S. inventory figures: a fall in stored crude, called a draw, signals tighter supply and tends to push prices up. Oil had been falling in recent weeks before Wednesday's move.",
+      "facts": [
+        { "text": "Oil settled about 3% higher on Wednesday on a surprise draw in U.S. crude inventories and tanker attacks in the Middle East, Reuters reported.", "refs": ["cd85ec244a"] },
+        { "text": "Iran's Islamic Revolutionary Guard Corps said four oil tankers were on fire in the Strait of Hormuz.", "refs": ["a3b71352db", "0a1bb0358f"] },
+        { "text": "Iran announced what it called a new \"phase of management\" in the strait, according to Reuters.", "refs": ["a3b71352db"] },
+        { "text": "The Financial Times reported that ships had one of their heaviest weeks of attacks since the United States and Israel launched the latest war.", "refs": ["9e06f39c34"] },
+        { "text": "Bloomberg reported that Iran launched its biggest attack yet on merchant shipping in the region, including on ship-to-ship oil transfers, but that oil flows remain strong.", "refs": ["ae7a2e517d"] },
+        { "text": "Oil prices extended their gains on Thursday as the tanker attacks raised supply concerns, Reuters reported.", "refs": ["45a01f6d7f"] },
+        { "text": "On Dec. 5, Iran's Revolutionary Guard navy said five tankers had caught fire in the strait, Al Jazeera reported.", "refs": ["business-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "9e06f39c34", "note": "Describes the attacks as a deliberate effort by Iran to squeeze the oil trade." },
+        { "ref": "ae7a2e517d", "note": "Stresses that oil is still flowing despite the wider attacks." },
+        { "ref": "a3b71352db", "note": "Built on Iran's own statement: tankers on fire and a new 'phase of management'." },
+        { "ref": "cd85ec244a", "note": "A price story that puts the U.S. inventory figure ahead of the attacks as the cause." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "cd85ec244a", "takeaway": "Headline only: 3% rise on an inventory draw and tanker attacks.", "read_full": false },
+        { "ref": "a3b71352db", "takeaway": "Headline only: Iran's account of burning tankers and a new management phase.", "read_full": false },
+        { "ref": "0a1bb0358f", "takeaway": "Headline only: four tankers on fire, attributed to the IRGC.", "read_full": false },
+        { "ref": "9e06f39c34", "takeaway": "Headline and summary only (paywalled): one of the heaviest weeks of attacks of the war.", "read_full": false },
+        { "ref": "ae7a2e517d", "takeaway": "Headline and summary only (paywalled): biggest attack on shipping so far, but flows holding.", "read_full": false },
+        { "ref": "45a01f6d7f", "takeaway": "Headline only: prices rise further Thursday on supply concerns.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/", "title": "Wall Street up as megacaps, chip stocks recoup losses", "outlet": "Reuters via GV Wire" },
+    { "id": "business-w2", "url": "https://www.opb.org/article/2026/11/13/to-use-google-search-schools-have-to-keep-ai-overviews/", "title": "Why is Google cutting off Search from AI-free schools? Here are some theories", "outlet": "OPB" },
+    { "id": "business-w3", "url": "https://www.wcax.com/2026/12/02/google-faces-lawsuit-parents-over-ai-schools/?outputType=amp", "title": "Google faces lawsuit from parents over AI in schools", "outlet": "WCAX" },
+    { "id": "business-w4", "url": "https://gvwire.com/2026/11/17/us-homebuilder-sentiment-tumbles-to-more-than-14-1-2-year-low-in-november/", "title": "US homebuilder sentiment tumbles to more than 14-1/2-year low in November", "outlet": "Reuters via GV Wire" },
+    { "id": "business-w5", "url": "https://www.nahb.org/news-and-economics/press-releases/2026/11/builder-sentiment-continues-to-fall-on-affordability-concerns", "title": "Builder Sentiment Continues to Fall on Affordability Concerns", "outlet": "National Association of Home Builders" },
+    { "id": "business-w6", "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says", "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says", "outlet": "Al Jazeera" }
+  ]
+}
