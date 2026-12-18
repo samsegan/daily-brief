@@ -1,0 +1,752 @@
+{
+  "stories": [
+    {
+      "id": "ai-rally-micron-outlook",
+      "headline": "Nasdaq jumps 4.1% on AI stocks, then Micron's outlook cools the rally",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "U.S. stocks rose sharply on Thursday, Dec. 17, for a second day: the Nasdaq gained 4.1%, the S&P 500 3.2% and the Dow more than 1,000 points, led by Nvidia and other artificial-intelligence shares. After the close, memory-chip maker Micron gave an outlook that investors read as cautious, and stock futures and tech shares in Asia and Europe fell on Friday morning.",
+      "why_it_matters": "Big technology companies make up a large share of most retirement and index funds, so two days of gains this size show up directly in savers' balances. Friday's pullback after one company's forecast shows how much those balances now depend on demand for AI.",
+      "background": "Stocks fell for much of the past month on worries about how the build-out of AI data centers is being paid for and about tighter U.S. limits on selling advanced chips abroad. Shares began recovering on Wednesday after a run of deals in the chip industry. On Thursday, Commerce Secretary Howard Lutnick was due before the Senate Banking Committee, which has been examining how Nvidia chips reached China and how his department enforces export controls; Nvidia chief executive Jensen Huang had appeared before the same committee earlier. Micron makes the memory chips used in AI servers, so investors treat its forecasts as a reading on demand for the whole sector.",
+      "facts": [
+        {
+          "text": "The Nasdaq Composite rose 4.1% on Thursday, its best two-day stretch of the year, the Wall Street Journal reported; Reuters also reported a gain of more than 4%.",
+          "refs": [
+            "97fbbb5b41",
+            "f1530adda3"
+          ]
+        },
+        {
+          "text": "The S&P 500 rose 3.2% and the Dow Jones Industrial Average gained more than 1,000 points, according to the Associated Press.",
+          "refs": [
+            "b4513b559f",
+            "2b0ff5cba7"
+          ]
+        },
+        {
+          "text": "Nvidia led the gains, the Financial Times and Wall Street Journal reported, after what the FT called weeks of volatile trading.",
+          "refs": [
+            "e074f42bd8",
+            "bb7ada0c0e"
+          ]
+        },
+        {
+          "text": "The Wall Street Journal attributed the rally to investors' growing hopes for steady AI demand and easing regulatory concerns in the industry.",
+          "refs": [
+            "cc28e22807"
+          ]
+        },
+        {
+          "text": "The New York Post tied the rally to Commerce Secretary Howard Lutnick's defense of Nvidia chief executive Jensen Huang.",
+          "refs": [
+            "2b0ff5cba7"
+          ]
+        },
+        {
+          "text": "In written testimony obtained by Politico before Thursday's Senate hearing, Lutnick said his department had 'augmented and enhanced' chip export controls.",
+          "refs": [
+            "be3f9c899e"
+          ]
+        },
+        {
+          "text": "Lawmakers pushed for new export-control legislation around the hearing, Fox Business reported.",
+          "refs": [
+            "eddcfb4c8a"
+          ]
+        },
+        {
+          "text": "Micron shares rose ahead of the company's earnings report, which came after the market closed on Thursday.",
+          "refs": [
+            "4a4735e08f"
+          ]
+        },
+        {
+          "text": "Micron said export controls and weakness in China are putting pressure on chip demand, Reuters reported.",
+          "refs": [
+            "3f747330cd"
+          ]
+        },
+        {
+          "text": "Micron's stock fell after the report, which MarketWatch said did not settle investors' fears that the boom in memory chips is peaking.",
+          "refs": [
+            "0cab2a485f",
+            "c2bba4d633"
+          ]
+        },
+        {
+          "text": "U.S. stock futures fell on Friday morning, and technology shares in Asia and Europe lost ground, after Micron's outlook, the Wall Street Journal reported.",
+          "refs": [
+            "83c2bb3933",
+            "4adf1cc5f9",
+            "c5e5c3a884"
+          ]
+        },
+        {
+          "text": "Asian shares had risen earlier in the session following the U.S. rally, Nikkei Asia reported.",
+          "refs": [
+            "15a5f44de1"
+          ]
+        },
+        {
+          "text": "Investors buying beaten-down technology funds slowed the flow of money out of U.S. stock funds in the week to Dec. 16, Reuters reported.",
+          "refs": [
+            "911eb5de87"
+          ]
+        },
+        {
+          "text": "In mid-November, Micron shares fell about 5% after a Commerce Department rule required licenses for advanced chip exports to five more countries, according to the investing site TIKR.",
+          "refs": [
+            "business-w1"
+          ]
+        },
+        {
+          "text": "Lutnick was scheduled to appear before the Senate Banking Committee on Dec. 17 after senators of both parties questioned his department's oversight of Nvidia chip exports to China, according to Crypto Briefing.",
+          "refs": [
+            "business-w7"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "2b0ff5cba7",
+          "note": "Credits a specific political event, Lutnick's defense of Nvidia's chief executive, and calls it a relief rally."
+        },
+        {
+          "ref": "cc28e22807",
+          "note": "Describes the cause in general terms: optimism about AI demand and easing regulatory concerns."
+        },
+        {
+          "ref": "b4513b559f",
+          "note": "Leads with the size of the move in points and percent, and with AI stocks continuing a rally already under way."
+        },
+        {
+          "ref": "5356a1d59f",
+          "note": "Written Friday morning: calls Thursday a 'one-day surge' and stresses that it is expected to fade."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "97fbbb5b41",
+          "takeaway": "Headline and summary only (paywalled): Nasdaq up 4.1%, best two-day stretch of the year.",
+          "read_full": false
+        },
+        {
+          "ref": "cc28e22807",
+          "takeaway": "Headline and summary only (paywalled): names AI demand and easing regulatory concerns as the cause.",
+          "read_full": false
+        },
+        {
+          "ref": "bb7ada0c0e",
+          "takeaway": "Headline and summary only (paywalled): Nvidia jumps, oil also up.",
+          "read_full": false
+        },
+        {
+          "ref": "e074f42bd8",
+          "takeaway": "Headline and summary only (paywalled): traders returning to AI stocks, Nvidia in front.",
+          "read_full": false
+        },
+        {
+          "ref": "f1530adda3",
+          "takeaway": "Headline only: Nasdaq up more than 4% with tech driving the rally.",
+          "read_full": false
+        },
+        {
+          "ref": "b4513b559f",
+          "takeaway": "Headline only: S&P 500 up 3.2%, Dow up more than 1,000 points.",
+          "read_full": false
+        },
+        {
+          "ref": "2b0ff5cba7",
+          "takeaway": "Headline and summary only: links the rally to Lutnick's defense of Jensen Huang.",
+          "read_full": false
+        },
+        {
+          "ref": "be3f9c899e",
+          "takeaway": "Headline and summary only: previews Lutnick's written testimony on export controls.",
+          "read_full": false
+        },
+        {
+          "ref": "eddcfb4c8a",
+          "takeaway": "Headline only: lawmakers seek new export-control legislation.",
+          "read_full": false
+        },
+        {
+          "ref": "4a4735e08f",
+          "takeaway": "Headline only: Micron rising before its report.",
+          "read_full": false
+        },
+        {
+          "ref": "3f747330cd",
+          "takeaway": "Headline only: Micron cites export controls and China weakness.",
+          "read_full": false
+        },
+        {
+          "ref": "0cab2a485f",
+          "takeaway": "Headline and summary only: explains Micron's drop as fear the memory boom is peaking.",
+          "read_full": false
+        },
+        {
+          "ref": "83c2bb3933",
+          "takeaway": "Headline and summary only (paywalled): futures slip on Micron's cautious outlook.",
+          "read_full": false
+        },
+        {
+          "ref": "c2bba4d633",
+          "takeaway": "Headline and summary only (paywalled): Micron guidance disappoints and dents momentum.",
+          "read_full": false
+        },
+        {
+          "ref": "4adf1cc5f9",
+          "takeaway": "Headline and summary only (paywalled): Asian stocks lose their early gains.",
+          "read_full": false
+        },
+        {
+          "ref": "c5e5c3a884",
+          "takeaway": "Headline and summary only (paywalled): European tech shares fall after Micron.",
+          "read_full": false
+        },
+        {
+          "ref": "15a5f44de1",
+          "takeaway": "Headline only (paywalled): Asian shares up after Nvidia-led U.S. gains.",
+          "read_full": false
+        },
+        {
+          "ref": "5356a1d59f",
+          "takeaway": "Headline and summary only (paywalled): U.S. tech set to weaken on Friday.",
+          "read_full": false
+        },
+        {
+          "ref": "911eb5de87",
+          "takeaway": "Headline only: bargain hunting in tech funds eases equity fund outflows.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "central-banks-boe-ecb-boj",
+      "headline": "Bank of England holds rates in a surprise as the ECB and Bank of Japan raise theirs",
+      "region": "Central banks",
+      "importance": 4,
+      "summary": "The Bank of England kept its interest rate at 4% on Thursday in a close vote that surprised investors, and signaled a rise could come in February. The European Central Bank raised rates by a quarter point the same day, and the Bank of Japan on Friday lifted its rate to a new 31-year high. The dollar is heading for an eighth straight weekly gain and gold fell.",
+      "why_it_matters": "Central banks in most large economies are raising borrowing costs at the same time to fight inflation, which keeps mortgage, car-loan and credit-card rates high; the average U.S. 30-year mortgage rate is 7.15%. A stronger dollar makes imports and foreign travel cheaper for Americans but hurts U.S. exporters.",
+      "background": "Inflation has picked up again this year in the U.S., Europe and Japan, with higher oil prices since the war with Iran began in February among the causes. Central banks respond by raising interest rates, which makes borrowing more expensive and slows spending. The European Central Bank had already raised rates in June and September, and the Bank of Japan reached what was then a 31-year high in September. U.S. inflation was 3.7% in November and the Federal Reserve's benchmark rate has risen about a quarter point over the past month. The Bank of England sets the rate that drives British mortgage and savings rates.",
+      "facts": [
+        {
+          "text": "The Bank of England left its benchmark rate at 4% on Thursday; the Associated Press and Reuters both described the decision as a surprise.",
+          "refs": [
+            "5b6a313427",
+            "4b3e6392e4",
+            "7ac7150739"
+          ]
+        },
+        {
+          "text": "The BBC reported the vote was very close and that a rate rise in February is possible; Reuters also reported the bank could move in February.",
+          "refs": [
+            "7ac7150739",
+            "a7e8256311"
+          ]
+        },
+        {
+          "text": "The European Central Bank raised interest rates by a quarter point on Thursday, the Wall Street Journal reported; eurozone bond yields were little changed afterward.",
+          "refs": [
+            "6d27f692a5"
+          ]
+        },
+        {
+          "text": "The Bank of Japan raised its rate on Friday to a new 31-year high, CNBC reported; Reuters described the increase as expected.",
+          "refs": [
+            "dcd6a6f306",
+            "ed4500e983"
+          ]
+        },
+        {
+          "text": "Japan's headline inflation rose to 2.5% in November from 2.3%, and core inflation was the highest in a year, according to CNBC; Reuters also reported a jump in core inflation.",
+          "refs": [
+            "dcd6a6f306",
+            "bf2546a46d"
+          ]
+        },
+        {
+          "text": "The yen strengthened after the Bank of Japan decision, while the dollar was on course for its best run since 2023, Reuters reported.",
+          "refs": [
+            "ed4500e983"
+          ]
+        },
+        {
+          "text": "Gold fell as the dollar headed for an eighth consecutive weekly gain, which Bloomberg attributed to a global wave of monetary tightening.",
+          "refs": [
+            "54c1918432"
+          ]
+        },
+        {
+          "text": "U.S. Treasury yields rose on Thursday and were little changed on Friday, the Wall Street Journal reported.",
+          "refs": [
+            "77b328becb"
+          ]
+        },
+        {
+          "text": "German shoppers worried about inflation are holding back on Christmas spending, hurting retailers, Reuters reported.",
+          "refs": [
+            "f5c3bd1a18"
+          ]
+        },
+        {
+          "text": "A Reuters poll published Dec. 10, as summarized by FXStreet, found most economists expected the Bank of England to hold at 4%, while 26 of 56 expected a quarter-point increase.",
+          "refs": [
+            "business-w2"
+          ]
+        },
+        {
+          "text": "A Dec. 16 preview in the Cyprus Mail said the ECB was expected to raise rates by a quarter point on Thursday.",
+          "refs": [
+            "business-w3"
+          ]
+        },
+        {
+          "text": "The Bank of Japan raised its rate to 1.25% in September, at the time a 31-year high, with two board members dissenting, according to Reuters as carried by The Star.",
+          "refs": [
+            "business-w4"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "How unexpected the Bank of England's hold was",
+          "positions": [
+            {
+              "claim": "The hold was a surprise that wrong-footed investors, and many analysts had predicted a rise, according to Reuters, the AP and the BBC.",
+              "refs": [
+                "a7e8256311",
+                "5b6a313427",
+                "7ac7150739"
+              ]
+            },
+            {
+              "claim": "A Reuters poll a week earlier found a narrow majority of economists (30 of 56) expected a hold, as summarized by FXStreet.",
+              "refs": [
+                "business-w2"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "7ac7150739",
+          "note": "Stresses how close the vote was and that a February rise remains possible."
+        },
+        {
+          "ref": "a7e8256311",
+          "note": "Frames the decision through investors who were caught out by it."
+        },
+        {
+          "ref": "dcd6a6f306",
+          "note": "Puts the Japanese rate at a 31-year high alongside the inflation figures behind it."
+        },
+        {
+          "ref": "54c1918432",
+          "note": "Treats the separate decisions as one global tightening wave and looks at what it does to gold and the dollar."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "5b6a313427",
+          "takeaway": "Headline only: calls the Bank of England hold a surprise.",
+          "read_full": false
+        },
+        {
+          "ref": "4b3e6392e4",
+          "takeaway": "Headline only: round-up of analyst views on the surprise hold.",
+          "read_full": false
+        },
+        {
+          "ref": "a7e8256311",
+          "takeaway": "Headline only: investors wrong-footed, February move possible.",
+          "read_full": false
+        },
+        {
+          "ref": "7ac7150739",
+          "takeaway": "Headline and summary only: rate held at 4% in a close vote; many analysts had predicted a rise.",
+          "read_full": false
+        },
+        {
+          "ref": "6d27f692a5",
+          "takeaway": "Headline and summary only (paywalled): mentions the ECB's quarter-point increase in a bond-market note.",
+          "read_full": false
+        },
+        {
+          "ref": "77b328becb",
+          "takeaway": "Headline and summary only (paywalled): Treasury yields steady Friday after Thursday's rise.",
+          "read_full": false
+        },
+        {
+          "ref": "dcd6a6f306",
+          "takeaway": "Headline and summary only: Japan's rate rise and November inflation figures.",
+          "read_full": false
+        },
+        {
+          "ref": "bf2546a46d",
+          "takeaway": "Headline only: Japan's core inflation jumps in November.",
+          "read_full": false
+        },
+        {
+          "ref": "ed4500e983",
+          "takeaway": "Headline only: yen firms after an expected increase; dollar on its best run since 2023.",
+          "read_full": false
+        },
+        {
+          "ref": "54c1918432",
+          "takeaway": "Headline and summary only (paywalled): gold falls on dollar strength and global tightening.",
+          "read_full": false
+        },
+        {
+          "ref": "f5c3bd1a18",
+          "takeaway": "Headline only: inflation-wary German consumers cut Christmas spending.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oil-iran-tanker-attacks-day-two",
+      "headline": "Oil settles 4% higher as Iran hits more tankers; Brent near $90",
+      "region": "Energy",
+      "importance": 4,
+      "summary": "Oil prices settled about 4% higher on Thursday, a second day of gains, after Iran struck more tankers than on any day since the war began in February, Reuters reported. Prices slipped on Friday, with Brent crude holding near $90 a barrel and still on track for a weekly gain of more than 5%, according to CNBC. CNBC also reported the attacks have spread beyond the Strait of Hormuz.",
+      "why_it_matters": "Crude oil is the main cost in gasoline, heating oil and jet fuel, so a sustained rise reaches drivers and household energy bills within weeks. Oil had been falling for a month before this week, which had been easing pressure on inflation.",
+      "background": "The United States and Israel have been at war with Iran since February. Iran has repeatedly attacked commercial shipping in and around the Strait of Hormuz, the narrow passage through which a large share of the world's seaborne oil travels from the Persian Gulf. Each wave of attacks raises fears that supply will be cut off, which pushes prices up; prices tend to fall back when shipments keep moving. Oil had dropped more than 10% over the past month before attacks picked up this week, and on Wednesday it rose about 3%.",
+      "facts": [
+        {
+          "text": "Oil prices settled about 4% higher on Thursday as tanker attacks in the Middle East raised concerns about supply, Reuters and CNBC reported.",
+          "refs": [
+            "45a01f6d7f",
+            "fc4f47b112"
+          ]
+        },
+        {
+          "text": "Iran hit at least eight oil tankers in one day, Reuters reported, citing sources; the Times of Israel carried the same account.",
+          "refs": [
+            "9cac3d41b0",
+            "6162b8adef"
+          ]
+        },
+        {
+          "text": "That was the largest number of strikes in a single day since the U.S.-Israeli war with Iran began in February, according to the Reuters report carried by the Japan Times.",
+          "refs": [
+            "26c25f5b8f"
+          ]
+        },
+        {
+          "text": "Oil prices pulled back on Friday, Reuters reported.",
+          "refs": [
+            "57d90c683e"
+          ]
+        },
+        {
+          "text": "Brent crude held near $90 a barrel on Friday and oil remained on track for a weekly gain of more than 5%, CNBC reported.",
+          "refs": [
+            "8de84418be"
+          ]
+        },
+        {
+          "text": "CNBC reported that the attacks have spread beyond the Strait of Hormuz.",
+          "refs": [
+            "8de84418be"
+          ]
+        },
+        {
+          "text": "Chinese and Indian refiners are seeking looser terms in their oil supply contracts with Gulf producers, Reuters reported exclusively.",
+          "refs": [
+            "920f9944c2"
+          ]
+        },
+        {
+          "text": "Brent traded around $93 on Dec. 7 after a maritime intelligence report of six possible tanker attacks off the United Arab Emirates, according to Trading Economics.",
+          "refs": [
+            "business-w5"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "How many tankers were attacked in the past day",
+          "positions": [
+            {
+              "claim": "At least eight, according to sources cited by Reuters.",
+              "refs": [
+                "9cac3d41b0",
+                "26c25f5b8f"
+              ]
+            },
+            {
+              "claim": "At least five, according to maritime security agencies cited by CNBC.",
+              "refs": [
+                "fc4f47b112"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "9cac3d41b0",
+          "note": "Leads with the count of ships hit and attributes it to unnamed sources."
+        },
+        {
+          "ref": "fc4f47b112",
+          "note": "Leads with the price move and says Iran 'escalates' its attacks."
+        },
+        {
+          "ref": "02d3f02ba6",
+          "note": "Emphasizes market uncertainty and the price climb, in capital letters."
+        },
+        {
+          "ref": "57d90c683e",
+          "note": "Friday follow-up that plays down the alarm: prices giving back part of the gain."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "9cac3d41b0",
+          "takeaway": "Headline only: at least eight tankers hit in a day, per sources.",
+          "read_full": false
+        },
+        {
+          "ref": "6162b8adef",
+          "takeaway": "Headline only: relays the report of at least eight tankers hit within 24 hours.",
+          "read_full": false
+        },
+        {
+          "ref": "26c25f5b8f",
+          "takeaway": "Headline and summary only (Reuters wire): most strikes in one day since the war began in February.",
+          "read_full": false
+        },
+        {
+          "ref": "45a01f6d7f",
+          "takeaway": "Headline only: oil settles up 4% on supply concerns.",
+          "read_full": false
+        },
+        {
+          "ref": "fc4f47b112",
+          "takeaway": "Headline and summary only: 4% rise; maritime agencies count at least five tankers attacked.",
+          "read_full": false
+        },
+        {
+          "ref": "02d3f02ba6",
+          "takeaway": "Headline only: oil climbs on uncertainty from the attacks.",
+          "read_full": false
+        },
+        {
+          "ref": "57d90c683e",
+          "takeaway": "Headline only: prices pull back Friday.",
+          "read_full": false
+        },
+        {
+          "ref": "8de84418be",
+          "takeaway": "Headline and summary only: Brent near $90, weekly gain above 5%, attacks spreading beyond Hormuz.",
+          "read_full": false
+        },
+        {
+          "ref": "920f9944c2",
+          "takeaway": "Headline only (Reuters exclusive): Asian refiners want looser Gulf contract terms.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nike-q2-miss-china",
+      "headline": "Nike misses profit and sales estimates as China sales slump",
+      "region": "Earnings",
+      "importance": 3,
+      "summary": "Nike reported quarterly earnings and revenue on Thursday that fell short of Wall Street estimates, with sales down in all of its key markets, CNBC reported. Reuters described the drop in China as a record. The results come as chief executive Elliott Hill continues a turnaround effort.",
+      "why_it_matters": "Nike is the world's largest sportswear company and a widely held stock, and its results are a reading on how freely shoppers in the U.S. and China are spending. It is a member of the Dow, so a large move in its shares affects that index.",
+      "background": "Nike has been losing sales for several years after leaning heavily on its own stores and website and on a small number of older shoe lines, which opened room for newer rivals. Elliott Hill, a longtime Nike executive, returned as chief executive in late 2024 with a plan to rebuild ties with retailers and refresh products. China, once Nike's fastest-growing market, has been its weakest region: sales there fell about 16% in the same quarter a year ago, according to coverage of that report. The quarter reported Thursday is the second of Nike's 2027 fiscal year.",
+      "facts": [
+        {
+          "text": "Nike's second-quarter earnings and revenue both missed analysts' estimates, CNBC reported; Reuters also reported that sales missed estimates.",
+          "refs": [
+            "29bde826c3",
+            "276286f973"
+          ]
+        },
+        {
+          "text": "Sales fell in all of Nike's key markets, according to CNBC.",
+          "refs": [
+            "29bde826c3"
+          ]
+        },
+        {
+          "text": "Reuters described the decline in China as a record slump; MarketWatch also reported particular weakness in Greater China.",
+          "refs": [
+            "276286f973",
+            "c74017536a"
+          ]
+        },
+        {
+          "text": "Revenue fell again, MarketWatch reported, in a turnaround it said is taking years to show results.",
+          "refs": [
+            "c74017536a"
+          ]
+        },
+        {
+          "text": "In the same quarter a year earlier, Nike's Greater China sales fell about 16% while North America grew, according to the trade site Shop-Eat-Surf.",
+          "refs": [
+            "business-w6"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "29bde826c3",
+          "note": "Leads with the double miss and the breadth of the decline across markets."
+        },
+        {
+          "ref": "276286f973",
+          "note": "Singles out China and ties the result to the chief executive by name."
+        },
+        {
+          "ref": "c74017536a",
+          "note": "Frames the quarter as a test of investors' patience with a slow turnaround."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "29bde826c3",
+          "takeaway": "Headline and summary only: earnings and revenue miss, sales down in all key markets.",
+          "read_full": false
+        },
+        {
+          "ref": "276286f973",
+          "takeaway": "Headline only: sales miss and a record China slump.",
+          "read_full": false
+        },
+        {
+          "ref": "8a28ac92ea",
+          "takeaway": "Headline only (paywalled, same Reuters wire): China slump clouds the turnaround.",
+          "read_full": false
+        },
+        {
+          "ref": "c74017536a",
+          "takeaway": "Headline and summary only: revenue down again, weakness in Greater China.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bitcoin-down-30-percent-outlook",
+      "headline": "Bitcoin is down 30% in a month, and analysts expect a subdued 2027",
+      "region": "Crypto",
+      "importance": 2,
+      "summary": "Bitcoin traded near $45,200 on Thursday, about 30% lower than a month ago. Reuters reported on Friday that the cryptocurrency is likely to stay subdued next year after what it called a painful 2026, and Citi said crypto funds could struggle to attract new money in 2027. There was no single new event behind the reports; they are year-end assessments.",
+      "why_it_matters": "Many ordinary investors now hold Bitcoin through exchange-traded funds in brokerage and retirement accounts, so the decline affects more households than in past downturns. With safe government debt paying about 5%, holding an asset that pays no income has become costlier.",
+      "background": "Bitcoin is a digital currency whose price is set entirely by what buyers will pay; it produces no interest or dividends. Since 2024, U.S. exchange-traded funds have let people buy it like a stock, which brought in large amounts of new money. Its price tends to fall when interest rates rise, because investors can earn a return on safe assets instead. Central banks in the U.S., Europe and Japan have all been raising rates in recent months.",
+      "facts": [
+        {
+          "text": "Reuters reported that Bitcoin is likely to remain subdued next year after a painful 2026.",
+          "refs": [
+            "00b893b3f9"
+          ]
+        },
+        {
+          "text": "Citi said crypto exchange-traded funds could struggle to draw inflows in 2027 and pointed to risks to the encryption that secures cryptocurrencies, Reuters reported.",
+          "refs": [
+            "69369c779e"
+          ]
+        },
+        {
+          "text": "A Bloomberg newsletter said cryptocurrencies, which pay no income, are harder to sell to investors when a risk-free alternative pays 5%.",
+          "refs": [
+            "5e1ef55043"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "00b893b3f9",
+          "note": "Looks ahead to next year and sums up 2026 as painful."
+        },
+        {
+          "ref": "5e1ef55043",
+          "note": "Explains the weakness through competition from interest-paying safe assets."
+        },
+        {
+          "ref": "69369c779e",
+          "note": "Focuses on fund flows and a technical risk to encryption, citing one bank's view."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "00b893b3f9",
+          "takeaway": "Headline only: Bitcoin expected to stay subdued in 2027.",
+          "read_full": false
+        },
+        {
+          "ref": "69369c779e",
+          "takeaway": "Headline only: Citi sees weak crypto fund inflows and encryption risks.",
+          "read_full": false
+        },
+        {
+          "ref": "5e1ef55043",
+          "takeaway": "Headline and summary only (paywalled newsletter): a 5% risk-free return undercuts Bitcoin's appeal.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "business-w1",
+      "url": "https://www.tikr.com/blog/micron-sinks-5-as-tighter-us-chip-export-rules-deepen-memory-selloff",
+      "title": "Micron Sinks 5% as Tighter US Chip Export Rules Deepen Memory Selloff",
+      "outlet": "TIKR"
+    },
+    {
+      "id": "business-w2",
+      "url": "https://www.fxstreet.com/news//poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604",
+      "title": "Poll: BoE rates hold at 4% favored by economists – Reuters",
+      "outlet": "FXStreet"
+    },
+    {
+      "id": "business-w3",
+      "url": "https://cyprus-mail.com/2026/12/16/ecb-faces-another-rate-increase-as-inflation-remains-elevated",
+      "title": "ECB faces another rate increase as inflation remains elevated",
+      "outlet": "Cyprus Mail"
+    },
+    {
+      "id": "business-w4",
+      "url": "https://www.thestar.com.my/business/business-news/2026/09/18/bank-of-japan-lifts-rates-to-31-year-high-two-board-members-dissent",
+      "title": "Bank of Japan lifts rates to 31-year high, two board members dissent",
+      "outlet": "Reuters via The Star"
+    },
+    {
+      "id": "business-w5",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/592542",
+      "title": "Brent Set for Weekly Rise",
+      "outlet": "Trading Economics"
+    },
+    {
+      "id": "business-w6",
+      "url": "https://shop-eat-surf-outdoor.com/news/nike-shows-signs-of-recovery-in-north-america-faces-continued-headwinds-in-china/614939/",
+      "title": "Nike Shows Signs of Recovery in North America, Faces Continued Headwinds in China",
+      "outlet": "Shop-Eat-Surf Outdoor"
+    },
+    {
+      "id": "business-w7",
+      "url": "https://cryptobriefing.com/howard-lutnick-senate-testimony-nvidia-export-controls",
+      "title": "Howard Lutnick defends export control record ahead of Thursday Senate testimony",
+      "outlet": "Crypto Briefing"
+    }
+  ]
+}

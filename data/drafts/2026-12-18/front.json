@@ -1,0 +1,76 @@
+{
+  "overview": "Congress overrode President Trump's veto of a second Epstein files bill on Thursday, hours after he issued it, making the measure law and letting survivors, lawmakers and state attorneys general sue to force the release of records the Justice Department has withheld. Commerce Secretary Howard Lutnick faced questions from the Senate Banking Committee over how advanced Nvidia chips may have been diverted to China, while a rally in artificial intelligence stocks sent the Nasdaq up more than 4% before a cautious outlook from chipmaker Micron cooled it. Abroad, an Australian royal commission found no intelligence failure before last year's Bondi Beach attack but faulted gun licensing, and the Bank of Japan raised interest rates to their highest level in 31 years. In New York, the City Council voted 41-8 for new rules on package delivery warehouses over Amazon's objections.",
+  "markets": {
+    "summary": "U.S. stocks jumped on Thursday, led by technology companies: the Nasdaq rose 4.14% and the Dow gained 2.21%, more than 1,000 points, and the Associated Press reported that the S&P 500 climbed 3.2% (the S&P figure in the table here still shows Wednesday's close). The Wall Street Journal said investors grew more hopeful about demand for artificial intelligence and about easing regulatory worries for the industry, with chipmaker Nvidia leading the gains. That mood cooled overnight after memory-chip maker Micron gave a cautious outlook, and stock futures, which are bets on where the market will open, pointed lower on Friday morning. Oil settled about 4% higher on Thursday after reports that Iran hit at least eight tankers in a day, then eased on Friday, according to Reuters. Central banks are still raising borrowing costs: the European Central Bank lifted rates a quarter point on Thursday, the Bank of England unexpectedly held at 4%, and the Bank of Japan raised its rate to about 1.5% on Friday.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Rose 4.14% on Thursday as investors moved back into artificial intelligence stocks, led by Nvidia; The Wall Street Journal called it the end of the index's best two-day stretch of the year."
+      },
+      {
+        "symbol": "DJIA",
+        "why": "Gained 2.21%, more than 1,000 points, in a rally that spread beyond technology shares, though the index is still down about 3.5% over the past month."
+      },
+      {
+        "symbol": "NIKKEI225",
+        "why": "Japan's main index rose 2.99% on Thursday; Nikkei Asia reported Asian shares gained after Nvidia powered the rise in U.S. technology stocks."
+      },
+      {
+        "symbol": "DCOILWTICO",
+        "why": "The latest figure here runs only through Tuesday and shows U.S. crude down about 15% over a month; since then Reuters reported oil settled up about 4% on Thursday after Iranian attacks on tankers raised worries about supply."
+      }
+    ],
+    "concept": {
+      "term": "Earnings guidance",
+      "explanation": "When a company reports its results for the last three months, it usually also tells investors what it expects for the months ahead: how much it thinks it will sell and earn. That forecast is called guidance. Stock prices are bets on the future, so guidance often moves a share price more than the results themselves; a company can report strong sales and still see its stock fall if the outlook is weaker than investors hoped. That is what happened with Micron, whose cautious outlook pulled down other chip and artificial intelligence stocks on Friday morning. It reaches your wallet through retirement accounts and index funds, which hold these companies, and because a string of cautious forecasts can signal slower hiring and spending ahead."
+    },
+    "watch": [
+      "Fri Dec 18: U.S. markets react to Micron's outlook and the Bank of Japan's rate increase",
+      "Wed Dec 23: Third estimate of third-quarter U.S. GDP, the broadest measure of economic output",
+      "Thu Dec 24: U.S. stock markets close early, at 1 p.m. Eastern",
+      "Fri Dec 25: U.S. markets closed for Christmas"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Epstein files release",
+      "context": "Congress overrode President Trump's veto of a bill forcing the Justice Department to release more records on Jeffrey Epstein, and survivors sued the same day.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Howard Lutnick",
+      "context": "The commerce secretary testified to the Senate Banking Committee about how advanced Nvidia chips may have reached China despite export controls.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Sara Duterte",
+      "context": "Philippine senators convicted the vice president in her impeachment trial and removed her from office, which also bars her from the 2028 presidential race.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Burnham's House of Lords plan",
+      "context": "British Prime Minister Andy Burnham proposed replacing the unelected House of Lords with an elected senate about half its size.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "cory booker",
+      "context": "The New Jersey senator held up a farm bill with a Senate floor speech criticizing a Trump nominee and the food system.",
+      "signal": "google"
+    },
+    {
+      "title": "wnba",
+      "context": "Sen. Ted Cruz blocked a Senate resolution honoring the Golden State Valkyries' championship, which CNN described as a jab at Sen. Adam Schiff.",
+      "signal": "google"
+    },
+    {
+      "title": "weather miami",
+      "context": "Thunderstorms flooded parts of South Florida and delayed flights at Fort Lauderdale's airport for hours.",
+      "signal": "google"
+    },
+    {
+      "title": "Avengers: Doomsday reviews",
+      "context": "The first reviews of the new Marvel film are out, and people are also looking up the list of Marvel movies on Wikipedia.",
+      "signal": "bluesky"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "stories": [
+    {
+      "id": "epstein-veto-override-law",
+      "headline": "Congress overrides Trump's veto and the second Epstein files bill becomes law; lawsuits and a Justice Department challenge follow",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "The House and Senate voted Thursday to override President Trump's veto of the Epstein Files Transparency Act II, making it law less than a day after he rejected it. Within hours, Epstein survivors sued the Justice Department and Attorney General Todd Blanche, and Blanche said the department would challenge the law in court. Trump said afterward that he has \"nothing to hide.\"",
+      "why_it_matters": "The law gives victims, state attorneys general and members of Congress a way to ask a court to force out government records on Jeffrey Epstein that have stayed sealed or redacted. It is also a rare case of a Congress led by the president's own party overruling him, though the files will not come out right away.",
+      "background": "Jeffrey Epstein was a financier and convicted sex offender who died in 2019. A 2025 law required the Justice Department to release its files on him, and sponsors of a follow-up bill said the department was still holding material back. The follow-up bill passed both chambers this month by wide margins, and Trump vetoed it late Wednesday, shortly before it would have become law without his signature. Overriding a veto takes a two-thirds vote in both the House and the Senate. Todd Blanche, the attorney general, leads the department that must now carry out the law.",
+      "facts": [
+        { "text": "The House voted 415-5 and the Senate 98-1 on Thursday to override the veto, according to NBC News, CBS News and ABC News accounts found through web search.", "refs": ["us-w1", "us-w2", "us-w3"] },
+        { "text": "Reuters reported that the Republican-controlled Congress overrode the veto quickly, and the BBC reported the votes came hours after the veto.", "refs": ["b2cf112ede", "e53ffe2366"] },
+        { "text": "The law allows Epstein's victims, members of Congress and state attorneys general to sue to force disclosure of records the Justice Department withheld.", "refs": ["08725e24d1", "3b7031f339", "0adada816d"] },
+        { "text": "The New York Times reported that the law does not require the government to release files immediately; records are instead sought through the courts.", "refs": ["76c2dcb276"] },
+        { "text": "Attorney General Todd Blanche told reporters the Justice Department would challenge parts of the new law in court.", "refs": ["3db2aaee21", "ac2e2deda1", "1c5b32ffc3"] },
+        { "text": "Three Epstein survivors, Danielle Bensky, Marina Lacerda and Enisa Berisha, sued the Justice Department under the new law, NewsNation reported. The Wall Street Journal reported that their suit seeks money damages and a halt to further releases until victims' information is protected.", "refs": ["7b86026b9e", "850c5d8282", "a1895abb8b"] },
+        { "text": "Network reports found through web search also describe a suit by a survivor asking a federal judge in Washington to order the unreleased files produced.", "refs": ["us-w1", "us-w2"] },
+        { "text": "Trump said after the override that he has \"nothing to hide.\" In vetoing the bill he had argued that it put victims' privacy at risk and exposed officials to legal \"attack,\" the BBC reported.", "refs": ["e53ffe2366"] },
+        { "text": "Tulsi Gabbard, who was Trump's director of national intelligence until May, said Congress \"did the right thing\" by overriding the veto, the Associated Press reported.", "refs": ["b656cc6989"] },
+        { "text": "Rep. Thomas Massie, a Republican sponsor of the bill, criticized Blanche's statement that the department would fight the law, NewsNation reported.", "refs": ["ac2e2deda1"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What should happen to the unreleased files now",
+          "positions": [
+            { "claim": "One group of survivors is asking a court to stop further releases until victims' identifying information is protected.", "refs": ["850c5d8282", "a1895abb8b"] },
+            { "claim": "Another survivor's suit asks a court to order the remaining files produced, according to network reports found through web search.", "refs": ["us-w1", "us-w2"] },
+            { "claim": "The Justice Department says it will contest parts of the law in court.", "refs": ["3db2aaee21", "1c5b32ffc3"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "454d102c60", "note": "Says Congress 'slams' Trump and that 'all' the files are opened, which goes further than reports that releases depend on court action." },
+        { "ref": "08725e24d1", "note": "Looks ahead to what documents the law could reveal rather than at the political clash." },
+        { "ref": "e53ffe2366", "note": "Leads with Trump's response that he has nothing to hide." },
+        { "ref": "28ea07d230", "note": "Treats the veto mainly as a political cost to Trump within his own party." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b2cf112ede", "takeaway": "Summary only (carries Reuters): a fast override by a Republican-led Congress, framed as a sign of reduced influence.", "read_full": false },
+        { "ref": "e53ffe2366", "takeaway": "Summary only: Trump's response and his stated reasons for the veto.", "read_full": false },
+        { "ref": "08725e24d1", "takeaway": "Summary only: explains who can sue under the law and what might be disclosed.", "read_full": false },
+        { "ref": "3b7031f339", "takeaway": "Summary only (carries the AP explainer): what the law changes and why its contents are hard to predict.", "read_full": false },
+        { "ref": "0adada816d", "takeaway": "Summary only: the law is tested at once by lawsuits against the Justice Department.", "read_full": false },
+        { "ref": "76c2dcb276", "takeaway": "Headline and summary only (paywalled): files will not be released right away.", "read_full": false },
+        { "ref": "3db2aaee21", "takeaway": "Summary only: Blanche says the department will mount legal challenges.", "read_full": false },
+        { "ref": "ac2e2deda1", "takeaway": "Summary only: Massie's criticism of Blanche's stance.", "read_full": false },
+        { "ref": "1c5b32ffc3", "takeaway": "Headline only: the Justice Department threatens a challenge, siding with Trump.", "read_full": false },
+        { "ref": "7b86026b9e", "takeaway": "Summary only: names the three survivors who sued.", "read_full": false },
+        { "ref": "850c5d8282", "takeaway": "Headline and summary only (paywalled): the survivors' suit seeks damages and a pause on releases.", "read_full": false },
+        { "ref": "a1895abb8b", "takeaway": "Headline and summary only (paywalled): describes the suit as an effort to slow releases.", "read_full": false },
+        { "ref": "b656cc6989", "takeaway": "Summary only (AP wire): a former Trump intelligence chief backs the override.", "read_full": false },
+        { "ref": "28ea07d230", "takeaway": "Summary only: analysis of the political cost to Trump.", "read_full": false },
+        { "ref": "454d102c60", "takeaway": "Headline only: emphatic wording about Congress and the files.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Search result summary: vote counts and the first lawsuits.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Search result summary: both chambers' override votes.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Search result summary: the veto and override sequence.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lutnick-senate-hearing-blame",
+      "headline": "Lutnick tells senators Treasury's Bessent was 'wrong' on Nvidia chip lapse; attorney general does not back his indictment forecast",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "Commerce Secretary Howard Lutnick testified Thursday before the Senate Banking Committee about how advanced Nvidia AI chips reached Megaspeed, a firm suspected of diverting them to China. He said Treasury Secretary Scott Bessent was \"wrong\" to blame his department and pointed to Bessent and U.S. Trade Representative Jamieson Greer. He also said a former Megaspeed executive would be indicted \"very, very soon,\" which Attorney General Todd Blanche said he had no knowledge of.",
+      "why_it_matters": "Export controls on the most capable AI chips are meant to keep them from China's government and military. The hearing showed Cabinet officials giving conflicting accounts of who was responsible for enforcing them, and senators say they want more testimony.",
+      "background": "The Commerce Department runs the Entity List, a public blacklist of foreign companies that U.S. firms cannot sell sensitive technology to without a license. Lawmakers have spent weeks asking why Megaspeed was added to that list only last month, after Nvidia chips had already reached it. Bessent had said publicly that Commerce was responsible. Lutnick withdrew from an earlier hearing date and appeared Thursday after the committee's Republican chairman raised the possibility of a subpoena.",
+      "facts": [
+        { "text": "Lutnick testified Thursday before the Senate Banking Committee and was pressed repeatedly on why Commerce did not add Megaspeed to its Entity List before last month.", "refs": ["fd9dab7fd3", "a56e208468", "77c83d2d1b"] },
+        { "text": "Lutnick told Sen. Elizabeth Warren that Bessent was \"wrong\" to blame Commerce for not listing Megaspeed sooner.", "refs": ["27244fad9c", "ef865b8903", "b3e1eb6f27"] },
+        { "text": "Asked by Republican Sen. Thom Tillis who was to blame for companies not being placed on the blacklist, Lutnick named Bessent and Greer, The Hill reported.", "refs": ["9a20120235"] },
+        { "text": "Lutnick said he expects former Megaspeed executive Alice Huang to be indicted \"very, very soon.\" Blanche said of that prediction, \"That's not knowledge I have.\"", "refs": ["96b7f25c94", "cd5f09b0ac", "378eae4022"] },
+        { "text": "Lutnick argued that Nvidia's own internal no-sell list had the same effect as the Entity List; Republican Sens. John Kennedy and Katie Britt disputed that comparison, according to hearing accounts found through web search.", "refs": ["us-w4", "us-w5"] },
+        { "text": "Republican senators told The Hill they were irritated by the blame-shifting and plan to hear from Bessent; The Washington Post reported the Senate is seeking more Cabinet testimony.", "refs": ["f8dfa8cf8f", "c492d6a1a0"] },
+        { "text": "Democratic Sen. Ruben Gallego, a committee member, called the testimony a \"cover-up\" in a Bloomberg interview.", "refs": ["9af5342323"] },
+        { "text": "The New York Times reported that Lutnick is taking credit for chip-smuggling cases he earlier appeared to have stalled.", "refs": ["9e3306c6f6"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Who was responsible for not blacklisting Megaspeed sooner",
+          "positions": [
+            { "claim": "Bessent has said the Commerce Department was responsible.", "refs": ["27244fad9c", "ef865b8903"] },
+            { "claim": "Lutnick said Bessent was wrong and named Bessent and Greer as responsible for the listing decisions.", "refs": ["9a20120235", "b3e1eb6f27"] }
+          ]
+        },
+        {
+          "topic": "Whether an indictment of Alice Huang is imminent",
+          "positions": [
+            { "claim": "Lutnick testified that an indictment is coming \"very, very soon.\"", "refs": ["96b7f25c94", "cd5f09b0ac"] },
+            { "claim": "Blanche, whose department brings federal charges, said he is not aware of imminent charges.", "refs": ["cd5f09b0ac", "378eae4022"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "77c83d2d1b", "note": "Says Lutnick 'deflects blame' while its summary describes a 'spirited defense.'" },
+        { "ref": "ab519020df", "note": "Puts the focus on the chip exports and senators' questions rather than on Lutnick's conduct at the hearing." },
+        { "ref": "f8dfa8cf8f", "note": "Centers the reaction of Republican senators, not Democrats." },
+        { "ref": "b3e1eb6f27", "note": "Says he blamed 'everyone but himself,' a characterization rather than a description." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "fd9dab7fd3", "takeaway": "Summary only: senators pressed on the timing of the Megaspeed listing.", "read_full": false },
+        { "ref": "a56e208468", "takeaway": "Summary only: lists whom Lutnick held responsible.", "read_full": false },
+        { "ref": "77c83d2d1b", "takeaway": "Summary only: live account of the hearing.", "read_full": false },
+        { "ref": "27244fad9c", "takeaway": "Summary only: the exchange with Warren about Bessent.", "read_full": false },
+        { "ref": "ef865b8903", "takeaway": "Headline only: Lutnick says Bessent was wrong.", "read_full": false },
+        { "ref": "b3e1eb6f27", "takeaway": "Headline and summary only (paywalled): Lutnick's blame of Bessent.", "read_full": false },
+        { "ref": "9a20120235", "takeaway": "Summary only: the Tillis exchange naming Bessent and Greer.", "read_full": false },
+        { "ref": "96b7f25c94", "takeaway": "Summary only: Blanche's response to the indictment forecast.", "read_full": false },
+        { "ref": "cd5f09b0ac", "takeaway": "Summary only: both the forecast and Blanche's response.", "read_full": false },
+        { "ref": "378eae4022", "takeaway": "Summary only: Blanche distances himself from the testimony.", "read_full": false },
+        { "ref": "f8dfa8cf8f", "takeaway": "Summary only: Republican senators' reaction and next steps.", "read_full": false },
+        { "ref": "c492d6a1a0", "takeaway": "Headline only (paywalled): Senate wants more Cabinet testimony.", "read_full": false },
+        { "ref": "9af5342323", "takeaway": "Summary only (paywalled video): a Democratic senator's criticism.", "read_full": false },
+        { "ref": "9e3306c6f6", "takeaway": "Headline and summary only (paywalled): its own reporting on earlier enforcement decisions.", "read_full": false },
+        { "ref": "ab519020df", "takeaway": "Headline only: hearing framed around the exports.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Search result summary: takeaways from the hearing.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Search result summary: senators frustrated after the testimony.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "census-net-migration-loss",
+      "headline": "Census: U.S. population grew at slowest rate on record as more people left than arrived",
+      "region": "",
+      "importance": 4,
+      "summary": "The Census Bureau said Thursday that the U.S. population grew by about 508,000 people, or 0.15%, in the year ending July 2026, the slowest rate it has recorded. For the first time in decades, more people moved out of the country than into it. News reports tie the change to the Trump administration's immigration enforcement.",
+      "why_it_matters": "Fewer arrivals mean slower growth in the workforce that pays for Social Security and Medicare and fills jobs in many local economies; population estimates also guide how federal money is distributed to states.",
+      "background": "Each December the Census Bureau estimates how the population changed over the prior year from births, deaths and migration. For decades immigration added to U.S. growth, and in recent years it accounted for most of it as birth rates fell. The Trump administration has increased deportations and restricted entry since 2025. Earlier estimates this year had already shown immigration falling sharply.",
+      "facts": [
+        { "text": "The population rose by 507,881, or 0.15%, between July 2025 and July 2026, down from 0.52% the year before, according to the Census Bureau figures as reported in accounts found through web search.", "refs": ["us-w6", "us-w7", "us-w8"] },
+        { "text": "The Census Bureau described it as the slowest yearly growth rate ever recorded.", "refs": ["c79418b03e", "01566d7841", "450e880c3d"] },
+        { "text": "Net international migration was a loss of 28,344 people, according to the same accounts, leaving births minus deaths as the only source of growth.", "refs": ["us-w6", "us-w7"] },
+        { "text": "Seventeen states and the District of Columbia lost population, up from five states a year earlier, according to accounts found through web search.", "refs": ["us-w7", "us-w8"] },
+        { "text": "The New York Times reported that 26 states had a net loss from immigration.", "refs": ["b98284c21d"] },
+        { "text": "The Wall Street Journal reported that three states accounted for 41% of the swing in immigration.", "refs": ["01b3c25def"] },
+        { "text": "MarketWatch reported that the figures are a warning sign for Social Security as the population ages.", "refs": ["92ab4e3beb"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How long it has been since more people left than arrived",
+          "positions": [
+            { "claim": "The first time in 72 years, which would be since the 1950s.", "refs": ["40f99391b0", "450e880c3d", "dcba0d836f"] },
+            { "claim": "The first time since the 1930s.", "refs": ["21ef15d653", "92ab4e3beb"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "c79418b03e", "note": "Ties the record-slow growth directly to Trump's immigration crackdown in the headline." },
+        { "ref": "21ef15d653", "note": "Presents the net outflow as an achievement, with 'Major win' as its summary line." },
+        { "ref": "92ab4e3beb", "note": "Turns to the cost: what fewer workers mean for Social Security." },
+        { "ref": "dcba0d836f", "note": "Describes immigration as in 'outright decline.'" }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c79418b03e", "takeaway": "Headline only (AP): slowest growth on record, linked to enforcement.", "read_full": false },
+        { "ref": "01566d7841", "takeaway": "Summary only (AP wire): the Census Bureau's record-slow figure.", "read_full": false },
+        { "ref": "450e880c3d", "takeaway": "Summary only (paywalled): first net outflow in decades.", "read_full": false },
+        { "ref": "40f99391b0", "takeaway": "Summary only: first net migration loss in 72 years.", "read_full": false },
+        { "ref": "21ef15d653", "takeaway": "Headline only: first net outflow since the 1930s, cast positively.", "read_full": false },
+        { "ref": "92ab4e3beb", "takeaway": "Summary only: implications for Social Security and health care.", "read_full": false },
+        { "ref": "dcba0d836f", "takeaway": "Headline and summary only (paywalled): first net loss since the 1950s.", "read_full": false },
+        { "ref": "b98284c21d", "takeaway": "Headline and summary only (paywalled): state-level takeaways.", "read_full": false },
+        { "ref": "01b3c25def", "takeaway": "Headline and summary only (paywalled): how the slowdown varied by state.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Search result summary: the Census Bureau's own write-up.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Search result summary: national and state figures.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Search result summary (AP): migration turned negative.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "security-clearance-sales-charges",
+      "headline": "Five charged in alleged scheme to sell access to U.S. security clearances",
+      "region": "Justice Department",
+      "importance": 3,
+      "summary": "Federal prosecutors on Thursday announced charges against five people, including two civilian Navy employees, accused of selling access to Secret and Top Secret security clearances. The Associated Press reported that more than 1,000 people obtained clearances through the alleged scheme. The charges are allegations that have not been proven in court.",
+      "why_it_matters": "Security clearances control who can see classified government information; if they could be bought, people who were never properly vetted may have worked inside defense and law enforcement agencies.",
+      "background": "A security clearance is the government's approval for a person to see classified information, granted after a background investigation and usually requiring a sponsoring agency or contractor. Prosecutors say the defendants abused that sponsorship step for payment. The case was announced by the U.S. attorney's office in Washington, D.C. Agencies will now have to review the people who received clearances this way.",
+      "facts": [
+        { "text": "Five people, two of them civilian U.S. Navy employees, were charged over an alleged scheme to sell access to security clearances.", "refs": ["eaab862ef0", "9b02bbd833", "a28be09066"] },
+        { "text": "The Justice Department says more than 1,000 people received clearances through the scheme, the Associated Press reported.", "refs": ["ba64a812cf"] },
+        { "text": "Fox News reported that the scheme ran for years and involved Secret and Top Secret clearances.", "refs": ["eaab862ef0"] },
+        { "text": "Prosecutors said at least 240 of those people were actively using clearances when the scheme was uncovered, most of them at the Defense and Justice departments, according to accounts found through web search.", "refs": ["us-w9", "us-w10"] },
+        { "text": "All five are charged with wire fraud and falsifying federal security clearance records, and investigators have identified nearly $1 million in proceeds, according to the same accounts.", "refs": ["us-w9", "us-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "eaab862ef0", "note": "Uses the prosecutors' 'cash-for-clearance' label and stresses access to classified information." },
+        { "ref": "a28be09066", "note": "Calls the scheme 'massive' and describes it as selling access to the clearance system." },
+        { "ref": "ef0957a44b", "note": "Plain wording that marks the scheme as alleged." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "eaab862ef0", "takeaway": "Summary only: two Navy employees among five charged; clearance levels involved.", "read_full": false },
+        { "ref": "9b02bbd833", "takeaway": "Summary only: charges unveiled against five people.", "read_full": false },
+        { "ref": "a28be09066", "takeaway": "Summary only: prosecutors describe a large scheme.", "read_full": false },
+        { "ref": "ba64a812cf", "takeaway": "Summary only (AP wire): more than 1,000 people involved.", "read_full": false },
+        { "ref": "ef0957a44b", "takeaway": "Headline only (AP): five charged in alleged scheme.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Search result summary: who was charged and the counts.", "read_full": false },
+        { "ref": "us-w10", "takeaway": "Search result summary: prosecutors' account of the scheme.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ogles-ethics-doj-referral",
+      "headline": "House Ethics Committee refers Rep. Andy Ogles to Justice Department over campaign finances",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "The House Ethics Committee said Thursday it found substantial evidence that Rep. Andy Ogles, a Tennessee Republican, misreported his campaign finances, and it referred the matter to the Justice Department for possible prosecution. A referral is not a criminal charge; the department decides whether to bring a case. Ogles leaves Congress in January.",
+      "why_it_matters": "Campaign finance reports are how voters learn who is funding a candidate. This is a case of a Republican-led House panel sending evidence about a Republican member to prosecutors.",
+      "background": "Ogles was first elected in 2022 from a Nashville-area district. Questions about a large loan he reported making to his own campaign led to a review by the independent Office of Congressional Ethics in 2024 and then to the House Ethics Committee's investigation. The committee is evenly split between Republicans and Democrats. The New York Times describes Ogles as an outgoing, hard-right ally of President Trump.",
+      "facts": [
+        { "text": "The committee said it found \"substantial evidence\" of campaign finance violations by Ogles and referred its evidence to the Justice Department.", "refs": ["5548f1f84c", "900d7b582e", "09e75ef3b7"] },
+        { "text": "The report found that Ogles knowingly inflated his fundraising totals during his 2022 run and sought to conceal the misreporting for two years, PBS NewsHour reported.", "refs": ["a6d272b712"] },
+        { "text": "CBS News reported that the committee found he falsely claimed to have lent his campaign hundreds of thousands of dollars.", "refs": ["900d7b582e"] },
+        { "text": "The committee said the evidence points to potentially \"serious criminal violations\" of federal law, Politico reported.", "refs": ["66323a68ae"] },
+        { "text": "The Washington Times reported that the panel found Ogles kept campaign funds for himself.", "refs": ["072c6e9981"] },
+        { "text": "The purported loan was $320,000; Ogles said in 2024 that he had pledged that amount but transferred $20,000, and he declined to testify to the committee, citing the Fifth Amendment, according to Associated Press accounts found through web search.", "refs": ["us-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "072c6e9981", "note": "Says Ogles 'pocketed' campaign funds, the strongest wording among the headlines." },
+        { "ref": "5548f1f84c", "note": "Puts 'misreporting' in quotation marks and keeps to the committee's language." },
+        { "ref": "46efc84035", "note": "Says he 'likely violated' the law and identifies him as a Trump ally in its summary." },
+        { "ref": "09e75ef3b7", "note": "Stresses that the violations are 'potential.'" }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a6d272b712", "takeaway": "Summary only: the report's findings on inflated totals and concealment.", "read_full": false },
+        { "ref": "900d7b582e", "takeaway": "Summary only: the false loan claim.", "read_full": false },
+        { "ref": "5548f1f84c", "takeaway": "Summary only: the committee's announcement of a referral.", "read_full": false },
+        { "ref": "66323a68ae", "takeaway": "Summary only: the committee's reference to serious criminal violations.", "read_full": false },
+        { "ref": "09e75ef3b7", "takeaway": "Headline and short summary only: a criminal referral for potential violations.", "read_full": false },
+        { "ref": "072c6e9981", "takeaway": "Headline only: the panel found he kept campaign money.", "read_full": false },
+        { "ref": "46efc84035", "takeaway": "Headline and summary only (paywalled): notes Ogles is leaving office and is a Trump ally.", "read_full": false },
+        { "ref": "us-w11", "takeaway": "Search result summary (AP): loan amount, Ogles's earlier statement and his refusal to testify.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "mangione-federal-sentencing",
+      "headline": "Luigi Mangione faces federal sentencing Friday in killing of UnitedHealthcare CEO",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "A federal judge in Manhattan is set to sentence Luigi Mangione on Friday for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson in December 2024. Prosecutors are asking for life in prison; his lawyers asked for 25 years. The sentence had not been announced when this brief was written.",
+      "why_it_matters": "The killing set off a national argument about health insurance and about political violence, and the sentence will be read as a statement on how the courts treat a targeted killing of a business figure.",
+      "background": "Brian Thompson, who ran the insurance arm of UnitedHealth Group, was shot on a Manhattan street on Dec. 4, 2024. Mangione, now 28, was arrested days later and pleaded guilty in August to two federal stalking counts, admitting the shooting. Prosecutors have called the killing a targeted assassination. He also faces a separate murder case in New York state court.",
+      "facts": [
+        { "text": "Mangione is scheduled to be sentenced Friday in federal court after admitting to stalking and killing Thompson.", "refs": ["b573ea72c6", "8d2ce3bf79", "841c28c7c6"] },
+        { "text": "He pleaded guilty in August to two stalking counts, and prosecutors are seeking life in prison for what they called a \"targeted assassination,\" France 24 reported.", "refs": ["0c0fa94c3a"] },
+        { "text": "His lawyers asked the judge for a 25-year sentence instead of life.", "refs": ["962c1dd825", "us-w12"] },
+        { "text": "Letters to the court from Thompson's family and from Mangione's relatives describe personal loss, NPR reported.", "refs": ["973d08b4c4"] },
+        { "text": "Thompson's family members, including his wife, are expected to address the court, the New York Post reported.", "refs": ["93d0715ce6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "973d08b4c4", "note": "Leads with the grief of both families." },
+        { "ref": "93d0715ce6", "note": "Calls the killing an 'assassination' and describes Thompson as a father of two." },
+        { "ref": "841c28c7c6", "note": "Leads with the maximum sentence the judge could impose." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b573ea72c6", "takeaway": "Summary only: sentencing preview with his age and admission.", "read_full": false },
+        { "ref": "8d2ce3bf79", "takeaway": "Summary only: sentencing preview.", "read_full": false },
+        { "ref": "841c28c7c6", "takeaway": "Summary only: the judge could impose life.", "read_full": false },
+        { "ref": "0c0fa94c3a", "takeaway": "Summary only: the plea and prosecutors' request.", "read_full": false },
+        { "ref": "962c1dd825", "takeaway": "Summary only: the defense request for 25 years.", "read_full": false },
+        { "ref": "973d08b4c4", "takeaway": "Summary only: letters from both families.", "read_full": false },
+        { "ref": "93d0715ce6", "takeaway": "Summary only: who is expected to speak in court.", "read_full": false },
+        { "ref": "us-w12", "takeaway": "Search result summary: the defense sentencing request.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "maduro-immunity-hearing",
+      "headline": "Maduro asks U.S. judge to dismiss criminal case on sovereign immunity grounds; no ruling yet",
+      "region": "Courts",
+      "importance": 2,
+      "summary": "A lawyer for ousted Venezuelan president Nicolás Maduro asked a federal judge in Manhattan on Thursday to dismiss the criminal charges against him, arguing that he is immune from prosecution as a head of state. Maduro and his wife, Cilia Flores, attended the hearing. The judge did not rule from the bench, the New York Sun reported.",
+      "why_it_matters": "The ruling will decide whether a U.S. court can try a foreign leader the U.S. removed from power, a question with consequences for how other countries treat American officials.",
+      "background": "Maduro led Venezuela from 2013 until he was removed from power and brought to the United States, where he and Flores face federal charges in New York. The Guardian describes the charges as drug trafficking and torture. Sovereign immunity is the legal principle that sitting heads of state generally cannot be prosecuted in another country's courts; the dispute is whether it applies to him. The case has had earlier hearings this year, and a trial has been scheduled for June 2027, according to reports found through web search.",
+      "facts": [
+        { "text": "Maduro's lawyer urged a federal judge on Thursday to dismiss the charges, arguing he is immune from prosecution.", "refs": ["c900f571d1", "6fc467819e", "4fe65f73e5"] },
+        { "text": "Maduro and Flores appeared in the New York courthouse for the hearing.", "refs": ["4fe65f73e5", "c900f571d1"] },
+        { "text": "The judge reserved decision on the immunity request, the New York Sun reported.", "refs": ["fdd32400a1"] },
+        { "text": "A trial date in June 2027 was set earlier this year, according to a Reuters report found through web search.", "refs": ["us-w13"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c900f571d1", "note": "Names both the drug trafficking and torture charges and calls Maduro 'ousted.'" },
+        { "ref": "4fe65f73e5", "note": "Describes the prosecution as 'the administration's case.'" },
+        { "ref": "fdd32400a1", "note": "Leads with the procedural outcome: no decision yet." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c900f571d1", "takeaway": "Summary only: the immunity argument and the charges.", "read_full": false },
+        { "ref": "6fc467819e", "takeaway": "Headline only: Maduro cites sovereign immunity.", "read_full": false },
+        { "ref": "4fe65f73e5", "takeaway": "Summary only: the couple's court appearance and the head-of-state argument.", "read_full": false },
+        { "ref": "fdd32400a1", "takeaway": "Headline only: the judge reserved decision.", "read_full": false },
+        { "ref": "us-w13", "takeaway": "Search result summary: earlier scheduling of a June 2027 trial.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136", "title": "Congress overrides Trump's veto of the Epstein files enforcement bill", "outlet": "NBC News" },
+    { "id": "us-w2", "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/", "title": "House and Senate override Trump's veto of bill to release more Epstein files", "outlet": "CBS News" },
+    { "id": "us-w3", "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561", "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act", "outlet": "ABC News" },
+    { "id": "us-w4", "url": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/", "title": "5 takeaways as Howard Lutnick defends chip export policy in fiery Senate hearing", "outlet": "The Hill" },
+    { "id": "us-w5", "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190", "title": "Howard Lutnick's testimony leaves senators frustrated, but Wall Street relieved", "outlet": "NBC News" },
+    { "id": "us-w6", "url": "https://www.census.gov/library/stories/2026/12/whats-driving-population.html", "title": "Slowest Growth on Record Will Set Population Clock Back in 2027", "outlet": "U.S. Census Bureau" },
+    { "id": "us-w7", "url": "https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/", "title": "US population grew at slowest rate in history amid Trump immigration crackdown", "outlet": "The Hill" },
+    { "id": "us-w8", "url": "https://www.usnews.com/news/us/articles/2026-12-17/more-people-left-the-us-than-moved-into-it-amid-trumps-immigration-crackdown-census-data-show", "title": "The US Population Grew at the Slowest Rate Ever Recorded Amid Trump's Immigration Crackdown", "outlet": "Associated Press via U.S. News" },
+    { "id": "us-w9", "url": "https://kmph.com/news/nation-world/five-charged-in-alleged-scheme-selling-fraudulent-access-to-us-security-clearances-former-navy-security-specialists-william-cassell-mia-charity-brown-monte-fenner-mohammad-perzada-kwame-sebo", "title": "5 charged in alleged scheme selling fraudulent access to US security clearances", "outlet": "KMPH" },
+    { "id": "us-w10", "url": "https://newser.com/story/401872/5-charged-in-plot-selling-access-to-national-security-clearances.html", "title": "Prosecutors Report Plot to Sell Access to Security Clearances", "outlet": "Newser" },
+    { "id": "us-w11", "url": "https://www.kcra.com/article/house-ethics-panel-andy-ogles-possible-prosecution-evidence-crimes/74735348", "title": "House ethics panel refers Rep. Andy Ogles for possible prosecution after finding evidence of crimes", "outlet": "Associated Press via KCRA" },
+    { "id": "us-w12", "url": "https://foxnews.com/us/luigi-mangione-lawyers-request-25-year-sentence-health-exec-murderer", "title": "Luigi Mangione's lawyers request 25-year sentence", "outlet": "Fox News" },
+    { "id": "us-w13", "url": "https://cyprus-mail.com/2026/07/22/us-judge-sets-june-2027-trial-date-for-venezuelas-maduro", "title": "US judge sets June 2027 trial date for Venezuela's Maduro", "outlet": "Reuters via Cyprus Mail" }
+  ]
+}

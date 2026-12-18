@@ -1,0 +1,208 @@
+{
+  "stories": [
+    {
+      "id": "delivery-protection-act-passes",
+      "headline": "City Council passes Delivery Protection Act, 41-8, over Amazon's objections",
+      "region": "City Hall",
+      "importance": 5,
+      "summary": "The City Council voted 41-8 on Thursday for the Delivery Protection Act, which requires operators of package distribution warehouses to get a city license and limits how they use subcontracted delivery workers. Mayor Zohran Mamdani backed the bill. Amazon opposed it and said it would mean higher prices and slower deliveries; its chief executive said the company would probably move its city delivery operations outside the five boroughs.",
+      "why_it_matters": "Almost every New Yorker gets packages. Supporters say the rules will make streets safer and improve conditions for drivers; Amazon says customers will pay more and wait longer. Which of those happens will only be known once the law is in effect.",
+      "background": "Amazon delivers most of its packages through contractor companies whose drivers are not Amazon employees. A first version of the bill, which would have required companies to employ drivers directly, stalled in the Council in 2025. Mamdani endorsed the bill in August, and this month he and Council Speaker Julie Menin agreed on an amended version that dropped the direct-hiring requirement and instead bars a company from directing routes or disciplining its contractors' workers. The Council says the law makes New York the first U.S. city to license last-mile delivery companies. Amazon campaigned against the bill and warned of added per-order costs.",
+      "facts": [
+        { "text": "The Council passed the Delivery Protection Act 41-8 on Thursday, amNY reported.", "refs": ["8c63350b9a"] },
+        { "text": "The bill requires operators of package distribution warehouses to obtain city licenses and restricts their use of subcontracted delivery workers.", "refs": ["8c63350b9a", "0e070edb82"] },
+        { "text": "Mayor Mamdani backed the legislation, which supporters say aims to make streets safer.", "refs": ["d464029209", "b283900b54"] },
+        { "text": "Amazon said the law would bring higher bills and slower deliveries and would force it to dismantle a contractor-based network that it says employs 5,000 workers in the city, the New York Post reported.", "refs": ["0ef538e3a8", "d464029209"] },
+        { "text": "Amazon CEO Andy Jassy said the law is \"almost surely going to end up with us having to move our delivery operations in the city outside the city,\" National Review reported.", "refs": ["f0d6081986"] },
+        { "text": "The amended bill dropped an earlier requirement that companies employ drivers directly, and instead bars them from controlling routes or discipline for third-party drivers, The Next Web reported before the vote.", "refs": ["nyc-w1"] }
+      ],
+      "disputed": [
+        {
+          "topic": "What the law will cost customers",
+          "positions": [
+            { "claim": "Amazon says the law will raise prices and slow deliveries; the Post cited a study to that effect, and the New York Sun reported Prime members could face a $500 hit.", "refs": ["0ef538e3a8", "4a411f02db"] },
+            { "claim": "Council Speaker Julie Menin challenged Amazon's warning that the bill could add up to $5 per order, NBC New York reported before the vote.", "refs": ["nyc-w2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "d464029209", "note": "Describes a law that \"changes how Amazon delivers packages,\" giving the safety aim and Amazon's price warning equal weight." },
+        { "ref": "0ef538e3a8", "note": "Leads with the cost to consumers and calls the bill \"controversial.\"" },
+        { "ref": "b283900b54", "note": "Identifies the bill by the mayor's support and by Amazon's \"delivery practices.\"" },
+        { "ref": "8c63350b9a", "note": "Stresses that the Council acted despite Amazon's opposition and what it calls surcharge threats." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8c63350b9a", "takeaway": "Headline and summary only: the vote tally and the licensing and subcontracting rules.", "read_full": false },
+        { "ref": "d464029209", "takeaway": "Headline and summary only (paywalled): the street-safety aim and Amazon's price warning.", "read_full": false },
+        { "ref": "0ef538e3a8", "takeaway": "Headline and summary only: Amazon's warnings and the 5,000-worker figure.", "read_full": false },
+        { "ref": "f0d6081986", "takeaway": "Headline and summary only: Jassy's statement about moving operations out of the city.", "read_full": false },
+        { "ref": "b283900b54", "takeaway": "Headline only: passage of the Mamdani-backed bill.", "read_full": false },
+        { "ref": "0e070edb82", "takeaway": "Headline only: new rules for last-mile delivery operations.", "read_full": false },
+        { "ref": "4a411f02db", "takeaway": "Headline only: says Prime members could see a $500 cost.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "juvenile-jails-chief-resigns",
+      "headline": "Head of city's juvenile jails to step down after 15-year-old's death in custody",
+      "region": "Brooklyn",
+      "importance": 4,
+      "summary": "Nancy Ginsburg, who runs the city's juvenile detention centers, will leave her post on Jan. 1, the Administration for Children's Services said Thursday. Her departure follows the death last month of Omari Harrell, 15, at the Crossroads Juvenile Center in Brownsville. The state attorney general is investigating the detention system.",
+      "why_it_matters": "The city holds children in these centers, and a death there raises the question of whether they are safe. A change in leadership comes while outside investigations are still under way. In today's ingest only lean-left outlets covered the resignation.",
+      "background": "The Administration for Children's Services, the city's child welfare agency, runs the city's two secure juvenile detention centers, one of which is Crossroads in Brownsville, Brooklyn. Gothamist reported that the facilities have had years of overcrowding and violence. Omari Harrell was found unresponsive at Crossroads on Nov. 28, days after he had been stabbed, according to earlier reports. Attorney General Letitia James then opened an investigation into the city's juvenile detention system, and Harrell's family filed a $25 million lawsuit.",
+      "facts": [
+        { "text": "Nancy Ginsburg, the head of the city's juvenile detention system, will step down on Jan. 1, according to the Administration for Children's Services.", "refs": ["60723ad43c", "6172d7843a", "79bd0be9e6"] },
+        { "text": "Omari Harrell, 15, died last month at a Brooklyn detention center; he had been stabbed days earlier, The New York Times reported.", "refs": ["60723ad43c"] },
+        { "text": "The city's juvenile detention facilities have had years of overcrowding and violence, Gothamist reported.", "refs": ["6172d7843a"] },
+        { "text": "State Attorney General Letitia James announced an investigation into the city's juvenile detention system after Harrell's death.", "refs": ["nyc-w3"] },
+        { "text": "Harrell's family filed a $25 million lawsuit over his death, ABC7 reported.", "refs": ["nyc-w4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "79bd0be9e6", "note": "Says she will \"resign\" and names Harrell in the headline." },
+        { "ref": "6172d7843a", "note": "Says she is \"stepping down\" and refers to a \"child's death\" without naming him." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "60723ad43c", "takeaway": "Headline and summary only (paywalled): the Jan. 1 departure date and the earlier stabbing.", "read_full": false },
+        { "ref": "6172d7843a", "takeaway": "Headline and summary only: the departure, with overcrowding and violence as context.", "read_full": false },
+        { "ref": "79bd0be9e6", "takeaway": "Headline only: the resignation after Harrell's death.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "subway-safety-menin-arrests",
+      "headline": "Council speaker presses Mamdani on police hiring as NYPD makes more subway arrests",
+      "region": "Transit",
+      "importance": 4,
+      "summary": "Council Speaker Julie Menin said Mayor Zohran Mamdani's refusal to hire more police officers is a \"disservice\" to the NYPD, the New York Post reported. Separately, police arrested a suspect in the Dec. 4 fatal stabbing of Michael Brown at a Bronx subway station as he tried to board a flight at Newark Airport, and the Daily News reported three arrests of repeat offenders in the subway. This follows Wednesday's announcement of 200 more subway officers and federal charges in two transit attacks.",
+      "why_it_matters": "The argument is over how many police the city pays for and where they are posted, which affects both riders' safety and the city budget. It will come to a head in next year's budget talks between the mayor and the Council.",
+      "background": "Several killings in the subway this month, including that of Jacky Liang on a Brooklyn platform, have put transit safety at the center of city politics. Menin wants next year's budget to pay for 580 more officers; NY1 reported that Mamdani had agreed to that hiring earlier and canceled it over the summer. Mamdani has said the currently authorized force of about 35,000 can meet the city's needs, according to City & State. Gov. Kathy Hochul has said she supports more officers in the subway.",
+      "facts": [
+        { "text": "Menin called the mayor's refusal to hire more officers a \"disservice\" to the NYPD, the Post reported.", "refs": ["c698d870cb"] },
+        { "text": "A suspect in the Dec. 4 fatal stabbing of Michael Brown, 37, at the East 188th Street and Grand Concourse station was arrested Wednesday at Newark Airport.", "refs": ["d4d619f3c7", "0004cf5d4f"] },
+        { "text": "The NYPD arrested three repeat offenders in the subway after officials blamed recidivism for a rise in violence, the Daily News reported.", "refs": ["73161398c4"] },
+        { "text": "The transit workers' union renewed its call for two-person crews on subway trains, The Center Square reported.", "refs": ["1077fcebe3"] },
+        { "text": "In Whitestone, Queens, on Thursday morning, a man punched an MTA bus driver and was then stabbed by another passenger, police said.", "refs": ["cecb8b3202", "1e379a545f"] },
+        { "text": "Mamdani has said the 580 additional officers Menin seeks are not necessary and that the authorized force of 35,000 is sufficient, City & State reported.", "refs": ["nyc-w5"] },
+        { "text": "Gov. Hochul backed hiring more officers after the Liang killing, NY1 reported.", "refs": ["nyc-w6"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the NYPD needs more officers",
+          "positions": [
+            { "claim": "Menin says the city should hire more officers and that declining to do so is a disservice to the department.", "refs": ["c698d870cb", "nyc-w6"] },
+            { "claim": "Mamdani says the current authorized headcount is enough to meet New Yorkers' needs.", "refs": ["nyc-w5"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "c698d870cb", "note": "Presents the hiring question as the mayor's \"refusal\" and ties it to a \"subway violence spike.\"" },
+        { "ref": "73161398c4", "note": "Puts repeat offenders, not officer numbers, at the center of the violence." },
+        { "ref": "d4d619f3c7", "note": "Uses charged words for the suspect and dwells on the victim as a father." },
+        { "ref": "0004cf5d4f", "note": "Reports the same arrest in plain terms: a suspect caught trying to leave the city." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c698d870cb", "takeaway": "Headline and summary only: Menin's criticism of the mayor on police hiring.", "read_full": false },
+        { "ref": "d4d619f3c7", "takeaway": "Headline and summary only: the Newark Airport arrest, attributed to police sources.", "read_full": false },
+        { "ref": "0004cf5d4f", "takeaway": "Headline only: the Newark arrest in the Bronx subway killing.", "read_full": false },
+        { "ref": "73161398c4", "takeaway": "Headline only: three repeat offenders arrested in the subway.", "read_full": false },
+        { "ref": "1077fcebe3", "takeaway": "Headline only: the union's push for two-person crews.", "read_full": false },
+        { "ref": "cecb8b3202", "takeaway": "Headline and summary only: the Whitestone bus assault and stabbing, per police.", "read_full": false },
+        { "ref": "1e379a545f", "takeaway": "Headline only: the same Queens bus incident.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "kyras-law-signed",
+      "headline": "Hochul signs Kyra's Law, requiring judges to weigh abuse claims in custody cases",
+      "region": "Albany",
+      "importance": 4,
+      "summary": "Gov. Kathy Hochul on Thursday signed Kyra's Law, which requires New York courts to consider allegations of domestic violence and child abuse when deciding custody and visitation. The law is named for Kyra Franchetti, a 2-year-old from Long Island who was killed by her father during a court-ordered visit. Her mother, Jacqueline Franchetti, campaigned for the change for years.",
+      "why_it_matters": "Parents in custody disputes in the city's family courts will now have abuse allegations examined before a judge sets custody or visits. Family court judges had warned the added hearings would strain their caseloads.",
+      "background": "Kyra Franchetti was killed in 2016 by her father during a court-approved visit. Her mother pressed Albany for a law making a child's safety the first consideration in custody decisions. The Legislature passed the bill in June and sent it to the governor, who had until the end of the year to act. WAMC reported in September that an association of Family Court judges opposed the bill, saying it would make their workload unmanageable.",
+      "facts": [
+        { "text": "Hochul signed Kyra's Law on Thursday.", "refs": ["706bb606c4", "28700e84a3", "979ebcea42"] },
+        { "text": "The law requires courts to consider allegations of domestic violence and child abuse when making custody and visitation decisions.", "refs": ["979ebcea42", "28700e84a3"] },
+        { "text": "The law is named for Kyra Franchetti, who was 2 when her father killed her during a court-ordered visit.", "refs": ["706bb606c4", "28700e84a3"] },
+        { "text": "The Legislature passed the bill in June and it was delivered to the governor on June 15, Spectrum News reported.", "refs": ["nyc-w7"] },
+        { "text": "An association representing Family Court judges opposed the bill, saying it would make their workload unmanageable, WAMC reported in September.", "refs": ["nyc-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "706bb606c4", "note": "Describes the law's purpose as protecting children from parental abuse." },
+        { "ref": "28700e84a3", "note": "Focuses on what judges must now do and on the child's death." },
+        { "ref": "979ebcea42", "note": "Uses procedural language, \"safeguards,\" and leaves the name of the law out of the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "706bb606c4", "takeaway": "Headline and summary only: the signing and the story behind the law's name.", "read_full": false },
+        { "ref": "28700e84a3", "takeaway": "Headline and summary only: the requirement that judges review evidence of violence and abuse.", "read_full": false },
+        { "ref": "979ebcea42", "takeaway": "Headline and summary only (paywalled): what family courts must now consider.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "vision-zero-priority-corridors",
+      "headline": "City names 195 high-crash streets it plans to redesign within three years",
+      "region": "Transit",
+      "importance": 3,
+      "summary": "Mayor Zohran Mamdani on Friday released a map of 195 Vision Zero Priority Corridors, the streets with the most serious crashes, THE CITY reported. The city says it will make safety improvements on them over the next three years.",
+      "why_it_matters": "New Yorkers can see whether a street they walk, bike or drive on is among those the city ranks as most dangerous, and can hold the city to its three-year timetable. Only one outlet in today's ingest, the centrist THE CITY, covered the release.",
+      "background": "Vision Zero is the city's program, begun in 2014, to end traffic deaths. In September, Mamdani released an updated plan called Vision Zero Reimagined, which promised safety redesigns on all untreated priority corridors within three years. The city picks those corridors by ranking streets on how many pedestrians are killed or severely injured per mile. Streetsblog wrote in September that the plan was light on specifics.",
+      "facts": [
+        { "text": "Mamdani unveiled 195 Vision Zero Priority Corridors on Friday, and the city is targeting them for safety improvements over the next three years, THE CITY reported.", "refs": ["ad6f31985c"] },
+        { "text": "The city's September plan committed to completing safety redesigns on untreated priority corridors over three years, according to the mayor's office.", "refs": ["nyc-w9"] },
+        { "text": "Streetsblog described the September plan as a 54-page statement that was hazy on specifics.", "refs": ["nyc-w10"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "ad6f31985c", "note": "Leads with the ranking, calling the streets \"officially the most dangerous,\" ahead of the plan to fix them." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ad6f31985c", "takeaway": "Headline and summary only: the 195 corridors and the three-year target.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "legionnaires-cooling-tower-bills",
+      "headline": "Council approves stricter cooling tower rules after Legionnaires' outbreaks",
+      "region": "City Hall",
+      "importance": 3,
+      "summary": "The City Council approved a package of bills meant to prevent Legionnaires' disease by tightening the maintenance and monitoring of water cooling towers, Gothamist reported. According to the Council, the measures require towers to be cleaned and disinfected at least twice a year and set up a two-year pilot for reporting bacteria levels.",
+      "why_it_matters": "Legionnaires' disease spreads through contaminated water mist from building equipment and can be fatal, so the rules affect anyone who lives or works near large buildings. Building owners will have new cleaning and reporting duties. Only one outlet in today's ingest, the lean-left Gothamist, covered the vote.",
+      "background": "Legionnaires' disease is a type of pneumonia caused by Legionella bacteria, which can grow in the cooling towers that large buildings use for air conditioning. An outbreak in Harlem in summer 2025 sickened more than 100 people and killed seven, and the Council then required more frequent testing. This year the city had further outbreaks; Gothamist reported that the Guggenheim Museum on the Upper East Side was among the addresses the city identified as a source. The Council said the health department on Dec. 4 named eight Upper East Side towers and one in the South Bronx as suspected sources.",
+      "facts": [
+        { "text": "The Council approved bills to strengthen the maintenance and monitoring of cooling towers, Gothamist reported.", "refs": ["d8cc981c2c"] },
+        { "text": "The Guggenheim Museum was among the addresses the city identified as a source of a deadly outbreak last summer, Gothamist reported.", "refs": ["d8cc981c2c"] },
+        { "text": "The package includes a bill requiring owners to physically clean and disinfect cooling towers at least twice a year and a two-year pilot requiring owners to report Legionella levels, according to a Council release.", "refs": ["nyc-w11"] },
+        { "text": "The health department identified eight cooling towers on the Upper East Side and one in the South Bronx as suspected sources of this year's outbreaks, the Council said.", "refs": ["nyc-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d8cc981c2c", "note": "Presents the bills as prevention and points to a well-known museum as one outbreak source." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d8cc981c2c", "takeaway": "Headline and summary only: the Council vote and the cooling tower focus.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://thenextweb.com/news/new-york-amazon-delivery-protection-act-vote", "title": "New York set to pass Amazon delivery worker law without hire mandate", "outlet": "The Next Web" },
+    { "id": "nyc-w2", "url": "https://nbcnewyork.com/news/local/nyc-council-speaker-challenges-amazons-5-delivery-warning-ahead-of-bill-vote/6584495/", "title": "NYC Council speaker challenges Amazon's $5 delivery warning ahead of bill vote", "outlet": "NBC New York" },
+    { "id": "nyc-w3", "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-investigation-new-york-city-juvenile-detention", "title": "Attorney General James Announces Investigation Into New York City Juvenile Detention System", "outlet": "New York Attorney General" },
+    { "id": "nyc-w4", "url": "https://abc7news.com/story/family-files-25m-lawsuit-teen-omari-harrell-dies-juvenile-detention-center-brooklyn-new-york-city/20115006/", "title": "Family files $25M lawsuit after 15-year-old dies at juvenile detention center in NYC", "outlet": "ABC7" },
+    { "id": "nyc-w5", "url": "https://www.cityandstateny.com/policy/2026/12/mamdani-doesnt-want-raise-nypd-headcount/417746/", "title": "Mamdani doesn't want to raise NYPD headcount", "outlet": "City & State NY" },
+    { "id": "nyc-w6", "url": "https://ny1.com/nyc/all-boroughs/politics/2026/12/15/hochul-backs-hiring-more-cops-in-wake-of-jacky-liang-attack-mamdani-says-no", "title": "Hochul backs hiring more cops in wake of Jacky Liang attack; Mamdani says no", "outlet": "NY1" },
+    { "id": "nyc-w7", "url": "https://spectrumlocalnews.com/central-ny/politics/2026/06/15/kyra-s-law-to-hochul-s-desk", "title": "Kyra's Law to Hochul's desk", "outlet": "Spectrum News" },
+    { "id": "nyc-w8", "url": "https://www.wamc.org/2026-09-05/why-ny-judges-oppose-bill-to-make-safety-top-priority-in-child-custody-battles", "title": "Why NY judges oppose bill to make safety top priority in child custody battles", "outlet": "WAMC" },
+    { "id": "nyc-w9", "url": "https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-unveilsvision-zero-reimagined-to-make-streets-safe.html", "title": "Mayor Mamdani unveils Vision Zero Reimagined to make streets safe", "outlet": "NYC Mayor's Office" },
+    { "id": "nyc-w10", "url": "https://nyc.streetsblog.org/2026/09/15/vision-zero-report-2026-mayor-zohran-mamdani-street-safety-dot", "title": "Vision Zero report 2026: Mayor Zohran Mamdani, street safety and DOT", "outlet": "Streetsblog NYC" },
+    { "id": "nyc-w11", "url": "https://council.nyc.gov/press/2026/12/15/3441/", "title": "Council press release on Legionnaires' disease prevention legislation", "outlet": "New York City Council" }
+  ]
+}
