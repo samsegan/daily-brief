@@ -1,0 +1,192 @@
+{
+  "stories": [
+    {
+      "id": "stocks-extend-rebound",
+      "headline": "US stocks add to Thursday's surge and end the week higher, led by AI shares",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "US stocks rose again on Friday, Dec. 18, building on Thursday's rally, when the S&P 500 gained 3.2% in one day. The Wall Street Journal's market coverage said the Nasdaq jumped nearly 2% on Friday even as chipmaker Micron fell after cautious guidance, and credited better consumer sentiment and renewed optimism about artificial intelligence. Next week is shortened by the holiday, and Reuters says inflation data is the main event.",
+      "why_it_matters": "Most retirement accounts hold these indexes, and the week's swings show how much they now depend on a handful of AI companies and on where interest rates go next.",
+      "background": "US stocks fell sharply in early December; AP reported that by Dec. 15 the Dow had given up all of its gain for 2026. AP linked the selling to worries that high interest rates could slow the building of AI data centers. The Federal Reserve raised its benchmark rate by a quarter point on Dec. 9, to a range of 4% to 4.25%, and projected more increases in 2027. Because a few very large AI-related companies such as Nvidia make up a big share of the S&P 500 and Nasdaq, their moves swing the whole market. Stocks turned around on Thursday, Dec. 17, and kept rising on Friday.",
+      "facts": [
+        { "text": "On Thursday, Dec. 17, the S&P 500 rose 222.52 points, or 3.2%, to 7,196.60; the Dow rose 1,057.37 points, or 2.2%, to 48,973.79; and the Nasdaq composite rose 971.68 points, or 4.1%, to 24,420.18, according to AP's daily index summary.", "refs": ["business-w1"] },
+        { "text": "AP said Nvidia, which rose 11.9% on Thursday, was the biggest single force lifting the S&P 500 that day.", "refs": ["business-w1", "business-w5"] },
+        { "text": "On Friday, US stocks reversed early losses and added to Thursday's rally, the Financial Times reported; the Wall Street Journal said the Dow and S&P 500 extended their gains.", "refs": ["5356a1d59f", "c2bba4d633", "f5d28b729c"] },
+        { "text": "The Wall Street Journal's live market coverage said the Nasdaq jumped nearly 2% on Friday even though Micron fell after giving cautious guidance.", "refs": ["c2bba4d633"] },
+        { "text": "For the week, the Nasdaq gained 5.5%, the S&P 500 3.3% and the Dow 1.2%, according to Seeking Alpha's market wrap.", "refs": ["business-w2"] },
+        { "text": "The Wall Street Journal attributed Friday's rally to better consumer sentiment and renewed optimism about artificial intelligence.", "refs": ["b77ac6a56d"] },
+        { "text": "US consumer sentiment improved in December, though concerns about inflation remained, Reuters reported. The University of Michigan's preliminary December index was 55.7, up from 51.5 in November.", "refs": ["4edab72c68", "business-w6"] },
+        { "text": "Micron's latest quarterly report showed revenue of $63.61 billion and a forecast of about $68 billion for the current quarter, which was above the average analyst estimate but below some higher forecasts, Stocktwits reported.", "refs": ["business-w7"] },
+        { "text": "Inflation data is the main scheduled event in the coming holiday-shortened trading week, according to Reuters' week-ahead report.", "refs": ["30341d96d4"] },
+        { "text": "A Financial Times chart feature said stocks returned only a little more than cash in 2026.", "refs": ["cd9cc67dfb"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How much the indexes rose on Friday",
+          "positions": [
+            { "claim": "The Nasdaq rose nearly 2%, per the Wall Street Journal's live coverage; one market report put it at about 1.9%, to roughly 24,892, on preliminary figures.", "refs": ["c2bba4d633", "business-w3"] },
+            { "claim": "A ZEX PR Wire item citing Reuters gave much smaller gains: Dow up 0.78%, S&P 500 up 0.41%, Nasdaq up 0.27%.", "refs": ["business-w4"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "b77ac6a56d", "note": "Credits the rally to improving consumer and AI sentiment." },
+        { "ref": "4df9adbb13", "note": "Ties the surge to attention on a push for tougher tech export controls, which the other headlines don't mention." },
+        { "ref": "5356a1d59f", "note": "Presents Friday as a continuation of Thursday's one-day surge after an early dip." },
+        { "ref": "6b6ef9063b", "note": "Steps back to the risk ahead: rising interest rates and AI worries could derail a 2027 rally in retirement accounts." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c2bba4d633", "takeaway": "Headline and summary only (paywalled): live coverage noting the Nasdaq's near-2% jump and Micron's fall.", "read_full": false },
+        { "ref": "f5d28b729c", "takeaway": "Headline and summary only (paywalled): week-ending wrap mentioning Micron and consumer confidence.", "read_full": false },
+        { "ref": "b77ac6a56d", "takeaway": "Headline and summary only (paywalled): attributes the rally to consumer sentiment and AI optimism.", "read_full": false },
+        { "ref": "5356a1d59f", "takeaway": "Headline and summary only (paywalled): stocks reversed early losses to add to Thursday's rally.", "read_full": false },
+        { "ref": "4df9adbb13", "takeaway": "Headline only: links the surge to talk of tougher tech export controls.", "read_full": false },
+        { "ref": "4edab72c68", "takeaway": "Headline only: sentiment improved in December but inflation worries persist.", "read_full": false },
+        { "ref": "30341d96d4", "takeaway": "Headline only: looks ahead to inflation data in a holiday-shortened week.", "read_full": false },
+        { "ref": "6b6ef9063b", "takeaway": "Headline and summary only (paywalled): frames 2027 as a contest between AI hopes and rising rates.", "read_full": false },
+        { "ref": "cd9cc67dfb", "takeaway": "Headline and summary only (paywalled): stocks barely beat cash this year.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "boj-rate-hike-1-5",
+      "headline": "Bank of Japan raises its interest rate to 1.5%, the highest in 31 years",
+      "region": "Central banks",
+      "importance": 4,
+      "summary": "Japan's central bank raised its benchmark interest rate by a quarter point to about 1.5% on Friday, its third increase this year and the highest level in 31 years. The move came as Japanese inflation picked up, and Reuters reported that the bank signaled more increases as risks from a weak yen grow.",
+      "why_it_matters": "Japan was the last big economy with near-zero rates, and its investors hold large amounts of foreign assets, so higher Japanese rates can move currencies and borrowing costs elsewhere. It also adds to a wider pattern of central banks, including the Fed, raising rates.",
+      "background": "The Bank of Japan kept interest rates at or below zero for years to fight falling prices. It began raising them in 2024 as inflation returned, and has moved faster in 2026, with increases in June, September and now December. A weak yen makes imports such as fuel and food more expensive for Japanese households, which adds pressure on the bank to act. Elsewhere on Friday, Colombia's central bank unexpectedly raised its rate and Russia's held steady while warning of increases in 2027.",
+      "facts": [
+        { "text": "The Bank of Japan raised its policy rate by a quarter point to about 1.5%, a 31-year high.", "refs": ["3dd9369eac", "f8dac7b984", "bbf1b2b330", "beeec46a0a"] },
+        { "text": "It was the third increase this year, the most in a single year since 1989, the BBC reported.", "refs": ["01cd84fd7f"] },
+        { "text": "Japan's headline inflation rose to 2.5% in November from 2.3%, while a measure that strips out fresh food and energy held at 2.2%, CNBC reported.", "refs": ["dcd6a6f306"] },
+        { "text": "Reuters reported that the bank signaled further increases as risks from the yen mount; the Financial Times also cited inflation pressure and yen weakness.", "refs": ["beeec46a0a", "f8dac7b984"] },
+        { "text": "Before the meeting, all 70 economists in a Reuters poll expected the increase, and a Reuters preview said it would reinforce market bets on another rise around March or April 2027.", "refs": ["business-w8", "business-w9"] },
+        { "text": "Colombia's central bank unexpectedly raised its rate to 12.5% on Friday, Reuters reported.", "refs": ["48f274bfd8"] },
+        { "text": "Russia's central bank left its key rate unchanged for a third straight meeting but said it might raise borrowing costs next year, the Wall Street Journal reported.", "refs": ["f88401a664"] },
+        { "text": "Gold futures gave back part of the previous day's gains as rising interest rates weighed on prices, the Wall Street Journal reported.", "refs": ["9682534ffc"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "01cd84fd7f", "note": "Emphasizes the pace: the most rate increases in a year since 1989." },
+        { "ref": "dcd6a6f306", "note": "Pairs the increase with inflation at its highest in a year." },
+        { "ref": "beeec46a0a", "note": "Stresses what comes next: more increases, driven by risks from the yen." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "01cd84fd7f", "takeaway": "Headline and summary: third increase this year, most since 1989.", "read_full": false },
+        { "ref": "dcd6a6f306", "takeaway": "Headline and summary: gives the November inflation figures behind the move.", "read_full": false },
+        { "ref": "3dd9369eac", "takeaway": "Headline and summary only (paywalled): quarter-point move as inflation accelerates.", "read_full": false },
+        { "ref": "f8dac7b984", "takeaway": "Headline and summary only (paywalled): cites inflation pressure and yen weakness; rate at 1.5%.", "read_full": false },
+        { "ref": "beeec46a0a", "takeaway": "Headline only: bank signals more increases as yen risks mount.", "read_full": false },
+        { "ref": "bbf1b2b330", "takeaway": "Headline only (paywalled): benchmark rate raised to around 1.5%.", "read_full": false },
+        { "ref": "48f274bfd8", "takeaway": "Headline only: Colombia's surprise increase to 12.5%.", "read_full": false },
+        { "ref": "f88401a664", "takeaway": "Headline and summary only (paywalled): Russia holds, warns of 2027 increases.", "read_full": false },
+        { "ref": "9682534ffc", "takeaway": "Headline and summary only (paywalled): gold slips as rates rise.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "williams-ai-inflation-rates",
+      "headline": "New York Fed's Williams says AI-driven inflation will likely require higher interest rates",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "John Williams, president of the Federal Reserve Bank of New York, told CNBC on Friday that artificial intelligence is creating demand that is pushing up prices, and that this will likely require higher interest rates. His comments came nine days after the Fed raised its benchmark rate and projected more increases next year.",
+      "why_it_matters": "Higher Fed rates mean costlier mortgages, car loans and credit card balances. Williams is one of the Fed's most influential officials, so his view is a guide to where borrowing costs are heading in 2027.",
+      "background": "The Federal Reserve sets a benchmark interest rate that influences what banks charge for loans. On Dec. 9 it raised that rate by a quarter point to a range of 4% to 4.25%, under Chair Kevin Warsh, in a unanimous vote. Williams leads the New York Fed and is vice chair of the committee that sets rates. He has said since at least July that spending tied to artificial intelligence is his main inflation concern, and in November told Axios the AI boom could lead to more increases in 2027.",
+      "facts": [
+        { "text": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices, and that this will likely require higher interest rates.", "refs": ["04b07362e5"] },
+        { "text": "Reuters, citing the CNBC interview, reported Williams said demand-driven inflation calls for tighter monetary policy.", "refs": ["d6311658d5"] },
+        { "text": "On Dec. 9 the Fed raised the federal funds rate by a quarter point to a range of 4% to 4.25% in a unanimous vote, and the median official projected the rate at 4.6% at the end of 2027, according to the Fed's press conference transcript.", "refs": ["business-w10", "business-w11"] },
+        { "text": "In November, Williams told Axios the AI boom could lead the Fed to raise rates further in 2027; in July he said AI was his main inflation concern.", "refs": ["business-w12", "business-w13"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "04b07362e5", "note": "Puts AI in the headline as the cause of the inflation Williams is describing." },
+        { "ref": "d6311658d5", "note": "Uses the economic term 'demand-driven' and does not name AI in the headline." },
+        { "ref": "3df88eeb20", "note": "A consumer-advice piece that treats continued Fed increases as a given and focuses on the cost to people with card debt." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "04b07362e5", "takeaway": "Headline and summary: CNBC's own interview; AI-driven demand is raising prices and likely means higher rates.", "read_full": false },
+        { "ref": "d6311658d5", "takeaway": "Headline only: Reuters relays the CNBC interview as a call for tighter policy.", "read_full": false },
+        { "ref": "3df88eeb20", "takeaway": "Headline and summary: personal-finance piece noting record card balances as the Fed raises rates.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "anthropic-2-trillion-close",
+      "headline": "Anthropic shares jump 12%, closing above a $2 trillion market value for the first time",
+      "region": "Tech",
+      "importance": 3,
+      "summary": "Shares of AI company Anthropic rose 12% on Friday to $155.07, giving it a closing market value above $2 trillion for the first time, a month after its stock market debut. The New York Post said the gain capped a three-day rebound for technology stocks.",
+      "why_it_matters": "Anthropic is now among the largest US companies by market value, so its swings affect index funds that hold it and are a gauge of how investors feel about AI spending.",
+      "background": "Anthropic makes the Claude family of AI models. It listed on the Nasdaq on Nov. 19 in what CNBC called a record initial public offering, priced at $83 a share. The shares opened that day at $111.50, briefly valuing the company above $2 trillion when counting stock options and unvested shares, but trading was rocky afterward as AI stocks sold off. Friday was the first time it ended a trading day above that mark.",
+      "facts": [
+        { "text": "Anthropic shares rose 12% on Friday and the company closed above a $2 trillion market capitalization for the first time.", "refs": ["3f6d47e6f2", "fe972bf827", "ccaa3e9d55"] },
+        { "text": "The shares reached $155.07, the New York Post reported, describing the move as the end of a three-day rebound for a tech sector hit by fears about AI.", "refs": ["fe972bf827"] },
+        { "text": "Only seven other US companies have ever passed a $2 trillion market value, according to MarketWatch.", "refs": ["ccaa3e9d55"] },
+        { "text": "Anthropic held a record IPO in November, and trading got off to a rocky start after its Nasdaq debut, CNBC reported.", "refs": ["3f6d47e6f2"] },
+        { "text": "The shares began trading on Nov. 19, opening at $111.50, about 34% above the $83 IPO price.", "refs": ["business-w14", "business-w15"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3f6d47e6f2", "note": "Sets the milestone against the stock's rocky start after its IPO." },
+        { "ref": "fe972bf827", "note": "Describes investors rushing into 'discounted' tech stocks after a sell-off." },
+        { "ref": "ccaa3e9d55", "note": "Emphasizes how few companies have reached this size." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3f6d47e6f2", "takeaway": "Headline and summary: 12% gain, first close above $2 trillion, with the IPO context.", "read_full": false },
+        { "ref": "fe972bf827", "takeaway": "Headline and summary: gives the $155.07 share price and ties it to a three-day tech rebound.", "read_full": false },
+        { "ref": "ccaa3e9d55", "takeaway": "Headline and summary: places Anthropic among eight US companies to pass $2 trillion.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oil-weekly-gain-tanker-attacks",
+      "headline": "Oil ends the week higher after more attacks on tankers in the Middle East",
+      "region": "Energy",
+      "importance": 2,
+      "summary": "Crude oil prices rose over the week after a step-up in attacks on shipping in the Middle East, according to Reuters and the Wall Street Journal. Friday's own session ended mixed. Iran said it had struck a record number of oil tankers in a single day, the Daily Caller reported.",
+      "why_it_matters": "Crude prices feed into what drivers pay for gasoline and into inflation more broadly, which the Fed is already raising rates to contain.",
+      "background": "A large share of the world's oil moves by tanker through the Strait of Hormuz and nearby waters. Attacks on ships there raise the risk that supply is interrupted, and traders bid prices up when that risk grows. Shipping in the region has come under repeated attack this year amid a conflict involving Iran.",
+      "facts": [
+        { "text": "Oil was set for a weekly gain on Middle East tanker attacks, Reuters reported on Friday.", "refs": ["57d90c683e"] },
+        { "text": "Crude futures ended Friday's session mixed but gained for the week after increased attacks on shipping, the Wall Street Journal reported.", "refs": ["99d104894f"] },
+        { "text": "Iran claimed to have set a new record for oil tankers struck in a single day, the Daily Caller reported.", "refs": ["8ebf36c334"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "57d90c683e", "note": "A market story: the attacks appear as the reason for a weekly price gain." },
+        { "ref": "8ebf36c334", "note": "Leads with Iran's own claim of a record number of tankers struck, not with prices." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "57d90c683e", "takeaway": "Headline only: weekly gain attributed to tanker attacks.", "read_full": false },
+        { "ref": "99d104894f", "takeaway": "Headline and summary only (paywalled): mixed Friday session, higher week.", "read_full": false },
+        { "ref": "8ebf36c334", "takeaway": "Headline and summary: reports Iran's claim about tankers struck in one day.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/", "title": "How major US stock indexes fared Thursday, 12/17/2026", "outlet": "AP via La Nación" },
+    { "id": "business-w2", "url": "https://seekingalpha.com/news/4684772-nasdaq-adds-55-this-week-as-wall-street-ends-in-the-green?feed_item_type=news", "title": "Nasdaq adds 5.5% this week as Wall Street ends in the green", "outlet": "Seeking Alpha" },
+    { "id": "business-w3", "url": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/", "title": "Stock market today, December 18, 2026: Dow and S&P 500 extend gains as Nasdaq climbs despite Micron slide", "outlet": "Eurasia Business News" },
+    { "id": "business-w4", "url": "https://zexprwire.com/wall-street-extends-recovery-as-financial-shares-rise-and-micron-warning-weighs-on-chipmakers/", "title": "Wall Street Extends Recovery as Financial Shares Rise and Micron Warning Weighs on Chipmakers", "outlet": "ZEX PR Wire" },
+    { "id": "business-w5", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/wall-street-soars-as-ai-stocks-keep-rallying.html", "title": "Wall Street soars as AI stocks keep rallying", "outlet": "AP via CommBank Newsroom" },
+    { "id": "business-w6", "url": "https://www.morningstar.com/news/dow-jones/202612044628/us-consumer-mood-continuing-to-climb-in-december", "title": "U.S. Consumer Mood Continuing to Climb in December", "outlet": "Dow Jones via Morningstar" },
+    { "id": "business-w7", "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U", "title": "MU stock drops 5%: Micron posts another record quarter, but $68B revenue outlook and near-term demand concerns spook Wall Street", "outlet": "Stocktwits" },
+    { "id": "business-w8", "url": "https://www.nationthailand.com/news/world/40074498", "title": "Bank of Japan expected to raise policy rate to 1.5% in December", "outlet": "The Nation (Thailand)" },
+    { "id": "business-w9", "url": "https://gvwire.com/2026/12/17/bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes/", "title": "Bank of Japan to raise rates to 31-year high, signal more hikes", "outlet": "Reuters via GV Wire" },
+    { "id": "business-w10", "url": "https://federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf", "title": "Transcript of Chair's press conference, December 9, 2026", "outlet": "Federal Reserve" },
+    { "id": "business-w11", "url": "https://www.centralbanking.com/node/7978186", "title": "Fed delivers 25bp hike at final meeting of 2026", "outlet": "Central Banking" },
+    { "id": "business-w12", "url": "https://axios.com/2026/11/17/john-williams-new-york-fed-axios-bfd", "title": "Top Fed official: AI boom could fuel more rate hikes in 2027", "outlet": "Axios" },
+    { "id": "business-w13", "url": "https://fortune.com/2026/07/09/federal-reserve-john-williams-says-ai-is-now-his-main-inflation-concern/", "title": "Federal Reserve's John Williams says AI is now his main inflation concern", "outlet": "Fortune" },
+    { "id": "business-w14", "url": "https://cryptobriefing.com/anthropic-opens-34-above-ipo-price/", "title": "Anthropic tops $2 trillion valuation in Nasdaq debut surpassing SpaceX", "outlet": "Crypto Briefing" },
+    { "id": "business-w15", "url": "https://techstartups.com/2026/11/19/anthropic-hits-2-trillion-valuation-in-record-nasdaq-debut-surpassing-elon-musks-spacex/", "title": "Anthropic hits $2 trillion valuation in record Nasdaq debut, surpassing Elon Musk's SpaceX", "outlet": "Tech Startups" },
+    { "id": "business-w16", "url": "https://adn.com/business-economy/2026/12/16/wall-street-wobbles-in-mixed-trading-a-day-after-the-dow-lost-all-of-its-gain-for-2026", "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026", "outlet": "AP via Anchorage Daily News" }
+  ]
+}

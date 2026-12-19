@@ -1,0 +1,314 @@
+{
+  "stories": [
+    {
+      "id": "epstein-veto-override-lawsuits",
+      "headline": "Epstein files fight moves to court after Congress overrides Trump's veto",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "A day after the House and Senate overrode President Trump's veto of a second Epstein files bill, the first lawsuits invoking the new law were filed, including one by Epstein accusers against Attorney General Todd Blanche. Trump played down the override, while the administration has said it will contest the law in court, which legal experts told the BBC could delay any new releases.",
+      "why_it_matters": "The law gives victims, state attorneys general and members of Congress a way to sue the Justice Department over withheld records, so judges may now decide how much more the public sees and how fast. It is also the first time Congress has overridden a veto in Trump's second term.",
+      "background": "Jeffrey Epstein was a financier who died in jail in 2019 while awaiting trial on sex-trafficking charges. Congress passed an Epstein Files Transparency Act requiring the Justice Department to release its records on him, and lawmakers and survivors later said the department had not fully complied and had exposed some victims' names. A second bill, which lets victims, state prosecutors and members of Congress sue to enforce the first, passed the House 419-4 and the Senate unanimously earlier this month. Trump vetoed it, calling it unconstitutional, and both chambers overrode him on Thursday, Dec. 17. The vote came weeks after Republicans lost heavily in the November midterm elections.",
+      "facts": [
+        { "text": "The House voted 415-5 and the Senate 98-1 on Thursday to override the veto, making the bill law without the president's signature.", "refs": ["us-w1", "us-w2"] },
+        { "text": "Sen. Tommy Tuberville of Alabama cast the only Senate vote to sustain the veto.", "refs": ["us-w1"] },
+        { "text": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed since the override votes, CBS News reported.", "refs": ["ea0e73c61f"] },
+        { "text": "Epstein accusers sued Attorney General Todd Blanche over the handling of the files, according to The Washington Post and Axios.", "refs": ["6bd55888f4", "us-w3"] },
+        { "text": "The law lets Epstein's victims, state attorneys general and members of Congress sue the Justice Department in federal court over compliance with the original transparency act.", "refs": ["us-w1", "us-w3"] },
+        { "text": "The administration has threatened a legal fight over the law, and legal experts told the BBC that could delay new disclosures.", "refs": ["c01f818c0f", "us-w3"] },
+        { "text": "House Speaker Mike Johnson defended the override, saying \"we have to have justice,\" CNN reported.", "refs": ["a040f235dd"] },
+        { "text": "Trump played down the override and said Republican lawmakers had called to thank him for a veto he described as popular with them.", "refs": ["f547a9f897", "06115c14aa"] },
+        { "text": "CNN reported that the veto divided White House officials, with some worried Trump was not prepared for the political fallout.", "refs": ["36a6142232"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How Republican lawmakers viewed the veto",
+          "positions": [
+            { "claim": "Trump said the veto was popular with Republican lawmakers, who he said called to thank him.", "refs": ["06115c14aa"] },
+            { "claim": "The override passed 415-5 in the House and 98-1 in the Senate, with one Republican senator voting to sustain the veto.", "refs": ["us-w1", "us-w2"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "98609ae006", "note": "Casts the override as a sign of Trump's weakened hold on his party after the midterms." },
+        { "ref": "f547a9f897", "note": "Leads with Trump's own effort to minimize the override." },
+        { "ref": "c01f818c0f", "note": "Emphasizes that the law may not produce new files soon because of the coming court fight." },
+        { "ref": "ea0e73c61f", "note": "Focuses on the practical next step: the first suits filed under the law." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ea0e73c61f", "takeaway": "Counts at least three lawsuits filed under the new law.", "read_full": false },
+        { "ref": "6bd55888f4", "takeaway": "Headline only (paywalled): accusers sue Blanche over handling of the files.", "read_full": false },
+        { "ref": "c01f818c0f", "takeaway": "Legal experts say an administration challenge could slow any release.", "read_full": false },
+        { "ref": "a040f235dd", "takeaway": "Headline only: Speaker Johnson defends the override.", "read_full": false },
+        { "ref": "f547a9f897", "takeaway": "Headline only: Trump downplays the override.", "read_full": false },
+        { "ref": "06115c14aa", "takeaway": "Live blog recording Trump's claim that the veto was popular with Republican lawmakers.", "read_full": false },
+        { "ref": "36a6142232", "takeaway": "Headline only: reports a split among White House officials over the veto.", "read_full": false },
+        { "ref": "98609ae006", "takeaway": "Analysis tying the override to Trump's post-midterm standing.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Senate tally, the lone no vote and what the law allows.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Wire account of both override votes.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Explains how the dispute now shifts to the courts.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "mangione-federal-sentence",
+      "headline": "Luigi Mangione sentenced to just over 35 years in federal prison for killing UnitedHealthcare CEO",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "A federal judge in Manhattan sentenced Luigi Mangione on Friday to a little more than 35 years in prison for the 2024 killing of UnitedHealthcare chief executive Brian Thompson. Prosecutors had asked for life; Mangione apologized to the Thompson family in court. He still faces a state murder trial scheduled for February.",
+      "why_it_matters": "The case became a national flashpoint over anger at health insurers, and the sentence closes the federal half of it. The state murder case, which could add more prison time, is still ahead.",
+      "background": "Brian Thompson, the chief executive of UnitedHealthcare, was shot dead on a Manhattan street in December 2024. Luigi Mangione was arrested days later and charged in both federal and New York state court. Federal prosecutors at first sought the death penalty, but Judge Margaret Garnett dismissed the charges that would have allowed it. Mangione pleaded guilty in August to federal stalking charges and admitted the shooting. Before sentencing, prosecutors asked for life in prison and his lawyers asked for no more than 25 years.",
+      "facts": [
+        { "text": "Judge Margaret Garnett sentenced Mangione to slightly more than 35 years in federal prison.", "refs": ["5718965976", "dea2caf91a", "ce69bad6e4", "f66c6b63a8"] },
+        { "text": "Prosecutors had sought a life sentence after Mangione pleaded guilty to federal stalking charges.", "refs": ["f3b97d3b36", "us-w4"] },
+        { "text": "His lawyers had asked for a sentence of no more than 25 years.", "refs": ["us-w5"] },
+        { "text": "Mangione apologized to Thompson's family in court and said an \"evil line of reasoning\" had led him to act, The New York Times reported.", "refs": ["f5383a0154"] },
+        { "text": "Thompson's family called the sentence \"deeply disappointing,\" according to NBC News.", "refs": ["f66c6b63a8"] },
+        { "text": "Several of Thompson's relatives spoke publicly about their loss for the first time at the hearing.", "refs": ["9f26a669a1", "fcaaa2f21e"] },
+        { "text": "Mangione still faces a murder trial in New York state court, set for February.", "refs": ["f3b97d3b36", "c86361f9ec"] },
+        { "text": "Prosecutors originally sought the death penalty until Garnett dismissed the charges that carried it.", "refs": ["ce69bad6e4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "fcaaa2f21e", "note": "Centers the victim's brother and his rebuke of Mangione in court." },
+        { "ref": "3f4ef2ed6a", "note": "Its summary highlights Mangione's supporters and their anger at the health care system." },
+        { "ref": "dea2caf91a", "note": "Looks ahead to what the federal sentence means for the state murder case." },
+        { "ref": "9f26a669a1", "note": "Presents the hearing through the losses of both families." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5718965976", "takeaway": "Wire headline: more than 35 years.", "read_full": false },
+        { "ref": "f66c6b63a8", "takeaway": "Video report; carries the family's reaction to the sentence.", "read_full": false },
+        { "ref": "f3b97d3b36", "takeaway": "Summary only (paywalled): prosecutors sought life; state trial in February.", "read_full": false },
+        { "ref": "f5383a0154", "takeaway": "Summary only (paywalled): Mangione's apology in court.", "read_full": false },
+        { "ref": "9f26a669a1", "takeaway": "Summary only (paywalled): Thompson relatives speak publicly for the first time.", "read_full": false },
+        { "ref": "ce69bad6e4", "takeaway": "Notes the earlier dismissal of death-eligible charges.", "read_full": false },
+        { "ref": "dea2caf91a", "takeaway": "Headline only: implications for the state case.", "read_full": false },
+        { "ref": "fcaaa2f21e", "takeaway": "Focuses on the brother's statement and Mangione's response.", "read_full": false },
+        { "ref": "c86361f9ec", "takeaway": "Headline only: sentence with the state trial still to come.", "read_full": false },
+        { "ref": "3f4ef2ed6a", "takeaway": "Stresses the support Mangione has drawn.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Pre-sentencing report on prosecutors' request for life.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Pre-sentencing report on the defense's 25-year request.", "read_full": false }
+      ],
+      "social": "The Japan Times noted that Mangione has drawn supporters who say he voiced their anger at the U.S. health care system. In a letter to the judge before sentencing, he wrote that he was \"certainly not a hero,\" NPR reported."
+    },
+    {
+      "id": "farm-bill-passes",
+      "headline": "Congress sends five-year farm bill to Trump, delaying SNAP cost changes for two years",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "The Senate on Friday passed a five-year farm bill, clearing it for President Trump, who said he would sign it, according to the Associated Press. The bill raises price guarantees for farmers, pauses for two years the food-stamp changes enacted in Trump's tax law, and allows year-round sales of E15 gasoline.",
+      "why_it_matters": "The bill sets farm subsidies and food assistance rules for the next five years. For households on SNAP and the states that run the program, it postpones cost shifts that were about to take effect.",
+      "background": "The farm bill is the large law Congress is supposed to renew about every five years to set crop supports, conservation programs and food assistance, including SNAP, formerly called food stamps. The last full version passed in 2018 and has been kept alive by extensions. Trump's 2025 tax and spending law cut SNAP spending in part by requiring states to pay a share of benefit costs. The House passed this bill 376-43 before the Senate took it up. Its ethanol provision drew objections from some oil-state Republicans.",
+      "facts": [
+        { "text": "The Senate passed the five-year farm bill on Friday, sending it to the president.", "refs": ["b7159c4275", "69f0f5fa32", "47e9165438", "8478c0e8ab"] },
+        { "text": "Trump said he would sign it, the Associated Press reported.", "refs": ["b7159c4275"] },
+        { "text": "The bill delays for two years changes to SNAP that stem from Trump's tax legislation.", "refs": ["8478c0e8ab", "ebc1b5db38", "19ca4c1faf"] },
+        { "text": "It increases price guarantees for farmers.", "refs": ["ebc1b5db38"] },
+        { "text": "It permits year-round sales of E15, a gasoline blend with more ethanol, which Reuters described as a major win for the biofuels industry.", "refs": ["f5fb3fbdf7", "us-w6"] },
+        { "text": "It lets SNAP recipients buy hot rotisserie chickens with their benefits, NPR reported.", "refs": ["8478c0e8ab"] },
+        { "text": "It is the first long-term farm bill Congress has cleared in about eight years.", "refs": ["ebc1b5db38", "4256fefafc"] },
+        { "text": "The House had passed the bill 376-43.", "refs": ["us-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8478c0e8ab", "note": "Leads with the two-year delay to SNAP cuts." },
+        { "ref": "fdefd4ac49", "note": "Frames passage as the Senate setting aside a conservative priority." },
+        { "ref": "f5fb3fbdf7", "note": "Treats the bill mainly as a win for the biofuels industry." },
+        { "ref": "7c30a049af", "note": "Stresses that the SNAP relief goes to states while millions remain without benefits." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b7159c4275", "takeaway": "Wire headline: Senate passage and Trump's pledge to sign.", "read_full": false },
+        { "ref": "19ca4c1faf", "takeaway": "Wire summary: overwhelming vote, safety net for farmers, SNAP delay.", "read_full": false },
+        { "ref": "8478c0e8ab", "takeaway": "Focuses on SNAP provisions, including hot-food purchases.", "read_full": false },
+        { "ref": "ebc1b5db38", "takeaway": "Summary only (paywalled): bipartisan deal, price guarantees, SNAP pause.", "read_full": false },
+        { "ref": "4256fefafc", "takeaway": "Headline only (paywalled): relief for farmers, first new bill in eight years.", "read_full": false },
+        { "ref": "69f0f5fa32", "takeaway": "Headline only: bipartisan bill cleared for signature.", "read_full": false },
+        { "ref": "47e9165438", "takeaway": "Headline only: bill heads to Trump's desk.", "read_full": false },
+        { "ref": "fdefd4ac49", "takeaway": "Headline only: says a conservative priority was left out.", "read_full": false },
+        { "ref": "f5fb3fbdf7", "takeaway": "Headline only: year-round E15 as an industry win.", "read_full": false },
+        { "ref": "7c30a049af", "takeaway": "Headline only: limits of the SNAP relief.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Trade-press account of the House vote and the bill's main provisions before the final Senate vote.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "somali-refugees-deportation",
+      "headline": "Rubio clears the way to deport thousands of Somali refugees who lack green cards",
+      "region": "Immigration",
+      "importance": 4,
+      "summary": "Secretary of State Marco Rubio has determined that Somalis admitted to the United States as refugees who have not obtained permanent residence are a potential national security threat and may be deported. More than 4,400 people could be affected. The State Department said the decision sets the stage for the Department of Homeland Security to begin removals.",
+      "why_it_matters": "People who entered the country legally as refugees could now be removed, a step that reaches beyond those in the country illegally. It directly affects thousands of families, many in established Somali American communities.",
+      "background": "Refugees are admitted to the United States legally after overseas vetting and are expected to apply for permanent residence, known as a green card, after arriving. The Trump administration has taken a series of steps aimed at Somali immigrants, including ending Temporary Protected Status for Somalis earlier this year and ordering reviews of refugees admitted under President Biden, with green card approvals for them put on hold. Officials have cited terrorism concerns and a public-benefits fraud scandal in Minnesota, home to the largest Somali community in the country. Friday's determination by Rubio applies to Somali refugees who do not yet have green cards.",
+      "facts": [
+        { "text": "Rubio determined that thousands of Somalis admitted to the U.S. who have not acquired permanent residence are a potential national security threat and may be deported.", "refs": ["68bc463cb9", "49a807e9d8", "997a799ceb"] },
+        { "text": "More than 4,400 Somalis without green cards could be affected.", "refs": ["c80a7b45b7", "45904a1fb5"] },
+        { "text": "The State Department said the decision sets the stage for DHS to begin removal operations against thousands of Somali nationals, the New York Post reported.", "refs": ["db0db7e6ef"] },
+        { "text": "The State Department said Somali refugees present a \"persistent terrorist threat\" to the United States, according to the BBC.", "refs": ["309b41b52f"] },
+        { "text": "Critics say many of the refugees have waited months for green cards that federal authorities have not processed, Deutsche Welle reported.", "refs": ["45904a1fb5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "2e0c235a21", "note": "Headline adopts the State Department's description of the refugees as not integrated into American society." },
+        { "ref": "db0db7e6ef", "note": "Leads with terrorism and fraud concerns and quotes a \"Merry Christmas\" remark." },
+        { "ref": "45904a1fb5", "note": "Gives the number affected and critics' point that the green cards went unprocessed." },
+        { "ref": "309b41b52f", "note": "Attributes the threat description to the State Department as a claim." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "68bc463cb9", "takeaway": "Wire headline on Rubio's determination.", "read_full": false },
+        { "ref": "49a807e9d8", "takeaway": "Carries the wire summary of the determination.", "read_full": false },
+        { "ref": "997a799ceb", "takeaway": "Headline only: administration clears way to begin deportations.", "read_full": false },
+        { "ref": "c80a7b45b7", "takeaway": "Summary only (paywalled): more than 4,400 people could be forced to leave.", "read_full": false },
+        { "ref": "45904a1fb5", "takeaway": "Includes critics' account of stalled green card processing.", "read_full": false },
+        { "ref": "309b41b52f", "takeaway": "Reports the State Department's terrorism rationale as its claim.", "read_full": false },
+        { "ref": "db0db7e6ef", "takeaway": "Quotes the State Department on DHS removal operations.", "read_full": false },
+        { "ref": "2e0c235a21", "takeaway": "Headline only: uses the department's integration language.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Earlier report on the administration's review of refugees admitted under Biden.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Earlier report on the end of Temporary Protected Status for Somalis.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lutnick-nvidia-fallout",
+      "headline": "Commerce blacklists dozens of firms after Lutnick's Senate testimony on Nvidia chips reaching China",
+      "region": "White House",
+      "importance": 4,
+      "summary": "A day after senators questioned Commerce Secretary Howard Lutnick about advanced Nvidia chips reaching China, his department added Megaspeed Indonesia and dozens of other entities to its export blacklist. President Trump said he met Friday with Lutnick and Treasury Secretary Scott Bessent to settle a dispute between them over the matter, and Reuters reported that the Justice Department tried to question a Commerce official in a chip-smuggling investigation.",
+      "why_it_matters": "The dispute is about whether the government enforced its own limits on selling advanced AI chips that officials say could aid China's military. It also involves Nvidia, a company whose fortunes affect many retirement accounts.",
+      "background": "The United States restricts exports of the most advanced artificial intelligence chips to China. Nvidia, the leading maker of those chips, is at the center of a scandal over chips that allegedly reached China through intermediaries such as Megaspeed, a firm Nvidia had placed on its own internal no-sell list; Megaspeed and Nvidia have denied wrongdoing. Lutnick, whose department runs export controls, testified to the Senate Banking Committee on Thursday and pointed to disagreement with Treasury and the U.S. trade representative as a reason for delay in blacklisting Megaspeed. That set off a public dispute with Bessent. Separately, senators are trying to pass three chip export-control bills before the session ends after a defense bill that carried them stalled.",
+      "facts": [
+        { "text": "The Commerce Department on Friday added Megaspeed Indonesia and dozens more entities to its blacklist, CNBC reported.", "refs": ["ef99be9b51"] },
+        { "text": "At Thursday's Senate Banking Committee hearing, senators of both parties questioned Lutnick about Nvidia chips reaching China.", "refs": ["db02d32cfe", "fec574f362", "us-w10"] },
+        { "text": "Lutnick testified that the State Department asked in September for Megaspeed to be blacklisted and that Commerce listed it in November, saying Treasury and the trade representative had not agreed until then.", "refs": ["us-w9"] },
+        { "text": "Trump said he met Friday with Bessent and Lutnick to smooth over their dispute.", "refs": ["04ced29afa", "c808231503"] },
+        { "text": "Trump said Lutnick had defended himself well at the hearing.", "refs": ["f9e77a10ff", "7fde5c3513"] },
+        { "text": "White House economic adviser Kevin Hassett said Lutnick \"spoke truthfully for himself.\"", "refs": ["db02d32cfe"] },
+        { "text": "Reuters reported that the Justice Department tried to question a Commerce official about that person's role in its Nvidia chip-smuggling investigation.", "refs": ["1ed14052e0"] },
+        { "text": "Senators are making a last attempt to pass three chip export-control bills on their own after the annual defense bill stalled, The Hill reported.", "refs": ["457c4b1288", "97f9e33294"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Nvidia's internal no-sell list did the same job as a government blacklisting",
+          "positions": [
+            { "claim": "Lutnick told senators that Nvidia's own no-sell listing of Megaspeed had the same effect as the Entity List.", "refs": ["us-w9"] },
+            { "claim": "Sen. Tim Scott said the company list is an internal, non-public and unenforced corporate policy, and experts told CBS News only the Entity List carries federal penalties.", "refs": ["us-w9"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "fec574f362", "note": "Frames the testimony by how it landed with Trump, noting Lutnick's repeated use of \"fake news.\"" },
+        { "ref": "7fde5c3513", "note": "A sketch that characterizes the testimony as shifting blame." },
+        { "ref": "8271dbb76c", "note": "Emphasizes Bessent's anger at being blamed." },
+        { "ref": "ef99be9b51", "note": "Leads with the enforcement action that followed the hearing." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ef99be9b51", "takeaway": "Reports the new blacklistings and criticism of Commerce over chip diversion.", "read_full": false },
+        { "ref": "db02d32cfe", "takeaway": "Hassett's defense of Lutnick.", "read_full": false },
+        { "ref": "04ced29afa", "takeaway": "Summary only (paywalled): Trump's meeting with Bessent and Lutnick.", "read_full": false },
+        { "ref": "c808231503", "takeaway": "Video report on Trump mediating between the two secretaries.", "read_full": false },
+        { "ref": "8271dbb76c", "takeaway": "Headline only: Bessent's reaction and Mar-a-Lago visit.", "read_full": false },
+        { "ref": "1ed14052e0", "takeaway": "Headline only: exclusive on DOJ seeking to question a Commerce official.", "read_full": false },
+        { "ref": "f9e77a10ff", "takeaway": "Notes Trump's praise and falling prediction-market odds of Lutnick leaving.", "read_full": false },
+        { "ref": "fec574f362", "takeaway": "Reads the hearing through Trump's reaction.", "read_full": false },
+        { "ref": "7fde5c3513", "takeaway": "Critical sketch of the testimony; used only for Trump's quoted reaction.", "read_full": false },
+        { "ref": "457c4b1288", "takeaway": "Status of the chip export-control bills in the Senate.", "read_full": false },
+        { "ref": "97f9e33294", "takeaway": "Newsletter version of the chip-bill story.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Details Lutnick's testimony on the Megaspeed timeline and the no-sell list.", "read_full": false },
+        { "ref": "us-w10", "takeaway": "Hearing report on senators' questions about chip smuggling.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "soldier-maduro-bet-verdict",
+      "headline": "Special Forces soldier who bet on Maduro's capture convicted of wire fraud, cleared on four counts",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "A federal jury in Manhattan on Friday found Gannon Ken Van Dyke, a U.S. Special Forces soldier, guilty of wire fraud over Polymarket bets that paid about $400,000 when Venezuelan leader Nicolás Maduro was captured. The jury acquitted him of four other charges, including using confidential government information for personal gain.",
+      "why_it_matters": "It is the first trial verdict of its kind over prediction-market trading, and the split outcome leaves open how far existing law reaches people who bet on events they have inside knowledge of.",
+      "background": "U.S. forces captured Nicolás Maduro, then Venezuela's president, in a raid in January. Prosecutors said Van Dyke, a Special Forces soldier who took part in the operation, placed bets days earlier on Polymarket, a site where users wager on real-world events, that Maduro would be out of power. He was arrested in April and pleaded not guilty to a five-count indictment. At trial he argued that he relied on public information. The Commodity Futures Trading Commission has brought a parallel civil action.",
+      "facts": [
+        { "text": "A Manhattan federal jury convicted Van Dyke of wire fraud on Friday and acquitted him of four other charges.", "refs": ["8028952a0b", "c063edf981", "9576fb2b7b", "08c089afd4"] },
+        { "text": "The acquittals included charges that he unlawfully used confidential or military information to place the bets.", "refs": ["c063edf981", "8028952a0b"] },
+        { "text": "He made roughly $400,000 on the Polymarket trades.", "refs": ["9576fb2b7b", "dc2cef047c", "654f837f0f"] },
+        { "text": "He placed more than $30,000 across 13 bets days before Maduro was seized.", "refs": ["3c29a2433b", "us-w11"] },
+        { "text": "Van Dyke argued he used public information, not classified briefings, The New York Times reported.", "refs": ["b877d32821"] },
+        { "text": "The Wall Street Journal described it as the first case of its kind related to prediction-market trades to go to trial.", "refs": ["08c089afd4"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "63c41e9865", "note": "Calls it a split verdict." },
+        { "ref": "654f837f0f", "note": "Its summary says he was convicted for betting on classified information and does not mention the acquittals." },
+        { "ref": "b877d32821", "note": "Headline gives equal weight to the acquittal on most charges." },
+        { "ref": "3c29a2433b", "note": "Stresses that he helped capture Maduro." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8028952a0b", "takeaway": "Verdict with the four acquittals spelled out.", "read_full": false },
+        { "ref": "c063edf981", "takeaway": "Verdict; notes acquittal on the confidential-information charge.", "read_full": false },
+        { "ref": "9576fb2b7b", "takeaway": "Verdict and the size of the winnings.", "read_full": false },
+        { "ref": "08c089afd4", "takeaway": "Summary only (paywalled): mixed verdict in a first-of-its-kind case.", "read_full": false },
+        { "ref": "b877d32821", "takeaway": "Summary only (paywalled): his public-information defense.", "read_full": false },
+        { "ref": "63c41e9865", "takeaway": "Headline only: split verdict.", "read_full": false },
+        { "ref": "dc2cef047c", "takeaway": "Recaps the accusation and the winnings.", "read_full": false },
+        { "ref": "654f837f0f", "takeaway": "Leads with the conviction and his role in the raid.", "read_full": false },
+        { "ref": "3c29a2433b", "takeaway": "Gives the number and size of the bets.", "read_full": false },
+        { "ref": "us-w11", "takeaway": "Pre-verdict explainer on the charges and what the trial means for prediction markets.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "cory-mills-ethics-referral",
+      "headline": "House Ethics Committee refers Rep. Cory Mills to the Justice Department over $450,000 in cash",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "The House Ethics Committee on Friday referred Rep. Cory Mills, a Florida Republican who leaves office in January, to the Justice Department for possible criminal investigation. The committee said he received about $450,000 in cash from an unknown source while in Congress and found what it called significant misconduct in his campaign, his congressional work and his personal life.",
+      "why_it_matters": "A criminal referral of a sitting member by the House's own bipartisan ethics panel is uncommon, and the questions about unexplained cash will follow Mills after he leaves office.",
+      "background": "Cory Mills has represented a central Florida district since 2023 and lost his Republican primary in August. The House Ethics Committee, which is evenly split between the parties, had been reviewing a 2024 referral about his campaign finances and business interests and opened a wider investigation in November 2025 that also covered allegations about his conduct toward women. Mills has previously denied wrongdoing. Any further action now rests with the Justice Department.",
+      "facts": [
+        { "text": "The House Ethics Committee referred Mills to the Justice Department on Friday for a potential criminal investigation.", "refs": ["c3f69f5cfb", "0a69b5a487", "b9d86e521e", "3bdc868e49"] },
+        { "text": "The committee cited potential crimes related to $450,000 in cash it said he received from an unknown source during his time in Congress.", "refs": ["a60592767b", "0a69b5a487", "e6637057a4"] },
+        { "text": "The committee said it found \"significant misconduct\" in his campaign, his congressional career and his personal life.", "refs": ["b9d86e521e", "0a69b5a487"] },
+        { "text": "The investigation covered his finances, foreign travel and treatment of women.", "refs": ["c3f69f5cfb", "07d3f0b974"] },
+        { "text": "The committee said bank records showed a series of ATM cash deposits, often within days of one another and sometimes on the same day, The Guardian reported.", "refs": ["06115c14aa"] },
+        { "text": "Mills lost his primary in August and is leaving Congress.", "refs": ["c3f69f5cfb"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "c3f69f5cfb", "note": "Stresses the breadth of the probe: finances, travel and treatment of women." },
+        { "ref": "e6637057a4", "note": "Focuses on the unexplained cash." },
+        { "ref": "280e8e5a61", "note": "Headline centers on the criminal referral and the dollar figure." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c3f69f5cfb", "takeaway": "Scope of the probe and Mills's primary loss.", "read_full": false },
+        { "ref": "0a69b5a487", "takeaway": "Quotes the committee on a wide range of misconduct.", "read_full": false },
+        { "ref": "b9d86e521e", "takeaway": "Quotes the committee's finding of significant misconduct.", "read_full": false },
+        { "ref": "a60592767b", "takeaway": "Wire summary: cash from an unknown source during his time in Congress.", "read_full": false },
+        { "ref": "3bdc868e49", "takeaway": "Wire headline on the referral.", "read_full": false },
+        { "ref": "e6637057a4", "takeaway": "Summary only (paywalled): report and referral.", "read_full": false },
+        { "ref": "07d3f0b974", "takeaway": "Notes the probe covered finances, travel and conduct with women.", "read_full": false },
+        { "ref": "06115c14aa", "takeaway": "Live blog quoting the committee on the pattern of ATM deposits.", "read_full": false },
+        { "ref": "280e8e5a61", "takeaway": "Headline only: referral over cash deposits.", "read_full": false },
+        { "ref": "us-w12", "takeaway": "Report on the opening of the committee's investigation in November 2025.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.thewrap.com/media-platforms/politics/senate-overrides-trump-veto-epstein-files-bill/", "title": "Senate Votes 98-1 to Override Trump's Veto of Epstein Files Bill, Making It Law", "outlet": "TheWrap" },
+    { "id": "us-w2", "url": "https://www.wabe.org/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency/", "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump's veto", "outlet": "Associated Press via WABE" },
+    { "id": "us-w3", "url": "https://axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims", "title": "Epstein files fight shifts from Congress to the courts", "outlet": "Axios" },
+    { "id": "us-w4", "url": "https://www.ctvnews.ca/world/article/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing/", "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing", "outlet": "CTV News" },
+    { "id": "us-w5", "url": "https://www.opb.org/article/2026/12/05/luigi-mangione-pens-apology-letter-ahead-of-sentencing/", "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing", "outlet": "NPR via OPB" },
+    { "id": "us-w6", "url": "https://www.agweb.com/news/policy/we-are-not-going-home-until-we-pass-it-senate-poised-final-farm-bill-vote", "title": "'We Are Not Going Home Until We Pass It:' Senate Poised for Final Farm Bill Vote", "outlet": "AgWeb" },
+    { "id": "us-w7", "url": "https://www.pbs.org/newshour/politics/trump-administration-plans-to-review-refugees-admitted-under-biden-memo-obtained-by-the-ap-says", "title": "Trump administration plans to review refugees admitted under Biden, memo obtained by the AP says", "outlet": "PBS NewsHour" },
+    { "id": "us-w8", "url": "https://www.aljazeera.com/news/2026/1/13/us-to-end-deportation-protections-for-somalis", "title": "US to end deportation protections for Somalis", "outlet": "Al Jazeera" },
+    { "id": "us-w9", "url": "https://www.cbsnews.com/news/lutnick-nvidia-no-sell-list-entity-list-megaspeed/", "title": "Lutnick, Nvidia's no-sell list and the Entity List", "outlet": "CBS News" },
+    { "id": "us-w10", "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling", "title": "Senators drill in on Lutnick over Nvidia chip smuggling", "outlet": "Roll Call" },
+    { "id": "us-w11", "url": "https://aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets", "title": "What a US soldier's Maduro betting trial could mean for prediction markets", "outlet": "Al Jazeera" },
+    { "id": "us-w12", "url": "https://www.wusf.org/politics-issues/2025-11-20/ethics-panel-opens-investigation-of-florida-representative-cory-mills", "title": "Ethics panel opens investigation of Florida Representative Cory Mills", "outlet": "WUSF" }
+  ]
+}

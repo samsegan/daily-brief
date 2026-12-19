@@ -1,0 +1,58 @@
+{
+  "overview": "A federal judge sentenced Luigi Mangione to just over 35 years in prison for the 2024 killing of UnitedHealthcare chief executive Brian Thompson; he still faces a state murder trial early next year. The first lawsuits seeking more Jeffrey Epstein records were filed after Congress overrode President Trump's veto of a second Epstein files law, and the administration has signaled a legal fight over it. Trump, hosting South Korea's president at Mar-a-Lago, threatened to pull U.S. troops unless Seoul narrows its trade surplus and pays more for defense, and said he expects to meet North Korea's Kim Jong Un next year. Secretary of State Marco Rubio determined that thousands of Somali refugees without permanent residence can be deported. In Congo, the International Monetary Fund released more money as an Ebola outbreak that PBS NewsHour described as the second-largest on record, with more than 6,500 deaths, neared a city of 17 million.",
+  "markets": {
+    "summary": "U.S. stocks rose again on Friday, adding to Thursday's large rally and ending the week higher, according to The Wall Street Journal and the Financial Times. The Journal tied the gains to renewed optimism about artificial intelligence companies and to a Reuters-reported improvement in consumer sentiment, a survey of how people feel about their finances and the economy. Chipmaker Micron fell after giving a cautious outlook, while Anthropic rose 12% to close above a $2 trillion market value for the first time, CNBC reported. Pulling the other way, New York Fed President John Williams told CNBC that AI-driven demand is pushing up prices and will likely require higher interest rates, and the Bank of Japan raised its rate to 1.5%, a 31-year high. Today's edition has no index or price table because the market data source refused the site's requests this morning.",
+    "movers": [],
+    "concept": {
+      "term": "PCE price index",
+      "explanation": "The personal consumption expenditures price index is a monthly government measure of how fast the prices of the things households buy are rising. It is the inflation gauge the Federal Reserve uses for its 2% target; unlike the better-known consumer price index, it covers spending made on your behalf, such as employer-paid health insurance, and adjusts as people switch to cheaper substitutes. It moves with rents, wages, energy and import costs. It reaches your wallet through the Fed: a hot reading makes higher interest rates more likely, which raises what you pay on mortgages, car loans and credit cards, and a cool one does the opposite."
+    },
+    "watch": [
+      "Wed Dec 23: November PCE inflation report and the final estimate of third-quarter GDP are scheduled",
+      "Thu Dec 24: U.S. stock markets close early, at 1 p.m. Eastern, for Christmas Eve",
+      "Fri Dec 25: U.S. stock and bond markets closed for Christmas"
+    ]
+  },
+  "trending": [
+    {
+      "title": "automatic military draft registration 2026",
+      "context": "A law passed a year ago requires the Selective Service System to start registering draft-age men automatically this month instead of having them sign up themselves; there is no active draft, which would take a new act of Congress.",
+      "signal": "google"
+    },
+    {
+      "title": "earthquake now",
+      "context": "Earthquake searches spiked; the quake in today's news is a strong one off Hokkaido, Japan, that led the country's weather agency to warn of a raised risk of a larger one over the coming week.",
+      "signal": "google"
+    },
+    {
+      "title": "Luigi Mangione",
+      "context": "He was sentenced in federal court to just over 35 years for the killing of UnitedHealthcare CEO Brian Thompson, whose family members spoke publicly in court for the first time.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Howard Lutnick",
+      "context": "The commerce secretary was questioned by senators about advanced Nvidia chips reaching China, and Trump met with him and Treasury Secretary Scott Bessent on Friday to settle a public dispute over the matter.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Epstein files",
+      "context": "Congress overrode Trump's veto of a second Epstein files transparency law, and the first lawsuits invoking it have already been filed.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Avengers: Doomsday reviews",
+      "context": "The Marvel film opened the same weekend as Dune: Part Three to poor reviews but record preview ticket sales, a pairing fans have nicknamed 'Dunesday'.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Trump administration moves to deport Somali refugees",
+      "context": "Secretary of State Marco Rubio determined that thousands of Somalis admitted as refugees who have not obtained permanent residence may be deported.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "2026 Barič explosions",
+      "context": "Blasts at an explosives factory outside Belgrade, Serbia, killed at least 16 people, according to the Associated Press, and injured many more.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}
