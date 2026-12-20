@@ -1,0 +1,1083 @@
+{
+  "stories": [
+    {
+      "id": "israel-protests-eisenkot",
+      "headline": "Dozens of police hurt as Netanyahu-backed protests against Israel's new government turn violent",
+      "region": "Middle East",
+      "importance": 5,
+      "summary": "Thousands of people rallied in Tel Aviv on Saturday night against Prime Minister Gadi Eisenkot's government after former prime minister Benjamin Netanyahu called for the demonstration. Police said at least 45 people were arrested and dozens of officers were injured as some protesters threw rocks and fireworks and lit fires on a major highway. Eisenkot said on Sunday that his government would \"not surrender\" and urged the opposition to act responsibly.",
+      "why_it_matters": "Israel's change of government is being contested in the streets, with police injured and an Arab party leader's home surrounded. How the standoff develops affects stability in Israel and its dealings with Washington, where Eisenkot is due to meet President Trump on Tuesday.",
+      "background": "Gadi Eisenkot recently replaced Benjamin Netanyahu as Israel's prime minister. His government depends on the votes of lawmakers from Israel's Arab minority, including the Ra'am party led by Mansour Abbas, which Netanyahu has made a central line of attack. Netanyahu told supporters he would fight the government \"in the streets and everywhere\". A rally the previous Saturday also ended with a blocked Tel Aviv highway, 32 arrests and five injured officers, according to JNS. The Washington Post described this weekend's rally as the largest since Eisenkot took office.",
+      "facts": [
+        {
+          "text": "Thousands of people demonstrated in Tel Aviv on Saturday night against Eisenkot's government, following a call from Netanyahu.",
+          "refs": [
+            "f8c79b9a71",
+            "e50a62df78"
+          ]
+        },
+        {
+          "text": "Police said at least 45 people were arrested.",
+          "refs": [
+            "f8c79b9a71",
+            "46059f3ab7"
+          ]
+        },
+        {
+          "text": "France 24 reported that rioters threw rocks and fireworks at police and lit fires on a major Tel Aviv highway, and that outnumbered officers had to fall back; the Financial Times also reported a blocked highway and fires.",
+          "refs": [
+            "46059f3ab7",
+            "4201145817"
+          ]
+        },
+        {
+          "text": "Eisenkot said on Sunday that the government would \"not surrender\".",
+          "refs": [
+            "908129be52",
+            "e50a62df78"
+          ]
+        },
+        {
+          "text": "Eisenkot condemned the violence and urged the opposition to \"act responsibly\", the Guardian reported.",
+          "refs": [
+            "63c25053ad"
+          ]
+        },
+        {
+          "text": "Netanyahu had told supporters he would fight the government \"in the streets and everywhere\", criticizing Eisenkot's reliance on lawmakers from Israel's Arab minority.",
+          "refs": [
+            "de474ed404",
+            "63c25053ad"
+          ]
+        },
+        {
+          "text": "The Guardian reported that protesters surrounded the house of Mansour Abbas, leader of the Ra'am party, which supports the government, and that the security minister accused Netanyahu of fuelling \"violence and chaos\".",
+          "refs": [
+            "36fe437be7"
+          ]
+        },
+        {
+          "text": "Reuters reported that Netanyahu called for the toppling of Eisenkot's government.",
+          "refs": [
+            "12e95d07c3"
+          ]
+        },
+        {
+          "text": "At a rally a week earlier, police arrested 32 people and five officers were hurt after protesters blocked the Ayalon Highway, JNS reported.",
+          "refs": [
+            "world-w1"
+          ]
+        },
+        {
+          "text": "Eisenkot is due to meet President Trump on Tuesday; he said the meeting would be \"very short and focused\", according to the Times of Israel.",
+          "refs": [
+            "cbfe6babb9",
+            "23467d5c50"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "How many police officers were injured",
+          "positions": [
+            {
+              "claim": "29 officers were injured.",
+              "refs": [
+                "de474ed404",
+                "63c25053ad"
+              ]
+            },
+            {
+              "claim": "43 officers were injured.",
+              "refs": [
+                "46059f3ab7"
+              ]
+            },
+            {
+              "claim": "At least 45 people were injured in all.",
+              "refs": [
+                "36fe437be7"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "46059f3ab7",
+          "note": "Calls the participants rioters and names them as Netanyahu supporters; leads with the police injury count."
+        },
+        {
+          "ref": "10736ed76e",
+          "note": "Emphasizes the size of the demonstration, the largest since Eisenkot took office, and does not mention violence in the headline."
+        },
+        {
+          "ref": "12e95d07c3",
+          "note": "Leads with Netanyahu's call to bring down the government and notes the protests turned violent \"again\"."
+        },
+        {
+          "ref": "63c25053ad",
+          "note": "Leads with Eisenkot's condemnation and labels the protests rightwing."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "de474ed404",
+          "takeaway": "Headline and summary only: 29 police injured, with Netanyahu's \"in the streets\" remark.",
+          "read_full": false
+        },
+        {
+          "ref": "4201145817",
+          "takeaway": "Headline and summary only (paywalled): dozens injured, highway blocked, fires started.",
+          "read_full": false
+        },
+        {
+          "ref": "f8c79b9a71",
+          "takeaway": "Headline and summary only (paywalled): 45 arrests, stone throwing, Netanyahu called the rally.",
+          "read_full": false
+        },
+        {
+          "ref": "63c25053ad",
+          "takeaway": "Headline and summary only: Eisenkot's condemnation and call for the opposition to act responsibly.",
+          "read_full": false
+        },
+        {
+          "ref": "46059f3ab7",
+          "takeaway": "Headline and summary only: describes a riot, 43 police injured, officers falling back.",
+          "read_full": false
+        },
+        {
+          "ref": "908129be52",
+          "takeaway": "Headline and summary only: Eisenkot's \"not surrender\" statement.",
+          "read_full": false
+        },
+        {
+          "ref": "10736ed76e",
+          "takeaway": "Headline only (paywalled): frames it as the largest demonstration of Eisenkot's term.",
+          "read_full": false
+        },
+        {
+          "ref": "e50a62df78",
+          "takeaway": "Headline and summary only: Eisenkot's response and Netanyahu's call to protest.",
+          "read_full": false
+        },
+        {
+          "ref": "12e95d07c3",
+          "takeaway": "Headline only: Netanyahu calls for toppling the government.",
+          "read_full": false
+        },
+        {
+          "ref": "36fe437be7",
+          "takeaway": "Live blog summary only: Abbas's house surrounded, security minister blames Netanyahu.",
+          "read_full": false
+        },
+        {
+          "ref": "cbfe6babb9",
+          "takeaway": "Headline only: Eisenkot on Tuesday's Trump meeting.",
+          "read_full": false
+        },
+        {
+          "ref": "23467d5c50",
+          "takeaway": "Summary only: agenda for the first Trump-Eisenkot meeting.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w1",
+          "takeaway": "Search result on the previous Saturday's rally: 32 arrests, five officers hurt.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bangladesh-hasina-clashes",
+      "headline": "At least seven killed in Bangladesh as security forces clash with Hasina supporters",
+      "region": "Asia-Pacific",
+      "importance": 4,
+      "summary": "Security forces and supporters of ousted prime minister Sheikh Hasina clashed across Bangladesh on Saturday, leaving at least seven people dead and dozens injured, according to the Associated Press and other outlets; France 24 put the toll at eight on Sunday. The government deployed thousands of security personnel on Sunday. Hasina, in exile in India, accused the government of a \"massacre\" and warned of retaliation.",
+      "why_it_matters": "The death toll has risen with each round of unrest ahead of Hasina's possible return, and she is now warning of retaliation, which points to more violence for people living there. In this ingest the story was covered by left-leaning and center outlets only; no right-leaning outlet carried it.",
+      "background": "Sheikh Hasina was Bangladesh's prime minister until she was ousted, and she now lives in exile in India. Her party, the Awami League, is banned. According to Al Jazeera, the ban has been upheld by the Bangladesh Nationalist Party government of Prime Minister Tarique Rahman, and the Awami League called a 48-hour nationwide lockdown in late November to demand that the ban be lifted and cases against Hasina dropped; two people were killed then. Her supporters have stepped up protests as she talks of returning.",
+      "facts": [
+        {
+          "text": "Security forces clashed on Saturday with supporters of ousted prime minister Sheikh Hasina.",
+          "refs": [
+            "41b4120160",
+            "a1cecd601a"
+          ]
+        },
+        {
+          "text": "Protesters blocked highways and demanded Hasina's return from exile in India, Deutsche Welle reported.",
+          "refs": [
+            "a1cecd601a"
+          ]
+        },
+        {
+          "text": "Bloomberg, citing the Prothom Alo newspaper, said those clashing with security forces were activists of the banned Awami League and affiliated groups.",
+          "refs": [
+            "c4bf2d9871"
+          ]
+        },
+        {
+          "text": "Bangladesh deployed thousands of security personnel on Sunday, France 24 reported.",
+          "refs": [
+            "c681c0252b"
+          ]
+        },
+        {
+          "text": "Hasina accused the government of a \"massacre\" and said \"every blow will be met with a counter-blow\", the Hindu reported.",
+          "refs": [
+            "756e2913ea"
+          ]
+        },
+        {
+          "text": "Two people were killed in late November in violence linked to Hasina's return plan and a lockdown called by the Awami League, Al Jazeera reported.",
+          "refs": [
+            "world-w2"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people were killed and injured",
+          "positions": [
+            {
+              "claim": "Five dead and more than 60 injured (early Associated Press count).",
+              "refs": [
+                "8ae84651f3"
+              ]
+            },
+            {
+              "claim": "Six dead and more than 50 injured.",
+              "refs": [
+                "a1cecd601a"
+              ]
+            },
+            {
+              "claim": "Seven dead, with at least 75 to more than 80 injured.",
+              "refs": [
+                "bb5e836282",
+                "c4bf2d9871",
+                "41b4120160"
+              ]
+            },
+            {
+              "claim": "Eight dead, as of Sunday.",
+              "refs": [
+                "c681c0252b"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "41b4120160",
+          "note": "Describes a clash between security forces and Hasina's supporters, leading with casualties."
+        },
+        {
+          "ref": "c681c0252b",
+          "note": "Leads with the government's security deployment and calls the dead \"protest deaths\"."
+        },
+        {
+          "ref": "756e2913ea",
+          "note": "Leads with Hasina's accusation and her warning of retaliation."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "8ae84651f3",
+          "takeaway": "Headline and summary only: early wire count of five dead, more than 60 hurt.",
+          "read_full": false
+        },
+        {
+          "ref": "a1cecd601a",
+          "takeaway": "Headline and summary only: six dead, highway blockades, demand for Hasina's return.",
+          "read_full": false
+        },
+        {
+          "ref": "bb5e836282",
+          "takeaway": "Headline and summary only: seven dead, more than 80 injured, tightened security.",
+          "read_full": false
+        },
+        {
+          "ref": "c4bf2d9871",
+          "takeaway": "Summary only (paywalled): seven dead, cites Prothom Alo, notes the Awami League ban.",
+          "read_full": false
+        },
+        {
+          "ref": "41b4120160",
+          "takeaway": "Headline only: seven killed, scores hurt.",
+          "read_full": false
+        },
+        {
+          "ref": "c681c0252b",
+          "takeaway": "Headline and summary only: eight dead, thousands of security personnel deployed.",
+          "read_full": false
+        },
+        {
+          "ref": "756e2913ea",
+          "takeaway": "Headline and summary only: Hasina's statement.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w2",
+          "takeaway": "Search result giving background on the November violence, the party ban and the current government.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "romania-black-sea-drones",
+      "headline": "Romania blames Russia for drone strikes on three merchant ships in the Black Sea",
+      "region": "Europe",
+      "importance": 4,
+      "summary": "Romanian President Nicusor Dan said on Saturday that Russia was responsible for drone attacks a day earlier that hit three commercial vessels in the Black Sea, leaving one on fire. The same day, a Romanian F-16 shot down a drone in Romanian airspace. The summaries available did not include a Russian response.",
+      "why_it_matters": "Romania is a NATO member, so attacks in its waters and airspace raise the risk of the war in Ukraine drawing in the alliance. Attacks on merchant ships can also raise shipping and insurance costs for goods moving through the Black Sea.",
+      "background": "Romania borders Ukraine and the Black Sea, and drones linked to Russia's war in Ukraine have repeatedly entered its airspace; in July, Romania shot down three drones in three days, the Moscow Times reported. Days before Dan's remarks, Romania's Defense Ministry said it had foiled a string of sabotage attempts allegedly coordinated by Russia. European governments have voiced growing concern that Moscow may escalate against countries that support Ukraine.",
+      "facts": [
+        {
+          "text": "Dan said on Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea on Friday.",
+          "refs": [
+            "f289321b52",
+            "034e4b2961"
+          ]
+        },
+        {
+          "text": "One of the three ships was left ablaze.",
+          "refs": [
+            "5cb77db868",
+            "889718c986"
+          ]
+        },
+        {
+          "text": "Dan said: \"There is absolutely no doubt: this is Russian aggression against commercial vessels,\" according to the South China Morning Post.",
+          "refs": [
+            "5cb77db868"
+          ]
+        },
+        {
+          "text": "A Romanian F-16 shot down a drone on Saturday.",
+          "refs": [
+            "889718c986",
+            "87dc3af318",
+            "3e8ba0b3b2"
+          ]
+        },
+        {
+          "text": "Romania's Defense Ministry said days earlier that a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months, the Hindu reported.",
+          "refs": [
+            "fa3e9ef112"
+          ]
+        },
+        {
+          "text": "Romania shot down three drones in three days in late July, the Moscow Times reported.",
+          "refs": [
+            "world-w3"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "aae99eafbc",
+          "note": "Adds Dan's warning of a wider war against Europe to the headline."
+        },
+        {
+          "ref": "19d5fb45d9",
+          "note": "Stresses that the ships were in a NATO country's waters."
+        },
+        {
+          "ref": "87dc3af318",
+          "note": "Leads with the F-16 shootdown rather than the ship attacks."
+        },
+        {
+          "ref": "8ff78ad66f",
+          "note": "Plain attribution: the president blames Russia for the attacks."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "034e4b2961",
+          "takeaway": "Headline only: Dan blames Russia.",
+          "read_full": false
+        },
+        {
+          "ref": "5cb77db868",
+          "takeaway": "Summary only (paywalled): three ships hit, one ablaze, with Dan's quote.",
+          "read_full": false
+        },
+        {
+          "ref": "889718c986",
+          "takeaway": "Headline and summary only: ship attacks plus the F-16 shootdown.",
+          "read_full": false
+        },
+        {
+          "ref": "fa3e9ef112",
+          "takeaway": "Headline and summary only: adds the foiled sabotage attempts.",
+          "read_full": false
+        },
+        {
+          "ref": "87dc3af318",
+          "takeaway": "Headline and summary only: focuses on the F-16 interception.",
+          "read_full": false
+        },
+        {
+          "ref": "aae99eafbc",
+          "takeaway": "Headline and summary only: highlights the warning of a wider war on Europe.",
+          "read_full": false
+        },
+        {
+          "ref": "f289321b52",
+          "takeaway": "Headline and summary only: places the attacks in fears of Russian escalation with Europe.",
+          "read_full": false
+        },
+        {
+          "ref": "19d5fb45d9",
+          "takeaway": "Headline and summary only: NATO-waters angle and wider European concern.",
+          "read_full": false
+        },
+        {
+          "ref": "3e8ba0b3b2",
+          "takeaway": "Headline and summary only: drone shot down in NATO airspace.",
+          "read_full": false
+        },
+        {
+          "ref": "8ff78ad66f",
+          "takeaway": "Headline only: wire story on Dan's accusation.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w3",
+          "takeaway": "Search result giving background on July's drone shootdowns.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "serbia-factory-blast-probe",
+      "headline": "Serbia asks for international help on deadly factory blast as report says US suspects Russian spies",
+      "region": "Europe",
+      "importance": 3,
+      "summary": "Serbia said it would seek international help to investigate the Dec. 12 explosions at an explosives factory that killed 16 people. The New York Times reported on Saturday that US intelligence believes Russia's military spy agency, the GRU, was responsible. Serbian officials say they are not ruling out any cause, including sabotage.",
+      "why_it_matters": "If a state was behind the blast, it would be one of the deadliest acts of sabotage in Europe in years, at a plant that makes military explosives. So far the claim of Russian involvement rests on a single newspaper report about a US intelligence assessment.",
+      "background": "A series of blasts on Dec. 12 destroyed much of the state-owned Prva Iskra explosives plant in Baric, near Belgrade, and damaged the surrounding town. Sixteen people died, including a firefighter, and early reports counted about 1,700 injured. Serbian authorities have handed the case to organised-crime prosecutors and have not ruled out sabotage. Serbia is now asking other countries for help with the investigation.",
+      "facts": [
+        {
+          "text": "The Dec. 12 blast at the Prva Iskra explosives factory killed 16 people.",
+          "refs": [
+            "9949dd15b0",
+            "bf4e51de5e"
+          ]
+        },
+        {
+          "text": "Serbia is seeking international help with the investigation.",
+          "refs": [
+            "525f280380",
+            "bf4e51de5e",
+            "50c195a3e1"
+          ]
+        },
+        {
+          "text": "The New York Times reported on Saturday that US intelligence believes Russia's military intelligence agency, the GRU, was responsible, according to the South China Morning Post and France 24.",
+          "refs": [
+            "9949dd15b0",
+            "baf2b5aee8"
+          ]
+        },
+        {
+          "text": "Serbia says it is not ruling out any cause; officials have not ruled out sabotage.",
+          "refs": [
+            "bf4e51de5e",
+            "50c195a3e1"
+          ]
+        },
+        {
+          "text": "The dead include a firefighter, 48 people were rescued from rubble, and organised-crime prosecutors have taken over the investigation, according to a report carried by The Star.",
+          "refs": [
+            "world-w4"
+          ]
+        },
+        {
+          "text": "About 1,700 people were reported injured in the first days after the explosions.",
+          "refs": [
+            "world-w5"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "What caused the explosions",
+          "positions": [
+            {
+              "claim": "US intelligence believes Russia's GRU was responsible, according to a New York Times report.",
+              "refs": [
+                "9949dd15b0",
+                "baf2b5aee8"
+              ]
+            },
+            {
+              "claim": "Serbia says no cause has been established or ruled out.",
+              "refs": [
+                "bf4e51de5e",
+                "50c195a3e1"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "baf2b5aee8",
+          "note": "Leads with the US belief that Russia was behind the blast, crediting the New York Times."
+        },
+        {
+          "ref": "525f280380",
+          "note": "Leads with Serbia's request for help and does not mention Russia in the headline."
+        },
+        {
+          "ref": "58341d7a2a",
+          "note": "Same wire framing in a right-leaning outlet: Serbia's request for help with the probe."
+        },
+        {
+          "ref": "44724c1250",
+          "note": "Combines both: the request for help, amid reports of Russian involvement."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "525f280380",
+          "takeaway": "Headline only: Serbia seeks international help.",
+          "read_full": false
+        },
+        {
+          "ref": "58341d7a2a",
+          "takeaway": "Headline only: carries the wire story on the request for help.",
+          "read_full": false
+        },
+        {
+          "ref": "9949dd15b0",
+          "takeaway": "Summary only (paywalled): relays the New York Times report on the GRU.",
+          "read_full": false
+        },
+        {
+          "ref": "bf4e51de5e",
+          "takeaway": "Headline and summary only: no cause ruled out; US officials said to blame Russian spies.",
+          "read_full": false
+        },
+        {
+          "ref": "50c195a3e1",
+          "takeaway": "Headline and summary only: sabotage not ruled out.",
+          "read_full": false
+        },
+        {
+          "ref": "baf2b5aee8",
+          "takeaway": "Headline and summary only: US assessment, as reported by the New York Times.",
+          "read_full": false
+        },
+        {
+          "ref": "44724c1250",
+          "takeaway": "Headline only: request for help amid reports of Russian involvement.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w4",
+          "takeaway": "Search result: death toll of 16 and details of the investigation.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w5",
+          "takeaway": "Search result: early casualty figures.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lampedusa-shipwreck",
+      "headline": "Death toll in migrant shipwreck off Lampedusa rises to 19, including nine children",
+      "region": "Europe",
+      "importance": 3,
+      "summary": "Rescuers recovered four more bodies on Saturday after a rubber dinghy carrying migrants hit rocks and sank off the Italian island of Lampedusa on Friday, bringing the toll to 19, the Italian coast guard said. Nine of the dead were children and 32 people were rescued. Rescuers were still working out whether anyone remained missing.",
+      "why_it_matters": "The central Mediterranean crossing remains one of the deadliest migration routes in the world, and most of the victims here were women and children. Deaths like these feed directly into Europe's debate over rescue operations and migration policy.",
+      "background": "Lampedusa is a small Italian island about 90 miles from Tunisia and a common first landing point for people trying to reach Europe by sea from North Africa. In this case an eight-meter rubber dinghy struck rocks shortly after midnight as it neared the island's southern shore, according to the coast guard account cited by CBS News. The International Organization for Migration says many deaths on the route go unrecorded.",
+      "facts": [
+        {
+          "text": "The death toll rose to 19, including nine children, after four more bodies were recovered on Saturday, the Italian coast guard said.",
+          "refs": [
+            "c6d4d4ea41",
+            "0ca3d3e18e",
+            "264ebf222d"
+          ]
+        },
+        {
+          "text": "The rubber dinghy hit rocks and sank off Lampedusa on Friday; 32 people were rescued.",
+          "refs": [
+            "a5cc9ccdd5",
+            "world-w6"
+          ]
+        },
+        {
+          "text": "The latest victims recovered were a woman, a man and two children, and rescuers were trying to determine whether others were missing, the Hindu reported.",
+          "refs": [
+            "264ebf222d"
+          ]
+        },
+        {
+          "text": "Before Saturday's later recoveries the count stood at 17, all women and children, the South China Morning Post reported.",
+          "refs": [
+            "a5cc9ccdd5"
+          ]
+        },
+        {
+          "text": "Lampedusa lies about 90 miles off the coast of Tunisia.",
+          "refs": [
+            "879cd79854"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "c6d4d4ea41",
+          "note": "States that the dead were migrants and gives the number of children."
+        },
+        {
+          "ref": "836027e273",
+          "note": "Headline mentions neither migrants nor children, only a rising toll in a shipwreck."
+        },
+        {
+          "ref": "a5cc9ccdd5",
+          "note": "Earlier count; emphasizes that all the dead then known were women and children."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "a5cc9ccdd5",
+          "takeaway": "Summary only (paywalled): earlier toll of 17, cause of the sinking, 32 rescued.",
+          "read_full": false
+        },
+        {
+          "ref": "836027e273",
+          "takeaway": "Headline only: toll rises.",
+          "read_full": false
+        },
+        {
+          "ref": "879cd79854",
+          "takeaway": "Headline and summary only: 19 dead, with Lampedusa's location and role as an entry point.",
+          "read_full": false
+        },
+        {
+          "ref": "264ebf222d",
+          "takeaway": "Headline and summary only: who the latest victims were; search for the missing.",
+          "read_full": false
+        },
+        {
+          "ref": "0ca3d3e18e",
+          "takeaway": "Headline only: four more bodies recovered.",
+          "read_full": false
+        },
+        {
+          "ref": "c6d4d4ea41",
+          "takeaway": "Headline and summary only: coast guard toll of 19 including nine children.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w6",
+          "takeaway": "Search result of the CBS News report: how the dinghy sank and the number of survivors.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "france-cost-of-living-protests",
+      "headline": "France arrests hundreds as 70,000 police are deployed against banned cost-of-living protests",
+      "region": "Europe",
+      "importance": 3,
+      "summary": "French authorities deployed 70,000 police officers and banned demonstrations on Saturday, the last Saturday before Christmas, after activists called for new protests over the cost of living. Crowds defied the bans in several places and police arrested hundreds of people. Fox News put the number of arrests at 662 and the Paris crowd at 5,500.",
+      "why_it_matters": "The protests show how strongly rising prices are weighing on French households, and the government's response, banning demonstrations and deploying police on this scale, raises questions about the limits on the right to protest.",
+      "background": "France has seen protests over the cost of living since at least October, when demonstrations brought violence and looting, Deutsche Welle reported, and almost 1,000 arrests, according to Euronews. Ahead of this weekend's call to protest, authorities imposed restrictions and bans in an effort to avoid a repeat during the Christmas shopping rush.",
+      "facts": [
+        {
+          "text": "French authorities deployed 70,000 police officers and banned demonstrations after activists called for new cost-of-living protests.",
+          "refs": [
+            "57fb70ec6f",
+            "ca1bec0ac5",
+            "11f3b781b8"
+          ]
+        },
+        {
+          "text": "Police arrested hundreds of people.",
+          "refs": [
+            "e4be6d2263",
+            "11f3b781b8"
+          ]
+        },
+        {
+          "text": "Fox News reported 662 arrests and about 5,500 people gathered in Paris.",
+          "refs": [
+            "65b117c8c5"
+          ]
+        },
+        {
+          "text": "The deployment reflected fears of a repeat of the violence and looting seen at cost-of-living protests in October, Deutsche Welle reported.",
+          "refs": [
+            "11f3b781b8"
+          ]
+        },
+        {
+          "text": "Almost 1,000 people were arrested across France during protests in late October, Euronews reported.",
+          "refs": [
+            "world-w7"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "ca1bec0ac5",
+          "note": "Stresses that the crowds were small and were defying bans."
+        },
+        {
+          "ref": "e4be6d2263",
+          "note": "Describes anti-government protests erupting across France during the Christmas rush."
+        },
+        {
+          "ref": "65b117c8c5",
+          "note": "Calls it pre-Christmas unrest that officers were deployed to manage."
+        },
+        {
+          "ref": "55d68c1f73",
+          "note": "Presents the police deployment as an effort to stop the protests."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "2bb4fd2506",
+          "takeaway": "Headline only: the deployment and restrictions before the protests.",
+          "read_full": false
+        },
+        {
+          "ref": "ca1bec0ac5",
+          "takeaway": "Headline only: small crowds defy the bans.",
+          "read_full": false
+        },
+        {
+          "ref": "57fb70ec6f",
+          "takeaway": "Headline and summary only: 70,000 police and protest bans.",
+          "read_full": false
+        },
+        {
+          "ref": "55d68c1f73",
+          "takeaway": "Headline only (paywalled): deployment aimed at stopping the protests.",
+          "read_full": false
+        },
+        {
+          "ref": "11f3b781b8",
+          "takeaway": "Headline and summary only: hundreds arrested; link to October's violence.",
+          "read_full": false
+        },
+        {
+          "ref": "e4be6d2263",
+          "takeaway": "Headline only: hundreds arrested as protests spread across France.",
+          "read_full": false
+        },
+        {
+          "ref": "65b117c8c5",
+          "takeaway": "Headline and summary only: the only specific arrest and crowd figures.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w7",
+          "takeaway": "Search result giving background on October's protests and arrests.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "cuba-hell-on-earth",
+      "headline": "Cuba's president says attackers would find 'hell on Earth' after Trump threats",
+      "region": "Americas",
+      "importance": 3,
+      "summary": "Cuban President Miguel Diaz-Canel said on Saturday that anyone who attacks Cuba would find \"hell on Earth\", responding to threats from President Trump. He said he did not want a military confrontation with the United States but that Havana had prepared for one. The remarks come amid speculation that the US could take military action against Cuba, possibly before the end of the year.",
+      "why_it_matters": "Talk of US military action against a close neighbor has moved from speculation to open warnings between the two governments, with analysts asking whether it could come within weeks. In this ingest the story was carried by center and right-leaning outlets, with no left-leaning coverage.",
+      "background": "Miguel Diaz-Canel is Cuba's president. In recent weeks Trump administration officials have sharpened both their rhetoric and their actions against Cuba's leaders, PBS NewsHour reported. Analysts quoted by PBS have asked whether military action could come over the Christmas and New Year holidays. Diaz-Canel has answered earlier threats in similar terms; in March he said US aggression would meet \"impregnable resistance\".",
+      "facts": [
+        {
+          "text": "Diaz-Canel said on Saturday that anyone who attacks Cuba would find \"hell on Earth\".",
+          "refs": [
+            "1b6bd12731",
+            "d8b0a3b2d5",
+            "29b834e7fa"
+          ]
+        },
+        {
+          "text": "He said he did not want a military confrontation with the United States but that Havana had prepared, the South China Morning Post reported.",
+          "refs": [
+            "1b6bd12731"
+          ]
+        },
+        {
+          "text": "His comments came amid speculation that the United States could take military action in Cuba, potentially by the end of the year.",
+          "refs": [
+            "d8b0a3b2d5",
+            "da0117cb43"
+          ]
+        },
+        {
+          "text": "Trump administration officials have increased their rhetoric and actions against Cuba's leaders in recent weeks, PBS NewsHour reported.",
+          "refs": [
+            "da0117cb43"
+          ]
+        },
+        {
+          "text": "In March, Diaz-Canel said any US aggression would meet \"impregnable resistance\".",
+          "refs": [
+            "world-w8"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "a719930c44",
+          "note": "Frames the warning around a Trump invasion."
+        },
+        {
+          "ref": "d8b0a3b2d5",
+          "note": "Says \"if attacked\" and refers to Trump's \"comments\" rather than threats."
+        },
+        {
+          "ref": "1b6bd12731",
+          "note": "Presents Cuba as firing back at threats to topple its government."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "da0117cb43",
+          "takeaway": "Headline and summary only: analysts weigh how likely US military action is.",
+          "read_full": false
+        },
+        {
+          "ref": "a719930c44",
+          "takeaway": "Headline only (paywalled): the warning, framed as a response to a possible invasion.",
+          "read_full": false
+        },
+        {
+          "ref": "29b834e7fa",
+          "takeaway": "Headline only: the warning after Trump's threats.",
+          "read_full": false
+        },
+        {
+          "ref": "1b6bd12731",
+          "takeaway": "Summary only (paywalled): the quote plus Diaz-Canel's statement that he does not want confrontation.",
+          "read_full": false
+        },
+        {
+          "ref": "d8b0a3b2d5",
+          "takeaway": "Headline and summary only: places the remarks amid end-of-year speculation.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w8",
+          "takeaway": "Search result: Diaz-Canel's earlier response to US threats in March.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "china-dune-screenings",
+      "headline": "China cancels 'Dune: Part Three' premiere and early screenings after Dalai Lama remark",
+      "region": "Asia-Pacific",
+      "importance": 2,
+      "summary": "China has cancelled the premiere and some early screenings of the film \"Dune: Part Three\". Reports link the move to the film's costume designer, Jacqueline West, saying the Dalai Lama inspired a robe that appears on screen. No official reason has been made public, and the BBC retracted a report that the film's Chinese distributor had apologised.",
+      "why_it_matters": "The episode shows how a single remark touching one of Beijing's political red lines can cost a foreign film its access to Chinese cinemas, and how that shapes what global companies and their staff say in public.",
+      "background": "\"Dune: Part Three\" is a new Hollywood science-fiction film that had been due to open in China. Earlier this month, West told W Magazine that a robe in the film was inspired by one she had seen the Dalai Lama wear. Beijing regards the exiled Tibetan spiritual leader as a separatist and objects to foreign dealings with him. Entertainment trade outlets, citing unnamed sources, reported that cinemas were told to drop the weekend previews.",
+      "facts": [
+        {
+          "text": "China cancelled the premiere and some early screenings of \"Dune: Part Three\".",
+          "refs": [
+            "86f085b847",
+            "c3dc9caf3e",
+            "8920ddfb26"
+          ]
+        },
+        {
+          "text": "The cancellations were linked to the costume designer saying the Dalai Lama was an inspiration for a robe in the film.",
+          "refs": [
+            "8e99891122",
+            "c3dc9caf3e"
+          ]
+        },
+        {
+          "text": "Jacqueline West made the remark to W Magazine earlier this month.",
+          "refs": [
+            "7be5125425",
+            "world-w9"
+          ]
+        },
+        {
+          "text": "The BBC retracted a report that the film's Chinese distributor had apologised over the comments, the South China Morning Post reported.",
+          "refs": [
+            "7be5125425"
+          ]
+        },
+        {
+          "text": "Beijing views the Dalai Lama as a separatist and condemns foreign governments' interactions with him.",
+          "refs": [
+            "a5bd3428ef"
+          ]
+        },
+        {
+          "text": "No official reason for the cancellations has been given publicly, according to entertainment trade coverage.",
+          "refs": [
+            "world-w9",
+            "world-w10"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "86f085b847",
+          "note": "States that China cancelled the screenings over a \"reported\" Dalai Lama link."
+        },
+        {
+          "ref": "664f91d60d",
+          "note": "Poses the Dalai Lama connection as a question rather than an established cause."
+        },
+        {
+          "ref": "671fb6e741",
+          "note": "Says Beijing cancelled the premiere and calls it a costume row."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "8e99891122",
+          "takeaway": "Headline and summary only: ties the cancellations to the robe remark.",
+          "read_full": false
+        },
+        {
+          "ref": "664f91d60d",
+          "takeaway": "Headline only: asks whether the remark is the reason.",
+          "read_full": false
+        },
+        {
+          "ref": "86f085b847",
+          "takeaway": "Headline only: premiere and early screenings cancelled.",
+          "read_full": false
+        },
+        {
+          "ref": "671fb6e741",
+          "takeaway": "Headline only (paywalled): Beijing cancels the premiere.",
+          "read_full": false
+        },
+        {
+          "ref": "a5bd3428ef",
+          "takeaway": "Headline and summary only: Beijing's view of the Dalai Lama.",
+          "read_full": false
+        },
+        {
+          "ref": "8920ddfb26",
+          "takeaway": "Headline and summary only: wire story on the cancellations.",
+          "read_full": false
+        },
+        {
+          "ref": "7be5125425",
+          "takeaway": "Summary only (paywalled): BBC retraction; West's interview with W Magazine.",
+          "read_full": false
+        },
+        {
+          "ref": "c3dc9caf3e",
+          "takeaway": "Headline and summary only: explainer on China's political red lines.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w9",
+          "takeaway": "Search result: trade coverage of the cancellations and West's remark.",
+          "read_full": false
+        },
+        {
+          "ref": "world-w10",
+          "takeaway": "Search result: coverage of the cancelled previews.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "world-w1",
+      "url": "https://www.jns.org/news/israel-news/32-arrested-as-right-wing-rally-blocks-tel-aviv-highway",
+      "title": "32 arrested as right-wing rally blocks Tel Aviv highway",
+      "outlet": "JNS"
+    },
+    {
+      "id": "world-w2",
+      "url": "https://aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan",
+      "title": "Two killed in Bangladesh violence amid tensions over Hasina's return plan",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "id": "world-w3",
+      "url": "https://www.themoscowtimes.com/2026/07/26/romania-shoots-down-third-russian-drone-as-president-calls-breaches-intolerable-a93340",
+      "title": "Romania shoots down third Russian drone as president calls breaches intolerable",
+      "outlet": "The Moscow Times"
+    },
+    {
+      "id": "world-w4",
+      "url": "https://www.thestar.com.my/news/world/2026/12/19/death-toll-in-serbia039s-explosives-factory-blast-rises-to-16",
+      "title": "Death toll in Serbia's explosives factory blast rises to 16",
+      "outlet": "The Star"
+    },
+    {
+      "id": "world-w5",
+      "url": "https://www.live5news.com/2026/12/13/13-killed-1700-injured-factory-explosions-serbia-heres-what-know/?outputType=amp",
+      "title": "13 killed, 1,700 injured in factory explosions in Serbia. Here's what to know",
+      "outlet": "Live 5 News"
+    },
+    {
+      "id": "world-w6",
+      "url": "https://cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island",
+      "title": "Migrants dead in shipwreck off Italian island of Lampedusa",
+      "outlet": "CBS News"
+    },
+    {
+      "id": "world-w7",
+      "url": "https://www.euronews.com/2026/10/25/almost-1000-arrests-across-france-as-protesters-clashed-with-police",
+      "title": "Almost 1,000 arrests across France as protesters clashed with police",
+      "outlet": "Euronews"
+    },
+    {
+      "id": "world-w8",
+      "url": "https://www.pbs.org/newshour/world/cubas-leader-says-u-s-aggression-would-meet-impregnable-resistance",
+      "title": "Cuba's leader says U.S. aggression would meet 'impregnable resistance'",
+      "outlet": "PBS NewsHour"
+    },
+    {
+      "id": "world-w9",
+      "url": "https://thewrap.com/creative-content/movies/dune-part-three-chinese-screenings-canceled-dalai-lama-controversy",
+      "title": "'Dune: Part Three' Screenings Canceled in China After Costume Designer References Dalai Lama as Inspiration",
+      "outlet": "TheWrap"
+    },
+    {
+      "id": "world-w10",
+      "url": "https://www.thepinknews.com/2026/12/18/dune-china-previews-2026/",
+      "title": "Dune: Part Three China screenings cancelled after Dalai Lama-inspired costume comments",
+      "outlet": "PinkNews"
+    }
+  ]
+}

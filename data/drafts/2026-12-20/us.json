@@ -1,0 +1,324 @@
+{
+  "stories": [
+    {
+      "id": "senate-session-ends-defense-bill-fails",
+      "headline": "Senate ends its year without a defense bill, but clears a surveillance extension, a health package and 100-plus nominees",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "In votes that ran overnight into Sunday morning, the Senate failed to advance the annual defense policy bill, which Congress has passed every year for more than six decades. Before leaving for the year, senators approved a short-term renewal of the FISA surveillance law, a bipartisan health care package, a college sports overhaul and a package of more than 100 of President Trump's nominees. The Hill reported that the failed vote means the defense bill is almost certainly dead for this year.",
+      "why_it_matters": "The defense bill sets military policy and, according to Fox News, carries a 6% pay raise for service members that is now delayed. The health package, if signed, changes rules on price transparency, doctor pay and pharmacy middlemen.",
+      "background": "The National Defense Authorization Act (NDAA) is the yearly bill that sets policy and spending levels for the military; it has passed every year for more than six decades. This year's version stalled repeatedly: Senate Democrats blocked it in July over objections to the Iran war, and Roll Call reported on Dec. 17 that it had been voted down again in the House. This weekend's session was the last of the 119th Congress, in which Republicans held the House, the Senate and the White House. Democrats won back Congress in November's midterm elections, so the new Congress will look different. FISA is the law that authorizes a national security surveillance program that lawmakers in both parties have argued over.",
+      "facts": [
+        { "text": "The Senate failed to advance the annual defense policy bill in early-morning voting on Sunday.", "refs": ["f14d95308d", "bfd20d0cb9", "250281b950"] },
+        { "text": "The Hill reported the procedural tally as 56-42 against advancing the bill and said the vote marked its \"near-certain death\" in Congress this year.", "refs": ["bfd20d0cb9"] },
+        { "text": "Congress has passed the defense bill every year for more than six decades.", "refs": ["89a63c8c46", "250281b950", "b1e1600d90"] },
+        { "text": "Fox News reported that Democrats blocked the bill and that the failure delays a 6% pay increase for service members.", "refs": ["b1e1600d90"] },
+        { "text": "The Senate approved a short-term renewal of the surveillance law known as FISA, giving it final approval in Congress.", "refs": ["8bdf7f5ba5", "104df5990a", "250281b950"] },
+        { "text": "The House had earlier passed a six-month extension of FISA's Section 702 by 333-88, according to AP reporting carried by local stations.", "refs": ["us-w7"] },
+        { "text": "The Senate passed a bipartisan health care package that The Hill said increases price transparency, protects physician pay and changes the business practices of pharmacy middlemen; it goes to the president.", "refs": ["c5b4b1ca73"] },
+        { "text": "The Senate confirmed a package of more than 100 of Trump's executive branch nominees.", "refs": ["0abacf05fa", "9ac262a483"] },
+        { "text": "Reuters reported that those confirmed included Trump's choice to lead the Consumer Financial Protection Bureau, identified in its headline as Johnson.", "refs": ["fc8ed2310e"] },
+        { "text": "The AP reported that the Senate declined to confirm Trump's nominee for a watchdog agency.", "refs": ["10e5f28f08"] },
+        { "text": "By unanimous consent, the Senate changed its standing rules to prohibit sexual relations between senators and staff.", "refs": ["467906ba3e", "18169e771a"] },
+        { "text": "Politico reported that the Senate's departure marks the effective end of unified Republican control of Congress and the White House.", "refs": ["fd26f95f0f"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The size of the defense bill",
+          "positions": [
+            { "claim": "The Hill puts it at $1.15 trillion.", "refs": ["bfd20d0cb9"] },
+            { "claim": "The AP describes it as an estimated $1 trillion.", "refs": ["f14d95308d"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "b1e1600d90", "note": "Pairs a \"historic Pentagon setback\" with \"last-minute wins for Trump\"; the summary names Democrats as the ones who blocked the bill." },
+        { "ref": "fd26f95f0f", "note": "Treats the defense bill as something left behind and stresses the end of the Republican trifecta." },
+        { "ref": "9ac262a483", "note": "Leads with what passed, describing the bills and nominees as Trump's remaining priorities." },
+        { "ref": "89a63c8c46", "note": "Centers the broken six-decade streak rather than the bills that passed." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bfd20d0cb9", "takeaway": "Summary only: gives the vote tally, the $1.15 trillion figure and says the bill is nearly certain to die this year.", "read_full": false },
+        { "ref": "f14d95308d", "takeaway": "AP wire summary: the bill failed to advance in early-morning voting.", "read_full": false },
+        { "ref": "89a63c8c46", "takeaway": "AP headline only: stresses the six-decade streak.", "read_full": false },
+        { "ref": "250281b950", "takeaway": "Headline and summary only (paywalled): surveillance extension passed, defense bill stalled.", "read_full": false },
+        { "ref": "b1e1600d90", "takeaway": "Summary only: says Democrats blocked the bill, ending a 65-year streak and delaying a pay raise.", "read_full": false },
+        { "ref": "fd26f95f0f", "takeaway": "Summary only: frames the exit as the end of the Republican trifecta.", "read_full": false },
+        { "ref": "9ac262a483", "takeaway": "Summary only: overview of the all-night session, the bills passed and the nominees confirmed.", "read_full": false },
+        { "ref": "8bdf7f5ba5", "takeaway": "AP wire summary: Senate approved a short-term FISA renewal.", "read_full": false },
+        { "ref": "104df5990a", "takeaway": "AP headline only: the extension is temporary and has final approval.", "read_full": false },
+        { "ref": "c5b4b1ca73", "takeaway": "Summary only: the one outlet in the digest reporting the health package's contents.", "read_full": false },
+        { "ref": "0abacf05fa", "takeaway": "AP wire summary: more than 100 nominees confirmed as one package.", "read_full": false },
+        { "ref": "fc8ed2310e", "takeaway": "Headline only: singles out the consumer bureau pick.", "read_full": false },
+        { "ref": "10e5f28f08", "takeaway": "AP headline only: one watchdog-agency nominee was not confirmed.", "read_full": false },
+        { "ref": "467906ba3e", "takeaway": "AP wire summary: the rules change passed unanimously.", "read_full": false },
+        { "ref": "18169e771a", "takeaway": "Summary only: the resolution passed by unanimous consent, without objection.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Search result: Senate Democrats blocked the defense bill in July over the Iran war.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Search result: the bill failed again in the House on Dec. 17.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Search result: the House vote on the surveillance extension.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "somali-refugees-deportation",
+      "headline": "Rubio determination opens the way to deport Somali refugees who lack green cards",
+      "region": "Immigration",
+      "importance": 4,
+      "summary": "The State Department said Secretary of State Marco Rubio determined on Friday that Somali refugees who have not become lawful permanent residents may be deported, which lets the Department of Homeland Security begin removal proceedings against them. The New York Times and NPR put the number affected at more than 4,400. CBS News reported that ICE has asked for a list of Somalis who could be arrested under the directive.",
+      "why_it_matters": "People admitted to the U.S. as refugees after government screening could now be arrested and put into deportation proceedings. In this digest the story was covered only by center and left-leaning outlets; no right-leaning outlet's account was available.",
+      "background": "Refugees are admitted to the United States after screening abroad and can later apply for permanent residence, known as a green card. Rubio's determination covers Somalis who came as refugees but have not yet obtained that status. The State Department said they present a security threat; outlets describe its wording differently. The move follows an earlier step in January, when the administration said it was ending Temporary Protected Status, a separate deportation protection, for Somalis. Carrying out removals falls to the Department of Homeland Security and its agency ICE.",
+      "facts": [
+        { "text": "The State Department said Rubio made the determination on Friday and that it allows the Department of Homeland Security to begin removal proceedings against all Somali refugees who have not become lawful permanent residents.", "refs": ["3afc98bed8", "07b64cb3f0"] },
+        { "text": "More than 4,400 Somalis without green cards are affected, according to The New York Times and NPR.", "refs": ["c80a7b45b7", "545d38e47f"] },
+        { "text": "The State Department said Somali refugees present a \"persistent terrorist threat\" to the U.S., the BBC reported.", "refs": ["309b41b52f"] },
+        { "text": "The AP reported that Rubio determined the group is a potential national security threat; NPR reported that his order labeled the group a foreign policy threat.", "refs": ["07b64cb3f0", "545d38e47f"] },
+        { "text": "ICE has asked U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under the directive, CBS News reported.", "refs": ["e40e12e3ae"] },
+        { "text": "The administration said in January that it was ending Temporary Protected Status for Somalis.", "refs": ["us-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3afc98bed8", "note": "Procedural wording: Rubio \"determines\" that the refugees \"can be deported\"." },
+        { "ref": "545d38e47f", "note": "Puts \"threat\" in quotation marks and says Rubio \"moves to deport thousands\"." },
+        { "ref": "309b41b52f", "note": "Attributes the claim to the U.S. and says the refugees \"could be\" deported." },
+        { "ref": "8675909e16", "note": "Tells it from the refugees' side, leading with their fear and the screening they went through." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3afc98bed8", "takeaway": "Summary only: the State Department's account of what the decision allows.", "read_full": false },
+        { "ref": "07b64cb3f0", "takeaway": "AP wire summary: thousands affected, described as a potential national security threat.", "read_full": false },
+        { "ref": "c80a7b45b7", "takeaway": "Headline and summary only (paywalled): gives the 4,400 figure.", "read_full": false },
+        { "ref": "545d38e47f", "takeaway": "Summary only: describes the order as labeling the group a foreign policy threat; gives the 4,400 figure.", "read_full": false },
+        { "ref": "309b41b52f", "takeaway": "Summary only: quotes the State Department's terrorism wording as a claim.", "read_full": false },
+        { "ref": "e40e12e3ae", "takeaway": "Summary only: its own reporting that ICE is preparing nationwide arrests.", "read_full": false },
+        { "ref": "8675909e16", "takeaway": "Headline and summary only (paywalled): reaction among Somali refugees.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Search result: the January end of Temporary Protected Status for Somalis.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "college-sports-overhaul-passes",
+      "headline": "Senate passes college sports overhaul 71-27, sending it to Trump",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "The Senate voted 71-27 early Sunday to pass the Protect College Sports Act, clearing it for President Trump's signature. The bill sets national rules for paying college athletes and for transfers between schools, and gives the NCAA protection from antitrust lawsuits. Politico described it as a major priority for Trump that passed after a last-minute scramble.",
+      "why_it_matters": "The bill changes how college athletes can be paid and how freely they can switch schools, and it limits how many international athletes teams can carry. It affects athletes, families and the universities that fund sports programs.",
+      "background": "College sports has become a large business, and lawmakers described the current state of rules on athlete pay and transfers as chaos, according to The Hill and The New York Times. The Protect College Sports Act puts national rules in place and gives the NCAA, the body that governs college sports, more authority. The Senate passed an earlier version 77-22 in late September, after which it went to the House. Sunday's vote was the final step in Congress, in the last session before a new Congress takes over.",
+      "facts": [
+        { "text": "The Senate passed the Protect College Sports Act 71-27 early Sunday, sending it to the president.", "refs": ["c048b8eac6", "0a8c441bce", "30f79ca761"] },
+        { "text": "The bill sets national rules on athlete compensation and places new restrictions on transfers.", "refs": ["6832942e3b", "d3e894f18e"] },
+        { "text": "It grants the NCAA antitrust protection, The Hill reported.", "refs": ["c048b8eac6"] },
+        { "text": "It caps coach buyouts and restricts the number of international athletes on teams, Bloomberg reported.", "refs": ["0e8122a439"] },
+        { "text": "International athletes are capped at 20% from 2029 and booster spending is restricted, according to The Guardian.", "refs": ["0a8c441bce"] },
+        { "text": "Politico reported that the bill was a major priority for Trump and passed after an eleventh-hour scramble.", "refs": ["e0433c2aff"] },
+        { "text": "The Senate passed an earlier version of the bill 77-22 in late September.", "refs": ["us-w3"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e0433c2aff", "note": "Frames passage as delivering a Trump priority." },
+        { "ref": "0e8122a439", "note": "Describes the bill by what it limits: coaches and players." },
+        { "ref": "0a8c441bce", "note": "Calls it a landmark and highlights the cap on international athletes." },
+        { "ref": "03e2618768", "note": "Presents the bill as Congress's answer to what lawmakers called chaos in college sports." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c048b8eac6", "takeaway": "Summary only: the vote tally and the antitrust protection.", "read_full": false },
+        { "ref": "0a8c441bce", "takeaway": "Summary only: the most detail on provisions, including the international athlete cap.", "read_full": false },
+        { "ref": "30f79ca761", "takeaway": "Reuters headline only: Senate sends the overhaul to Trump.", "read_full": false },
+        { "ref": "6832942e3b", "takeaway": "AP text via NPR, summary only: national rules for pay and transfers.", "read_full": false },
+        { "ref": "d3e894f18e", "takeaway": "Summary only: compensation rules and transfer restrictions.", "read_full": false },
+        { "ref": "0e8122a439", "takeaway": "Headline and summary only (paywalled): coach buyout cap, transfer limits, international athlete limits.", "read_full": false },
+        { "ref": "e0433c2aff", "takeaway": "Summary only: the politics of the last-minute passage.", "read_full": false },
+        { "ref": "03e2618768", "takeaway": "Headline and summary only (paywalled): final approval, lawmakers' rationale.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Search result: the Senate's September vote on the earlier version.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "boat-strikes-survivors",
+      "headline": "U.S. military says three survived a strike on a boat in the Pacific; a strike in the Caribbean killed four",
+      "region": "Military",
+      "importance": 4,
+      "summary": "The U.S. military said three people survived its strike Friday on a boat in the eastern Pacific that it says was smuggling drugs. On Saturday it said a separate strike on a small boat in the Caribbean killed four people. CBS News, citing the Pentagon, said it was the third strike in as many days.",
+      "why_it_matters": "The U.S. military is using lethal force at sea against people it describes as drug traffickers, and strikes are now coming on consecutive days. Survivors are rare, according to Bloomberg.",
+      "background": "The Trump administration has been carrying out military strikes on small boats in the Caribbean and eastern Pacific that it says are carrying drugs; the strikes began in September 2025. U.S. Southern Command, which runs military operations in Latin America, announces the strikes and says the vessels are tied to trafficking. Most news outlets describe the boats and the people on them as \"alleged\" or \"suspected\" traffickers, while the military and some outlets call them narco-terrorists. Strikes that leave survivors have been unusual, according to Bloomberg.",
+      "facts": [
+        { "text": "Three people survived a U.S. military strike Friday on a vessel in the eastern Pacific, the military said.", "refs": ["bf915c45c3", "44f0844a07", "dd1041c768"] },
+        { "text": "Southern Command said confirmed intelligence showed the vessel was actively involved in narco-trafficking.", "refs": ["13913b8043"] },
+        { "text": "Colombia led the rescue of the survivors, Fox News reported, citing Southern Command.", "refs": ["34e9affaaf"] },
+        { "text": "The military said a strike on a small boat in the Caribbean on Saturday killed four people.", "refs": ["df6c621415", "a775139c2d", "344cb12429"] },
+        { "text": "The Caribbean strike was the third in as many days on an alleged drug-smuggling boat in Latin American waters, CBS News reported, citing the Pentagon.", "refs": ["0cadfebf17"] },
+        { "text": "Bloomberg described survivors as an unusual outcome in the campaign.", "refs": ["dd1041c768"] },
+        { "text": "A strike in March 2026 was described as the 46th since Sept. 1, 2025, according to USNI News.", "refs": ["us-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "34e9affaaf", "note": "Uses the military's term \"narco-terrorists\" for the survivors and stresses the \"rare rescue\"." },
+        { "ref": "344cb12429", "note": "Says \"alleged drug boats\" and leads with the four deaths; the summary calls the campaign deadly." },
+        { "ref": "0cadfebf17", "note": "\"4 more killed\" stresses the running toll and the pace of strikes." },
+        { "ref": "13913b8043", "note": "Calls it a \"drug boat\" without \"alleged\", attributing the account to the U.S. military." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "bf915c45c3", "takeaway": "AP wire summary: three survivors, per the U.S. military.", "read_full": false },
+        { "ref": "44f0844a07", "takeaway": "Reuters headline only: three survive, per the military.", "read_full": false },
+        { "ref": "dd1041c768", "takeaway": "Headline and summary only (paywalled): survivors rescued alive; calls it unusual.", "read_full": false },
+        { "ref": "13913b8043", "takeaway": "Summary only: Southern Command's statement on intelligence.", "read_full": false },
+        { "ref": "34e9affaaf", "takeaway": "Summary only: adopts Southern Command's wording; says Colombia led the rescue.", "read_full": false },
+        { "ref": "df6c621415", "takeaway": "Reuters headline only: Caribbean strike kills four.", "read_full": false },
+        { "ref": "a775139c2d", "takeaway": "AP headline only: combines both strikes.", "read_full": false },
+        { "ref": "344cb12429", "takeaway": "Summary only: both strikes, framed as part of a deadly campaign.", "read_full": false },
+        { "ref": "0cadfebf17", "takeaway": "Summary only: third strike in three days, per the Pentagon.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Search result: count of strikes and start date of the campaign.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "epstein-files-law-challenge",
+      "headline": "Justice Department says it will fight the new Epstein files law in court; Melania Trump demands apology from Massie",
+      "region": "Justice Dept",
+      "importance": 3,
+      "summary": "Attorney General Todd Blanche said the Justice Department plans to challenge in court a new law meant to force the release of more Jeffrey Epstein files, CBS News reported. The bill became law on Thursday when Congress overrode President Trump's veto. Separately, first lady Melania Trump demanded an apology on Saturday from Rep. Thomas Massie, a Republican, who suggested in a podcast interview that the files contain something embarrassing about her.",
+      "why_it_matters": "Whether the public sees more government records about Epstein now depends on a court fight between the administration and a law that nearly all of Congress backed.",
+      "background": "Jeffrey Epstein was a convicted sex offender, and the Justice Department holds investigative files about him. Congress passed a bill to force the release of more of those files. Trump vetoed it late Wednesday, and on Thursday the House voted 415-5 and the Senate 98-1 to override him, making it law without his signature. House Speaker Mike Johnson voted for the override, according to CNN. Rep. Thomas Massie is a Republican congressman from Kentucky.",
+      "facts": [
+        { "text": "Blanche said the Justice Department plans to mount legal challenges against the new law, CBS News reported.", "refs": ["3db2aaee21"] },
+        { "text": "Trump vetoed the bill late Wednesday.", "refs": ["us-w5"] },
+        { "text": "The House voted 415-5 and the Senate 98-1 to override the veto, according to AP reporting carried by ABC stations.", "refs": ["us-w4"] },
+        { "text": "The law lets Epstein victims, members of Congress and state attorneys general sue the Justice Department over withheld records, according to the same reporting.", "refs": ["us-w4"] },
+        { "text": "Trump said he would veto such legislation again.", "refs": ["us-w10"] },
+        { "text": "Massie suggested in a podcast interview that the files contain \"embarrassing\" information about Melania Trump.", "refs": ["4ab9116d11", "46db62e02b", "633d774ffe"] },
+        { "text": "Melania Trump called the accusations lies and demanded an apology on Saturday.", "refs": ["633d774ffe", "4ab9116d11", "46db62e02b"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the files contain anything about Melania Trump",
+          "positions": [
+            { "claim": "Massie said he thinks there is something embarrassing to her in the files and that this explains the president's resistance.", "refs": ["4ab9116d11", "633d774ffe"] },
+            { "claim": "Melania Trump said his accusations and innuendo are lies.", "refs": ["a2da5843b7", "633d774ffe"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "46db62e02b", "note": "Leads with the first lady's demand for an apology." },
+        { "ref": "633d774ffe", "note": "Calls Massie's remarks \"allegations\" and leads with her word \"lies\"." },
+        { "ref": "3db2aaee21", "note": "Focuses on the legal fight over the law rather than the Massie exchange." },
+        { "ref": "a36d3524e5", "note": "Describes the administration's stance as \"opposition to Epstein transparency\" and looks ahead to the Supreme Court." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "3db2aaee21", "takeaway": "Summary only: the one outlet in the digest reporting Blanche's plan to challenge the law.", "read_full": false },
+        { "ref": "46db62e02b", "takeaway": "Summary only: Melania Trump's call for an apology.", "read_full": false },
+        { "ref": "633d774ffe", "takeaway": "Summary only: sets out Massie's claim and her denial.", "read_full": false },
+        { "ref": "4ab9116d11", "takeaway": "Summary only: notes the remark came in a podcast interview.", "read_full": false },
+        { "ref": "a2da5843b7", "takeaway": "Headline and summary only (paywalled): quotes her statement briefly.", "read_full": false },
+        { "ref": "a36d3524e5", "takeaway": "Headline only: expects the dispute to reach the Supreme Court.", "read_full": false },
+        { "ref": "10c820d7a6", "takeaway": "Headline only: the House speaker voted to override.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Search result: override vote tallies and what the law allows.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Search result: timing of the veto.", "read_full": false },
+        { "ref": "us-w10", "takeaway": "Search result: Trump's response to the override.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "vance-booed-turning-point",
+      "headline": "Vance is booed and heckled during speech at Turning Point USA conference",
+      "region": "Politics",
+      "importance": 3,
+      "summary": "Vice President JD Vance was met with boos, jeers and repeated interruptions as well as cheers when he spoke Saturday at Turning Point USA's AmericaFest conference in Phoenix. He acknowledged the midterm elections went poorly for Republicans and challenged a heckler to come on stage. Vance is considering a run for president in 2028.",
+      "why_it_matters": "Vance is a likely contender for the 2028 Republican nomination, and the reception shows a split among the young conservative activists whose support he would need.",
+      "background": "Turning Point USA is a conservative youth organization founded by Charlie Kirk, a close friend of Vance who was shot and killed in 2025. AmericaFest is its annual convention, drawing thousands of young conservatives. Republicans suffered heavy losses in November's midterm elections, and the party is debating its direction. Some attendees blamed the heckling on Nick Fuentes, a white supremacist who has long feuded with Vance. NBC News reported that Turning Point has signaled it wants to help Vance run for president.",
+      "facts": [
+        { "text": "Vance was booed and heckled while speaking Saturday at Turning Point USA's AmericaFest in Phoenix.", "refs": ["db7a447dc4", "41b01f79cf", "fd0dcd76ca", "ddc30f8031"] },
+        { "text": "He conceded that the midterms went poorly for Republicans.", "refs": ["0d126e2e64"] },
+        { "text": "He challenged a heckler to come up on stage and invoked Charlie Kirk's practice of open debate, Fox News reported.", "refs": ["fd0dcd76ca"] },
+        { "text": "Some attendees blamed the heckling on Nick Fuentes, who had urged his followers to disrupt the speech, the AP reported.", "refs": ["e40616197e"] },
+        { "text": "CNN reported that the jeers were coordinated by Fuentes' supporters.", "refs": ["e61fee1d69"] },
+        { "text": "The Guardian said organizers reportedly played pre-recorded cheers as critics disrupted the remarks.", "refs": ["7c7d0f9503"] },
+        { "text": "Vance is weighing a 2028 presidential run.", "refs": ["db7a447dc4", "523fb4e36d", "944a03ea42"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "fd0dcd76ca", "note": "Leads with Vance's comeback to a heckler and the crowd's \"USA\" chants." },
+        { "ref": "7c7d0f9503", "note": "Says he \"fights through jeers and boos\" and adds the report of pre-recorded cheers." },
+        { "ref": "db7a447dc4", "note": "\"Booed and heckled\": stresses hostility and what it means for a 2028 bid." },
+        { "ref": "e61fee1d69", "note": "Attributes the jeers to an organized effort by a far-right figure's supporters rather than the crowd at large." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "fd0dcd76ca", "takeaway": "Summary only: Vance's exchange with hecklers, told from his side.", "read_full": false },
+        { "ref": "944a03ea42", "takeaway": "AP text via PBS, summary only: competing chants as a sign of divisions on the right.", "read_full": false },
+        { "ref": "0d126e2e64", "takeaway": "Summary only: a vocal group of critics booed as he conceded the midterm losses.", "read_full": false },
+        { "ref": "7c7d0f9503", "takeaway": "Summary only: mixed cheers and boos; reports pre-recorded cheers.", "read_full": false },
+        { "ref": "db7a447dc4", "takeaway": "Summary only: ties the reception to his 2028 prospects.", "read_full": false },
+        { "ref": "41b01f79cf", "takeaway": "Summary only: notes Vance's friendship with Charlie Kirk.", "read_full": false },
+        { "ref": "ddc30f8031", "takeaway": "AP headline only: jeers as he tried to rally the crowd.", "read_full": false },
+        { "ref": "e40616197e", "takeaway": "AP text via The Hindu, summary only: attendees blamed Fuentes.", "read_full": false },
+        { "ref": "e61fee1d69", "takeaway": "Headline only: says Fuentes' supporters coordinated the jeers.", "read_full": false },
+        { "ref": "523fb4e36d", "takeaway": "AP wire summary from before the speech: Vance takes center stage as he considers a run.", "read_full": false },
+        { "ref": "caacafdd2a", "takeaway": "Summary only: says Turning Point has signaled eagerness to help him run.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "soldier-maduro-bets-verdict",
+      "headline": "Soldier who bet on Maduro's capture is convicted of wire fraud and acquitted on four other counts",
+      "region": "Courts",
+      "importance": 3,
+      "summary": "A federal jury in Manhattan on Friday found Army Special Forces soldier Gannon Ken Van Dyke guilty of one count of wire fraud over bets on the prediction market Polymarket that won him more than $400,000 when Venezuelan leader Nicolás Maduro was removed. The jury acquitted him of four other charges, including using confidential government information for personal gain. He faces up to 20 years in prison.",
+      "why_it_matters": "The Wall Street Journal called it the first case of its kind tied to prediction market trades to go to trial, so the verdict is an early test of how the law treats betting on real-world events with inside knowledge.",
+      "background": "Prediction markets such as Polymarket let people bet money on the outcome of real events. Van Dyke, a Special Forces soldier, was on the team that captured Maduro, then Venezuela's president. Prosecutors accused him of using military secrets to place winning bets on Maduro's removal. He argued that he relied on public information, not classified briefings. The jury's split verdict convicted him of wire fraud but not of the charges about misusing government information.",
+      "facts": [
+        { "text": "A Manhattan federal jury on Friday found Van Dyke guilty of wire fraud and acquitted him of four other charges.", "refs": ["8028952a0b", "c063edf981", "65afb7f0ba"] },
+        { "text": "He made more than $400,000 from Polymarket bets on Maduro's removal.", "refs": ["28946a1761", "654f837f0f", "c063edf981"] },
+        { "text": "The four acquitted charges were theft of nonpublic government information, unlawful use of confidential government information for personal gain, commodities fraud and an unlawful monetary transaction, the AP reported.", "refs": ["us-w6"] },
+        { "text": "Van Dyke was on the team that captured Maduro.", "refs": ["73fa1dabad", "654f837f0f"] },
+        { "text": "He argued that he used public information, not classified briefings, The New York Times reported.", "refs": ["b877d32821"] },
+        { "text": "He faces up to 20 years in federal prison on the wire fraud count, NPR reported.", "refs": ["305e5975f5"] },
+        { "text": "The Wall Street Journal described it as the first case of its kind related to prediction market trades to go to trial.", "refs": ["08c089afd4"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the conviction means he used classified information",
+          "positions": [
+            { "claim": "Fox News and NPR describe him as convicted for, or after, using classified information to bet.", "refs": ["654f837f0f", "305e5975f5"] },
+            { "claim": "The BBC and PBS report he was acquitted of the charges alleging he used confidential information or military secrets for personal gain.", "refs": ["c063edf981", "8028952a0b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "654f837f0f", "note": "Headline stresses the conviction and the $400K winnings; the acquittals are not in the headline or summary." },
+        { "ref": "b877d32821", "note": "Balances \"guilty\" with \"acquitted of most charges\"." },
+        { "ref": "04e5d42c9d", "note": "Counts it as a conviction on \"one of five charges\"." },
+        { "ref": "08c089afd4", "note": "Calls it a mixed verdict and places it in the context of prediction markets." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "8028952a0b", "takeaway": "AP text via PBS, summary only: guilty on wire fraud, acquitted on charges about military secrets.", "read_full": false },
+        { "ref": "c063edf981", "takeaway": "Summary only: names one acquitted charge on confidential information.", "read_full": false },
+        { "ref": "65afb7f0ba", "takeaway": "Summary only: conviction plus four acquittals.", "read_full": false },
+        { "ref": "654f837f0f", "takeaway": "Summary only: says he was convicted for betting on classified information.", "read_full": false },
+        { "ref": "305e5975f5", "takeaway": "Summary only: explainer; gives the 20-year maximum.", "read_full": false },
+        { "ref": "b877d32821", "takeaway": "Headline and summary only (paywalled): his defense that he used public information.", "read_full": false },
+        { "ref": "08c089afd4", "takeaway": "Headline and summary only (paywalled): first trial of its kind on prediction market trades.", "read_full": false },
+        { "ref": "28946a1761", "takeaway": "Headline and summary only (paywalled): the amount he made.", "read_full": false },
+        { "ref": "73fa1dabad", "takeaway": "AP text, summary only (paywalled): he was on the team that captured Maduro.", "read_full": false },
+        { "ref": "04e5d42c9d", "takeaway": "Headline only: one of five charges.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Search result: AP list of the four acquitted charges.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.hawaiitribune-herald.com/2026/07/15/nation-world-news/senate-democrats-block-1-15-trillion-defense-bill-over-iran-war-objections/", "title": "Senate Democrats block $1.15 trillion defense bill over Iran war objections", "outlet": "Hawaii Tribune-Herald" },
+    { "id": "us-w2", "url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house", "title": "NDAA is knocked down again in the House", "outlet": "Roll Call" },
+    { "id": "us-w3", "url": "https://www.axios.com/2026/09/29/protect-college-sports-act-nil-senate", "title": "Senate passes sweeping college sports package", "outlet": "Axios" },
+    { "id": "us-w4", "url": "https://abc7news.com/story/how-congress-overrode-trumps-veto-bill-release-more-files-jeffrey-epstein/20175017/", "title": "How Congress overrode Trump's veto of bill to release more files on Jeffrey Epstein", "outlet": "ABC7 News" },
+    { "id": "us-w5", "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto", "title": "Trump vetoes bill calling for release of more Epstein files", "outlet": "Axios" },
+    { "id": "us-w6", "url": "https://ktar.com/national-news/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela", "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster in Venezuela", "outlet": "KTAR News" },
+    { "id": "us-w7", "url": "https://wjla.com/news/nation-world/house-passes-spy-program-extension-leaving-fight-over-americans-privacy-unresolved", "title": "House passes spy program extension, leaving fight over Americans' privacy unresolved", "outlet": "WJLA" },
+    { "id": "us-w8", "url": "https://www.nbcnews.com/politics/immigration/trump-administration-end-temporary-protected-status-somalis-us-rcna253798", "title": "Trump administration to end temporary protected status for Somalis", "outlet": "NBC News" },
+    { "id": "us-w9", "url": "https://news.usni.org/2026/03/20/u-s-forces-strike-suspected-narco-boat-in-eastern-pacific", "title": "U.S. Forces Strike Suspected Narco Boat in the Eastern Pacific", "outlet": "USNI News" },
+    { "id": "us-w10", "url": "https://www.ibtimes.co.uk/congress-overrides-trump-epstein-files-veto-1839610", "title": "Trump Vows to Veto Epstein Files Bill 'Again and Again' as Congress Makes It Law Without His Approval", "outlet": "International Business Times UK" }
+  ]
+}

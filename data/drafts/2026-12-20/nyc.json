@@ -1,0 +1,196 @@
+{
+  "stories": [
+    {
+      "id": "jacky-liang-funeral",
+      "headline": "Hundreds mourn Jacky Liang in Brooklyn as debate over juvenile justice law continues",
+      "region": "Brooklyn",
+      "importance": 5,
+      "summary": "Hundreds of people, including Mayor Zohran Mamdani and Gov. Kathy Hochul, attended the funeral on Friday of Liang Jiecai, the chef known as Jacky who died after being beaten in the subway. The service came a day after a Brooklyn Family Court judge released a 15-year-old girl charged in the case to her mother over the objections of city lawyers. She is due back in court on Jan. 11.",
+      "why_it_matters": "The case has become a focal point for arguments about subway safety and about how New York handles serious cases involving teenagers, both of which could shape city and state policy in the coming year.",
+      "background": "Liang Jiecai, known as Jacky, was a chef who emigrated from China and worked in restaurants in Venezuela and then Brooklyn, according to the New York Times. He was beaten on a subway platform last month and died this month. Three young people have been charged: a 17-year-old charged as an adult with second-degree murder, a 13-year-old whose case is in Family Court because he is too young to be tried as an adult under New York law, and a 15-year-old girl who faces misdemeanor charges. His death set off protests, particularly among Asian Americans, and calls to change the state's juvenile justice laws.",
+      "facts": [
+        { "text": "Hundreds of mourners joined Liang's family and public officials at a funeral home in southern Brooklyn on Friday, Dec. 18.", "refs": ["8c6166c31c", "9953d911ac", "nyc-w1"] },
+        { "text": "Mayor Zohran Mamdani and Gov. Kathy Hochul both spoke at the funeral.", "refs": ["nyc-w2", "7974255f76"] },
+        { "text": "Mamdani said at the service: \"I am so heartbroken that his devotion to New York City was repaid with such cruelty.\"", "refs": ["7974255f76"] },
+        { "text": "Speakers and mourners repeated the phrase \"We are Jacky\" during the service.", "refs": ["9953d911ac", "7974255f76", "nyc-w3"] },
+        { "text": "Brooklyn Family Court Judge Raymi Ramseur-Usher on Thursday released a 15-year-old girl charged in the case into her mother's care, over the objections of the New York City Law Department.", "refs": ["f4963e3d65", "nyc-w4", "nyc-w5"] },
+        { "text": "The girl faces three misdemeanor charges, menacing, attempted assault and theft of services, and is not accused of taking part in the beating, according to wire reports of the hearing. She is due back in court on Jan. 11.", "refs": ["nyc-w4"] },
+        { "text": "A 17-year-old is charged as an adult with second-degree murder, and a 13-year-old boy's case is being handled in Family Court.", "refs": ["nyc-w4"] },
+        { "text": "The New York Times reported that Police Commissioner Jessica Tisch has embraced federal involvement in two subway crime cases, and that Mamdani has given her tacit backing.", "refs": ["fbf9c004ef"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The 15-year-old girl's role in the confrontation",
+          "positions": [
+            { "claim": "City lawyers say the girl played a role in escalating the confrontation that preceded the beating.", "refs": ["nyc-w4"] },
+            { "claim": "Her lawyer says Liang approached and struck her before leaving the train.", "refs": ["nyc-w4"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f4963e3d65", "note": "Centers on the judge by name and her decision to release the teenager." },
+        { "ref": "9953d911ac", "note": "Centers on the mourners and the \"We are Jacky\" refrain rather than the court case." },
+        { "ref": "644ec71ccb", "note": "Presents the killing as evidence of flaws in the juvenile justice system, through a former prosecutor's view." },
+        { "ref": "fbf9c004ef", "note": "Looks at the politics between the police commissioner and the mayor rather than the case itself." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "9953d911ac", "takeaway": "Headline only: funeral story built around the family and city leaders.", "read_full": false },
+        { "ref": "8c6166c31c", "takeaway": "Headline and summary only (paywalled): mourners said they saw themselves in Liang.", "read_full": false },
+        { "ref": "7974255f76", "takeaway": "Headline and summary only (paywalled): live coverage of the funeral with Mamdani's remarks.", "read_full": false },
+        { "ref": "bd902ef49d", "takeaway": "Headline and summary only (paywalled): obituary tracing Liang's path from China to Venezuela and Brooklyn.", "read_full": false },
+        { "ref": "f4963e3d65", "takeaway": "Headline and summary only: profile of the Family Court judge who released the 15-year-old.", "read_full": false },
+        { "ref": "644ec71ccb", "takeaway": "Headline and summary only: a former prosecutor on Family Court law and detention limits.", "read_full": false },
+        { "ref": "fbf9c004ef", "takeaway": "Headline and summary only (paywalled): analysis of Tisch's stance and Mamdani's support.", "read_full": false },
+        { "ref": "7a9f1e9eca", "takeaway": "Headline only: online criticism of Olympian Eileen Gu over the case.", "read_full": false },
+        { "ref": "nyc-w1", "takeaway": "Search result only: local report on the funeral.", "read_full": false },
+        { "ref": "nyc-w2", "takeaway": "Search result only: reports that the mayor and governor spoke at the funeral.", "read_full": false },
+        { "ref": "nyc-w3", "takeaway": "Search result only: describes the \"We are Jacky\" chant at the memorial.", "read_full": false },
+        { "ref": "nyc-w4", "takeaway": "Search result only: wire account of the Family Court hearing, charges and next court date.", "read_full": false },
+        { "ref": "nyc-w5", "takeaway": "Search result only: reports the girl's release into her mother's care.", "read_full": false }
+      ],
+      "social": "CNN reported that some fans have criticized Olympic skier Eileen Gu online, saying she has not said enough about Liang's death."
+    },
+    {
+      "id": "hochul-year-end-vetoes",
+      "headline": "Hochul vetoes surveillance pricing ban and balcony solar bill, and will again reject subway conductor mandate",
+      "region": "Albany",
+      "importance": 4,
+      "summary": "Gov. Kathy Hochul vetoed a bill to ban surveillance pricing and a bill on balcony solar panels as she worked through nearly 200 bills due for action by Saturday night, Gothamist reported. The New York Times reported she will also veto, for a second year, a bill requiring conductors on New York City subway trains.",
+      "why_it_matters": "The vetoes mean companies can keep using personal data to set individual prices under state law, plug-in solar units for apartments stay unauthorized, and the MTA keeps the option of running more trains with one crew member. In today's ingest only left-leaning outlets covered these decisions.",
+      "background": "Surveillance pricing is the practice of using a customer's personal data to set the price that person is shown. The Legislature passed a ban this year, called the One Fair Price Act, and Hochul's office then proposed changes; sponsors and advocates said the changes went so far that a veto might be preferable, while her office said the changes would protect discounts families rely on. The balcony solar bill would have legalized portable plug-in solar units for individual apartments. The conductor bill is backed by the subway workers' union; Hochul vetoed an earlier version in December 2025, saying in her veto memo that it would cost up to $10 million a year.",
+      "facts": [
+        { "text": "Hochul vetoed bills on balcony solar and surveillance pricing. They were among nearly 200 bills she had to sign or veto by Saturday night.", "refs": ["de014c18a0"] },
+        { "text": "Hochul had sent significant changes to the surveillance pricing bill to its sponsors this week and vetoed it while those talks were still under way, the New York Times reported.", "refs": ["4b18bec351"] },
+        { "text": "The American Prospect reported that the governor's proposed changes would have removed services from the ban's coverage. Her office said the changes would address abusive surveillance pricing while protecting discounts.", "refs": ["nyc-w6", "nyc-w7"] },
+        { "text": "Hochul will veto a bill requiring conductors on New York City subway trains, as she did last year. The subway workers' union opposes the veto.", "refs": ["aa376e1bc9"] },
+        { "text": "The New York Times reported that the veto could eventually allow more trains to run with one crew member on board.", "refs": ["aa376e1bc9"] },
+        { "text": "In vetoing the earlier two-person crew bill in December 2025, Hochul wrote that it would cost as much as $10 million annually.", "refs": ["nyc-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "aa376e1bc9", "note": "Stresses that this is a repeat veto and what it could mean for train staffing." },
+        { "ref": "de014c18a0", "note": "Groups two consumer and energy vetoes together as part of the year-end bill deadline." },
+        { "ref": "4b18bec351", "note": "Focuses on the negotiations that were cut short by the veto." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "de014c18a0", "takeaway": "Headline and summary only: reports both vetoes and the Saturday deadline.", "read_full": false },
+        { "ref": "4b18bec351", "takeaway": "Headline and summary only (paywalled): the veto came mid-negotiation with sponsors.", "read_full": false },
+        { "ref": "aa376e1bc9", "takeaway": "Headline and summary only (paywalled): planned second veto of the conductor bill.", "read_full": false },
+        { "ref": "nyc-w6", "takeaway": "Search result only: earlier report on the governor's proposed amendments to the pricing bill.", "read_full": false },
+        { "ref": "nyc-w7", "takeaway": "Search result only: public radio report that the bill might die on the governor's desk, with her office's statement.", "read_full": false },
+        { "ref": "nyc-w8", "takeaway": "Search result only: report on the December 2025 veto and its stated cost rationale.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "penn-station-construction-disruption",
+      "headline": "Federal draft review says Penn Station overhaul could disrupt subways and trains for years",
+      "region": "Transit",
+      "importance": 3,
+      "summary": "A draft assessment released by the federal government indicates that the planned overhaul of Penn Station could disrupt subway and train service for about seven years, Gothamist reported.",
+      "why_it_matters": "Years of construction at Penn Station would affect the daily commutes of subway and train riders who pass through it. Only one outlet in today's ingest, a left-leaning one, covered the assessment.",
+      "background": "Penn Station is a rail hub in Midtown Manhattan that sits beneath Madison Square Garden and carries trains to and from New Jersey. The MTA had planned for years to rebuild it. In April 2025 the Trump administration took control of the reconstruction project from the MTA. A federal study released earlier proposed upgrades to increase train capacity and ease crowding at the station.",
+      "facts": [
+        { "text": "A draft assessment released by federal officials suggests commuters face about seven years of disruption from the Penn Station overhaul, affecting subways and trains.", "refs": ["5439205709"] },
+        { "text": "The Trump administration took over the Penn Station reconstruction project from the MTA in April 2025.", "refs": ["nyc-w9", "nyc-w10"] },
+        { "text": "An earlier federal study proposed upgrades at Penn Station to increase train capacity and ease crowding.", "refs": ["nyc-w11"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "5439205709", "note": "Attributes the project to the Trump administration and leads with the length of the disruption for riders." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "5439205709", "takeaway": "Headline and summary only: the draft assessment points to seven years of commuter disruption.", "read_full": false },
+        { "ref": "nyc-w9", "takeaway": "Search result only: 2025 report on the federal takeover of the project.", "read_full": false },
+        { "ref": "nyc-w10", "takeaway": "Search result only: 2025 report on the federal takeover and the MTA's removal.", "read_full": false },
+        { "ref": "nyc-w11", "takeaway": "Search result only: earlier local TV report on the federal capacity study.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "central-park-perimeter-bike-lanes",
+      "headline": "City plans protected bike lanes around Central Park's perimeter",
+      "region": "Manhattan",
+      "importance": 3,
+      "summary": "Mayor Zohran Mamdani and the Department of Transportation announced plans for a connected set of protected bike lanes on the streets bordering Central Park, following deaths on the park's drives this year. Planning starts in 2027 and the first changes are expected by early 2028.",
+      "why_it_matters": "The plan would add protected bike lanes on the four streets bordering Central Park and is meant to give commuting cyclists a route that keeps them off the park drives.",
+      "background": "The plan follows renewed attention to safety on Central Park's interior drives. Three people have died on the drives since June, two of them in incidents involving cyclists, according to local reports. Central Park West is currently the only street bordering the park with a protected bike lane. The city says the plan builds on a 2024 Central Park Conservancy study that recommended safety improvements.",
+      "facts": [
+        { "text": "The city plans to install protected bike lanes around Central Park's perimeter following cycling-related deaths there earlier this year.", "refs": ["b14040c528", "nyc-w12"] },
+        { "text": "Starting in 2027, the Department of Transportation will develop plans for protected lanes on Central Park West, 59th Street, Fifth Avenue and 110th Street, with first upgrades expected by early 2028.", "refs": ["nyc-w12", "nyc-w13"] },
+        { "text": "Mamdani said the lanes would offer cyclists a safe route and give commuters an alternative to riding on the park drives.", "refs": ["nyc-w12", "nyc-w14"] },
+        { "text": "Central Park West is the only street bordering the park that now has a protected bike lane, and the city plans to upgrade it.", "refs": ["nyc-w12"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "b14040c528", "note": "Ties the plan directly to this year's fatal crashes." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "b14040c528", "takeaway": "Headline and summary only: the plan follows multiple cycling-related deaths.", "read_full": false },
+        { "ref": "nyc-w12", "takeaway": "Search result only: local TV report with the streets, timeline and the mayor's statement.", "read_full": false },
+        { "ref": "nyc-w13", "takeaway": "Search result only: local report on the administration's announcement.", "read_full": false },
+        { "ref": "nyc-w14", "takeaway": "Search result only: street-safety outlet's report focused on the Fifth Avenue lane.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "st-johns-episcopal-health-probe",
+      "headline": "State Health Department investigates Queens hospital over drugs given to pregnant patients",
+      "region": "Queens",
+      "importance": 3,
+      "summary": "The New York State Department of Health has opened an investigation into a Queens hospital accused of giving pregnant women medications without approval, the Daily News reported. Local reports identify it as St. John's Episcopal Hospital in Far Rockaway, where a state citation says a doctor prescribed three drugs to 46 pregnant patients.",
+      "why_it_matters": "Pregnant patients at a Queens hospital may have been given drugs without proper approval, and it is not yet known how many took them or whether any patients or babies were harmed.",
+      "background": "According to local reports, a state citation found the hospital failed to protect patients from potential harm when an obstetrician prescribed a steroid, a muscle relaxant and a drug containing a barbiturate to 46 pregnant patients between February 2024 and September 2026. The hospital dismissed the doctor after its medical leadership found the regimen in September. The doctor has denied that he was conducting research. Elected officials including Assemblymember Khaleel Anderson and Rep. Gregory Meeks have asked state and federal authorities to investigate.",
+      "facts": [
+        { "text": "The state Department of Health has launched an investigation into a Queens hospital accused of giving pregnant women unapproved medications.", "refs": ["f2899a48fc", "nyc-w15"] },
+        { "text": "A state citation says a doctor at St. John's Episcopal Hospital prescribed three drugs to 46 pregnant patients between February 2024 and September 2026.", "refs": ["nyc-w15", "nyc-w16"] },
+        { "text": "The hospital's parent organization said the physician no longer provides care there, and the physician has denied conducting research.", "refs": ["nyc-w15"] },
+        { "text": "The Department of Health said it cannot comment on an open investigation.", "refs": ["nyc-w15"] },
+        { "text": "Rep. Gregory Meeks asked the federal Health and Human Services secretary to open a federal investigation.", "refs": ["nyc-w15"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the prescriptions amounted to an unauthorized study",
+          "positions": [
+            { "claim": "Some outlets and officials describe the prescriptions as an unauthorized study or experiment on pregnant patients.", "refs": ["nyc-w16", "nyc-w17"] },
+            { "claim": "The physician denies that he was conducting research.", "refs": ["nyc-w15"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "f2899a48fc", "note": "Leads with the state investigation and describes the allegation as an accusation." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f2899a48fc", "takeaway": "Headline only: the state has opened a probe into the Queens hospital.", "read_full": false },
+        { "ref": "nyc-w15", "takeaway": "Search result only: TV report with the citation details and responses from the hospital, doctor and officials.", "read_full": false },
+        { "ref": "nyc-w16", "takeaway": "Search result only: describes the matter as an unauthorized study of 46 pregnant women.", "read_full": false },
+        { "ref": "nyc-w17", "takeaway": "Search result only: Queens outlet's report on unauthorized research allegations.", "read_full": false }
+      ],
+      "social": "Several outlets aimed at Black audiences have emphasized that the affected patients were predominantly Black women and linked the case to wider concerns about maternal care."
+    }
+  ],
+  "web_refs": [
+    { "id": "nyc-w1", "url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/", "title": "Funeral for chef Jacky Liang in Brooklyn", "outlet": "amNY" },
+    { "id": "nyc-w2", "url": "https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/", "title": "Mamdani, Hochul speak at Brooklyn funeral for subway attack victim Jacky Liang", "outlet": "NBC New York" },
+    { "id": "nyc-w3", "url": "https://wset.com/news/nation-world/family-gathers-to-say-goodbye-to-chinese-chef-jacky-liang-after-deadly-nyc-brooklyn-subway-beating-wan-shou-funeral-home-memorial-service-private-ceremony-teenagers-charged-murder-trump-emergency-visas", "title": "'We are Jacky!' Liang's cousin leads memorial chant honoring chef killed in subway beating", "outlet": "WSET" },
+    { "id": "nyc-w4", "url": "https://www.scrippsnews.com/us-news/crime/judge-releases-15-year-old-girl-arrested-after-fatal-nyc-subway-beating", "title": "Judge releases 15-year-old girl arrested after fatal NYC subway beating", "outlet": "Scripps News" },
+    { "id": "nyc-w5", "url": "https://www.livenowfox.com/news/jacky-liang-death-case-15-year-old-suspect-to-be-released-from-custody", "title": "15-year-old suspect in Jacky Liang beating released from custody into mother's care", "outlet": "LiveNOW from Fox" },
+    { "id": "nyc-w6", "url": "https://prospect.org/2026/12/16/hochul-poised-to-gut-state-surveillance-pricing-bill", "title": "Hochul poised to gut state surveillance pricing bill", "outlet": "The American Prospect" },
+    { "id": "nyc-w7", "url": "https://www.wamc.org/2026-12-17/a-bill-to-end-surveillance-pricing-in-new-york-may-die-on-the-governors-desk", "title": "A bill to end surveillance pricing in New York may die on the governor's desk", "outlet": "WAMC" },
+    { "id": "nyc-w8", "url": "https://www.amny.com/nyc-transit/hochul-vetos-two-person-crews-on-nyc-subways", "title": "Hochul vetoes two-person crews on NYC subways", "outlet": "amNY" },
+    { "id": "nyc-w9", "url": "https://www.cbsnews.com/newyork/news/penn-station-renovation-trump-administration", "title": "Trump administration takes over Penn Station renovation", "outlet": "CBS New York" },
+    { "id": "nyc-w10", "url": "https://gothamist.com/news/trump-station-feds-take-control-of-penn-station-rebuild-kick-mta-off-the-project", "title": "Trump Station? Feds take control of Penn Station rebuild, kick MTA off the project", "outlet": "Gothamist" },
+    { "id": "nyc-w11", "url": "https://abc7ny.com/post/federal-study-proposes-major-penn-station-upgrades-boost-train-capacity-ease-crowding/19518596/", "title": "Federal study proposes major Penn Station upgrades to boost train capacity, ease crowding", "outlet": "ABC7 New York" },
+    { "id": "nyc-w12", "url": "https://abc7ny.com/post/nyc-announces-plans-protected-bike-lanes-around-central-park/20175839/", "title": "New protected bike lanes coming to streets around Central Park", "outlet": "ABC7 New York" },
+    { "id": "nyc-w13", "url": "https://www.amny.com/nyc-transit/mamdani-admin-central-park-protected-bike-lanes/", "title": "Mamdani administration plans protected bike lanes around Central Park", "outlet": "amNY" },
+    { "id": "nyc-w14", "url": "https://nyc.streetsblog.org/2026/12/18/mamdani-central-park-bike-lanes-fifth-avenue", "title": "Mamdani: Central Park bike lanes, Fifth Avenue", "outlet": "Streetsblog NYC" },
+    { "id": "nyc-w15", "url": "https://abc7news.com/story/st-johns-hospital-investigation-allegations-experimenting-pregnant-women-queens-new-york/20172150/", "title": "St. John's Hospital under investigation after allegations of experimenting on pregnant women in Queens", "outlet": "ABC" },
+    { "id": "nyc-w16", "url": "https://thegrio.com/2026/12/15/queens-hospital-under-fire-after-subjecting-46-pregnant-women-to-unauthorized-study/", "title": "Queens hospital under fire after subjecting 46 pregnant women to unauthorized study", "outlet": "TheGrio" },
+    { "id": "nyc-w17", "url": "https://qns.com/2026/12/st-johns-unauthorized-human-research/", "title": "St. John's unauthorized human research", "outlet": "QNS" }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "stories": [
+    {
+      "id": "stocks-rout-to-rally-week",
+      "headline": "Stocks end a volatile week higher after a three-day rebound",
+      "region": "Markets",
+      "importance": 5,
+      "summary": "U.S. stocks fell at the start of the week as shares tied to artificial intelligence kept sliding, then rebounded for three straight sessions. The S&P 500 rose 1.5% on Friday, capping what the Associated Press called its best three-day stretch since April 2025, and the Dow and S&P 500 posted their first weekly gain in three weeks. Trading resumes Monday in a holiday-shortened stretch, with the S&P 500 still about 6.6% below its record.",
+      "why_it_matters": "Swings this large show up directly in 401(k) and other retirement balances, and the index remains well below its high despite the rebound. In the ingested feeds the week's market story came mainly from CNBC, with one Fox Business roundup and a New York Post opinion column; details here come from wire reports found by search.",
+      "background": "Stocks tied to artificial intelligence, led by chipmaker Nvidia, drove much of the market's gains earlier in 2026 and have driven its losses since October. Nvidia's shares fell by nearly half from their Oct. 6 close amid questions about its chief executive, Jensen Huang, and U.S. controls on chip exports to China. The Dow fell 3.5% in the week ending Dec. 11, its second weekly decline in a row. The Federal Reserve also raised its main interest rate that week, according to the Associated Press, which adds pressure on stock prices. This week the S&P 500 dropped to nearly 12% below its all-time high before recovering.",
+      "facts": [
+        { "text": "The S&P 500 rose 1.5% on Friday, the Dow Jones Industrial Average 1.2% and the Nasdaq composite 1.9%, according to the Associated Press's daily recap.", "refs": ["business-w1"] },
+        { "text": "The S&P 500 ended Friday within 6.6% of its all-time high after being nearly 12% below it earlier in the week, the AP reported.", "refs": ["business-w1", "business-w3"] },
+        { "text": "On Thursday the S&P 500 rose 222.52 points, or 3.2%, to 7,196.60, and the Dow rose 1,057.37 points, or 2.2%, to 48,973.79.", "refs": ["business-w2"] },
+        { "text": "On Monday the S&P 500 fell about 1.2% after giving up a morning gain of nearly 1%; Nvidia fell 3.1% and was the index's largest drag.", "refs": ["business-w4", "business-w5"] },
+        { "text": "The Dow and the S&P 500 posted their first weekly gain in three weeks.", "refs": ["business-w3", "business-w6"] },
+        { "text": "Nvidia rose 11.8% on Thursday to close at $137.77, its largest one-day gain since Huang returned as chief executive in November.", "refs": ["business-w7", "business-w3"] },
+        { "text": "Micron Technology reported quarterly earnings above analysts' estimates but warned of challenges from U.S. export controls and weakness in China, which limited Friday's gains in chip stocks, according to Reuters.", "refs": ["business-w6"] },
+        { "text": "CNBC's Investing Club described the week as moving from a market rout to a rally.", "refs": ["d57ec31f1f"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d57ec31f1f", "note": "Frames the week as a test of investor discipline, stressing the value of holding cash to buy when others sell." },
+        { "ref": "7e46d6bb17", "note": "An opinion column that puts the blame for Nvidia's share-price fall on the Trump administration's handling of the company." },
+        { "ref": "50acc10840", "note": "Looks past the swings to a Bank of America call that cybersecurity stocks hold up whether AI spending rises or slows." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "d57ec31f1f", "takeaway": "Headline and summary only: an investing-club account of how it traded through the week's swings.", "read_full": false },
+        { "ref": "7e46d6bb17", "takeaway": "Opinion column, used for framing only: argues government moves on Nvidia hurt its stock.", "read_full": false },
+        { "ref": "50acc10840", "takeaway": "Headline and summary only: an analyst note on cybersecurity stocks as a hedge against AI spending swings.", "read_full": false },
+        { "ref": "07bbf39f26", "takeaway": "Headline only: a week-in-review roundup listing the Lutnick testimony and new economic data.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: AP's Friday index recap with the day's percentage moves.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: AP's Friday market story on the first winning week in three.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result only: Reuters market report centered on Micron's warning.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lutnick-nvidia-senate-hearing",
+      "headline": "Lutnick defends handling of Nvidia chip exports in Senate hearing; shares jump",
+      "region": "Trade",
+      "importance": 4,
+      "summary": "Commerce Secretary Howard Lutnick testified Thursday before the Senate Banking Committee about export controls and Nvidia, in a hearing NPR described as combative. He said he did not think Nvidia chief executive Jensen Huang should be indicted, and Nvidia shares rose 11.8% that day. The committee said it wants more Cabinet members and Nvidia's board to testify, with the board asked to appear by January.",
+      "why_it_matters": "Nvidia is one of the most widely held stocks in index and retirement funds, so its swings move ordinary savers' balances. The hearing also bears on whether advanced U.S. chips are reaching China despite export rules.",
+      "background": "Nvidia makes the chips that power most artificial-intelligence systems, and U.S. rules limit which of them can be sold to China. Senators from both parties questioned Lutnick about Nvidia chips allegedly reaching China through a company called Megaspeed. Huang resigned as chief executive in November after reports about his relationship with a tech executive suspected of ties to Chinese intelligence, then returned on Nov. 23 after President Trump urged Nvidia's board to reinstate him. Huang testified to the Senate on Dec. 3. Nvidia's shares fell about 48% from their Oct. 6 close to their close on Wednesday, the day before Lutnick testified.",
+      "facts": [
+        { "text": "Lutnick testified before the Senate Banking Committee on Dec. 17 and faced questions from senators of both parties about Nvidia chips allegedly reaching China.", "refs": ["business-w8", "business-w9"] },
+        { "text": "Lutnick said he did not think Huang should be indicted and did not believe Huang had put national security at risk, according to NPR.", "refs": ["business-w8"] },
+        { "text": "Lutnick said blocking Megaspeed from buying Nvidia chips was not the Commerce secretary's job and blamed what the report called Bessent's trade team for the pace of blacklisting the company, according to StockAnalysis.", "refs": ["business-w10"] },
+        { "text": "The committee said it would seek testimony from Bessent and Greer, two other administration officials, and from Nvidia board chair Harvey Jones and general counsel Tim Teter.", "refs": ["business-w10", "business-w11"] },
+        { "text": "Nvidia shares closed Thursday at $137.77, up 11.8% from $123.28 on Wednesday.", "refs": ["business-w7", "business-w11"] },
+        { "text": "Nvidia has fallen about 48% from its Oct. 6 closing price of $239.24 to Wednesday's close.", "refs": ["business-w7"] },
+        { "text": "Fox Business listed the Lutnick testimony among the week's main business events.", "refs": ["07bbf39f26"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Lutnick backed an investigation of Huang",
+          "positions": [
+            { "claim": "NPR's account leads with Lutnick saying Huang should not be indicted and had not endangered national security, adding that he later said the government should investigate if there was reason to.", "refs": ["business-w8"] },
+            { "claim": "StockAnalysis reported that Lutnick supports the Justice Department investigating Huang.", "refs": ["business-w10"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "7e46d6bb17", "note": "An opinion column calling the administration's Nvidia moves crony rather than capitalist and saying they crippled the stock." },
+        { "ref": "07bbf39f26", "note": "Lists the testimony neutrally as one item in a week-in-review roundup." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "07bbf39f26", "takeaway": "Headline only: names the testimony as a top event of the week.", "read_full": false },
+        { "ref": "7e46d6bb17", "takeaway": "Opinion column, used for framing only: critical of the administration's handling of Nvidia.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result only: NPR's takeaways, describing a combative hearing in which Lutnick defended his approach.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result only: focuses on Lutnick shifting blame to the trade team and pushback from both parties.", "read_full": false },
+        { "ref": "business-w11", "takeaway": "Search result only: Fortune ties the Nvidia rally to the hearing and notes the committee's requests for more testimony.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-williams-higher-rates",
+      "headline": "New York Fed's Williams says AI-driven demand points to somewhat higher interest rates",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "John Williams, president of the Federal Reserve Bank of New York, said this week that spending on artificial intelligence is adding to demand and prices, and that the outlook implies somewhat higher interest rates. The Federal Reserve raised its main rate the week before, according to the Associated Press, and the European Central Bank raised its rate on Thursday. Reports on his remarks said he expects further tightening in 2027.",
+      "why_it_matters": "Higher Fed rates feed through to what people pay on credit cards, car loans and mortgages, and to what savings accounts earn. None of the outlets in today's business feed covered the remarks; this item rests on reports found by search.",
+      "background": "The Federal Reserve sets a short-term interest rate that influences borrowing costs across the economy, raising it to slow inflation and cutting it to support growth. Its target for inflation is 2%. Williams leads the New York Fed and votes on rate decisions. He has argued that heavy spending on AI is creating demand before it delivers added supply, which pushes prices up. The Fed's next policy meeting is in late January.",
+      "facts": [
+        { "text": "Williams said that, given stronger demand, the outlook implies somewhat higher interest rates to keep demand and supply in balance.", "refs": ["business-w12", "business-w13"] },
+        { "text": "Williams said spending on AI is pushing prices up and that demand factors are playing a larger role in inflation.", "refs": ["business-w12", "business-w14"] },
+        { "text": "Williams said some further policy tightening is likely in 2027, according to a report carried by Virginia Business.", "refs": ["business-w15"] },
+        { "text": "The Federal Reserve raised its main interest rate last week and the European Central Bank raised its rate on Thursday, the Associated Press reported.", "refs": ["business-w3"] }
+      ],
+      "disputed": [],
+      "framing": [],
+      "left_out": [],
+      "coverage": [
+        { "ref": "business-w12", "takeaway": "Search result only: leads with Williams seeing AI spending pushing prices up for years.", "read_full": false },
+        { "ref": "business-w13", "takeaway": "Search result only: market live blog headlining the remark on somewhat higher rates.", "read_full": false },
+        { "ref": "business-w15", "takeaway": "Search result only: leads with further tightening being likely in 2027.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: AP market story noting last week's Fed increase and the ECB's move.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "retirement-rules-secure-3",
+      "headline": "401(k) catch-up rules change for higher earners as Congress weighs another retirement bill",
+      "region": "Retirement",
+      "importance": 3,
+      "summary": "The Washington Post reported that 401(k) catch-up contribution rules have changed for people earning more than $155,000. CNBC reported that Congress could take up a new retirement package, informally called Secure 3.0, in its next session, with proposals on plan access, automatic IRAs, rollovers and emergency savings. The New York Times reported on workers over 55 who lose jobs, cannot find new ones and retire early at a cost to their savings.",
+      "why_it_matters": "Workers 50 and older who earn above the threshold may lose the upfront tax deduction on extra 401(k) contributions, and any new law could change who has access to a workplace plan. Only left-leaning outlets in today's feed covered these stories.",
+      "background": "Workers aged 50 and older may put extra money, called catch-up contributions, into a 401(k) beyond the standard limit. A 2022 law known as Secure 2.0 requires higher earners to make those extra contributions on a Roth basis, meaning taxes are paid now rather than at withdrawal. The law set the income threshold at $145,000 with yearly inflation adjustments, and the IRS raised it to $150,000 for 2026. Lawmakers and retirement-industry groups are now discussing a successor bill.",
+      "facts": [
+        { "text": "The Washington Post reported that catch-up rules changed for 401(k) savers earning more than $155,000.", "refs": ["0bbad7980d"] },
+        { "text": "Under Secure 2.0, workers whose prior-year wages from their employer exceed a set threshold must make catch-up contributions as Roth contributions; the threshold was set at $145,000 and rose to $150,000 for 2026.", "refs": ["business-w16", "business-w17"] },
+        { "text": "CNBC reported that Congress could revisit retirement savings in its next session, with proposals covering plan access, auto-IRAs, rollovers and emergency savings.", "refs": ["7b0a5bf4cf"] },
+        { "text": "One bipartisan bill under discussion would let savers roll a Roth IRA into a Roth account in a workplace plan, according to 401(k) Specialist magazine.", "refs": ["business-w18"] },
+        { "text": "The New York Times reported that some people over 55 who lose their jobs have trouble finding new work, stop working earlier than planned and see their retirement savings reduced.", "refs": ["ff0f2c32ce"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "7b0a5bf4cf", "note": "Looks ahead to what Congress might add, treating the system as something lawmakers are improving." },
+        { "ref": "ff0f2c32ce", "note": "Centers on individuals pushed out of work and the damage to their savings." },
+        { "ref": "0bbad7980d", "note": "Addresses higher earners directly with a rule change that affects their taxes." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "7b0a5bf4cf", "takeaway": "Headline and summary only: a preview of proposals that could go into a Secure 3.0 bill.", "read_full": false },
+        { "ref": "ff0f2c32ce", "takeaway": "Headline and summary only (paywalled): older laid-off workers forced into early retirement.", "read_full": false },
+        { "ref": "0bbad7980d", "takeaway": "Headline only (paywalled): the catch-up rule change for those earning over $155,000.", "read_full": false },
+        { "ref": "business-w16", "takeaway": "Search result only: explainer on the Roth catch-up requirement for high earners.", "read_full": false },
+        { "ref": "business-w18", "takeaway": "Search result only: trade-press look at what may go into Secure 3.0.", "read_full": false }
+      ],
+      "social": "\"Retirement\" was among Saturday's trending Google searches in the U.S."
+    },
+    {
+      "id": "avengers-dune-box-office",
+      "headline": "'Avengers: Doomsday' and 'Dune: Part Three' head for a record box office weekend",
+      "region": "Media",
+      "importance": 2,
+      "summary": "Two major films opened in North American theaters on the same weekend. The New York Times reported that 'Avengers: Doomsday' was on pace to collect $380 million in North America, which it described as a record, and that 'Dune: Part Three' was headed for about $80 million. Final weekend totals are due Sunday and Monday.",
+      "why_it_matters": "Bloomberg reported the two releases could push annual U.S. ticket sales past $10 billion for the first time since 2019, a marker for movie theaters that have struggled since the pandemic. Only left-leaning outlets in today's feed covered it.",
+      "background": "'Avengers: Doomsday' is the latest Marvel superhero film, and 'Dune: Part Three' is the third film in that science-fiction series. The two opened on the same weekend, a pairing some outlets nicknamed 'Dunesday'. Opening-weekend ticket sales are the film industry's main early measure of whether a release will be profitable. Annual ticket sales in the U.S. and Canada have not passed $10 billion since 2019, according to Bloomberg.",
+      "facts": [
+        { "text": "'Avengers: Doomsday' was on pace to collect $380 million in North America over its opening weekend, The New York Times reported, describing that as a box office record.", "refs": ["0b3924c5f4"] },
+        { "text": "The Times described the Marvel film's reviews as poor.", "refs": ["0b3924c5f4"] },
+        { "text": "Bloomberg reported that the simultaneous releases could deliver a record box office weekend and help annual ticket sales surpass $10 billion for the first time since 2019.", "refs": ["ee835052d8"] },
+        { "text": "CNN reported that the weekend, nicknamed 'Dunesday', was on track to break box office records.", "refs": ["b9cffa9997"] },
+        { "text": "'Dune: Part Three' took in about $17 million from preview screenings, a best for the series, according to ComicBookMovie.com.", "refs": ["business-w19"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How large the 'Dune: Part Three' opening would be",
+          "positions": [
+            { "claim": "About $80 million, per The New York Times on Saturday.", "refs": ["0b3924c5f4"] },
+            { "claim": "About $90 million, per an earlier outlook cited by ComicBookMovie.com after preview screenings.", "refs": ["business-w19"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "0b3924c5f4", "note": "Sets the record pace against the film's poor reviews." },
+        { "ref": "b9cffa9997", "note": "Uses the 'Dunesday' nickname and the verb smash, stressing the scale of the weekend." },
+        { "ref": "ee835052d8", "note": "Treats the two films together as an industry story about annual ticket sales." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0b3924c5f4", "takeaway": "Headline and summary only (paywalled): the opening-weekend projections for both films.", "read_full": false },
+        { "ref": "b9cffa9997", "takeaway": "Headline only: the weekend is on track for records.", "read_full": false },
+        { "ref": "ee835052d8", "takeaway": "Headline and summary only (paywalled video): the weekend's effect on full-year ticket sales.", "read_full": false },
+        { "ref": "business-w19", "takeaway": "Search result only: fan-site report on preview-night totals for the 'Dune' film.", "read_full": false }
+      ],
+      "social": "Reviews of 'Avengers: Doomsday' were one of the most-discussed topics on Bluesky on Saturday, with nearly 10,000 posts in the platform's trending feed."
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/", "title": "How major US stock indexes fared Friday 12/18/2026", "outlet": "Associated Press (via La Nacion)" },
+    { "id": "business-w2", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/", "title": "How major US stock indexes fared Thursday 12/17/2026", "outlet": "Associated Press (via La Nacion)" },
+    { "id": "business-w3", "url": "https://www.adn.com/business-economy/2026/12/18/stocks-rise-toward-finish-of-their-first-winning-week-in-last-3/", "title": "Stocks rise toward finish of their first winning week in last 3", "outlet": "Associated Press (via Anchorage Daily News)" },
+    { "id": "business-w4", "url": "https://www.timesfreepress.com/news/2026/dec/14/sp-500-drops-1-2-after-an-early-gain-for-us-stocks-quickly-evaporates/", "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates", "outlet": "Associated Press (via Chattanooga Times Free Press)" },
+    { "id": "business-w5", "url": "https://www.businesstoday.com.my/2026/12/15/wall-streets-ai-worries-refuse-to-fade-as-stocks-slide-1/", "title": "Wall Street's AI worries refuse to fade as stocks slide 1%", "outlet": "Business Today" },
+    { "id": "business-w6", "url": "https://www.thestandard.com.hk/finance/article/351808/Stocks-close-higher-for-third-day-but-Micron-weighs-on-chip-rally", "title": "Stocks close higher for third day but Micron weighs on chip rally", "outlet": "Reuters (via The Standard)" },
+    { "id": "business-w7", "url": "https://stockanalysis.com/news/nvidia-best-day-since-huang-return/", "title": "Nvidia jumps 11.8% for best day since Huang's return but stays 42% below October record", "outlet": "StockAnalysis" },
+    { "id": "business-w8", "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/", "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia", "outlet": "NPR (via OPB)" },
+    { "id": "business-w9", "url": "https://katu.com/news/nation-world/gallery/commerce-secretary-howard-lutnick-faces-bipartisan-senate-grilling-over-nvidia-artificial-intelligence-chips-allegedly-reaching-china-ceo-jensen-huang-affairs-megaspeed", "title": "Commerce Secretary Howard Lutnick faces bipartisan Senate grilling over Nvidia chips allegedly reaching China", "outlet": "KATU" },
+    { "id": "business-w10", "url": "https://stockanalysis.com/news/lutnick-blames-trade-team-senate-nvidia-hearing/", "title": "Lutnick blames Bessent's trade team for slow Megaspeed blacklisting as senators from both parties push back", "outlet": "StockAnalysis" },
+    { "id": "business-w11", "url": "https://fortune.com/2026/12/18/lutnick-jensen-huang-nvidia-rally-congress-epstein-veto-override-trump/", "title": "Lutnick, Jensen Huang and the Nvidia rally", "outlet": "Fortune" },
+    { "id": "business-w12", "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/", "title": "Fed's Williams sees AI spending pushing prices up for years, calls for 'somewhat higher' rates", "outlet": "StockAnalysis" },
+    { "id": "business-w13", "url": "https://pro.thestreet.com/stock-market-today/williams-says-somewhat-higher-rates-needed-as-ai-delivers-the-demand-before-the-supply", "title": "Williams says somewhat higher rates needed as AI delivers the demand before the supply", "outlet": "TheStreet" },
+    { "id": "business-w14", "url": "https://www.newsquawk.com/headlines/feds-williams-voter-says-we-are-seeing-more-demand-factors-hitting-inflation-via-cnbc-interview", "title": "Fed's Williams (Voter) says we are seeing more demand factors hitting inflation, via CNBC interview", "outlet": "Newsquawk" },
+    { "id": "business-w15", "url": "https://virginiabusiness.com/feds-williams-signals-more-policy-tightening-likely-in-2027/", "title": "Fed's Williams says 'some further' policy tightening likely in 2027", "outlet": "Virginia Business" },
+    { "id": "business-w16", "url": "https://money.com/roth-catch-up-contributions-high-earners/", "title": "Roth catch-up contributions for high earners", "outlet": "Money" },
+    { "id": "business-w17", "url": "https://www.aol.com/finance/major-401-k-change-starting-151943801.html", "title": "A Major 401(k) Change Starting Next Year Will Change How High Earners Save for Retirement", "outlet": "AOL" },
+    { "id": "business-w18", "url": "https://401kspecialistmag.com/what-might-make-secure-3-0-and-how-advisor-input-is-influencing-the-next-big-retirement-bill/", "title": "What Might Make SECURE 3.0 and How Advisor Input is Influencing the Next Big Retirement Bill", "outlet": "401(k) Specialist" },
+    { "id": "business-w19", "url": "https://comicbookmovie.com/sci_fi/dune/dune-part-three-eyes-17-million-from-preview-screenings-ahead-of-avengers-doomsday-dust-up-this-weekend-a231559", "title": "Dune: Part Three Eyes $17 Million From Preview Screenings Ahead Of Avengers: Doomsday Dust Up This Weekend", "outlet": "ComicBookMovie.com" }
+  ]
+}
