@@ -1,0 +1,324 @@
+{
+  "stories": [
+    {
+      "id": "senate-defense-bill-fisa",
+      "headline": "Senate blocks the annual defense bill and extends surveillance powers as it ends the year",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "In an overnight session that ran into Sunday morning, the Senate voted 56-42 to advance the National Defense Authorization Act, short of the 60 votes needed. In the same session it approved a short-term renewal of the FISA surveillance program, sending that bill to President Trump, and adopted a rule barring sexual relationships between senators and their staff. The defense bill's fate now falls to the next Congress unless lawmakers return.",
+      "why_it_matters": "The defense bill sets pay raises for service members and Pentagon policy for the year, so its failure leaves those decisions unsettled. The surveillance extension keeps in place, for now, a program that critics say needs stronger privacy protections for Americans.",
+      "background": "The National Defense Authorization Act (NDAA) is a yearly bill that sets military pay raises and Pentagon policy; Congress has passed one every year for more than six decades, and it is usually treated as must-pass. This year's version has been caught up in disputes over the war with Iran: Senate Democrats blocked it in July, and the House rejected it 205-216 on Dec. 16, its third failed House vote in a week, according to Stars and Stripes. FISA's Section 702 lets intelligence agencies collect communications of foreigners abroad without a warrant, which can sweep in Americans' messages; supporters call it vital for stopping terrorism and espionage, while critics want more civil liberties safeguards. Republicans control the Senate until January, when Democrats take over after the midterm elections.",
+      "facts": [
+        { "text": "The Senate failed to advance the National Defense Authorization Act in early-morning voting on Sunday, the Associated Press reported.", "refs": ["89a63c8c46", "f14d95308d", "8d882345e4"] },
+        { "text": "The vote was 56-42, short of the 60 needed to overcome a filibuster, CNBC reported.", "refs": ["210dc0f9ed"] },
+        { "text": "The bill sets pay raises for service members and Pentagon policy for the year and has cleared Congress annually for more than six decades.", "refs": ["29664817c9", "250281b950"] },
+        { "text": "The Senate approved a short-term renewal of the surveillance authority known as FISA, sending it to President Trump.", "refs": ["104df5990a", "7649912a5c", "8d882345e4"] },
+        { "text": "The House had earlier approved the FISA extension, which Legis1 reported runs for roughly six months.", "refs": ["us-w2"] },
+        { "text": "The House rejected the defense bill 205-216 on Dec. 16, Stars and Stripes reported.", "refs": ["us-w1"] },
+        { "text": "During the same all-night session, the Senate approved by unanimous consent a rule change, proposed by Sens. Katie Britt, R-Ala., and Adam Schiff, D-Calif., that bans sexual relationships between senators and staff.", "refs": ["64de612c30", "467906ba3e", "430a1c0eec"] },
+        { "text": "The New York Times reported that the Senate previously had no provision barring such relationships and acted after several harassment scandals in the House.", "refs": ["9053d19e55"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The size of the defense bill",
+          "positions": [
+            { "claim": "An estimated $1 trillion, per the Associated Press.", "refs": ["f14d95308d", "89a63c8c46"] },
+            { "claim": "$1.15 trillion, per The New York Times.", "refs": ["250281b950"] }
+          ]
+        },
+        {
+          "topic": "Whether the streak of annual passage is over",
+          "positions": [
+            { "claim": "CNBC's headline says the bill failed for the first time in more than six decades.", "refs": ["210dc0f9ed"] },
+            { "claim": "The New York Times says the impasse threatens to end the streak; The Washington Post says the Senate punted the bill.", "refs": ["250281b950", "826aea7424"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "210dc0f9ed", "note": "Treats the failure as final and historic: the first in over six decades." },
+        { "ref": "7cd69d93b1", "note": "Calls the bill stalled rather than failed, and counts the streak at 65 years." },
+        { "ref": "8d882345e4", "note": "Leads with what passed, the spy authority, and puts the defense bill second." },
+        { "ref": "250281b950", "note": "Says the Senate blocked the bill and stresses the price tag and the threat to the streak." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "89a63c8c46", "takeaway": "Wire story, widely reprinted, centred on the broken streak; headline and reprint summaries only.", "read_full": false },
+        { "ref": "f14d95308d", "takeaway": "Reprint of the AP story; summary gives the early-morning timing and the $1 trillion estimate.", "read_full": false },
+        { "ref": "29664817c9", "takeaway": "AP story with a summary explaining what the bill does and why it is seen as must-pass.", "read_full": false },
+        { "ref": "210dc0f9ed", "takeaway": "Summary only: gives the 56-42 tally and the 60-vote threshold.", "read_full": false },
+        { "ref": "250281b950", "takeaway": "Headline and summary only (paywalled): ties the impasse to FISA and Iran and puts the bill at $1.15 trillion.", "read_full": false },
+        { "ref": "8d882345e4", "takeaway": "Summary only: covers the FISA approval and defense bill failure as one marathon session.", "read_full": false },
+        { "ref": "7649912a5c", "takeaway": "Summary only: FISA bill goes to Trump; notes supporters' terrorism and espionage arguments.", "read_full": false },
+        { "ref": "104df5990a", "takeaway": "Wire story on the temporary FISA extension; headline only.", "read_full": false },
+        { "ref": "7cd69d93b1", "takeaway": "Headline only: describes the bill as stalled after a 65-year streak.", "read_full": false },
+        { "ref": "826aea7424", "takeaway": "Headline only (paywalled): frames the session as the Senate wrapping up its work.", "read_full": false },
+        { "ref": "64de612c30", "takeaway": "Summary only: names Britt and Schiff as sponsors of the staff-relationship rule.", "read_full": false },
+        { "ref": "467906ba3e", "takeaway": "Reprint of the AP story on the rule; says approval was unanimous.", "read_full": false },
+        { "ref": "430a1c0eec", "takeaway": "Summary only: says the ban covers staffers, interns and fellows.", "read_full": false },
+        { "ref": "9053d19e55", "takeaway": "Headline and summary only (paywalled): links the rule to harassment scandals in the House.", "read_full": false },
+        { "ref": "us-w1", "takeaway": "Earlier report on the House's 205-216 vote against the defense bill.", "read_full": false },
+        { "ref": "us-w2", "takeaway": "Earlier report on the House passing the FISA extension.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "epstein-files-override-aftermath",
+      "headline": "Melania Trump demands apology from Massie as fight over new Epstein files law continues",
+      "region": "White House",
+      "importance": 4,
+      "summary": "Days after Congress overrode President Trump's veto of a second Epstein files transparency bill, first lady Melania Trump called allegations by Rep. Thomas Massie, R-Ky., about her and the files \"lies\" and demanded an apology. Massie, who said the files might contain embarrassing material about the Trumps, did not back down and dismissed the president's claim that the law is unconstitutional. House Speaker Mike Johnson defended the override vote.",
+      "why_it_matters": "The law requires the government to release more records about Jeffrey Epstein, and the dispute between Congress and the White House will shape how much the public gets to see and when.",
+      "background": "Jeffrey Epstein was a financier and convicted sex offender who died in jail in 2019; his associate Ghislaine Maxwell was convicted of sex trafficking. Congress passed a first law ordering release of the government's Epstein files, and Massie has said the Justice Department did not fully comply, leading to a second bill. Trump vetoed that bill, saying it would not deliver transparency and would violate victims' privacy, Roll Call reported. On Dec. 17 the House voted 415-5 and the Senate 98-1 to override, making it law. Massie lost his Republican primary in May to a Trump-backed challenger and leaves Congress in January.",
+      "facts": [
+        { "text": "The House voted 415-5 on Dec. 17 to override Trump's veto of the Epstein files bill.", "refs": ["2b6f94d278", "us-w3"] },
+        { "text": "The Senate voted 98-1 the same day, and the bill became law, according to WTTW's report.", "refs": ["us-w4"] },
+        { "text": "Melania Trump called Massie's Epstein allegations \"lies\" and demanded that he apologize and show proof.", "refs": ["633d774ffe", "872f38637d", "8af4cea5ec"] },
+        { "text": "Massie said the files might contain \"embarrassing\" material about the president and first lady, the New York Post reported.", "refs": ["dcb6384fb0"] },
+        { "text": "Massie did not back down on Sunday and called the first lady's comments a political \"distraction,\" the BBC reported.", "refs": ["633d774ffe"] },
+        { "text": "Massie dismissed Trump's claim that the new law is unconstitutional.", "refs": ["1996850b40"] },
+        { "text": "Johnson, the outgoing speaker, defended allowing the override, saying the \"equities of House needed to be respected.\"", "refs": ["2b6f94d278", "bace055f84"] },
+        { "text": "White House counsel Will Scharf defended the veto, saying transparency has been the administration's approach to the Epstein issue \"from the start,\" the Daily Caller reported.", "refs": ["aa61fd70a4"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the files hold damaging material about the Trumps",
+          "positions": [
+            { "claim": "Massie says the files might contain embarrassing material about Donald and Melania Trump.", "refs": ["dcb6384fb0"] },
+            { "claim": "Melania Trump says the allegations are lies and challenged Massie to produce proof.", "refs": ["633d774ffe", "872f38637d"] },
+            { "claim": "The Daily Caller reports that Massie, pressed on NBC, acknowledged the claim was speculation.", "refs": ["35456fd409"] }
+          ]
+        },
+        {
+          "topic": "Whether the new law is constitutional",
+          "positions": [
+            { "claim": "Trump says the Epstein Files Transparency Act is unconstitutional.", "refs": ["1996850b40"] },
+            { "claim": "Massie rejects that argument.", "refs": ["1996850b40"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "633d774ffe", "note": "Leads with the first lady's denial, then notes Massie is standing firm." },
+        { "ref": "dcb6384fb0", "note": "Leads with Massie's suggestion that the files could embarrass the Trumps." },
+        { "ref": "35456fd409", "note": "Stresses that an interviewer got Massie to concede his claim was speculation." },
+        { "ref": "2b6f94d278", "note": "Focuses on Johnson, a Trump ally, justifying a vote against the president." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "633d774ffe", "takeaway": "Summary only: the first lady's 'lies' statement and Massie's 'distraction' reply.", "read_full": false },
+        { "ref": "872f38637d", "takeaway": "Summary only: apology demand and challenge to show proof.", "read_full": false },
+        { "ref": "8af4cea5ec", "takeaway": "Headline only (paywalled): the apology demand.", "read_full": false },
+        { "ref": "1996850b40", "takeaway": "Summary only: Massie rejects Trump's constitutional objection to the law.", "read_full": false },
+        { "ref": "2b6f94d278", "takeaway": "Summary only: Johnson's defence of the 415-5 override.", "read_full": false },
+        { "ref": "bace055f84", "takeaway": "Headline only: the speaker explains the override vote.", "read_full": false },
+        { "ref": "dcb6384fb0", "takeaway": "Summary only: Massie's 'embarrassing' remark, with background on the Trumps' past ties to Epstein.", "read_full": false },
+        { "ref": "aa61fd70a4", "takeaway": "Summary only: the White House counsel's defence of the veto.", "read_full": false },
+        { "ref": "35456fd409", "takeaway": "Summary only: presents Massie's TV interview as an admission of speculation.", "read_full": false },
+        { "ref": "us-w3", "takeaway": "Earlier report on the House override vote and Trump's stated reasons for the veto.", "read_full": false },
+        { "ref": "us-w4", "takeaway": "Earlier report on the Senate vote that made the bill law.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "senate-nominees-final-acts",
+      "headline": "Senate confirms more than 100 Trump nominees but turns away picks for GAO and EEOC",
+      "region": "Congress",
+      "importance": 4,
+      "summary": "In one of the Republican majority's last acts, the Senate confirmed a package of more than 100 of President Trump's executive branch nominees, including a new head of the Consumer Financial Protection Bureau. It did not confirm Eric Ueland to lead the Government Accountability Office and declined to vote on Matt Zandi for the Equal Employment Opportunity Commission. Democrats take control of the chamber in January.",
+      "why_it_matters": "The people confirmed will run agencies that police banks, markets and federal prosecutions, and the two who were not would have shaped oversight of government spending and workplace discrimination rules.",
+      "background": "The Senate must approve many presidential appointees, and Republicans changed the rules to allow large groups of lower-level nominees to be confirmed together. After losing the midterm elections, Republicans have been filling posts before Democrats take the majority in January. The Government Accountability Office is Congress's nonpartisan watchdog over federal spending, led by the comptroller general. The Equal Employment Opportunity Commission enforces laws against workplace discrimination; Zandi, a Justice Department civil rights official, would have given Republicans a 3-1 majority there, according to Federal News Network.",
+      "facts": [
+        { "text": "The Senate confirmed more than 100 of Trump's executive branch nominees in a single package.", "refs": ["11c93ca2b0", "69d051e15a", "8f91a8c3a8"] },
+        { "text": "The group included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission and five U.S. attorneys, the Associated Press reported.", "refs": ["539a03b332"] },
+        { "text": "The Senate also confirmed a Trump appeals court nominee, which Reuters described as capping Republicans' push to approve judges.", "refs": ["5b198ab54d"] },
+        { "text": "Eric Ueland, Trump's nominee for comptroller general, failed to win confirmation; Democrats opposed him and retiring Republican Sen. Thom Tillis also spoke against him.", "refs": ["70e345e9f3", "10e5f28f08", "fd7333b9f2"] },
+        { "text": "Tillis had placed a hold on Ueland earlier in December, citing concerns about his independence, Federal News Network reported.", "refs": ["us-w5"] },
+        { "text": "The Senate declined to vote on Matt Zandi for the EEOC after he would not say whether it is illegal to fire a woman for becoming pregnant.", "refs": ["1cf014ea4b", "a90348c326", "e6fc10b856"] },
+        { "text": "The New York Times reported that Zandi declined to answer the pregnancy question in written remarks.", "refs": ["c34dbd3d83"] },
+        { "text": "The Hill reported that Republicans worry Trump's Cabinet will be hard to change once Democrats control confirmations.", "refs": ["3dde6265cf"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "11c93ca2b0", "note": "Presents the confirmations as a closing act of the Republican majority." },
+        { "ref": "10e5f28f08", "note": "Says the Senate refused the GAO nominee, and calls the agency critical." },
+        { "ref": "e6fc10b856", "note": "Says the Senate blocked Zandi, where the wire says it declined to vote." },
+        { "ref": "5b198ab54d", "note": "Focuses on judges and describes the approvals as a race." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "11c93ca2b0", "takeaway": "Wire story on the package of more than 100 nominees; headline only.", "read_full": false },
+        { "ref": "539a03b332", "takeaway": "AP story with a summary listing the CFPB, SEC and U.S. attorney posts and calling the group largely noncontroversial.", "read_full": false },
+        { "ref": "69d051e15a", "takeaway": "Summary only: ties the rush to the coming Democratic majority and notes Democrats have said little about strategy.", "read_full": false },
+        { "ref": "8f91a8c3a8", "takeaway": "Summary only: brief account of the package.", "read_full": false },
+        { "ref": "5b198ab54d", "takeaway": "Headline only: an appeals court confirmation closes the judicial push.", "read_full": false },
+        { "ref": "10e5f28f08", "takeaway": "Wire story on the GAO nominee; headline only.", "read_full": false },
+        { "ref": "70e345e9f3", "takeaway": "AP story with a summary naming Ueland, Democratic objections and Tillis's role.", "read_full": false },
+        { "ref": "fd7333b9f2", "takeaway": "Reprint of the AP story; summary says Ueland failed to secure confirmation.", "read_full": false },
+        { "ref": "1cf014ea4b", "takeaway": "Wire story on the EEOC nominee; headline only.", "read_full": false },
+        { "ref": "a90348c326", "takeaway": "Reprint of the AP story; summary gives the pregnancy question at the centre of the dispute.", "read_full": false },
+        { "ref": "c34dbd3d83", "takeaway": "Headline and summary only (paywalled): the answer came in written remarks.", "read_full": false },
+        { "ref": "e6fc10b856", "takeaway": "Summary only: describes the nomination as blocked after an uproar.", "read_full": false },
+        { "ref": "3dde6265cf", "takeaway": "Summary only: Republican concern that Cabinet replacements will be hard to confirm.", "read_full": false },
+        { "ref": "us-w5", "takeaway": "Trade-press report on the Tillis hold and the defeat of the Ueland nomination.", "read_full": false },
+        { "ref": "us-w6", "takeaway": "Trade-press report on Zandi's committee vote and the EEOC's partisan balance.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "college-sports-overhaul",
+      "headline": "Congress sends Trump a bill setting national rules for college athlete pay and transfers",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "The Senate on Sunday gave final approval to the Protect College Sports Act, sending it to President Trump. The bill sets national rules on how college athletes are paid and adds new limits on transferring between schools. Coaches and administrators now have to work out how to apply the rules.",
+      "why_it_matters": "The law would replace a patchwork of state rules for hundreds of thousands of college athletes and the schools that field them, affecting scholarships, pay and which sports colleges keep.",
+      "background": "Since 2021 college athletes have been allowed to earn money from their name, image and likeness, and court rulings and state laws have loosened limits on pay and transfers, leaving the NCAA unable to enforce uniform rules. Sens. Ted Cruz, R-Texas, and Maria Cantwell, D-Wash., wrote the Protect College Sports Act, which the Senate first passed 77-22 in September. The House passed a revised version 218-205 on Dec. 15 that added limits on coaches' buyouts, Roll Call reported, which required the Senate to act again. Trump praised the original Senate bill.",
+      "facts": [
+        { "text": "The Senate approved the college sports bill and sent it to Trump.", "refs": ["30f79ca761", "d3e894f18e", "9445e1780a"] },
+        { "text": "The bill establishes national rules on compensation for athletes and new restrictions on transfers.", "refs": ["d3e894f18e", "9445e1780a"] },
+        { "text": "The Senate first passed the bill 77-22 on Sept. 28, according to the Senate Commerce Committee.", "refs": ["us-w7"] },
+        { "text": "The House passed a revised version 218-205 that would limit coaches' buyouts, and Cruz and Cantwell backed it, Roll Call reported.", "refs": ["us-w8"] },
+        { "text": "Coaches told the Associated Press they like parts of the law but see its rule on international players as a problem.", "refs": ["1339270079", "7ea297ebc3"] },
+        { "text": "The AP reported that the next test is making the new rules work in practice.", "refs": ["7d7dccbda1"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d3e894f18e", "note": "Calls the overhaul sweeping and leads with pay and transfer rules." },
+        { "ref": "7118efc0e8", "note": "Suggests coaches may regret getting the rules they asked for." },
+        { "ref": "8a5f0c544e", "note": "Casts the law as a surprise win for the NCAA and the biggest conferences." },
+        { "ref": "70433d3aa6", "note": "Puts 'Protect' in quotation marks and highlights a per-school dollar figure." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "30f79ca761", "takeaway": "Headline only: the Senate sends the overhaul to Trump.", "read_full": false },
+        { "ref": "d3e894f18e", "takeaway": "Summary only: national rules on compensation and new transfer restrictions.", "read_full": false },
+        { "ref": "9445e1780a", "takeaway": "Video summary: describes a landmark intervention in an industry that struggled to regulate itself.", "read_full": false },
+        { "ref": "7d7dccbda1", "takeaway": "Headline only: looks ahead to implementation.", "read_full": false },
+        { "ref": "7ea297ebc3", "takeaway": "Headline only: wire round-up of coaches' reactions.", "read_full": false },
+        { "ref": "1339270079", "takeaway": "AP reprint whose headline notes coaches' concern about the international rule.", "read_full": false },
+        { "ref": "7118efc0e8", "takeaway": "Headline only: sceptical about how coaches will fare.", "read_full": false },
+        { "ref": "8a5f0c544e", "takeaway": "Summary only: explainer that sees the NCAA and Power Four as winners.", "read_full": false },
+        { "ref": "70433d3aa6", "takeaway": "Headline and summary only: earlier procedural vote, with a cost figure per institution.", "read_full": false },
+        { "ref": "724b5df22d", "takeaway": "Headline only (paywalled): the bill reshapes athlete pay rules.", "read_full": false },
+        { "ref": "us-w7", "takeaway": "Committee press release on the September Senate vote.", "read_full": false },
+        { "ref": "us-w8", "takeaway": "Report on the House's revised version and its narrow passage.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "vance-heckled-turning-point",
+      "headline": "Vance is heckled at Turning Point conference as young conservatives split over the party's future",
+      "region": "",
+      "importance": 3,
+      "summary": "Vice President JD Vance was booed and repeatedly interrupted while speaking Saturday at Turning Point USA's AmericaFest in Phoenix, where some in the crowd chanted against the Iran war. Turning Point said it removed 19 adults from the event. Reporting from the conference described young conservatives as divided over who should lead Republicans after the party's midterm losses.",
+      "why_it_matters": "Vance is widely seen as a leading contender for the 2028 Republican nomination, so his reception among young activists is an early sign of where the party may head after Trump.",
+      "background": "Turning Point USA is a conservative youth organization founded by Charlie Kirk, who has since died; its annual AmericaFest gathering draws thousands of activists. A year ago Kirk's widow, Erika Kirk, endorsed Vance for president at the same event, according to The New York Times. Republicans lost heavily in November's midterm elections, and Democrats will control the Senate in January. The conference comes amid arguments on the right over the Iran war and over the influence of figures such as white nationalist Nick Fuentes.",
+      "facts": [
+        { "text": "Vance was booed and heckled during his speech to Turning Point USA's AmericaFest on Saturday.", "refs": ["70362904de", "41b01f79cf", "236ba6d217"] },
+        { "text": "Protesters in the crowd chanted against the Iran war, and Vance criticized his opponents as \"ankle-biters,\" the BBC reported.", "refs": ["41b01f79cf"] },
+        { "text": "Turning Point USA said it removed 19 adults from the event and from hotel rooms it had paid for, Fox News reported.", "refs": ["9e631ab8ec"] },
+        { "text": "The Hill, citing another outlet's report, said Nick Fuentes was behind some of the hecklers.", "refs": ["bdfbee74e3"] },
+        { "text": "Young conservatives at the conference were split on who should lead the party, NPR reported.", "refs": ["281b66cd73"] },
+        { "text": "The New York Times reported that many attendees blamed Trump for the party's midterm losses.", "refs": ["0cfa0018bb"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "70362904de", "note": "Says Vance was booed by young conservatives and adds that many in the party dislike him." },
+        { "ref": "9e631ab8ec", "note": "Leads with Turning Point's response and the removal of the protesters." },
+        { "ref": "bdfbee74e3", "note": "Attributes the heckling to an organized effort linked to Nick Fuentes." },
+        { "ref": "0cfa0018bb", "note": "Shifts the focus from Vance to attendees' anger at Trump, using the word 'betrayal.'" }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "70362904de", "takeaway": "Summary only: booing and heckling, with Vance described as a 2028 frontrunner.", "read_full": false },
+        { "ref": "41b01f79cf", "takeaway": "Summary only: anti-war chants and the 'ankle-biters' remark.", "read_full": false },
+        { "ref": "236ba6d217", "takeaway": "Headline and summary only (paywalled): repeated interruptions, and Vance answering his Republican critics.", "read_full": false },
+        { "ref": "9e631ab8ec", "takeaway": "Summary only: Turning Point confirms removing 19 adults.", "read_full": false },
+        { "ref": "bdfbee74e3", "takeaway": "Summary only: relays a report tying some hecklers to Fuentes.", "read_full": false },
+        { "ref": "281b66cd73", "takeaway": "Summary only: attendees divided over the party's next leader.", "read_full": false },
+        { "ref": "0cfa0018bb", "takeaway": "Headline and summary only (paywalled): attendees blame Trump for midterm losses.", "read_full": false },
+        { "ref": "5e6550dee6", "takeaway": "Headline and summary only (paywalled): the hurdles Vance faces if he runs in 2028.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "drug-boat-strikes-survivors",
+      "headline": "US strike kills four on alleged drug boat in Caribbean; three survive separate strike in Pacific",
+      "region": "Military",
+      "importance": 3,
+      "summary": "The US military said it killed four people Saturday in a strike on an alleged drug-smuggling boat in the Caribbean, the third such strike in three days. Three people survived a separate strike in the eastern Pacific and Colombia led their rescue, according to US Southern Command. The administration says the campaign has killed more than 250 people.",
+      "why_it_matters": "The strikes use military force against suspected smugglers without trial, and the growing death toll and the handling of survivors bear on how the US uses lethal force abroad.",
+      "background": "Since 2025 the Trump administration has ordered military strikes on small boats in the Caribbean and eastern Pacific that it says are carrying drugs, describing those on board as \"narcoterrorists.\" US Southern Command, which oversees military operations in Latin America, announces the strikes. Survivors are uncommon, and how they are treated has drawn scrutiny in earlier cases.",
+      "facts": [
+        { "text": "Four people were killed Saturday in a US strike on an alleged drug-smuggling boat in the Caribbean, the Pentagon said.", "refs": ["0cadfebf17", "a775139c2d", "068bed6e1f"] },
+        { "text": "It was the third US strike in as many days on such boats in Latin American waters, CBS News reported.", "refs": ["0cadfebf17"] },
+        { "text": "Three people survived a strike on a boat in the eastern Pacific.", "refs": ["a775139c2d", "2e370a2f9e", "34e9affaaf"] },
+        { "text": "Southern Command said Colombia led the rescue of the three survivors, Fox News reported.", "refs": ["34e9affaaf"] }
+      ],
+      "disputed": [
+        {
+          "topic": "The campaign's death toll",
+          "positions": [
+            { "claim": "At least 257, in Fox News's count after the Caribbean strike.", "refs": ["068bed6e1f"] },
+            { "claim": "At least 260, the figure NPR attributes to the Trump administration.", "refs": ["2e370a2f9e"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "34e9affaaf", "note": "Uses the administration's term 'narco-terrorists' and calls the rescue rare." },
+        { "ref": "0cadfebf17", "note": "Says 'alleged drug boat' and stresses the pace: three strikes in three days." },
+        { "ref": "2e370a2f9e", "note": "Leads with the survivors and calls those on board 'people.'" }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "0cadfebf17", "takeaway": "Summary only: four killed, third strike in three days, sourced to the Pentagon.", "read_full": false },
+        { "ref": "a775139c2d", "takeaway": "Wire story combining the Caribbean deaths and Pacific survivors; headline only.", "read_full": false },
+        { "ref": "068bed6e1f", "takeaway": "Summary only: Southern Command account, with a running toll of at least 257.", "read_full": false },
+        { "ref": "34e9affaaf", "takeaway": "Summary only: three survivors and a Colombia-led rescue.", "read_full": false },
+        { "ref": "2e370a2f9e", "takeaway": "Summary only: survivors, plus the administration's figure of at least 260 killed.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "lake-ontario-renaming-lawsuit",
+      "headline": "Rochester and Monroe County sue Trump over renaming Lake Ontario 'Lake America'",
+      "region": "Courts",
+      "importance": 2,
+      "summary": "Two upstate New York governments, the city of Rochester and Monroe County, filed a federal lawsuit Friday challenging the Trump administration's renaming of Lake Ontario as Lake America. They argue the president lacked authority to order the change and skipped a required consultation with the public, tribal governments and Canada. No ruling has been reported.",
+      "why_it_matters": "The case tests whether a president can rename a major shared geographic feature by order; the local governments say the change is costing them Canadian tourism.",
+      "background": "Lake Ontario is the smallest of the five Great Lakes and lies on the border between New York and the Canadian province of Ontario. In August President Trump signed an executive order renaming it Lake America and directing the Interior Department to carry out the change, according to local station CNY Central. Rochester sits on the lake's southern shore in Monroe County. The lawsuit was filed in federal court in western New York and names the president, the Interior Department and Interior Secretary Doug Burgum.",
+      "facts": [
+        { "text": "Rochester and Monroe County sued over the renaming, calling it \"petty and unlawful.\"", "refs": ["09d09eefb5", "ceb4c4e1ab", "a6481140cd"] },
+        { "text": "The suit, filed Friday, argues that the president lacked authority, violated federal law and ignored a requirement to seek input from the public, tribal governments and Canada.", "refs": ["9026b7a294"] },
+        { "text": "The governments say the name change has hurt tourism from Canada, Fox News reported.", "refs": ["8953897e4a"] },
+        { "text": "The case was filed in the U.S. District Court for the Western District of New York and names the president, the Interior Department and Secretary Doug Burgum, CNY Central reported.", "refs": ["us-w9"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "a6481140cd", "note": "Characterizes the renaming as done 'in a fit of pique' and notes the name's Indigenous origin." },
+        { "ref": "8953897e4a", "note": "Casts it as one more lawsuit facing Trump and foregrounds the tourism claim." },
+        { "ref": "78197c2097", "note": "Carries the wire's plain headline about upstate governments suing." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "09d09eefb5", "takeaway": "Wire story on the lawsuit; headline only.", "read_full": false },
+        { "ref": "ceb4c4e1ab", "takeaway": "Reprint of the AP story; summary quotes the 'petty and unlawful' language.", "read_full": false },
+        { "ref": "9026b7a294", "takeaway": "AP story with a summary setting out the legal arguments.", "read_full": false },
+        { "ref": "8953897e4a", "takeaway": "Summary only: names the plaintiffs and the tourism harm they allege.", "read_full": false },
+        { "ref": "a6481140cd", "takeaway": "Summary only: stresses the Indigenous-derived name.", "read_full": false },
+        { "ref": "78197c2097", "takeaway": "AP reprint; headline only.", "read_full": false },
+        { "ref": "us-w9", "takeaway": "Local report with the court, the defendants and the executive order's history.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "us-w1", "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html", "title": "The House's vote Wednesday on the National Defense Authorization Act failed, 205-216", "outlet": "Stars and Stripes" },
+    { "id": "us-w2", "url": "https://legis1.com/news/fisa-section-702-house-extends-surveillance-law", "title": "FISA Section 702: House extends surveillance law", "outlet": "Legis1" },
+    { "id": "us-w3", "url": "https://rollcall.com/2026/12/17/veto-override-epstein-trump", "title": "Rebuking Trump, House votes to override Epstein veto", "outlet": "Roll Call" },
+    { "id": "us-w4", "url": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto", "title": "Epstein Records Bill Becomes Law as a United Congress Swiftly Overrides Trump's Veto", "outlet": "WTTW" },
+    { "id": "us-w5", "url": "https://federalnewsnetwork.com/congress/2026/12/uelands-nomination-to-lead-gao-defeated-in-the-senate/", "title": "Ueland's nomination to lead GAO 'defeated' in the Senate", "outlet": "Federal News Network" },
+    { "id": "us-w6", "url": "https://federalnewsnetwork.com/congress/2026/12/trump-pick-for-civil-rights-agency-advances-despite-concerns-about-pregnancy-rights-bipartisanship/", "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship", "outlet": "Federal News Network" },
+    { "id": "us-w7", "url": "https://www.commerce.senate.gov/press/rep/release/senate-overwhelmingly-passes-protect-college-sports-act/", "title": "Senate Overwhelmingly Passes Protect College Sports Act", "outlet": "Senate Commerce Committee" },
+    { "id": "us-w8", "url": "https://rollcall.com/2026/12/15/college-sports-bill-finds-house-end-zone-but-senate-clock-is-ticking", "title": "College sports bill finds House end zone — but Senate clock is ticking", "outlet": "Roll Call" },
+    { "id": "us-w9", "url": "https://cnycentral.com/news/local/city-of-rochester-monroe-county-suing-over-trump-renaming-of-lake-ontario", "title": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario", "outlet": "CNY Central" }
+  ]
+}

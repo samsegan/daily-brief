@@ -1,0 +1,192 @@
+{
+  "stories": [
+    {
+      "id": "markets-await-pce-inflation",
+      "headline": "Stock futures edge up and gold slips as markets wait for inflation data",
+      "region": "Markets",
+      "importance": 4,
+      "summary": "Wall Street futures edged higher Monday, led by chipmakers and the largest technology companies, at the start of a holiday-shortened week. Gold slipped and the dollar eased slightly as traders waited for the PCE inflation report, due Wednesday, and for minutes of the Federal Reserve's last meeting.",
+      "why_it_matters": "The inflation report feeds into whether the Fed raises interest rates again, which affects mortgage, car-loan and credit-card rates. Stock and bond moves this week also set the year-end value of retirement accounts.",
+      "background": "The Federal Reserve raised its benchmark interest rate by a quarter point on Dec. 9 and signalled more increases in 2027, a reversal from the rate cuts markets expected a year ago. Higher rates tend to weigh on gold, which pays no interest, and can support the dollar. Technology shares sold off earlier in December on worries about how AI spending is being financed and whether it will pay off, then rebounded last week. The personal consumption expenditures (PCE) price index is the inflation measure the Fed watches most closely. Traders also watch for a so-called Santa Claus rally, a seasonal tendency for stocks to rise in the last days of December.",
+      "facts": [
+        { "text": "Wall Street futures edged up Monday, with chipmakers and megacap technology stocks supporting hopes for a year-end rally, Reuters reported.", "refs": ["f1799fb3f4"] },
+        { "text": "The Wall Street Journal reported that AI-related stocks were rebounding and tech stocks looked set to extend a rally, while concerns about the technology's future remained.", "refs": ["95a6164be5"] },
+        { "text": "Gold prices fell Monday ahead of U.S. inflation data due this week; Reuters attributed the slip to the outlook for higher Fed rates.", "refs": ["145a528349", "ce91de890e"] },
+        { "text": "The dollar edged down as the market awaited inflation data and Fed minutes later in the week, Reuters reported.", "refs": ["622d9b664a"] },
+        { "text": "PCE price data is due Wednesday, and the brokerage VT Markets said it could trigger large moves in Treasury yields and the dollar, according to the Wall Street Journal.", "refs": ["73445bfbeb"] },
+        { "text": "The Fed raised rates by 25 basis points on Dec. 9 and signalled further increases in 2027; a week ago, futures pricing tracked by CME's FedWatch tool implied an 85% chance of another increase in January.", "refs": ["business-w1", "business-w2"] },
+        { "text": "Citadel Securities turned bullish on stocks for the first time since summer, citing stronger fundamentals and more favorable valuations, MarketWatch reported.", "refs": ["5cf3c131c8"] },
+        { "text": "Goldman Sachs said lower volatility and cash moving off the sidelines could support a rally into year-end, according to MarketWatch.", "refs": ["c7505a3358"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "8eb8b0f4ae", "note": "Written Sunday night: describes gold as steady and stresses a weakening dollar." },
+        { "ref": "145a528349", "note": "Describes gold as slipping and puts the cause on a 'hawkish' Fed rate outlook." },
+        { "ref": "95a6164be5", "note": "Leads with a tech rebound but keeps doubts about AI's future in the subhead." },
+        { "ref": "a9fc7e7e81", "note": "Steps back from the day's moves to ask whether bonds will outdo stocks, using historical odds." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f1799fb3f4", "takeaway": "Headline only: futures up on chips and megacaps, with year-end rally hopes.", "read_full": false },
+        { "ref": "95a6164be5", "takeaway": "Headline and summary only (paywalled): AI stocks rebound, concerns remain.", "read_full": false },
+        { "ref": "145a528349", "takeaway": "Headline only: ties gold's dip to expectations of higher Fed rates.", "read_full": false },
+        { "ref": "ce91de890e", "takeaway": "Headline and summary only (paywalled): gold falls as markets await inflation data.", "read_full": false },
+        { "ref": "8eb8b0f4ae", "takeaway": "Headline and summary only (paywalled): gold steady after a weekly loss as the dollar's rally cooled.", "read_full": false },
+        { "ref": "622d9b664a", "takeaway": "Headline only: dollar slightly lower ahead of inflation data and Fed minutes.", "read_full": false },
+        { "ref": "73445bfbeb", "takeaway": "Headline and summary only (paywalled): one brokerage's view that PCE could move yields and the dollar.", "read_full": false },
+        { "ref": "5cf3c131c8", "takeaway": "Summary only: Citadel Securities' shift to a bullish outlook.", "read_full": false },
+        { "ref": "c7505a3358", "takeaway": "Summary only: Goldman's list of forces that could support a year-end rally.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: Dec. 14 wire report on gold, the Fed's Dec. 9 hike and January hike odds.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result only: trade-press account of the Fed's quarter-point hike at its final 2026 meeting.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "fed-warsh-dot-plot",
+      "headline": "Fed's rate-forecast chart may be dropped as Warsh reworks communications",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "Reuters reported that the future of the Federal Reserve's quarterly chart of officials' interest-rate forecasts, known as the dot plot, is uncertain as Chair Kevin Warsh overhauls how the central bank communicates. Warsh has said he expects communications changes in 2027, and no final decision has been announced.",
+      "why_it_matters": "Investors and lenders use the Fed's forecasts to set expectations for borrowing costs. With less guidance, some analysts say markets could swing more on each economic report, which can feed into mortgage and loan rates. Only center-rated outlets in today's ingest covered this.",
+      "background": "Since 2012 the Fed has published, four times a year, an anonymous chart showing where each of its 19 policymakers expects interest rates to be in coming years. Kevin Warsh, who became Fed chair this year after Jerome Powell, has criticized detailed forward guidance and launched a review of Fed communications at his first meeting in June, when he declined to submit his own forecast. The Fed raised rates a quarter point on Dec. 9 and its projections pointed to more increases in 2027, a path President Trump has publicly opposed. Any change to the projections would be decided by the full rate-setting committee.",
+      "facts": [
+        { "text": "Reuters reported Monday that the fate of the Fed's rate-projection chart is uncertain as Warsh retools the central bank's public communications.", "refs": ["a4ddf4b46a"] },
+        { "text": "Warsh did not submit a rate-path projection at his first meeting as chair in June and launched a review of Fed communications then, Reuters reported at the time.", "refs": ["business-w3"] },
+        { "text": "Warsh said this month that he expects changes to communications in 2027 and will keep publishing the projections until a different practice is set, according to earlier Reuters reporting.", "refs": ["business-w4", "business-w5"] },
+        { "text": "The Fed raised its benchmark rate by 25 basis points on Dec. 9, its final meeting of 2026, and signalled further increases.", "refs": ["business-w1", "business-w2"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "a4ddf4b46a", "note": "Frames the chart's future as an open question tied to Warsh's wider communications overhaul." },
+        { "ref": "d173ee94be", "note": "Does not mention the chart; casts the bond market as having concluded before the Fed that rates are high enough." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "a4ddf4b46a", "takeaway": "Headline only: the dot plot's future is uncertain under Warsh's communications changes.", "read_full": false },
+        { "ref": "d173ee94be", "takeaway": "Summary only: Morgan Stanley's view that the Fed has probably tightened enough.", "read_full": false },
+        { "ref": "business-w3", "takeaway": "Search result only: June wire report that Warsh skipped his own projection and began a review.", "read_full": false },
+        { "ref": "business-w4", "takeaway": "Search result only: Dec. 10 wire report on Warsh's comments about the chart's future.", "read_full": false },
+        { "ref": "business-w5", "takeaway": "Search result only: pre-meeting wire report saying the December chart could be the last.", "read_full": false },
+        { "ref": "business-w1", "takeaway": "Search result only: wire report mentioning the Dec. 9 hike and signal of more.", "read_full": false },
+        { "ref": "business-w2", "takeaway": "Search result only: trade-press account of the December hike.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "bank-liquidity-rules-shelved",
+      "headline": "Reuters: U.S. bank regulators shelve planned liquidity rules",
+      "region": "Banking",
+      "importance": 3,
+      "summary": "U.S. bank regulators have shelved long-awaited rules on bank liquidity, Reuters reported Monday, citing unnamed sources. The report is exclusive to Reuters and the agencies' position could not be confirmed from other outlets.",
+      "why_it_matters": "Liquidity rules decide how much cash and easy-to-sell assets a bank must keep on hand to survive a run, which affects both the safety of deposits and how much banks can lend. Only Reuters has this story so far, based on anonymous sources.",
+      "background": "Liquidity rules, written after the 2008 financial crisis, require large banks to hold enough cash-like assets to cover outflows in a period of stress. The 2023 collapse of Silicon Valley Bank, which lost deposits within hours, led regulators to consider changes. This year the Treasury Department and the Fed's top bank supervisor, Michelle Bowman, called for revisiting the main liquidity requirement, arguing the current rules are ineffective and hold back lending. Separately, regulators approved final rules on Dec. 10 that revise how much capital large banks must hold.",
+      "facts": [
+        { "text": "Reuters reported, citing sources, that U.S. bank regulators have shelved long-awaited liquidity rules.", "refs": ["18404bc323"] },
+        { "text": "In March, Treasury and bank regulators said they were considering a broad review of liquidity rules, arguing the existing ones are ineffective and impede lending.", "refs": ["business-w6", "business-w7"] },
+        { "text": "Banking regulators approved revised capital requirements for banks earlier this month.", "refs": ["business-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "18404bc323", "note": "Labels the report an exclusive and calls the rules 'long-awaited', stressing the delay." },
+        { "ref": "f6db5e8775", "note": "A different angle on financial risk the same day: bond buyers' worry about the cost of sweetened corporate debt deals." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "18404bc323", "takeaway": "Headline only: sourced exclusive that regulators have shelved the liquidity rules.", "read_full": false },
+        { "ref": "f6db5e8775", "takeaway": "Headline and summary only (paywalled): unrelated credit-market piece used for framing contrast.", "read_full": false },
+        { "ref": "business-w6", "takeaway": "Search result only: March wire report on Treasury's plan to take a fresh look at liquidity rules.", "read_full": false },
+        { "ref": "business-w7", "takeaway": "Search result only: trade-group summary of regulators' March case for changing the liquidity coverage ratio.", "read_full": false },
+        { "ref": "business-w8", "takeaway": "Search result only: trade-group report on the December approval of revised capital rules.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oil-russia-output-goldman",
+      "headline": "Russia's oil output falls to a 23-year low, Bloomberg reports, as crude prices hold steady",
+      "region": "Energy",
+      "importance": 3,
+      "summary": "Bloomberg reported that Russia's crude production has dropped to its lowest level in almost a quarter century because Ukrainian attacks on refineries have left it unable to process, export or store all its oil. Oil prices were little changed Monday, and Goldman Sachs said it is unsure the global market is as oversupplied as widely expected.",
+      "why_it_matters": "Crude prices drive what drivers pay for gasoline and what households pay for heating fuel. Less Russian supply and doubt about a predicted glut both work against the price declines forecasters had expected for 2027.",
+      "background": "Ukraine has used drones to strike Russian refineries and other oil facilities throughout 2026, and Russian refining fell over the summer to the lowest levels in more than two decades. When refineries are offline, crude has to be exported or stored instead, and when those outlets fill up producers must pump less. Oil prices have also carried a risk premium this year because of conflict in the Middle East that disrupted shipping. Goldman Sachs forecast in November that Brent crude, the global benchmark, would ease to about $78 a barrel by the end of 2027 as a surplus returned.",
+      "facts": [
+        { "text": "Russia's crude output has fallen to the lowest in almost a quarter century as it struggles to export or store barrels it cannot refine because of Ukrainian attacks on its refineries, Bloomberg reported.", "refs": ["eeedeac256"] },
+        { "text": "Goldman Sachs said the global oil market might not be as oversupplied as widely expected, the Wall Street Journal reported, adding that Brent crude fell.", "refs": ["ca06828491"] },
+        { "text": "Reuters described oil prices as stable Monday, with traders cautious about the situation in the Middle East.", "refs": ["22403f059c"] },
+        { "text": "Oil producers in Venezuela face a large task in 2027 repairing infrastructure before they can raise output, Reuters reported.", "refs": ["f22e9f6537"] },
+        { "text": "Russian refinery throughput fell in July to the lowest in more than two decades after Ukrainian drone strikes, according to Bloomberg data reported by the Moscow Times.", "refs": ["business-w9"] },
+        { "text": "Goldman Sachs forecast in November that Brent would ease to about $78 a barrel by the end of 2027.", "refs": ["business-w10"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Monday's direction for oil prices",
+          "positions": [
+            { "claim": "Brent crude fell, per the Wall Street Journal's market report.", "refs": ["ca06828491"] },
+            { "claim": "Oil was stable, per Reuters.", "refs": ["22403f059c"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "eeedeac256", "note": "Puts the cause first: refinery attacks 'force' Russia to cut output." },
+        { "ref": "22403f059c", "note": "Emphasizes calm prices and Middle East caution; Russia is not in the headline." },
+        { "ref": "ca06828491", "note": "Centers on Goldman's doubt about the surplus that most forecasts assume." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "eeedeac256", "takeaway": "Headline and summary only (paywalled): Russian output at a 23-year low, tied to refinery attacks.", "read_full": false },
+        { "ref": "ca06828491", "takeaway": "Headline and summary only (paywalled): Goldman's uncertainty about an oil surplus; Brent lower.", "read_full": false },
+        { "ref": "22403f059c", "takeaway": "Headline only: oil stable with Middle East caution.", "read_full": false },
+        { "ref": "f22e9f6537", "takeaway": "Headline only: Venezuela's producers need major repairs to lift output in 2027.", "read_full": false },
+        { "ref": "business-w9", "takeaway": "Search result only: August report on Russian refining at a multi-decade low.", "read_full": false },
+        { "ref": "business-w10", "takeaway": "Search result only: November report on Goldman's Brent forecast for 2027.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "anthropic-nasdaq-100-ai-debt",
+      "headline": "Anthropic joins the Nasdaq 100 as bond investors flag risks in AI borrowing",
+      "region": "Tech",
+      "importance": 3,
+      "summary": "AI company Anthropic entered the Nasdaq 100 index on Monday, and Reuters reported its shares were poised to fall on the first day despite buying by index funds. Separately, the Wall Street Journal and Bloomberg reported that investors are uneasy about the debt funding the AI buildout.",
+      "why_it_matters": "Funds that track the Nasdaq 100, held in many retirement and brokerage accounts, now have to own Anthropic shares. How AI companies fare in stock and bond markets has become a large driver of overall market returns.",
+      "background": "Anthropic, the maker of the Claude AI models, went public recently in a record-size offering and trades under the ticker ANT. Nasdaq added it to the Nasdaq 100 under a fast-entry rule for large new listings, which obliges index-tracking funds to buy the stock. JPMorgan estimated that buying at more than $12 billion. SpaceX shares fell nearly 7% on the day it joined the same index in July. Meanwhile, the largest technology companies have borrowed heavily in the bond market to pay for AI data centers, and AI shares sold off earlier this month on doubts about financing and returns.",
+      "facts": [
+        { "text": "Anthropic was set to fall on its first day in the Nasdaq 100, testing how much support index-driven buying provides, Reuters reported before the market opened.", "refs": ["e4807730aa"] },
+        { "text": "Nasdaq scheduled Anthropic's entry to the index for Dec. 21 under its fast-entry rule, and JPMorgan estimated index-related buying of more than $12 billion.", "refs": ["business-w11", "business-w12"] },
+        { "text": "Elevated yield premiums on AI-related bonds reflect the risk that the investment boom turns into a bust and are making stock investors nervous, the Wall Street Journal reported.", "refs": ["a0fd0ddf11"] },
+        { "text": "Bloomberg reported that discounts on new corporate bonds, which became common after large technology companies' $25 billion debt deals, are spreading beyond AI borrowers, and that bond buyers are worried about the cost.", "refs": ["f6db5e8775"] },
+        { "text": "Reuters reported on a new U.S. bill that aims to limit access to chips for China's largest AI companies.", "refs": ["c2e1032fc5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "e4807730aa", "note": "Treats the index debut as a test of whether forced fund buying can hold a share price up." },
+        { "ref": "a0fd0ddf11", "note": "Stresses 'warning signs' in AI debt and the chance of a bust." },
+        { "ref": "5cf3c131c8", "note": "Asks whether the 'AI slump' is over, leading with a trading firm's bullish turn." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "e4807730aa", "takeaway": "Headline only: Anthropic expected to fall on its first day in the index.", "read_full": false },
+        { "ref": "a0fd0ddf11", "takeaway": "Headline and summary only (paywalled): AI bond yield premiums as a warning for stocks.", "read_full": false },
+        { "ref": "f6db5e8775", "takeaway": "Headline and summary only (paywalled): bond discounts spreading beyond AI issuers.", "read_full": false },
+        { "ref": "5cf3c131c8", "takeaway": "Summary only: Citadel Securities' bullish call set against the AI slump.", "read_full": false },
+        { "ref": "c2e1032fc5", "takeaway": "Headline only: explainer on a bill to restrict chips for Chinese AI firms.", "read_full": false },
+        { "ref": "business-w11", "takeaway": "Search result only: wire report on Anthropic securing its index spot after a volatile start.", "read_full": false },
+        { "ref": "business-w12", "takeaway": "Search result only: report on the index entry and expected passive-fund buying.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "business-w1", "url": "https://www.thestar.com.my/business/business-news/2026/12/14/gold-slips-on-fed-rate-hike-fears-inflation-data-in-focus", "title": "Gold slips on Fed rate-hike fears; inflation data in focus", "outlet": "The Star (Reuters)" },
+    { "id": "business-w2", "url": "https://www.centralbanking.com/node/7978186", "title": "Fed delivers 25bp hike at final meeting of 2026", "outlet": "Central Banking" },
+    { "id": "business-w3", "url": "https://kfgo.com/2026/06/17/fed-chief-warsh-skips-rate-path-dot-launches-communications-review/", "title": "Fed chief Warsh skips rate-path 'dot,' launches communications review", "outlet": "KFGO (Reuters)" },
+    { "id": "business-w4", "url": "https://www.thestar.com.my/business/business-news/2026/12/10/fed039s-warsh-signals-dot-plot039s-days-are-numbered", "title": "Fed's Warsh signals dot plot's days are numbered", "outlet": "The Star (Reuters)" },
+    { "id": "business-w5", "url": "https://www.devdiscourse.com/article/international/4018867-return-of-the-black-box-feds-next-dot-plot-could-be-its-last", "title": "Return of the 'black box'? Fed's next dot plot could be its last", "outlet": "Devdiscourse (Reuters)" },
+    { "id": "business-w6", "url": "https://www.aol.com/articles/us-treasury-vows-fresh-look-180222983.html", "title": "US Treasury vows 'fresh look' at bank liquidity rules", "outlet": "AOL (Reuters)" },
+    { "id": "business-w7", "url": "https://bankingjournal.aba.com/2026/03/regulators-set-sights-on-liquidity-coverage-ratio-reform/", "title": "Regulators set sights on liquidity coverage ratio reform", "outlet": "ABA Banking Journal" },
+    { "id": "business-w8", "url": "https://bankingjournal.aba.com/2026/12/banking-regulators-approve-revised-capital-requirements/", "title": "Banking regulators approve revised capital requirements", "outlet": "ABA Banking Journal" },
+    { "id": "business-w9", "url": "https://www.themoscowtimes.com/2026/08/03/russian-oil-refining-falls-to-24-year-low-after-ukrainian-drone-strikes-bloomberg-a93404", "title": "Russian oil refining falls to 24-year low after Ukrainian drone strikes – Bloomberg", "outlet": "The Moscow Times" },
+    { "id": "business-w10", "url": "https://www.zawya.com/en/business/goldman-sees-brent-easing-to-78-a-barrel-by-end-2027-as-markets-adapt-2277950", "title": "Goldman sees Brent easing to $78 a barrel by end-2027 as markets adapt", "outlet": "Zawya (Reuters)" },
+    { "id": "business-w11", "url": "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride", "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride", "outlet": "Devdiscourse (Reuters)" },
+    { "id": "business-w12", "url": "https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html", "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying", "outlet": "Financial Advisor" }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "stories": [
+    {
+      "id": "hezbollah-beirut-rally",
+      "headline": "One killed after Hezbollah's largest anti-government rally in Beirut",
+      "region": "Middle East",
+      "importance": 5,
+      "summary": "Supporters of Hezbollah filled central Beirut on Sunday in what outlets described as the group's biggest demonstration against the Lebanese government in weeks of protests. After the rally, gunfire near departing protesters killed one person. French President Emmanuel Macron was due in Lebanon on Monday to visit French UN peacekeepers, and Lebanese authorities separately made arrests over the 2020 Beirut port explosion.",
+      "why_it_matters": "A standoff between Lebanon's government and the country's most powerful armed group has now produced a death on the streets of the capital, raising the risk of wider violence in a country that borders Israel and Syria.",
+      "background": "Hezbollah is an Iran-backed Shia armed group that is also a political party in Lebanon. Its supporters have been protesting against the Lebanese government for weeks, in what the BBC calls the worst confrontation between the group and the state in almost two decades and PBS describes as an intensifying power struggle. France is a long-standing player in Lebanon and has about 700 soldiers in UNIFIL, the UN peacekeeping force in the south. Separately, Lebanon is still trying to hold someone responsible for the August 2020 port explosion in Beirut, which killed more than 220 people.",
+      "facts": [
+        { "text": "Hezbollah supporters held their largest anti-government demonstration in weeks in Beirut on Sunday.", "refs": ["c1d570a80d", "ecbb9d693f", "0f99f10128"] },
+        { "text": "One person was killed when shooting broke out after the rally, as a group of protesters passed a Sunni-majority district of the capital, Reuters reported.", "refs": ["14e6c19fdf", "28119c2205"] },
+        { "text": "Fox News reported that others were wounded in the shooting.", "refs": ["d29a66ed38"] },
+        { "text": "Hezbollah's leader told the crowd the protest has \"no limits\" and said the Lebanese authorities are \"under American tutelage\", according to the Guardian.", "refs": ["2dbd624394"] },
+        { "text": "Fox News reported that the Hezbollah leader demanded the expulsion of the US envoy.", "refs": ["d29a66ed38"] },
+        { "text": "Macron was due to visit French soldiers serving with the UN peacekeeping force in south Lebanon on Monday; about 700 French troops serve there, France 24 said.", "refs": ["9ca05e6281", "51408d5991"] },
+        { "text": "On Monday, Lebanese authorities arrested former army chief Gen. Jean Kahwaji and other senior officials over the 2020 Beirut port blast; Reuters reported a judge issued new arrest warrants.", "refs": ["dfed6c786a", "b6caf82937"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people attended the rally",
+          "positions": [
+            { "claim": "About 200,000 supporters, according to the Guardian.", "refs": ["2dbd624394"] },
+            { "claim": "Tens of thousands, according to the BBC.", "refs": ["0f99f10128"] },
+            { "claim": "Thousands, according to the AP report carried by PBS.", "refs": ["c1d570a80d"] }
+          ]
+        },
+        {
+          "topic": "How many people were arrested in the port-blast investigation",
+          "positions": [
+            { "claim": "Four senior officials, including the former army chief, per France 24.", "refs": ["dfed6c786a"] },
+            { "claim": "Eight people, per the Washington Post headline.", "refs": ["202d5d88d8"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "d29a66ed38", "note": "Leads with the gunfire and the demand to expel the US envoy, quoting the phrase 'Plague on Lebanon'." },
+        { "ref": "2dbd624394", "note": "Leads with the Hezbollah leader's 'no limits' vow and gives the largest crowd figure." },
+        { "ref": "0f99f10128", "note": "Emphasizes the size of the protest and the confrontation with the state; the death is not in the headline." },
+        { "ref": "28119c2205", "note": "Puts the death first and calls the rally the largest 'yet'." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c1d570a80d", "takeaway": "Summary only: AP account of the rally as the biggest in weeks amid a power struggle.", "read_full": false },
+        { "ref": "ecbb9d693f", "takeaway": "Headline only: AP wire on the rally's size.", "read_full": false },
+        { "ref": "0f99f10128", "takeaway": "Summary only: places the rally in the worst Hezbollah-state confrontation in almost two decades.", "read_full": false },
+        { "ref": "14e6c19fdf", "takeaway": "Summary only: Reuters account of the shooting near a Sunni-majority district.", "read_full": false },
+        { "ref": "28119c2205", "takeaway": "Headline only: Reuters on the death after the rally.", "read_full": false },
+        { "ref": "2dbd624394", "takeaway": "Summary only: the leader's speech and a 200,000 crowd estimate.", "read_full": false },
+        { "ref": "d29a66ed38", "takeaway": "Summary only: focuses on the gunfire and the call to expel the US envoy.", "read_full": false },
+        { "ref": "9ca05e6281", "takeaway": "Summary only: Macron's visit to French peacekeepers after the weekend rally.", "read_full": false },
+        { "ref": "51408d5991", "takeaway": "Headline only: Reuters on Macron's visit to French UN troops.", "read_full": false },
+        { "ref": "dfed6c786a", "takeaway": "Summary only: arrests of the ex-army chief and three officials over the port blast.", "read_full": false },
+        { "ref": "b6caf82937", "takeaway": "Headline only: new arrest warrants in the port-blast case.", "read_full": false },
+        { "ref": "202d5d88d8", "takeaway": "Headline only (paywalled): says eight were arrested.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "crimea-bridge-strikes",
+      "headline": "Ukraine hits Crimean Bridge again days before holiday truces; Russian strikes kill four",
+      "region": "Europe",
+      "importance": 5,
+      "summary": "Ukraine struck the bridge linking Russia to occupied Crimea on Sunday for the second time in three days, and its military said the railway section was disabled. Russia said it would carry passengers to and from Crimea by ferry. Russian attacks killed at least four people in Ukrainian cities the same day, and a series of short Christmas ceasefires is due to begin later this week.",
+      "why_it_matters": "The bridge is the only one connecting Russia to Crimea, so damage to it affects both military supply and civilian travel. The exchange of strikes comes just before planned holiday truces that could show whether a longer ceasefire is possible.",
+      "background": "Russia annexed Crimea from Ukraine in 2014 and built the Kerch, or Crimean, Bridge to connect it to the Russian mainland. Destroying it has long been one of Ukraine's main objectives, the New York Times notes, and a strike last month partially destroyed its central road section, according to AP reporting. Russia and Ukraine have agreed to three separate 48-hour ceasefires between Dec. 24 and Jan. 8, covering Western Christmas, New Year and Orthodox Christmas. A similar truce at Orthodox Easter in April was followed by Ukrainian accusations of thousands of Russian violations.",
+      "facts": [
+        { "text": "Sergei Aksyonov, the Russian-installed head of Crimea, said Ukraine fired more than 200 drones and missiles in the attack.", "refs": ["f9eb4e12e1", "ada90bdaa8", "9c7a92e703"] },
+        { "text": "It was the second attack on the bridge in three days, the Guardian reported.", "refs": ["9db0a3b13a"] },
+        { "text": "Ukraine said its strikes fully halted transport across the bridge, and its military said it had disabled the railway section.", "refs": ["cc35663ec5", "9f27ac287a", "89f858bd30"] },
+        { "text": "Russia said it will transport passengers to and from Crimea by ferry.", "refs": ["bba63d6100", "89f858bd30"] },
+        { "text": "Russian attacks on Ukrainian cities killed at least four people and wounded dozens.", "refs": ["9c7a92e703", "47aab05779"] },
+        { "text": "The planned truces are three separate 48-hour ceasefires between Dec. 24 and Jan. 8; President Volodymyr Zelensky has urged extending them beyond Jan. 8.", "refs": ["world-w1"] },
+        { "text": "Pope Leo XIV welcomed the Christmas ceasefires on Sunday and called for a just and lasting peace.", "refs": ["6fb42db90a", "498a4b61de"] },
+        { "text": "Ukraine's General Staff reported 10,721 Russian violations during a 32-hour Orthodox Easter truce in April, according to the Kyiv Independent.", "refs": ["7f4dda23cc"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether trains are crossing the bridge",
+          "positions": [
+            { "claim": "Russia resumed limited rail services on Monday, Bloomberg reported.", "refs": ["5b1b333ded"] },
+            { "claim": "Train services remained suspended a day after the attack, France 24 and the BBC reported.", "refs": ["ada90bdaa8", "daffa6237b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "7f441da5d9", "note": "Calls it 'Putin's bridge' to 'occupied' Crimea and leads with the rail suspension." },
+        { "ref": "f9eb4e12e1", "note": "Attributes the account to Russia and uses neutral terms for the bridge." },
+        { "ref": "781dac5510", "note": "AP wire headline puts the four deaths from Russian strikes first, the bridge attack second." },
+        { "ref": "9db0a3b13a", "note": "Ties the bridge attack to rising tensions between Russia and the rest of Europe." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "f9eb4e12e1", "takeaway": "Summary only: Russian-installed official's count of more than 200 drones and missiles.", "read_full": false },
+        { "ref": "ada90bdaa8", "takeaway": "Summary only: trains still suspended, with the ceasefire preparations as context.", "read_full": false },
+        { "ref": "9c7a92e703", "takeaway": "Headline only: AP wire pairing four deaths in Ukraine with the bridge attack.", "read_full": false },
+        { "ref": "47aab05779", "takeaway": "Summary only: Russian drone attacks on several cities, at least four dead.", "read_full": false },
+        { "ref": "9db0a3b13a", "takeaway": "Summary only: second attack in three days, set against incidents elsewhere in Europe.", "read_full": false },
+        { "ref": "cc35663ec5", "takeaway": "Headline only: Reuters on Kyiv's claim that transport was fully halted.", "read_full": false },
+        { "ref": "9f27ac287a", "takeaway": "Summary only: Ukraine says links between Russia and Crimea are fully cut.", "read_full": false },
+        { "ref": "89f858bd30", "takeaway": "Summary only: Russia's ferry plan and Ukraine's claim to have disabled the rail section.", "read_full": false },
+        { "ref": "bba63d6100", "takeaway": "Headline only: Reuters on the ferry plan.", "read_full": false },
+        { "ref": "5b1b333ded", "takeaway": "Summary only (paywalled): limited rail service resumed, which it reads as a sign of substantial damage.", "read_full": false },
+        { "ref": "daffa6237b", "takeaway": "Summary only: services suspended while officials inspect the structure.", "read_full": false },
+        { "ref": "6fb42db90a", "takeaway": "Headline only: Reuters on the pope welcoming the ceasefires.", "read_full": false },
+        { "ref": "498a4b61de", "takeaway": "Headline only: AP on the pope's remarks about the ceasefire and a Cuban prisoner release.", "read_full": false },
+        { "ref": "7f4dda23cc", "takeaway": "Summary only: recalls reported violations of the April Easter truce.", "read_full": false },
+        { "ref": "world-w1", "takeaway": "Search summary of an AP report from Dec. 18 on the earlier strike and the ceasefire schedule.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "israel-protest-violence",
+      "headline": "Israel's new prime minister condemns violence at largest protest against his government",
+      "region": "Middle East",
+      "importance": 4,
+      "summary": "Prime Minister Gadi Eisenkot on Sunday condemned violence at a Saturday night rally in Tel Aviv by supporters of his predecessor, Benjamin Netanyahu. Protesters blocked a major highway and clashed with police, and dozens of people were arrested and injured. Netanyahu, who addressed the rally by livestream, has called the new government illegitimate.",
+      "why_it_matters": "Israel changed governments this month, and the size and violence of the protests point to a period of instability in a country central to the Gaza ceasefire process and to US policy in the region.",
+      "background": "Gadi Eisenkot became Israel's prime minister earlier this month, replacing Benjamin Netanyahu. Netanyahu has called the new government illegitimate and urged his religious and nationalist supporters to protest against it. Saturday's rally in Tel Aviv was the largest since Eisenkot took office. Authorities have also warned about protest violence aimed at Arab citizens, after incidents at earlier demonstrations in Jerusalem that Eisenkot called racist.",
+      "facts": [
+        { "text": "Saturday night's rally in Tel Aviv was the largest anti-government protest since Eisenkot took office earlier this month.", "refs": ["ec3061e474", "b74eee770e", "c10d857b45"] },
+        { "text": "Protesters blocked the Ayalon Highway and lit bonfires; police used water cannon, mounted officers and stun grenades.", "refs": ["ec3061e474", "e0e7a75407", "36fe437be7"] },
+        { "text": "Police said at least 45 people were arrested, the New York Times reported.", "refs": ["f8c79b9a71"] },
+        { "text": "Eisenkot condemned the violence on Sunday and said he 'will not surrender' to it.", "refs": ["9d4c2a3b4d", "1ce1a52e9e"] },
+        { "text": "Netanyahu addressed the protest by livestream from a nearby location and has called the new government illegitimate.", "refs": ["feac12eaa8"] },
+        { "text": "Israel's security minister accused Netanyahu of 'inciting hatred' against police, the Guardian reported.", "refs": ["36fe437be7"] },
+        { "text": "Police said two teenagers were arrested for setting fire to a police car, and the Tel Aviv police commander said the violence toward officers was the most intense in 'many years', the Times of Israel reported.", "refs": ["8bfcb0ead8", "8d30453f78"] },
+        { "text": "Eisenkot earlier called attacks on Arab drivers at a Jerusalem protest 'racist events', the Times of Israel reported.", "refs": ["world-w2"] }
+      ],
+      "disputed": [
+        {
+          "topic": "How many people were injured",
+          "positions": [
+            { "claim": "More than five dozen police and protesters, per the AP report carried by the South China Morning Post.", "refs": ["4caeced3a6"] },
+            { "claim": "At least 45 people, including many officers, per the Guardian.", "refs": ["36fe437be7"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "1ce1a52e9e", "note": "Labels the protests 'far-right' and leads with Eisenkot's refusal to give in." },
+        { "ref": "e0e7a75407", "note": "Describes a rally 'against Israel's new government' and stresses the clashes, without a political label for the protesters." },
+        { "ref": "c10d857b45", "note": "Calls the protests 'Netanyahu-backed' and emphasizes fear of a spiral of violence." },
+        { "ref": "ec3061e474", "note": "Leads with the size of the protest; violence is not in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "ec3061e474", "takeaway": "Summary only: size of the rally, highway blockade and warnings about violence against Arab citizens.", "read_full": false },
+        { "ref": "b74eee770e", "takeaway": "Summary only: describes the protesters as right-wing and the rally as the largest yet.", "read_full": false },
+        { "ref": "9d4c2a3b4d", "takeaway": "Summary only: AP wire on Eisenkot's condemnation.", "read_full": false },
+        { "ref": "1ce1a52e9e", "takeaway": "Summary only: Eisenkot says he will not surrender to violence.", "read_full": false },
+        { "ref": "feac12eaa8", "takeaway": "Summary only: Netanyahu's role, including his livestream address.", "read_full": false },
+        { "ref": "e0e7a75407", "takeaway": "Summary only: police account of clashes, the highway blockade and crowd-control measures.", "read_full": false },
+        { "ref": "f8c79b9a71", "takeaway": "Summary only (paywalled): at least 45 arrests and dozens of officers hurt, per police.", "read_full": false },
+        { "ref": "36fe437be7", "takeaway": "Summary only: live blog with the security minister's accusation against Netanyahu and an injury count.", "read_full": false },
+        { "ref": "4caeced3a6", "takeaway": "Summary only (paywalled): AP figures on injuries.", "read_full": false },
+        { "ref": "c10d857b45", "takeaway": "Summary only (paywalled): dozens of officers injured; fears of escalating violence.", "read_full": false },
+        { "ref": "8bfcb0ead8", "takeaway": "Headline only: two teenagers arrested over a torched police car.", "read_full": false },
+        { "ref": "8d30453f78", "takeaway": "Headline only: police commander on the intensity of the violence.", "read_full": false },
+        { "ref": "world-w2", "takeaway": "Search summary of earlier reporting on anti-Arab violence at a Jerusalem protest.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "serbia-factory-blast-probe",
+      "headline": "European investigators join Serbia's probe of deadly explosives factory blasts",
+      "region": "Europe",
+      "importance": 4,
+      "summary": "A team from Eurojust, the EU's judicial cooperation agency, is going to Serbia to help prosecutors investigate blasts at an explosives factory that killed 16 people and injured more than 1,700. The New York Times reported that US officials suspect Russian operatives; Russia has denied involvement and Serbian officials say sabotage has not been ruled out. Separately, Serbian authorities arrested former Prime Minister Milos Vucevic on Monday in a corruption investigation.",
+      "why_it_matters": "If investigators conclude the blasts were sabotage by a foreign state, it would be among the deadliest such attacks in Europe in years and would raise security concerns for arms plants and other industrial sites across the continent.",
+      "background": "A series of explosions hit the state-owned Prva Iskra-Namenska explosives factory in Baric, southwest of Belgrade, earlier this month. The cause has not been established; possibilities raised in reporting include an accident and sabotage. Several other arms-related sites in Europe have had fires or blasts, and investigators want to compare the cases. Serbia's national security council decided to bring in international help, and Eurojust is the EU body that coordinates cross-border criminal investigations.",
+      "facts": [
+        { "text": "The blasts killed 16 people and injured more than 1,700.", "refs": ["2c94a965a9", "2792a87f39"] },
+        { "text": "Serbia's national security council agreed to 'internationalize' the investigation, Deutsche Welle reported.", "refs": ["284cddac7b"] },
+        { "text": "A Eurojust team will help Serbian prosecutors compare the case with suspected sabotage and drone attacks elsewhere in Europe.", "refs": ["143a2ec0a7", "2777615141"] },
+        { "text": "The New York Times, citing US and allied officials, reported that US officials suspect Russian operatives were behind the blasts, according to The Hill.", "refs": ["2792a87f39"] },
+        { "text": "Serbian officials have not ruled out sabotage.", "refs": ["50c195a3e1"] },
+        { "text": "The explosions hit the state-owned Prva Iskra-Namenska factory in Baric, southwest of Belgrade, Al Jazeera reported.", "refs": ["world-w3"] },
+        { "text": "Serbian authorities arrested former Prime Minister Milos Vucevic and eight others on Monday on suspicion of corruption.", "refs": ["ee60228022", "e6e1607937"] },
+        { "text": "Bloomberg reported that Vucevic, an ally of former President Aleksandar Vucic, is suspected of abuse of office, tax evasion and money laundering.", "refs": ["3b4d35a54a"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Who or what caused the blasts",
+          "positions": [
+            { "claim": "US officials suspect Russian operatives, according to the New York Times as relayed by The Hill.", "refs": ["2792a87f39"] },
+            { "claim": "Russian officials have denied any involvement, Al Jazeera reported on Dec. 14.", "refs": ["world-w3"] },
+            { "claim": "Serbian officials say the cause is still under investigation and sabotage has not been ruled out.", "refs": ["50c195a3e1", "284cddac7b"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "9dc9b92f1e", "note": "States Russian responsibility in the headline with only 'reportedly' as a qualifier." },
+        { "ref": "156fda7c17", "note": "Puts the allegation as a flat statement, attributed at the end to what the US believes." },
+        { "ref": "50c195a3e1", "note": "Leads with Serbia's request for help; Russia is not in the headline." },
+        { "ref": "143a2ec0a7", "note": "Focuses on the investigators' task of establishing the cause." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "2c94a965a9", "takeaway": "Summary only: AP wire with the casualty figures and the investigators' visit.", "read_full": false },
+        { "ref": "2792a87f39", "takeaway": "Summary only: relays the New York Times report on US suspicions of Russian involvement.", "read_full": false },
+        { "ref": "284cddac7b", "takeaway": "Summary only: the security council's decision to internationalize the probe.", "read_full": false },
+        { "ref": "143a2ec0a7", "takeaway": "Summary only: Eurojust's role in comparing cases across Europe.", "read_full": false },
+        { "ref": "2777615141", "takeaway": "Headline only: Reuters on EU investigators arriving.", "read_full": false },
+        { "ref": "50c195a3e1", "takeaway": "Summary only: sabotage not ruled out by Serbian officials.", "read_full": false },
+        { "ref": "ee60228022", "takeaway": "Summary only: AP wire on the arrest of the former prime minister and eight others.", "read_full": false },
+        { "ref": "e6e1607937", "takeaway": "Headline only: Reuters on the Vucevic arrest.", "read_full": false },
+        { "ref": "3b4d35a54a", "takeaway": "Summary only (paywalled): the suspected offenses and Vucevic's ties to the former president.", "read_full": false },
+        { "ref": "world-w3", "takeaway": "Search summary of a Dec. 14 explainer naming the factory and noting Russia's denial.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "malaysia-bn-quits-coalition",
+      "headline": "Key partner pulls out of Malaysian Prime Minister Anwar's government",
+      "region": "Asia-Pacific",
+      "importance": 4,
+      "summary": "The Barisan Nasional coalition said on Monday that it no longer supports Malaysia's unity government and has lost confidence in Prime Minister Anwar Ibrahim. Its ministers are to resign. The move comes days after its main party, UMNO, said it would stay in the government.",
+      "why_it_matters": "Losing a major partner puts Anwar's hold on power in question and could lead to a change of government or an early election in a Southeast Asian economy that is a major trading partner of the US and China.",
+      "background": "Anwar Ibrahim has led Malaysia since the 2022 election, which produced no clear winner and led to a 'unity government' of rival blocs. Barisan Nasional, the coalition led by the UMNO party that ruled Malaysia for decades, has been one of its main partners. Tensions inside the alliance have grown this year, and last week Anwar said an attempt to topple his government was 'on hold'. The digest's reports do not say whether Anwar still commands a majority in parliament.",
+      "facts": [
+        { "text": "Barisan Nasional said it 'no longer support[s] the Unity Government' and has 'lost confidence in the Prime Minister', The Hindu reported.", "refs": ["59dce7f428"] },
+        { "text": "Ministers from the coalition are to resign, the Associated Press reported.", "refs": ["d8a525e326", "1fc80b1fb5"] },
+        { "text": "On Dec. 18, UMNO said it would remain in the unity government and backed the prime minister, Reuters reported.", "refs": ["world-w4"] },
+        { "text": "On Dec. 17, Anwar said a bid to topple his government was 'on hold', Reuters reported.", "refs": ["world-w5"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "d8a525e326", "note": "Calls the withdrawal a 'major blow' and highlights the ministers' resignations." },
+        { "ref": "59dce7f428", "note": "States the withdrawal plainly and names the coalition." },
+        { "ref": "6bb5ff945e", "note": "Describes Barisan Nasional as Anwar's 'key ally' pulling out of the ruling coalition." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "59dce7f428", "takeaway": "Summary only: quotes the coalition's statement withdrawing support.", "read_full": false },
+        { "ref": "d8a525e326", "takeaway": "Headline only: AP wire on the withdrawal and planned resignations.", "read_full": false },
+        { "ref": "1fc80b1fb5", "takeaway": "Summary only: AP wire calling it a major blow to the ruling alliance.", "read_full": false },
+        { "ref": "6bb5ff945e", "takeaway": "Headline only (paywalled): frames it as a key ally leaving.", "read_full": false },
+        { "ref": "world-w4", "takeaway": "Search result: Reuters report from Dec. 18 that UMNO would stay in the government.", "read_full": false },
+        { "ref": "world-w5", "takeaway": "Search result: Reuters report from Dec. 17 on Anwar's 'on hold' remark.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "china-mers-cases",
+      "headline": "China confirms its first MERS cases since 2015, including one death",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "China has confirmed three cases of Middle East respiratory syndrome (MERS) in Urumqi, the capital of the Xinjiang region, the World Health Organization said. One patient, a 79-year-old woman, died. Local health authorities said monitoring of close contacts had found no further infections.",
+      "why_it_matters": "MERS is a coronavirus with a high death rate among confirmed cases, so new cases draw close attention from health agencies. Nothing in the reports so far indicates spread beyond the three patients.",
+      "background": "MERS is a respiratory illness caused by a coronavirus first identified in Saudi Arabia in 2012. People usually catch it from infected camels, and it can spread between people in close contact, especially in hospitals. China's last recorded case was in 2015, in a traveler in the southern province of Guangdong. How the three patients in Urumqi were infected has not been reported.",
+      "facts": [
+        { "text": "Three MERS cases, including one death, were confirmed in Urumqi, the WHO said; they are the first reported in China since 2015.", "refs": ["12336ff561", "3f8fd25318", "d00d252e11"] },
+        { "text": "All three patients were over 50 and had underlying medical conditions, according to the WHO.", "refs": ["12336ff561"] },
+        { "text": "The patient who died was a 79-year-old woman, the New York Times reported.", "refs": ["cee27718b2"] },
+        { "text": "Chinese state media reported that one of the other patients has recovered and one is improving, and that monitoring of close contacts found no abnormalities.", "refs": ["world-w6"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "3f8fd25318", "note": "Frames it as China notifying the WHO." },
+        { "ref": "cee27718b2", "note": "Stresses the gap of more than a decade since China's last cases." },
+        { "ref": "12336ff561", "note": "Leads with the confirmation and the death, attributing details to the WHO." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "12336ff561", "takeaway": "Summary only: WHO details on the patients' ages and health.", "read_full": false },
+        { "ref": "3f8fd25318", "takeaway": "Summary only: location and the WHO notification.", "read_full": false },
+        { "ref": "d00d252e11", "takeaway": "Headline only: first cases since 2015, one death.", "read_full": false },
+        { "ref": "cee27718b2", "takeaway": "Summary only (paywalled): age of the woman who died.", "read_full": false },
+        { "ref": "world-w6", "takeaway": "Search summary of Chinese state media on the patients' condition and contact tracing.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "congo-rebels-sange",
+      "headline": "Rebels seize another town in eastern Congo as Burundi rejects drone claims",
+      "region": "Africa",
+      "importance": 3,
+      "summary": "Rebels allied with former Congolese President Joseph Kabila have taken the town of Sange in eastern Congo, a local official and residents told the Associated Press. Burundi's army separately denied rebel allegations that Congolese military drones were flying from Bujumbura's international airport to strike rebel-held areas.",
+      "why_it_matters": "The advance moves fighting closer to the border with Burundi and risks drawing a neighboring country further into a conflict that has already displaced large numbers of people.",
+      "background": "Eastern Congo has seen years of fighting between the army and rebel groups. The rebels in this advance are allied with Joseph Kabila, who was Congo's president until 2019. In late November they took the border town of Luvungi and then paused a push south toward the city of Uvira, Reuters reported at the time; Sange lies on that route and was then still under government control. Burundi borders the area and its army has been accused by the rebels of helping Congo's military.",
+      "facts": [
+        { "text": "Rebels allied with former President Joseph Kabila seized the town of Sange, according to a local official and residents cited by the AP.", "refs": ["db76a23dd5", "4a5849efe0"] },
+        { "text": "Burundi's army rejected allegations that Congolese military drones were operating from Bujumbura's international airport to carry out strikes in eastern Congo.", "refs": ["b528f85a2f", "02b9bf31ba"] },
+        { "text": "Burundian army spokesman Brig. Gen. Gaspard Baratuza accused the rebels of making threats against Burundi, the BBC reported.", "refs": ["02b9bf31ba"] },
+        { "text": "On Dec. 1, Reuters reported that the rebels had paused their southern advance toward Uvira and that Sange remained under government control.", "refs": ["world-w7"] }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether Congolese drones are operating from Burundi",
+          "positions": [
+            { "claim": "The rebels allege that Congolese military drones fly strikes from Bujumbura's main airport.", "refs": ["b528f85a2f"] },
+            { "claim": "Burundi's army denies it.", "refs": ["02b9bf31ba", "b528f85a2f"] }
+          ]
+        }
+      ],
+      "framing": [
+        { "ref": "db76a23dd5", "note": "Focuses on the capture of the town and notes the sourcing to a local official and residents." },
+        { "ref": "02b9bf31ba", "note": "Focuses on Burundi's denial rather than the rebel advance." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "db76a23dd5", "takeaway": "Headline only: AP wire on the seizure of Sange.", "read_full": false },
+        { "ref": "4a5849efe0", "takeaway": "Summary only: AP wire identifying the rebels as Kabila allies.", "read_full": false },
+        { "ref": "02b9bf31ba", "takeaway": "Summary only: Burundi army spokesman's response to the rebels.", "read_full": false },
+        { "ref": "b528f85a2f", "takeaway": "Summary only: details of the drone allegation and the denial.", "read_full": false },
+        { "ref": "world-w7", "takeaway": "Search summary of a Dec. 1 Reuters report on the earlier pause in the advance.", "read_full": false }
+      ],
+      "social": ""
+    },
+    {
+      "id": "philippines-sotto-vp",
+      "headline": "Marcos nominates Senator Sotto as Philippine vice president after Duterte's removal",
+      "region": "Asia-Pacific",
+      "importance": 3,
+      "summary": "Philippine President Ferdinand Marcos Jr. on Monday nominated veteran senator Vicente 'Tito' Sotto III to be vice president, four days after Sara Duterte was removed from the post by an impeachment verdict. The nomination needs approval from both houses of Congress.",
+      "why_it_matters": "The vice president is first in line to succeed the president, so the choice shapes who could lead a country of more than 100 million people and a US treaty ally. Only left-leaning and center outlets in the digest covered it.",
+      "background": "Ferdinand Marcos Jr. and Sara Duterte, daughter of former President Rodrigo Duterte, were elected together in 2022, but their alliance later broke down. Duterte was removed from office last week by an impeachment verdict, leaving the vice presidency vacant. Under the Philippine constitution the president nominates a replacement from among members of Congress, and the nominee takes office once a majority of each chamber, voting separately, confirms the choice. Sotto is a long-serving senator and Marcos ally who was a television comedian before entering politics.",
+      "facts": [
+        { "text": "Marcos nominated Senator Vicente Sotto III as vice president on Monday.", "refs": ["c783c599bc", "0f9823a8f2", "a1457d0539"] },
+        { "text": "The nomination came four days after Sara Duterte was ousted in an impeachment verdict.", "refs": ["69400bcbd9", "ecfd874963"] },
+        { "text": "Sotto is a veteran senator and former television comedian, and the AP describes him as an ally of the president.", "refs": ["1909699512", "69400bcbd9"] },
+        { "text": "The vice presidency is largely ceremonial, but its holder is traditionally given a Cabinet role when allied with the president, according to The Hindu.", "refs": ["c783c599bc"] },
+        { "text": "The nominee must be confirmed by a majority of all members of both houses of Congress, voting separately, the Daily Tribune reported.", "refs": ["world-w8"] }
+      ],
+      "disputed": [],
+      "framing": [
+        { "ref": "ecfd874963", "note": "Highlights Sotto's past as a TV host." },
+        { "ref": "a1457d0539", "note": "Describes him as a 'senator ally' of the president and Duterte as 'ousted'." },
+        { "ref": "c783c599bc", "note": "Calls him a 'veteran senator' with no mention of his entertainment career or Duterte in the headline." }
+      ],
+      "left_out": [],
+      "coverage": [
+        { "ref": "c783c599bc", "takeaway": "Summary only: explains the vice president's role.", "read_full": false },
+        { "ref": "0f9823a8f2", "takeaway": "Headline only: Reuters on the nomination.", "read_full": false },
+        { "ref": "a1457d0539", "takeaway": "Headline only: AP wire describing Sotto as an ally.", "read_full": false },
+        { "ref": "1909699512", "takeaway": "Summary only: AP wire on Sotto's background as senator and comedian.", "read_full": false },
+        { "ref": "69400bcbd9", "takeaway": "Summary only (paywalled): timing relative to Duterte's removal and Marcos's statement.", "read_full": false },
+        { "ref": "ecfd874963", "takeaway": "Summary only (paywalled): nomination days after Duterte's ouster.", "read_full": false },
+        { "ref": "world-w8", "takeaway": "Search summary of a Dec. 17 report on how a replacement vice president is confirmed.", "read_full": false }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    { "id": "world-w1", "url": "https://www.arabnews.pk/world/ukraine-strikes-crimeas-kerch-bridge-again-as-zelensky-urges-an-extended-ceasefire-3010400", "title": "Ukraine strikes Crimea's Kerch Bridge again as Zelensky urges an extended ceasefire", "outlet": "Associated Press via Arab News" },
+    { "id": "world-w2", "url": "https://www.timesofisrael.com/eisenkot-slams-racist-events-in-jerusalem-after-anti-government-rioters-target-arabs/", "title": "Eisenkot slams 'racist events' in Jerusalem after anti-government rioters target Arabs", "outlet": "The Times of Israel" },
+    { "id": "world-w3", "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on", "title": "Serbia blast is latest at a European arms factory: What's going on?", "outlet": "Al Jazeera" },
+    { "id": "world-w4", "url": "https://theprint.in/world/malaysias-umno-says-it-will-stay-in-unity-government-backs-pm/3130125/", "title": "Malaysia's UMNO says it will stay in unity government, backs PM", "outlet": "Reuters via ThePrint" },
+    { "id": "world-w5", "url": "https://theprint.in/world/malaysia-pm-says-bid-to-topple-government-on-hold/3129117/", "title": "Malaysia PM says bid to topple government 'on hold'", "outlet": "Reuters via ThePrint" },
+    { "id": "world-w6", "url": "https://globaltimes.cn/page/202612/1376508.shtml", "title": "Three MERS cases confirmed in Urumqi", "outlet": "Global Times" },
+    { "id": "world-w7", "url": "https://www.thestar.com.my/news/world/2026/12/01/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains", "title": "Congo rebels pause southern advance towards strategic city after key gains", "outlet": "Reuters via The Star" },
+    { "id": "world-w8", "url": "https://tribune.net.ph/2026/12/17/new-spare-tire-named-soon-bbm", "title": "New 'spare tire' named soon — BBM", "outlet": "Daily Tribune" }
+  ]
+}
