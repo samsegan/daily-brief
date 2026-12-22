@@ -1,0 +1,572 @@
+{
+  "stories": [
+    {
+      "id": "chip-curbs-halt-stock-rally",
+      "headline": "Chip stocks fall after Congress passes China export curbs, clouding a four-day rally",
+      "region": "Trade",
+      "importance": 5,
+      "summary": "U.S. stocks rose for a fourth straight day Monday, with the S&P 500 up 0.7%. After the House voted 331-0 that afternoon to tighten limits on chip exports to China, chip stocks fell in Asia and in U.S. premarket trading Tuesday. The bill now goes to President Trump, who has not said whether he will sign it.",
+      "why_it_matters": "Chip and AI companies carry a lot of weight in the index funds many retirement accounts hold, so swings in a few of them reach ordinary savers. A trade response from China could also affect the price and supply of electronics.",
+      "background": "Washington has limited sales of the most advanced AI chips to China for several years, arguing they could strengthen its military and AI industry. The new bill, the Export Controls Modernization Act, combines three measures covering chips, tracking to deter smuggling, and the machines used to make chips. It moved quickly after hearings about how restricted Nvidia chips reached China and a scandal involving Nvidia's chief executive, Jensen Huang. Nvidia designs most of the best-known AI chips, while the Dutch company ASML makes key chipmaking machines. Stocks had fallen nearly 12% from their early-October record before rebounding last week.",
+      "facts": [
+        {
+          "text": "The S&P 500 rose 47.83 points to 7,349.16 on Monday, its fourth straight gain and longest streak since October. The Dow rose 225.20 points to 49,799.83, and the Nasdaq composite rose about 0.5% to 25,017.28.",
+          "refs": [
+            "business-w1",
+            "0343ce7cce"
+          ]
+        },
+        {
+          "text": "Alphabet and Meta helped lead Monday's gains.",
+          "refs": [
+            "f1799fb3f4",
+            "business-w2"
+          ]
+        },
+        {
+          "text": "General Motors rose 7.4%, the biggest gain in the S&P 500, as it joined the Nasdaq 100 index.",
+          "refs": [
+            "business-w1"
+          ]
+        },
+        {
+          "text": "The House passed the export bill 331-0 on Monday, after the Senate passed it early Sunday.",
+          "refs": [
+            "79fb69fc23",
+            "fcedd58368",
+            "business-w4"
+          ]
+        },
+        {
+          "text": "Nvidia was down nearly 5% before Tuesday's opening bell, and Nasdaq futures fell.",
+          "refs": [
+            "1428013ac8",
+            "business-w3"
+          ]
+        },
+        {
+          "text": "ASML said the bill could limit its ability to service machines in China, worsen chip shortages and encourage Chinese alternatives.",
+          "refs": [
+            "cdf16b51bf",
+            "768747edba"
+          ]
+        },
+        {
+          "text": "China's Commerce Ministry said it would take countermeasures if the U.S. goes ahead. The European Commission also criticized the bill.",
+          "refs": [
+            "1ee2b4c97a",
+            "37324b4be1"
+          ]
+        },
+        {
+          "text": "It was unclear whether Trump would sign or veto the bill, the South China Morning Post reported.",
+          "refs": [
+            "business-w6"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "0212fc8afd",
+          "note": "Presents the vote as a rebuke to Trump, putting the political conflict ahead of the market effect."
+        },
+        {
+          "ref": "1428013ac8",
+          "note": "Treats the bill as a market event: restrictions in, tech stocks down."
+        },
+        {
+          "ref": "1b812d3531",
+          "note": "Quotes a supporter on stopping the flow of advanced chips, emphasizing the security case and not the cost to companies."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "0343ce7cce",
+          "takeaway": "Headline only: Monday's gain and the length of the winning streak.",
+          "read_full": false
+        },
+        {
+          "ref": "f1799fb3f4",
+          "takeaway": "Headline only: credits Alphabet and Meta for the fourth day of gains.",
+          "read_full": false
+        },
+        {
+          "ref": "1428013ac8",
+          "takeaway": "Headline and summary only (paywalled): ties Tuesday's tech drop directly to the restrictions.",
+          "read_full": false
+        },
+        {
+          "ref": "cdf16b51bf",
+          "takeaway": "Summary only: focuses on ASML's warning about servicing and shortages.",
+          "read_full": false
+        },
+        {
+          "ref": "768747edba",
+          "takeaway": "Summary only (paywalled): ASML's shortage warning and the EU's plan to seek exemptions.",
+          "read_full": false
+        },
+        {
+          "ref": "79fb69fc23",
+          "takeaway": "Summary only (paywalled): the unanimous vote and concern over how Chinese firms got around controls.",
+          "read_full": false
+        },
+        {
+          "ref": "fcedd58368",
+          "takeaway": "Summary only: Senate passage early Sunday amid the Nvidia scandal.",
+          "read_full": false
+        },
+        {
+          "ref": "1ee2b4c97a",
+          "takeaway": "Summary only: reaction from Beijing and the European Commission.",
+          "read_full": false
+        },
+        {
+          "ref": "37324b4be1",
+          "takeaway": "Summary only: EU regret and China's threat of countermeasures.",
+          "read_full": false
+        },
+        {
+          "ref": "0212fc8afd",
+          "takeaway": "Summary only: casts the vote as Congress rebuking Trump.",
+          "read_full": false
+        },
+        {
+          "ref": "1b812d3531",
+          "takeaway": "Summary only: leads with a supporter's national security argument.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "ten-year-yield-above-5",
+      "headline": "10-year Treasury yield tops 5% as investors await Wednesday's inflation report",
+      "region": "Fed",
+      "importance": 4,
+      "summary": "The yield on the 10-year Treasury note rose back above 5% on Monday and stayed there early Tuesday. Investors expect the Federal Reserve to keep raising interest rates and are waiting for its preferred inflation measure, the PCE index, on Wednesday. Gold, which pays no interest, fell to its lowest in nearly three weeks.",
+      "why_it_matters": "The 10-year yield helps set the cost of mortgages and other long-term loans, so a yield near 5% keeps borrowing expensive. Savers can earn more on cash and bonds.",
+      "background": "The Federal Reserve raises short-term interest rates to slow inflation, which it wants at 2% a year. On Dec. 9 it raised its benchmark rate for the second time this year, to a range of 4% to 4.25%. Kevin Warsh, who became Fed chair this year, has declined to spell out what comes next, but most of his colleagues projected at least two more increases in 2027. Investors who expect higher rates and lasting inflation demand higher yields to hold government bonds.",
+      "facts": [
+        {
+          "text": "The 10-year yield was about 5.01% on Monday, up from 4.98% late Friday.",
+          "refs": [
+            "business-w1"
+          ]
+        },
+        {
+          "text": "Yields were little changed on Tuesday, with the 10-year still above 5%.",
+          "refs": [
+            "6ece87378f"
+          ]
+        },
+        {
+          "text": "Futures prices implied roughly an 83% to 85% chance of another quarter-point Fed increase next month, according to reports citing CME's FedWatch tool.",
+          "refs": [
+            "business-w7",
+            "business-w8"
+          ]
+        },
+        {
+          "text": "The Fed voted 12-0 on Dec. 9 to raise rates by a quarter point. Its median projection points to two more quarter-point increases in 2027.",
+          "refs": [
+            "business-w9",
+            "business-w10"
+          ]
+        },
+        {
+          "text": "Economists polled by Dow Jones expected Wednesday's report to show prices up 3.7% from a year earlier in November.",
+          "refs": [
+            "business-w8"
+          ]
+        },
+        {
+          "text": "Gold futures fell to their lowest in nearly three weeks as expectations of further Fed increases weighed on prices.",
+          "refs": [
+            "3c55435b4e",
+            "145a528349"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "6ece87378f",
+          "note": "Uses the 5% level as the headline and presents investors as waiting."
+        },
+        {
+          "ref": "1b95ff95c8",
+          "note": "Points to rising oil prices as the source of renewed inflation worry."
+        },
+        {
+          "ref": "e198ac260d",
+          "note": "Lists the inflation report beside a possible year-end stock rally, a more upbeat preview."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "6ece87378f",
+          "takeaway": "Summary only: yields steady above 5% before the inflation report.",
+          "read_full": false
+        },
+        {
+          "ref": "3c55435b4e",
+          "takeaway": "Summary only (paywalled): links gold's fall to rate-increase expectations.",
+          "read_full": false
+        },
+        {
+          "ref": "145a528349",
+          "takeaway": "Headline only: rate bets lifted yields and pushed gold down.",
+          "read_full": false
+        },
+        {
+          "ref": "1b95ff95c8",
+          "takeaway": "Summary only (paywalled): connects higher energy prices, inflation and the Fed.",
+          "read_full": false
+        },
+        {
+          "ref": "e198ac260d",
+          "takeaway": "Headline only: previews inflation data, GDP and a possible Santa Claus rally.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "oil-rises-tanker-attacks",
+      "headline": "Oil rises above $90 as attacks on ships outweigh talk of a surplus",
+      "region": "Energy",
+      "importance": 4,
+      "summary": "Oil prices rose Monday as attacks on tankers in the Middle East and on Saudi energy facilities countered expectations of a surplus next year. Brent crude, the global benchmark, settled at $90.61 a barrel. Prices rose again on Tuesday.",
+      "why_it_matters": "Crude oil is the biggest part of what drivers pay for gas, and costly oil can feed into inflation and interest rates. Pump prices have been falling so far, but a longer rise in crude could reverse that.",
+      "background": "The U.S. and Israel have been at war with Iran since late February, and Iran has disrupted shipping through the Strait of Hormuz, a main route for Gulf oil. The U.S. Navy is blockading Iranian ports, and Iran has stepped up attacks on tankers this month. The Houthis, an Iran-aligned group in Yemen, have claimed strikes on Saudi energy sites. At the same time, many forecasters expect the world to produce more oil than it uses in 2027, which would push prices down. Those two forces have been pulling prices in opposite directions.",
+      "facts": [
+        {
+          "text": "Brent settled up 59 cents at $90.61 a barrel on Monday. U.S. crude for January delivery settled up 69 cents at $81.94.",
+          "refs": [
+            "business-w11"
+          ]
+        },
+        {
+          "text": "Traders weighed increasing attacks on shipping against concerns about a surplus.",
+          "refs": [
+            "ca06828491",
+            "22403f059c"
+          ]
+        },
+        {
+          "text": "A tanker and a bulk carrier were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires, the maritime agency UKMTO reported Monday.",
+          "refs": [
+            "1683f93311"
+          ]
+        },
+        {
+          "text": "Oil rose again on Tuesday, with shipping risks offsetting rising Middle East supply.",
+          "refs": [
+            "b24a753a93",
+            "a946f87449"
+          ]
+        },
+        {
+          "text": "The average U.S. price of regular gasoline was about $3.35 a gallon on Saturday, down 8.5 cents in a week, according to AAA figures.",
+          "refs": [
+            "business-w12"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "22403f059c",
+          "note": "Weighs both sides, saying attacks outweighed oversupply worries."
+        },
+        {
+          "ref": "346dde610c",
+          "note": "Questions the common forecast of a 2027 surplus."
+        },
+        {
+          "ref": "0bc47a2623",
+          "note": "Centers on Iran's military threat to the U.S. Navy, with the tanker strikes as a supporting detail."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "22403f059c",
+          "takeaway": "Headline only: attacks outweighed concerns about oversupply.",
+          "read_full": false
+        },
+        {
+          "ref": "ca06828491",
+          "takeaway": "Summary only (paywalled): higher close in choppy trading.",
+          "read_full": false
+        },
+        {
+          "ref": "b24a753a93",
+          "takeaway": "Headline only: Tuesday's rise, with shipping risk against growing supply.",
+          "read_full": false
+        },
+        {
+          "ref": "a946f87449",
+          "takeaway": "Summary only (paywalled): ties the rally to ship attacks before the Trump-Eisenkot meeting.",
+          "read_full": false
+        },
+        {
+          "ref": "1683f93311",
+          "takeaway": "Summary only: vessel strikes reported by the maritime agency.",
+          "read_full": false
+        },
+        {
+          "ref": "346dde610c",
+          "takeaway": "Headline only (paywalled): skeptical of the 2027 glut forecast.",
+          "read_full": false
+        },
+        {
+          "ref": "0bc47a2623",
+          "takeaway": "Summary only: Iran's warning to U.S. warships and drone strikes on tankers near Basra.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "nadella-ai-cyber-tax",
+      "headline": "Microsoft CEO says AI could make cyber defense a 'permanent tax'",
+      "region": "AI",
+      "importance": 3,
+      "summary": "Microsoft chief executive Satya Nadella wrote that AI is making cyberattacks cheaper and faster while defending against them stays expensive. He warned this could become a \"permanent tax on the world\" and called on leading AI labs to give defenders early access to new models.",
+      "why_it_matters": "Businesses, hospitals and governments may pass higher security costs on to customers and taxpayers. Faster attacks also raise the risk that personal data is stolen or services go down.",
+      "background": "AI models that can write computer code can also find security flaws, which helps both attackers and defenders. JPMorgan Chase chief executive Jamie Dimon last month compared paying AI companies for protection to buying a fire extinguisher from arsonists. Nadella's essay responds to that debate. Microsoft sells security products and is an investor in and partner of both OpenAI and Anthropic, two of the leading AI labs.",
+      "facts": [
+        {
+          "text": "Nadella warned that AI could make cyberattacks faster and more frequent, leaving companies less time to respond and raising the cost of staying secure.",
+          "refs": [
+            "db8840d9bd",
+            "424ce04dec"
+          ]
+        },
+        {
+          "text": "He used the phrase \"permanent tax on the world\" to describe the cost of defending against AI-aided hackers.",
+          "refs": [
+            "61e513778b",
+            "business-w13"
+          ]
+        },
+        {
+          "text": "He floated the idea of selling advanced AI security tools at cost but did not announce a plan to do so.",
+          "refs": [
+            "business-w13"
+          ]
+        },
+        {
+          "text": "He referred to \"frontier labs\" without naming any AI developer. Microsoft is an investor in and partner of both OpenAI and Anthropic.",
+          "refs": [
+            "business-w14"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "424ce04dec",
+          "note": "Presents the essay as criticism of major AI companies."
+        },
+        {
+          "ref": "db8840d9bd",
+          "note": "Focuses on the cost to businesses and names AI, not the AI companies, as the cause."
+        },
+        {
+          "ref": "61e513778b",
+          "note": "Puts hackers and the global cost in the headline."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "424ce04dec",
+          "takeaway": "Summary only: says Nadella criticized AI companies for creating more cyber problems than they fix.",
+          "read_full": false
+        },
+        {
+          "ref": "db8840d9bd",
+          "takeaway": "Summary only: faster attacks, less time to respond, higher costs.",
+          "read_full": false
+        },
+        {
+          "ref": "61e513778b",
+          "takeaway": "Summary only: the growing sums businesses spend on defense.",
+          "read_full": false
+        },
+        {
+          "ref": "334839b0b6",
+          "takeaway": "Headline only: repeats the 'permanent tax' warning.",
+          "read_full": false
+        }
+      ],
+      "social": "A Fortune article argued that the essay left out Microsoft's own role, pointing to security flaws in its products."
+    },
+    {
+      "id": "commerzbank-ceo-unicredit",
+      "headline": "Commerzbank CEO to step down as Italy's UniCredit takes control",
+      "region": "Banking",
+      "importance": 2,
+      "summary": "Commerzbank chief executive Bettina Orlopp and three other executives agreed to leave the German bank as Italy's UniCredit takes control. They will stay until successors are named. The deal avoids a confrontation at a shareholder meeting planned for early February.",
+      "why_it_matters": "The direct effect on Americans is small. For Commerzbank's customers and staff in Germany, new owners could bring changes to branches and jobs, and the takeover tests whether big cross-border bank mergers can work in Europe.",
+      "background": "Commerzbank is one of Germany's largest banks and a major lender to its mid-sized companies. UniCredit, based in Milan and led by Andrea Orcel, began building a stake in 2024. Commerzbank's management resisted a takeover, and UniCredit later made a hostile bid. UniCredit now holds nearly half of the shares and has the regulatory approvals it needs.",
+      "facts": [
+        {
+          "text": "Orlopp and three other board members agreed to step down.",
+          "refs": [
+            "e0d50ffa66",
+            "business-w16"
+          ]
+        },
+        {
+          "text": "The other three are deputy chief executive Michael Kotzbauer, finance chief Carsten Schmitt and human resources chief Sabine Mlnarsky.",
+          "refs": [
+            "business-w16",
+            "business-w17"
+          ]
+        },
+        {
+          "text": "UniCredit, which holds nearly 50% of Commerzbank, withdrew its request for a no-confidence vote in the bank's management.",
+          "refs": [
+            "business-w16",
+            "business-w17"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "e0d50ffa66",
+          "note": "States that the executives agreed to go and that UniCredit is taking control."
+        },
+        {
+          "ref": "008a9ea7dc",
+          "note": "Says Orlopp offered to leave, describing it as a way to avoid a showdown."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "e0d50ffa66",
+          "takeaway": "Headline only: four departures as control changes hands.",
+          "read_full": false
+        },
+        {
+          "ref": "008a9ea7dc",
+          "takeaway": "Summary only (paywalled): describes an offer that avoids a bruising fight.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "business-w1",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+      "title": "U.S. stocks roll to another gain and Wall Street's longest winning streak since October",
+      "outlet": "Associated Press via BNN Bloomberg"
+    },
+    {
+      "id": "business-w2",
+      "url": "https://www.fxstreet.com/news/big-tech-lifts-sp-500-to-a-two-week-high-despite-5-yields-202612212136",
+      "title": "Big Tech lifts S&P 500 to a two-week high despite 5% yields",
+      "outlet": "FXStreet"
+    },
+    {
+      "id": "business-w3",
+      "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+      "title": "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump",
+      "outlet": "Stock Analysis"
+    },
+    {
+      "id": "business-w4",
+      "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+      "title": "House passes AI chip export bill 331-0, sending it to Trump",
+      "outlet": "Quartz"
+    },
+    {
+      "id": "business-w5",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "outlet": "NPR"
+    },
+    {
+      "id": "business-w6",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "title": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature",
+      "outlet": "South China Morning Post"
+    },
+    {
+      "id": "business-w7",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "title": "10-year Treasury yield retakes 5%. Why it's rising before the holidays",
+      "outlet": "CNBC"
+    },
+    {
+      "id": "business-w8",
+      "url": "https://www.financialmarkets.com/article/asked-for-cuts-priced-for-hikes-the-10-year-treasury-is-back-above-5-two-days-be",
+      "title": "The 10-Year Treasury Is Back Above 5% Two Days Before the Fed's Inflation Gauge",
+      "outlet": "FinancialMarkets.com"
+    },
+    {
+      "id": "business-w9",
+      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+      "title": "December FOMC: Fed hikes interest rates amid stubborn inflation",
+      "outlet": "Fox Business"
+    },
+    {
+      "id": "business-w10",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+      "title": "Fed Raises Rates 25 Basis Points at December Meeting, Projects Two or More Hikes in 2027",
+      "outlet": "Chase"
+    },
+    {
+      "id": "business-w11",
+      "url": "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html",
+      "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+      "outlet": "Reuters via CNBC"
+    },
+    {
+      "id": "business-w12",
+      "url": "https://energynewsbeat.co/diesel/oil-posts-biggest-weekly-gain-in-two-months-as-iran-and-houthis-widen-attacks-but-u-s-pump-prices-keep-falling/",
+      "title": "Oil Posts Biggest Weekly Gain in Two Months, but U.S. Pump Prices Keep Falling",
+      "outlet": "Energy News Beat"
+    },
+    {
+      "id": "business-w13",
+      "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
+      "title": "Microsoft's Nadella says cyber defense is becoming a 'permanent tax' on the world",
+      "outlet": "CyberScoop"
+    },
+    {
+      "id": "business-w14",
+      "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
+      "title": "Microsoft CEO Satya Nadella warns AI-powered cyberattacks risk imposing a 'permanent tax on the world'",
+      "outlet": "Fortune"
+    },
+    {
+      "id": "business-w15",
+      "url": "https://fortune.com/2026/12/22/microsoft-satya-nadella-ai-cybersecurity-permanent-tax-openai/",
+      "title": "Microsoft CEO Satya Nadella warns of AI cybersecurity risks, and omits his company's role in them",
+      "outlet": "Fortune"
+    },
+    {
+      "id": "business-w16",
+      "url": "https://www.france24.com/en/live-news/20261222-commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+      "title": "Commerzbank CEO to step down amid takeover by UniCredit",
+      "outlet": "France 24"
+    },
+    {
+      "id": "business-w17",
+      "url": "https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/",
+      "title": "Commerzbank CEO to Step Down as UniCredit Takes Control",
+      "outlet": "Global Banking & Finance Review"
+    }
+  ]
+}

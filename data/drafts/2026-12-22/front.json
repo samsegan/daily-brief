@@ -1,0 +1,67 @@
+{
+  "overview": "Congress sent President Trump a package of bills tightening limits on sales of artificial intelligence chips and chipmaking equipment to China; the House vote was 331-0, China said it would take countermeasures, and chip stocks fell on Tuesday. Iran vowed revenge for a drone strike in southern Iraq that killed three Iranians and an Iraqi militia commander, which unnamed U.S. officials said American forces carried out, and Iran said it had struck a U.S. missile battery in Kuwait. A winter storm system cut power to large numbers of homes in the U.S. and threatened travel in what NBC News called the busiest holiday travel week in 20 years. The administration also proposed letting some married stay-at-home parents collect federal child care subsidies now aimed at low-income working families.",
+  "markets": {
+    "summary": "U.S. stocks rose for a fourth straight day on Monday: the Dow gained 0.45%, the Nasdaq Composite 0.52% and the S&P 500 about 0.7%, according to CNBC. That run looked likely to end on Tuesday, when futures (contracts that signal where stocks will open) slipped after Congress passed new limits on chip exports to China, Reuters reported. The 10-year Treasury yield, a benchmark for mortgages and other loans, stayed above 5% as investors waited for Wednesday's inflation report, CNBC said. Oil settled higher on Monday because attacks in the Middle East outweighed worries about too much supply, according to Reuters. The table shows the latest figure available for each item, so some rows are several days old.",
+    "movers": [
+      {
+        "symbol": "NASDAQCOM",
+        "why": "Rose on Monday as some of the largest technology companies, including Alphabet and Meta, gained while several chip stocks fell; after the House passed the chip export bill, Nasdaq futures dropped on Tuesday morning."
+      },
+      {
+        "symbol": "NIKKEI225",
+        "why": "Gained on Monday, before the House vote; Asian technology shares then fell on Tuesday after the U.S. chip bill passed, Nikkei Asia reported. We did not find a clear single cause for Monday's rise."
+      },
+      {
+        "symbol": "CBBTCUSD",
+        "why": "Slipped below $45,000 on Monday and is down about a quarter in a month; market reports point to investors pulling money out of bitcoin funds and a wider retreat from risky assets."
+      }
+    ],
+    "concept": {
+      "term": "Stock futures",
+      "explanation": "A stock futures contract is an agreement to buy or sell a stock index, such as the S&P 500 or the Nasdaq 100, at a set price on a later date. These contracts trade nearly around the clock, so when news breaks outside market hours or late in the day, as with the chip export vote, their prices move first and hint at how the stock market will open. They are a signal and not a promise: the market can open lower and still finish the day higher. If you hold a 401(k) or an index fund, futures do not change your balance themselves, but they show which way it may move that morning."
+    },
+    "watch": [
+      "Wed Dec 23: November PCE inflation report, the Federal Reserve's preferred gauge, and the final estimate of third-quarter GDP",
+      "Wed Dec 23: Weekly jobless claims, a day earlier than usual because of the holiday",
+      "Thu Dec 24: U.S. stock markets close early, at 1 p.m. Eastern, for Christmas Eve",
+      "Fri Dec 25: U.S. stock markets closed for Christmas"
+    ]
+  },
+  "trending": [
+    {
+      "title": "Flood watch",
+      "context": "The National Weather Service has issued flood watches in parts of the Northeast and Mid-Atlantic, with 2 to 4 inches of rain forecast in southern New England from Wednesday night into Christmas morning.",
+      "signal": "google"
+    },
+    {
+      "title": "Burnham proposes Senate to replace Lords",
+      "context": "People are debating British Prime Minister Andy Burnham's plan, announced last week, to replace the unelected House of Lords with a Senate chosen from regional lists.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Red Cross headquarters sale",
+      "context": "The Washington Post reported that the administration agreed to sell the Washington block that includes the American Red Cross headquarters to President Trump's library foundation for $25 million; the Red Cross said it was not consulted.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Frankie Valli",
+      "context": "Readers are looking up the Four Seasons singer, known for \"Sherry\" and \"Can't Take My Eyes Off You,\" who died Sunday at 92.",
+      "signal": "wikipedia"
+    },
+    {
+      "title": "Lauren Boebert resigns from Congress",
+      "context": "The Colorado Republican, who lost her reelection bid, stepped down Monday days before her term was due to end and opened an account on Cameo, a site that sells personalized videos.",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Nike ends Kevin Durant partnership",
+      "context": "Nike said it ended its lifetime endorsement deal with the Houston Rockets star after nearly 20 years; Durant said he was \"shocked and saddened.\"",
+      "signal": "bluesky"
+    },
+    {
+      "title": "Kulti coal mine disaster",
+      "context": "An explosion at a coal mine in West Bengal, India, killed at least 50 people, according to Wikipedia's news summary.",
+      "signal": "wikipedia_news"
+    }
+  ]
+}

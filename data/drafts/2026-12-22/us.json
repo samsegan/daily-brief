@@ -1,0 +1,965 @@
+{
+  "stories": [
+    {
+      "id": "chip-export-controls-pass",
+      "headline": "Congress sends Trump a bill tightening limits on AI chip exports to China",
+      "region": "Congress",
+      "importance": 5,
+      "summary": "The House voted 331-0 on Monday to pass the Export Controls Modernization Act, a day after the Senate approved it. The bill limits sales of advanced chips to China and other adversaries, requires location checks on exported chips and restricts sales of chipmaking equipment. It now goes to President Trump, and it is unclear whether he will sign it; China has threatened countermeasures and the European Union has objected.",
+      "why_it_matters": "The bill would limit what some of the largest U.S. companies can sell abroad, and chip stocks that are common in retirement funds fell after it passed. Retaliation by China or shortages of chips could also affect the supply and price of electronics.",
+      "background": "The United States restricts sales of its most advanced artificial intelligence chips to China, arguing they could strengthen its military and its position in AI. Nvidia, the leading maker of those chips, has been under investigation this fall over chips that allegedly reached China through a customer, Megaspeed; both companies have denied wrongdoing. The matter drew wider notice after reports of an affair between Nvidia chief executive Jensen Huang and a former Megaspeed executive whom U.S. officials suspect of ties to Chinese intelligence. Huang and Commerce Secretary Howard Lutnick, whose department runs export controls, both testified to the Senate this month. Lawmakers bundled several chip bills into one package after the annual defense bill stalled.",
+      "facts": [
+        {
+          "text": "The House passed the legislation 331-0 on Monday, sending it to President Trump.",
+          "refs": [
+            "79fb69fc23",
+            "us-w1",
+            "e8e50301d7"
+          ]
+        },
+        {
+          "text": "The Senate passed the package early Sunday.",
+          "refs": [
+            "fcedd58368",
+            "us-w1"
+          ]
+        },
+        {
+          "text": "The bill restricts sales of advanced chips to U.S. adversaries, requires location trackers on those chips and limits sales of advanced chipmaking equipment, NPR reported.",
+          "refs": [
+            "b2a136a8be"
+          ]
+        },
+        {
+          "text": "CBS News described the package as a trio of bills with wide bipartisan support.",
+          "refs": [
+            "d0e8aa10f6"
+          ]
+        },
+        {
+          "text": "The Guardian reported that Trump's support for the measure is uncertain.",
+          "refs": [
+            "1e3a05e3f3"
+          ]
+        },
+        {
+          "text": "China's Commerce Ministry warned it would take countermeasures if the U.S. goes ahead, and the European Commission criticized the bill.",
+          "refs": [
+            "1ee2b4c97a",
+            "37324b4be1"
+          ]
+        },
+        {
+          "text": "Dutch equipment maker ASML warned the legislation could limit its ability to service tools in China and worsen chip shortages.",
+          "refs": [
+            "cdf16b51bf",
+            "768747edba"
+          ]
+        },
+        {
+          "text": "Nvidia shares were down nearly 5% before the market opened on Tuesday, The Wall Street Journal reported.",
+          "refs": [
+            "1428013ac8"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "What the restrictions would do",
+          "positions": [
+            {
+              "claim": "Supporters say they will keep the most advanced U.S. AI technology from China; the House voted for them without opposition.",
+              "refs": [
+                "1b812d3531",
+                "79fb69fc23"
+              ]
+            },
+            {
+              "claim": "ASML says they could worsen chip shortages and spur Chinese alternatives.",
+              "refs": [
+                "cdf16b51bf"
+              ]
+            },
+            {
+              "claim": "Japan says the curbs could hurt other nations' sovereignty.",
+              "refs": [
+                "b5c682e882"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "0212fc8afd",
+          "note": "Presents the vote mainly as a rebuke to Trump."
+        },
+        {
+          "ref": "2e65af8506",
+          "note": "Ties the bill to the Nvidia scandal and does not mention Trump in the headline."
+        },
+        {
+          "ref": "16f17835b9",
+          "note": "Neutral procedural wording: the bill cleared Congress and is headed to the president."
+        },
+        {
+          "ref": "bda60ddc4a",
+          "note": "Puts China in the headline and Huang's affair in the summary."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "79fb69fc23",
+          "takeaway": "Headline and summary only (paywalled): stresses the unanimous tally and how Chinese firms got around existing controls.",
+          "read_full": false
+        },
+        {
+          "ref": "b2a136a8be",
+          "takeaway": "Summary only: an explainer of the bill's main provisions.",
+          "read_full": false
+        },
+        {
+          "ref": "d0e8aa10f6",
+          "takeaway": "Summary only: emphasizes bipartisan support and the year-end timing.",
+          "read_full": false
+        },
+        {
+          "ref": "e8e50301d7",
+          "takeaway": "Summary only: focuses on making it harder for China to get leading-edge technology.",
+          "read_full": false
+        },
+        {
+          "ref": "fcedd58368",
+          "takeaway": "Summary only: Sunday's Senate passage and the pressure that led to it.",
+          "read_full": false
+        },
+        {
+          "ref": "1e3a05e3f3",
+          "takeaway": "Live blog summary: notes doubt over whether Trump backs the bill.",
+          "read_full": false
+        },
+        {
+          "ref": "0212fc8afd",
+          "takeaway": "Summary only: casts passage as Congress's second rebuke of Trump in days.",
+          "read_full": false
+        },
+        {
+          "ref": "1ee2b4c97a",
+          "takeaway": "Summary only: gives the Chinese and European responses.",
+          "read_full": false
+        },
+        {
+          "ref": "37324b4be1",
+          "takeaway": "Summary only: focuses on EU regret and China's threatened response.",
+          "read_full": false
+        },
+        {
+          "ref": "cdf16b51bf",
+          "takeaway": "Summary only: market reaction and ASML's warnings.",
+          "read_full": false
+        },
+        {
+          "ref": "768747edba",
+          "takeaway": "Headline and summary only (paywalled): ASML's shortage warning and EU plans to seek exemptions.",
+          "read_full": false
+        },
+        {
+          "ref": "1428013ac8",
+          "takeaway": "Headline and summary only (paywalled): the premarket fall in Nvidia shares.",
+          "read_full": false
+        },
+        {
+          "ref": "b5c682e882",
+          "takeaway": "Summary only: Japan's objection and the effect on toolmaker Tokyo Electron.",
+          "read_full": false
+        },
+        {
+          "ref": "1b812d3531",
+          "takeaway": "Headline and subhead only: quotes a call to stop the flow of advanced chips.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w1",
+          "takeaway": "Search result only: House tally, Senate timing and the link to the Nvidia hearings.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "stay-at-home-parent-subsidy",
+      "headline": "Trump administration proposes letting states pay some married stay-at-home parents from child care fund",
+      "region": "White House",
+      "importance": 4,
+      "summary": "The Health and Human Services Department on Monday proposed a rule that would let states give child care subsidies to married couples in which one parent stays home and the other works at least 35 hours a week. The money would come from an existing fund for low-income working families. The rule would also end benefits for some immigrant families, and it is open for public comment for 60 days.",
+      "why_it_matters": "Some married couples with a parent at home could get federal help for the first time through this program, if their state opts in. Families already using it, or waiting for it, could face more competition for the same money, and some with immigrant parents would lose eligibility.",
+      "background": "The Child Care and Development Fund is the main federal program that helps low-income parents pay for child care while they work or study; states run it and set many of the rules. Vice President JD Vance has long argued that federal policy favors paid day care over parents who stay home. The proposal has divided Republicans, some of whom say it conflicts with work requirements for benefits. A proposed rule does not take effect until the agency reviews public comments and issues a final version.",
+      "facts": [
+        {
+          "text": "Health and Human Services announced the proposal on Monday; it would support married couples with one parent at home.",
+          "refs": [
+            "6d6a6dff28",
+            "us-w2"
+          ]
+        },
+        {
+          "text": "One married parent could receive assistance to care for their own child while the other works at least 35 hours a week, according to HHS.",
+          "refs": [
+            "us-w2"
+          ]
+        },
+        {
+          "text": "States would not be required to adopt the new category, called parent-based child care, HHS said.",
+          "refs": [
+            "us-w2",
+            "0090578e3b"
+          ]
+        },
+        {
+          "text": "The New York Times reported that the rules would draw on a fund for low-income working parents and are a priority for Vance.",
+          "refs": [
+            "2b1588654a"
+          ]
+        },
+        {
+          "text": "The proposal would also cut off some immigrant families from child care benefits.",
+          "refs": [
+            "d8b234a50a",
+            "2b1588654a"
+          ]
+        },
+        {
+          "text": "HHS said the rule is open for public comment for 60 days.",
+          "refs": [
+            "us-w2"
+          ]
+        },
+        {
+          "text": "The Washington Examiner reported that the plan splits Republicans.",
+          "refs": [
+            "us-w3"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "2b1588654a",
+          "note": "Specifies that only married parents qualify; its summary adds that American children of immigrant parents would lose benefits."
+        },
+        {
+          "ref": "d8b234a50a",
+          "note": "Headline covers only the new subsidy; the immigration limits appear in the summary."
+        },
+        {
+          "ref": "881c921c67",
+          "note": "Describes the plan as giving parents access to funds and stresses flexibility."
+        },
+        {
+          "ref": "ba5c51d44a",
+          "note": "Puts Vance's backing first and makes clear that states would decide."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "6d6a6dff28",
+          "takeaway": "Summary only: says the proposal aims to encourage traditional family roles.",
+          "read_full": false
+        },
+        {
+          "ref": "2b1588654a",
+          "takeaway": "Headline and summary only (paywalled): gives the funding source, Vance's role and the immigration limits.",
+          "read_full": false
+        },
+        {
+          "ref": "d8b234a50a",
+          "takeaway": "Summary only: pairs the new subsidy with the cutoff for some immigrant families.",
+          "read_full": false
+        },
+        {
+          "ref": "0090578e3b",
+          "takeaway": "Summary only: explains the new category states could recognize.",
+          "read_full": false
+        },
+        {
+          "ref": "ba5c51d44a",
+          "takeaway": "Headline only: Vance backing and state choice.",
+          "read_full": false
+        },
+        {
+          "ref": "881c921c67",
+          "takeaway": "Headline and subhead only: focuses on access and local flexibility.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w2",
+          "takeaway": "Search result only: official announcement with the work-hours test, state opt-in and comment period.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w3",
+          "takeaway": "Headline only: reports that the plan splits Republicans.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "buffalo-gunman-federal-conviction",
+      "headline": "Buffalo supermarket gunman convicted of federal hate crimes and could face the death penalty",
+      "region": "Courts",
+      "importance": 4,
+      "summary": "A federal jury in Buffalo on Monday convicted Payton Gendron, 23, on all 27 counts for killing 10 Black people at a Tops supermarket in 2022. The same jury will return on Jan. 11 for a penalty phase to decide whether he is sentenced to death. He is already serving life in prison on state charges.",
+      "why_it_matters": "The next phase will decide whether someone is sentenced to death for a racist mass shooting in New York, a state that does not have the death penalty. For the victims' families, the case that began in 2022 will continue into the new year.",
+      "background": "On May 14, 2022, Gendron, then 18, drove to a Tops supermarket in a mostly Black neighborhood of Buffalo and opened fire, killing 10 people and wounding three. He had targeted the store because of the area's Black population. He pleaded guilty to state murder charges and was sentenced in 2023 to life without parole. Federal prosecutors brought a separate hate crimes case and are seeking the death penalty, which New York State does not use. Under federal law, all jurors must agree for a death sentence to be imposed.",
+      "facts": [
+        {
+          "text": "A federal jury convicted Gendron on Monday on all 27 counts.",
+          "refs": [
+            "a7ba45767f",
+            "us-w4"
+          ]
+        },
+        {
+          "text": "The convictions cover federal hate crimes and firearms violations.",
+          "refs": [
+            "81e10775fa"
+          ]
+        },
+        {
+          "text": "The penalty phase starts Jan. 11.",
+          "refs": [
+            "a7ba45767f"
+          ]
+        },
+        {
+          "text": "The same jury will decide whether he receives a death sentence.",
+          "refs": [
+            "4155fbc1db",
+            "cce3490e65"
+          ]
+        },
+        {
+          "text": "Gendron killed 10 people and wounded three others in the 2022 attack.",
+          "refs": [
+            "81e10775fa"
+          ]
+        },
+        {
+          "text": "He was already serving a life sentence imposed in state court.",
+          "refs": [
+            "f737ea6dbe",
+            "9daaf5b5bc"
+          ]
+        },
+        {
+          "text": "Gendron did not appear to react as the verdict was delivered, the South China Morning Post reported.",
+          "refs": [
+            "fe8dc5ff3f"
+          ]
+        },
+        {
+          "text": "The brother of one of the victims said the verdict was \"just the start,\" 13WHAM reported.",
+          "refs": [
+            "us-w5"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "9daaf5b5bc",
+          "note": "Its summary calls him a white supremacist and stresses the racial motive."
+        },
+        {
+          "ref": "a7ba45767f",
+          "note": "Emphasizes that he was guilty on every count; the headline does not mention hate crimes or race."
+        },
+        {
+          "ref": "4155fbc1db",
+          "note": "Headline names the victims as Black and moves straight to the possible death sentence."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "a7ba45767f",
+          "takeaway": "Summary only: gives the count total and the penalty phase date.",
+          "read_full": false
+        },
+        {
+          "ref": "81e10775fa",
+          "takeaway": "Summary only: casualty figures and the types of charges.",
+          "read_full": false
+        },
+        {
+          "ref": "4155fbc1db",
+          "takeaway": "Summary only: explains that the same jury decides the sentence.",
+          "read_full": false
+        },
+        {
+          "ref": "cce3490e65",
+          "takeaway": "Summary only: short account with the timing of the next phase.",
+          "read_full": false
+        },
+        {
+          "ref": "f737ea6dbe",
+          "takeaway": "Headline and summary only (paywalled): notes the earlier state life sentence.",
+          "read_full": false
+        },
+        {
+          "ref": "9daaf5b5bc",
+          "takeaway": "Summary only: focuses on the racist motive.",
+          "read_full": false
+        },
+        {
+          "ref": "fe8dc5ff3f",
+          "takeaway": "Headline and summary only (paywalled): courtroom scene at the verdict.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w4",
+          "takeaway": "Search result only: public radio report confirming all 27 counts.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w5",
+          "takeaway": "Headline only: a victim's brother responds to the verdict.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "christmas-week-winter-storm",
+      "headline": "Winter storm cuts power in the Northwest and moves east in Christmas travel week",
+      "region": "",
+      "importance": 4,
+      "summary": "Heavy snow in the Pacific Northwest knocked out power to hundreds of thousands of customers and disrupted flights through Seattle at the start of Christmas week. More rain, snow and strong wind were forecast for Tuesday as the system spreads across the country. The East Coast is expected to be affected later in the week.",
+      "why_it_matters": "Anyone flying or driving this week could face delays, including in places far from the snow, because Seattle's disruptions have affected airports nationwide. Travelers should check airline and road conditions before leaving.",
+      "background": "The days before Christmas are among the busiest travel days of the year in the United States. Washington state was hit by a snowstorm over the weekend, and Seattle, which gets little snow in most winters, had its snowiest day in five years, according to CNN. Outage totals come from utilities and tracking sites such as Poweroutage.us and change by the hour, so figures from different times of day vary. Forecasters expect the system to bring rain and snow to much of the country.",
+      "facts": [
+        {
+          "text": "Heavy Pacific Northwest snow snarled Christmas travel and knocked out power for hundreds of thousands, the Associated Press reported.",
+          "refs": [
+            "8291a39a78"
+          ]
+        },
+        {
+          "text": "Nearly 232,000 customers in Washington state had no power on Monday evening, along with about 27,000 in Oregon and 16,000 in California, according to Poweroutage.us figures cited in a BBC report.",
+          "refs": [
+            "us-w6"
+          ]
+        },
+        {
+          "text": "Nearly 6,500 flights into and out of the U.S. were delayed on Monday and 1,130 were canceled, the same report said.",
+          "refs": [
+            "us-w6"
+          ]
+        },
+        {
+          "text": "Passengers were stranded for hours on planes and in terminals at Seattle's airport, with effects at airports nationwide, NBC News reported.",
+          "refs": [
+            "f723e533e7"
+          ]
+        },
+        {
+          "text": "The storm is expected to move east, affecting parts of the Midwest and the East Coast.",
+          "refs": [
+            "bfa3b1484a",
+            "3a13ab449a"
+          ]
+        },
+        {
+          "text": "More than 100 million people are expected to travel by car, according to an AAA forecast, and the TSA expects to screen 18 million travelers.",
+          "refs": [
+            "us-w6"
+          ]
+        },
+        {
+          "text": "NBC News described it as the busiest holiday travel week in 20 years.",
+          "refs": [
+            "b4971eb24a"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "36ad2babf5",
+          "note": "Leads with the scale of the outages: hundreds of thousands."
+        },
+        {
+          "ref": "b4971eb24a",
+          "note": "Published within the hour, it says tens of thousands and stresses the busy travel day."
+        },
+        {
+          "ref": "248b13ecaf",
+          "note": "Puts a 20-year high in flight demand first and treats the storm as a threat to it."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "8291a39a78",
+          "takeaway": "Wire story, reprinted by several outlets; headline only.",
+          "read_full": false
+        },
+        {
+          "ref": "f723e533e7",
+          "takeaway": "Summary only: conditions at Seattle's airport and the effects elsewhere.",
+          "read_full": false
+        },
+        {
+          "ref": "bfa3b1484a",
+          "takeaway": "Summary only: where the storm has been and where it is going.",
+          "read_full": false
+        },
+        {
+          "ref": "3a13ab449a",
+          "takeaway": "Summary only: forecasters' warnings for the days ahead.",
+          "read_full": false
+        },
+        {
+          "ref": "b4971eb24a",
+          "takeaway": "Summary only: covers snow, thunderstorms and flooding together.",
+          "read_full": false
+        },
+        {
+          "ref": "36ad2babf5",
+          "takeaway": "Summary only: outages and Tuesday's forecast.",
+          "read_full": false
+        },
+        {
+          "ref": "71d5226c59",
+          "takeaway": "Headline only: Seattle's snowiest day in five years.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w6",
+          "takeaway": "Search result only: BBC report republished by Yahoo, with outage, flight and travel figures.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "red-cross-headquarters-sale",
+      "headline": "Red Cross seeks White House meeting after report its headquarters will be sold to Trump's library foundation",
+      "region": "White House",
+      "importance": 3,
+      "summary": "The Trump administration agreed to sell a Washington city block that includes the American Red Cross headquarters to President Trump's library foundation for $25 million, The Washington Post reported Monday. The Red Cross's chief executive said the group was not consulted and plans to meet with the White House. Democrats in Congress said they would try to stop the sale.",
+      "why_it_matters": "The property belongs to the public, so the price and process affect taxpayers, and the buyer is a foundation tied to the sitting president. It also raises questions about the long-term home of a charity many Americans rely on after disasters.",
+      "background": "The American Red Cross is a nonprofit chartered by Congress that provides disaster relief and collects blood donations. Its headquarters near the White House is about a century old and sits on federal land. The General Services Administration, or GSA, manages and sells federal real estate. Presidents typically set up private foundations to raise money for and build their libraries; Trump's foundation is planning one in Miami.",
+      "facts": [
+        {
+          "text": "The administration agreed to a $25 million purchase of the block by Trump's library foundation, according to a Washington Post report cited by The Hill.",
+          "refs": [
+            "a77421d3b5"
+          ]
+        },
+        {
+          "text": "The Red Cross's chief executive said the group had not been consulted before the report.",
+          "refs": [
+            "05e2aa3c49"
+          ]
+        },
+        {
+          "text": "The organization plans to meet with the White House about the sale.",
+          "refs": [
+            "636a452e66",
+            "da6948e079"
+          ]
+        },
+        {
+          "text": "Top Democrats vowed to stop the sale.",
+          "refs": [
+            "8465692ffe",
+            "912cb3ec8a"
+          ]
+        },
+        {
+          "text": "The GSA told the Post that the Red Cross could stay after the purchase, The Hill reported.",
+          "refs": [
+            "us-w7"
+          ]
+        },
+        {
+          "text": "The Post reported that the site was not publicly offered for sale and that other bidders were not considered, according to The Hill.",
+          "refs": [
+            "us-w7"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "Whether the sale is a fair deal for the public",
+          "positions": [
+            {
+              "claim": "A GSA spokesperson said the offer would turn a property that has earned taxpayers nothing for more than 100 years into $25 million.",
+              "refs": [
+                "us-w7"
+              ]
+            },
+            {
+              "claim": "Rep. James Walkinshaw, a Democrat, said the property is assessed at more than $111 million and that the administration has no authority to sell it.",
+              "refs": [
+                "us-w7"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "8ee69d12f9",
+          "note": "Emphasizes that the Red Cross was not told."
+        },
+        {
+          "ref": "d8baa445ea",
+          "note": "Calls it a row over a secret deal and makes Trump himself the buyer."
+        },
+        {
+          "ref": "a77421d3b5",
+          "note": "Attributes the claim to a report and describes the sale as a step under way."
+        },
+        {
+          "ref": "8465692ffe",
+          "note": "Leads with Democrats' opposition and calls the plans \"reported.\""
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "a77421d3b5",
+          "takeaway": "Summary only: outlines the terms and credits The Washington Post.",
+          "read_full": false
+        },
+        {
+          "ref": "05e2aa3c49",
+          "takeaway": "Headline and summary only (paywalled): the Red Cross's side and its request for a meeting.",
+          "read_full": false
+        },
+        {
+          "ref": "636a452e66",
+          "takeaway": "Summary only: the planned White House meeting.",
+          "read_full": false
+        },
+        {
+          "ref": "da6948e079",
+          "takeaway": "Wire story; headline only, on the Red Cross response.",
+          "read_full": false
+        },
+        {
+          "ref": "8465692ffe",
+          "takeaway": "Headline only: Democrats' vow to block the sale.",
+          "read_full": false
+        },
+        {
+          "ref": "912cb3ec8a",
+          "takeaway": "Headline only: Democrats' criticism of the reported sale.",
+          "read_full": false
+        },
+        {
+          "ref": "8ee69d12f9",
+          "takeaway": "Headline only: the lack of notice to the Red Cross.",
+          "read_full": false
+        },
+        {
+          "ref": "d8baa445ea",
+          "takeaway": "Headline only (paywalled): the one right-leaning outlet in the digest's group.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w7",
+          "takeaway": "Search result only: fuller Hill report with the GSA and Democratic positions.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "trump-accounts-spacex-shares",
+      "headline": "SpaceX shares land in more than 9 million children's Trump Accounts as sign-ups lag",
+      "region": "White House",
+      "importance": 3,
+      "summary": "The Treasury Department said Monday that two SpaceX shares, one from the company and one from chief executive Elon Musk, have been deposited into each of more than 9 million claimed Trump Accounts. President Trump announced the gift at Mar-a-Lago and urged more parents to sign up. About 70 million children are eligible, but only about 9.2 million accounts have been claimed, NBC News reported.",
+      "why_it_matters": "Children get the shares only if a parent or guardian claims their account. The official site says children born by the end of 2026 can still receive them if their account is claimed by December 2028.",
+      "background": "Trump Accounts are tax-favored investment accounts for children under 18, created by the tax and spending law Trump signed in July 2025. The government puts $1,000 into accounts claimed for U.S. citizens born from 2025 through 2028, and families, employers and donors can add more. Deposits began on July 4 this year. Musk, the world's richest person, runs SpaceX, a rocket and satellite company whose shares now trade publicly.",
+      "facts": [
+        {
+          "text": "Two SpaceX shares were deposited into each of more than 9 million claimed accounts, according to the program's official site.",
+          "refs": [
+            "us-w8"
+          ]
+        },
+        {
+          "text": "SpaceX gave one share per account, and Musk matched it with another.",
+          "refs": [
+            "1ee0c8d11d",
+            "us-w8"
+          ]
+        },
+        {
+          "text": "Children whose parents had claimed accounts by Dec. 17 received the shares on Monday, NBC News reported.",
+          "refs": [
+            "54b9fdb12f"
+          ]
+        },
+        {
+          "text": "About 9.2 million accounts have been claimed out of 70 million eligible children, NBC News reported.",
+          "refs": [
+            "54b9fdb12f"
+          ]
+        },
+        {
+          "text": "Total deposits in Trump Accounts have reached about $13 billion.",
+          "refs": [
+            "77233cae92",
+            "6971668516"
+          ]
+        },
+        {
+          "text": "Children born by Dec. 31, 2026, can still get the shares if their accounts are claimed by December 2028, the official site says.",
+          "refs": [
+            "us-w8"
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "topic": "How much the donation is worth",
+          "positions": [
+            {
+              "claim": "$20 billion, according to a New York Times headline.",
+              "refs": [
+                "3a46bc9918"
+              ]
+            },
+            {
+              "claim": "At least $1.3 billion, according to a Center Square headline. The two figures may cover different things, such as the full pledge and the shares given so far.",
+              "refs": [
+                "48239b36cd"
+              ]
+            }
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "ref": "54b9fdb12f",
+          "note": "Puts slow sign-ups in the headline alongside Trump's pitch."
+        },
+        {
+          "ref": "9ff80b0d1b",
+          "note": "Celebratory: quotes \"Just incredible\" and does not mention sign-up numbers."
+        },
+        {
+          "ref": "3a46bc9918",
+          "note": "Focuses on Musk's giving and its total dollar value."
+        },
+        {
+          "ref": "77233cae92",
+          "note": "Presents it as a corporate gift and adds the program's overall total."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "1ee0c8d11d",
+          "takeaway": "Summary only: who gave what, and where Trump announced it.",
+          "read_full": false
+        },
+        {
+          "ref": "54b9fdb12f",
+          "takeaway": "Summary only: the main source for the gap between eligible and claimed accounts.",
+          "read_full": false
+        },
+        {
+          "ref": "77233cae92",
+          "takeaway": "Summary only: puts total deposits at $13 billion.",
+          "read_full": false
+        },
+        {
+          "ref": "6971668516",
+          "takeaway": "Headline only: the $13 billion milestone.",
+          "read_full": false
+        },
+        {
+          "ref": "3a46bc9918",
+          "takeaway": "Headline and summary only (paywalled): describes this as Musk's largest charitable gift.",
+          "read_full": false
+        },
+        {
+          "ref": "48239b36cd",
+          "takeaway": "Headline only: a much lower dollar figure for the donation.",
+          "read_full": false
+        },
+        {
+          "ref": "9ff80b0d1b",
+          "takeaway": "Headline only: upbeat account of the deposits.",
+          "read_full": false
+        },
+        {
+          "ref": "us-w8",
+          "takeaway": "Search result only: official announcement with the eligibility deadlines.",
+          "read_full": false
+        }
+      ],
+      "social": ""
+    },
+    {
+      "id": "klobuchar-morrison-senate-seat",
+      "headline": "Klobuchar picks Rep. Kelly Morrison to fill her Minnesota Senate seat",
+      "region": "Congress",
+      "importance": 3,
+      "summary": "Minnesota Gov.-elect Amy Klobuchar said Monday that she will appoint Rep. Kelly Morrison, a fellow Democrat and a physician, to her U.S. Senate seat after she becomes governor in January. Morrison will serve until a special election next fall. Her move also opens her House seat in the Minneapolis-St. Paul suburbs, which will be filled in a separate special election.",
+      "why_it_matters": "The choice keeps the Senate seat in Democratic hands for now, as the party prepares to take control of Congress in January. Minnesotans will vote in 2027 to fill both the Senate seat and Morrison's House seat.",
+      "background": "Klobuchar, a senator since 2007, won the Minnesota governor's race in November. When a senator leaves early, Minnesota law lets the governor name a temporary replacement until voters choose one in a special election, so Klobuchar gets to pick her own successor. Morrison is a doctor and former state legislator who was elected to the House in 2024 from the 3rd Congressional District. Klobuchar's current Senate term runs until January 2031.",
+      "facts": [
+        {
+          "text": "Klobuchar said Monday she plans to appoint Morrison once she is sworn in as governor next month.",
+          "refs": [
+            "319319c242",
+            "5dd36dfb9b"
+          ]
+        },
+        {
+          "text": "Morrison represents Minnesota's 3rd Congressional District and will hold the seat until a special election in the fall.",
+          "refs": [
+            "bee6c23fe9"
+          ]
+        },
+        {
+          "text": "Morrison is a physician.",
+          "refs": [
+            "b12e89f15e",
+            "5dd36dfb9b"
+          ]
+        },
+        {
+          "text": "The appointment sets up a special election for her suburban Twin Cities House seat next year, Politico reported.",
+          "refs": [
+            "275c8abcd7"
+          ]
+        },
+        {
+          "text": "Fox News reported that conservatives criticized the pick over Morrison's positions on abortion and assisted suicide.",
+          "refs": [
+            "7031286431"
+          ]
+        }
+      ],
+      "disputed": [],
+      "framing": [
+        {
+          "ref": "7031286431",
+          "note": "Leads with conservative backlash, puts \"moderate\" in quotation marks and repeats critics' nickname for Morrison."
+        },
+        {
+          "ref": "5dd36dfb9b",
+          "note": "Straight account; its summary quotes the announcement's praise of Morrison as a doctor."
+        },
+        {
+          "ref": "275c8abcd7",
+          "note": "Reports the pick plainly and focuses on the House special election it triggers."
+        },
+        {
+          "ref": "bbbf44be29",
+          "note": "Neutral headline that does not name Morrison."
+        }
+      ],
+      "left_out": [],
+      "coverage": [
+        {
+          "ref": "319319c242",
+          "takeaway": "Summary only: the announcement and its timing.",
+          "read_full": false
+        },
+        {
+          "ref": "5dd36dfb9b",
+          "takeaway": "Summary only: quotes from the announcement.",
+          "read_full": false
+        },
+        {
+          "ref": "bee6c23fe9",
+          "takeaway": "Summary only: her district and how long she will serve.",
+          "read_full": false
+        },
+        {
+          "ref": "b12e89f15e",
+          "takeaway": "Headline and summary only (paywalled): how Klobuchar came to choose her own successor.",
+          "read_full": false
+        },
+        {
+          "ref": "275c8abcd7",
+          "takeaway": "Summary only: the resulting House vacancy.",
+          "read_full": false
+        },
+        {
+          "ref": "7031286431",
+          "takeaway": "Summary only: conservative criticism of the choice.",
+          "read_full": false
+        },
+        {
+          "ref": "bbbf44be29",
+          "takeaway": "Headline and subhead only: brief report of the pick.",
+          "read_full": false
+        }
+      ],
+      "social": "Fox News described a wave of criticism from conservatives after the announcement, centered on abortion and assisted suicide."
+    }
+  ],
+  "web_refs": [
+    {
+      "id": "us-w1",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+      "outlet": "ABC News"
+    },
+    {
+      "id": "us-w2",
+      "url": "https://www.hhs.gov/press-room/hhs-announces-proposed-reforms-empower-parents-strengthen-program-integrity-reduce-burden-child-care-development-fund.html",
+      "title": "HHS Announces Proposed Reforms to Empower Parents, Strengthen Program Integrity, and Reduce Burden in the Child Care and Development Fund",
+      "outlet": "HHS"
+    },
+    {
+      "id": "us-w3",
+      "url": "https://www.washingtonexaminer.com/policy/healthcare/4841278/trump-administration-stay-home-parent-subsidy-plan-splits-gop/",
+      "title": "Trump admin to implement stay-at-home parent subsidy plan that splits GOP",
+      "outlet": "Washington Examiner"
+    },
+    {
+      "id": "us-w4",
+      "url": "https://www.northcountrypublicradio.org/news/npr/g-s310-130895/breaking-payton-gendron-found-guilty-on-all-27-federal-charges",
+      "title": "Payton Gendron found guilty on all 27 federal charges",
+      "outlet": "NPR / North Country Public Radio"
+    },
+    {
+      "id": "us-w5",
+      "url": "https://13wham.com/newsletter-daily/buffalo-massacre-victims-brother-says-hate-crime-verdict-just-the-start-payton-gendron-tops-mass-shooting-may-2022-racist-racial-death-penalty-execution-federal-trial",
+      "title": "Buffalo massacre victim's brother says hate-crime guilty verdict 'just the start'",
+      "outlet": "13WHAM"
+    },
+    {
+      "id": "us-w6",
+      "url": "https://au.news.yahoo.com/us-braces-storm-could-bring-020938388.html",
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "outlet": "BBC via Yahoo News Australia"
+    },
+    {
+      "id": "us-w7",
+      "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+      "title": "Trump administration moves to sell Red Cross headquarters to president's library foundation: Report",
+      "outlet": "The Hill"
+    },
+    {
+      "id": "us-w8",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+      "title": "Trump Accounts Receive SpaceX Shares Donated by Elon Musk and SpaceX",
+      "outlet": "TrumpAccounts.gov"
+    }
+  ]
+}
